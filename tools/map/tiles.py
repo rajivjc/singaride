@@ -16,6 +16,7 @@ from shapely import STRtree
 from shapely.geometry import LineString, MultiPolygon, Polygon, box
 from shapely.ops import substring, unary_union
 
+import beaches
 import config as cfg
 import estates
 import junctions
@@ -48,7 +49,7 @@ GRASS = {
     "nature_reserve", "shrubbery", "heath", "flowerbed", "farmland", "orchard", "allotments", "greenfield",
 }
 SAND = {"beach", "sand", "bunker"}
-PAVED = {"pedestrian", "plaza"}
+PAVED = {"pedestrian", "plaza", "apron", "runway", "taxiway"}
 # Rooftop and garden pools are not places a bike can reach or fall into.
 NOT_OPEN_WATER = {"swimming_pool", "fountain", "waterfall", "wastewater", "water_tank"}
 
@@ -155,11 +156,11 @@ def lay_roads(net, bounds):
     roads = kerbs.settle(roads, net, lines["kerb"][level], lines["marking"], unary_union(S["deck_poly"]))
     strips = kerbs.footpaths(kerbs.Pieces(lines["footpath"], 3.0), kerb, roads)
     roads, strips = trim_teeth(shapely.simplify(roads, 0.05)), shapely.simplify(strips, 0.05)
-    net["drawn"] = already_paved(net, strips)
 
     # Kerbs and footpaths on a bridge must not become ground across the water under it.
     spanned = under_bridges(net)
     roads, strips = shapely.difference(roads, spanned), shapely.difference(strips, spanned)
+    net["drawn"] = already_paved(net, strips)
 
     # Kerbed islands: small ones are paved, larger ones are planted.
     islands = [shapely.Polygon(ring) for p in parts(roads) for ring in p.interiors]
@@ -461,6 +462,12 @@ class Mesh:
         for tri in triangulate(polygon):
             self.triangle(*[(x, y, z) for x, z in tri])
 
+    def drape(self, polygon, height):
+        """The same over sloping ground, where `height` gives the height at a point."""
+        self.face += self.sharp
+        for tri in triangulate(polygon):
+            self.triangle(*[(x, height(x, z), z) for x, z in tri])
+
     def fence(self, a, b, bottom, top):
         """An upright strip along a to b, facing left as you walk it. Heights are (at a, at b)."""
         self.face += self.sharp
@@ -703,8 +710,9 @@ def draw_tile(tile, coarser):
         # Paved where people step off the kerb to cross.
         repaint(ground, beside.difference(unary_union([c.buffer(1) for c in crossings])), old, new)
     if town:
-        estates.lay_lawns(ground, unary_union(blocks), repaint)
-    else:
+        yards = [local(town["yards"][i]) for i in town["yard_tree"].query(around_svy, predicate="intersects")]
+        estates.lay_lawns(ground, unary_union(blocks), repaint, unary_union(yards))
+    if not town or town["yards"]:
         grass_edges(ground)
     pave_stops(ground, bus_stops(tile))
     if coarser:
@@ -719,6 +727,19 @@ def draw_tile(tile, coarser):
         inside = shape.representative_point()
         return next((level for area, level in ponds if area.contains(inside)), cfg.WATER_Y)
 
+    # The height grid is coarser than the surfaces, so any sample beside land
+    # stays at land height. Otherwise paths along the shore would sag.
+    water = ground.get("water", Polygon())
+    height = np.full((65, 65), cfg.LAND_Y)
+    gx, gz = np.meshgrid(np.arange(65) * 4.0, np.arange(65) * 4.0)
+    for pool in parts(water):
+        deep = pool.buffer(-6)
+        if not deep.is_empty:
+            height[shapely.intersects_xy(deep, gx, gz)] = water_level(pool)
+    beach = beaches.slope(ground, buildings, height)
+    slopes_down = [c for c in beaches.cells(height) if c.distance(ground["sand"]) < beaches.WADE] if beach else []
+    sloping = unary_union(slopes_down)
+
     meshes = defaultdict(Mesh)
     meshes["wall"], meshes["kerb"] = Mesh(sharp=True), Mesh(sharp=True)
     surface = np.zeros((cfg.TILE, cfg.TILE), np.uint8)
@@ -729,6 +750,12 @@ def draw_tile(tile, coarser):
         surface[shapely.contains_xy(shape, cx, cz)] = ident
         if kind == "none":
             continue
+        if beach and kind != "water":
+            wet = beaches.under_water(ground, height) if kind == "sand" else Polygon()
+            for square in slopes_down:
+                for polygon in parts(shapely.intersection(shape.union(wet), square, grid_size=GRID)):
+                    meshes[kind].drape(polygon, lambda x, z: beaches.at(height, x, z) + rise)
+            shape = shape.difference(sloping)
         for polygon in parts(shapely.intersection(shape, edge, grid_size=GRID)):
             if polygon.area > 0.05:
                 meshes[kind].flat(polygon, water_level(polygon) if kind == "water" else cfg.LAND_Y + rise)
@@ -739,16 +766,6 @@ def draw_tile(tile, coarser):
         gaps = surface == cfg.SURFACES["none"][0]
         cells = shapely.box(cx[gaps] - 0.5, cz[gaps] - 0.5, cx[gaps] + 0.5, cz[gaps] + 0.5)
         surface[gaps] = np.where(shapely.intersects(cells, shapely.union_all(mouths)), cfg.SURFACES["road"][0], surface[gaps])
-
-    # The height grid is coarser than the surfaces, so any sample beside land
-    # stays at land height. Otherwise paths along the shore would sag.
-    water = ground.get("water", Polygon())
-    height = np.full((65, 65), cfg.LAND_Y)
-    gx, gz = np.meshgrid(np.arange(65) * 4.0, np.arange(65) * 4.0)
-    for pool in parts(water):
-        deep = pool.buffer(-6)
-        if not deep.is_empty:
-            height[shapely.intersects_xy(deep, gx, gz)] = water_level(pool)
 
     walls = []
 
@@ -769,6 +786,14 @@ def draw_tile(tile, coarser):
     if not water.is_empty:
         for pool in parts(shapely.intersection(water, edge, grid_size=GRID)):
             for a, b in outline(pool, -1):
+                if beach and sloping.distance(LineString([a, b])) < GRID:
+                    steps = max(1, int(np.ceil(np.hypot(b[0] - a[0], b[1] - a[1]) / 2)))
+                    line = np.linspace(a, b, steps + 1)
+                    tops = [beaches.at(height, *p) for p in line]
+                    for k in range(steps):
+                        if max(tops[k], tops[k + 1]) > cfg.WATER_Y + 0.6:
+                            meshes["wall"].fence(line[k], line[k + 1], (min(tops[k], tops[k + 1], cfg.WATER_Y),) * 2, (tops[k], tops[k + 1]))
+                    continue
                 meshes["wall"].fence(a, b, (water_level(pool),) * 2, (cfg.LAND_Y,) * 2)
         shore = water.boundary.intersection(edge.buffer(-1e-3))
         landings = low + [local(g) for g in S["gaps"] if g.intersects(around_svy)]

@@ -6,13 +6,14 @@ import shapely
 from shapely.geometry import Polygon, box
 
 import config as cfg
+import beaches
 import estates
 import junctions
 import kerbs
 import places
 import tiles
 import verges
-from network import lowest, spread, storey
+from network import in_towns, lowest, spread, storey
 from tiles import Mesh, clip_line, clip_triangle, outline, triangulate
 
 
@@ -154,6 +155,21 @@ def test_calmer_outlines_leave_no_gaps_and_keep_the_tile_edge():
     assert out["road"].intersection(box(0, 0, 0.01, 256)).area == pytest.approx(0.2, abs=0.01)
 
 
+def test_a_point_on_a_way_can_be_lowered_and_moved(monkeypatch):
+    # A bridge and its stairs, which meet at the second point.
+    net = road_net([((0, 0), (20, 0), 5, 5, 0, 1, "footway"), ((20, 0), (30, 0), 5, 0, 1, 2, "steps")])
+    net["info"][0, 0] = "aabbccdd"
+    monkeypatch.setattr(places, "requests", lambda: [{"ways": ["aabbccdd"], "points": [[20.5, 0, 4, 20, 3]]}])
+    monkeypatch.setattr(places, "spot", lambda points: np.array(points, float))
+    out = places.remove_ways(net)
+    assert out["yb"][0] == out["ya"][1] == 4
+    assert out["pb"][0].tolist() == out["pa"][1].tolist() == [20, 3]
+    assert shapely.length(out["line"]) == pytest.approx([np.hypot(20, 3), np.hypot(10, 3)])
+    monkeypatch.setattr(places, "requests", lambda: [{"ways": ["aabbccdd"], "points": [[10, 0, 4]]}])
+    with pytest.raises(ValueError):
+        places.remove_ways(net)
+
+
 def test_only_narrow_gaps_beside_buildings_are_paved():
     street, building = box(0, 0, 100, 10), box(0, 13, 100, 30)
     ground = {"road": street, "land": box(0, 10, 100, 60).difference(building)}
@@ -278,12 +294,33 @@ def test_ground_between_flats_is_lawn_with_concrete_round_each_block():
     block = box(20, 20, 60, 32)
     path = box(0, 40, 100, 42)
     ground = {"footpath": path, "land": box(0, 0, 100, 100).difference(path)}
-    estates.lay_lawns(ground, block, tiles.repaint)
+    estates.lay_lawns(ground, block, tiles.repaint, Polygon())
     assert ground["land"].is_empty
     assert ground["plaza"].area == pytest.approx(block.area, rel=0.01)
     assert ground["footpath"].contains(shapely.Point(40, 33)), "concrete beside the block"
     assert ground["grass"].contains(shapely.Point(40, 37)), "lawn beyond it"
     assert sum(g.area for g in ground.values()) == pytest.approx(100 * 100, rel=0.001)
+
+
+def test_ground_round_other_buildings_in_mixed_areas_stays_paved():
+    ground = {"land": box(0, 0, 100, 100)}
+    estates.lay_lawns(ground, Polygon(), tiles.repaint, box(0, 0, 40, 100))
+    assert ground["land"].area == pytest.approx(4000, rel=0.02)
+    assert ground["grass"].area == pytest.approx(6000, rel=0.02)
+
+
+def test_houses_on_their_own_have_gardens_and_rows_do_not(monkeypatch):
+    monkeypatch.setattr(estates, "load", lambda *_: ([{"class": "residential"}], np.array([box(0, 0, 200, 100)], dtype=object)))
+    at = {"alone": box(10, 10, 20, 20), "left": box(40, 10, 50, 20), "right": box(50, 10, 60, 20), "shop": box(300, 10, 310, 20)}
+    at |= {f"row{i}": box(100 + 5 * i, 10, 105 + 5 * i, 20) for i in range(4)}
+    found = estates.garden_homes([{"id": k, "shape": v} for k, v in at.items()], box(0, 0, 400, 100))
+    assert found == {"alone", "left", "right"}
+
+
+def test_heights_in_the_first_area_do_not_follow_the_towns_beside_it():
+    west, south, east, north = cfg.AREAS["marina-bay-civic"]
+    corner = np.array([west, north + 1]) * cfg.TILE
+    assert in_towns(np.array([corner + [50, -50], corner + [50, 50]])).tolist() == [False, True]
 
 
 def test_only_towns_get_lawns():
@@ -347,3 +384,25 @@ def test_only_grass_laid_on_pavement_waits_for_the_paving():
     assert tiles.is_turf((area, {"footpath", "plaza"}, "grass", "road", 2))
     assert not tiles.is_turf((area, {"water"}, "grass", None, 0))
     assert not tiles.is_turf((area, {"footpath"}, "plaza", None, 0))
+
+
+def test_a_beach_slopes_down_to_the_sea_but_not_beside_a_path():
+    ground = {"grass": box(-50, -50, 300, 100), "sand": box(-50, 100, 300, 150), "water": box(-50, 150, 300, 300)}
+    height = np.full((65, 65), cfg.LAND_Y)
+    assert beaches.slope(ground, shapely.Polygon(), height)
+    assert beaches.at(height, 100, 102) == cfg.LAND_Y
+    down = [beaches.at(height, 100, z) for z in range(120, 160, 4)]
+    assert down == sorted(down, reverse=True)
+    assert beaches.at(height, 100, 150) == pytest.approx(cfg.WATER_Y, abs=0.2)
+    # A pier's path runs down to the water: the sand beside it stays level.
+    ground["footpath"] = box(98, 90, 102, 150)
+    ground["sand"] = ground["sand"].difference(ground["footpath"])
+    height = np.full((65, 65), cfg.LAND_Y)
+    beaches.slope(ground, shapely.Polygon(), height)
+    assert beaches.at(height, 100, 148) == cfg.LAND_Y and beaches.at(height, 160, 148) < 1.2
+
+
+def test_a_quay_without_sand_is_untouched():
+    height = np.full((65, 65), cfg.LAND_Y)
+    assert not beaches.slope({"grass": box(0, 0, 256, 100), "water": box(0, 100, 256, 256)}, shapely.Polygon(), height)
+    assert (height == cfg.LAND_Y).all()

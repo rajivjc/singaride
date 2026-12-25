@@ -1,11 +1,11 @@
-import type { District } from '../stories/list.ts';
+import type { Area } from '../stories/list.ts';
 import { GLYPHS, type Glyph } from './glyphs.ts';
 import type { StampPlace } from './places.ts';
 
 type Pen = CanvasRenderingContext2D;
 
 /** The colour of the ink, and the shape of the edge. */
-const INKS: Record<District, { ink: string; edge: Edge }> = {
+const INKS: Record<Area, { ink: string; edge: Edge }> = {
   bay: { ink: '#17588c', edge: 'round' },
   gardens: { ink: '#2a6b45', edge: 'petals' },
   civic: { ink: '#a5402b', edge: 'octagon' },
@@ -15,9 +15,10 @@ const INKS: Record<District, { ink: string; edge: Edge }> = {
   downtown: { ink: '#4a3f8c', edge: 'octagon' },
   chinatown: { ink: '#b3263a', edge: 'round' },
   toapayoh: { ink: '#ad4a17', edge: 'teeth' },
+  littleindia: { ink: '#8c2578', edge: 'petals' },
 };
 type Edge = 'round' | 'petals' | 'octagon' | 'teeth' | 'star';
-export const inkOf = (page: District): string => INKS[page].ink;
+export const inkOf = (page: Area): string => INKS[page].ink;
 
 /** The outline, on a stamp that runs from -50 to 50. */
 function edgePath(edge: Edge): Path2D {

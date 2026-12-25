@@ -326,6 +326,10 @@ body:not(.screens-touch) .ride-stop > .screens-round {
   cursor: pointer;
 }
 
+.passport-stories[hidden] {
+  display: none;
+}
+
 .passport-stories:hover > span:last-child {
   text-decoration: underline;
 }

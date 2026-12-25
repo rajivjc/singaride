@@ -24,9 +24,13 @@ AREAS = {
     "marina-bay-civic": (113, 111, 127, 123),
     # Thomson Road, the Pan Island Expressway, Braddell Road and the Kallang River, and a little beyond.
     "toa-payoh": (110, 133, 127, 143),
+    # From the first area up to Toa Payoh, with Farrer Park, Boon Keng and Balestier.
+    "little-india": (113, 124, 122, 132),
 }
-# The ones that are HDB towns, where estates.py lays the ground between blocks.
-TOWNS = {"toa-payoh"}
+# The ones with HDB estates, where estates.py lays the ground between blocks.
+TOWNS = {"toa-payoh", "little-india"}
+# Of those, the ones where flats stand among shophouses, malls and houses. Only the ground round flats is lawn.
+MIXED = TOWNS - {"toa-payoh"}
 
 # What a tile may hold before it is drawn with calmer outlines. The limit is in tools/speed/budget.json.
 MOST_TRIANGLES = 17_800

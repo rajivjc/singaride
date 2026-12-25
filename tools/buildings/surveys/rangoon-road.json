@@ -1,0 +1,4048 @@
+{
+ "street": "Rangoon Road",
+ "notes": [
+  "Photos of May to July 2023. Houses follow their order along the row, counted from the corners.",
+  "A plot between two side roads north of the beige flats was a building site behind a green hoarding. Its outlines keep their usual look.",
+  "Big rain trees stand at the far end, by the flats at the green electricity station and before the beige flats."
+ ],
+ "buildings": {
+  "fefbeb37": {
+   "name": "Electricity station",
+   "front": "Low building in mint green with a dark green band under the roof and grey roller shutters, behind a tall fence with trees.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899865",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "height": 6.6,
+   "design": [
+    {
+     "wall": "#7fc3a3",
+     "trim": "#2f8068",
+     "glass": "#8d979a",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "window": {
+        "wide": 2.8,
+        "high": 3,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "wall": "#2f8068"
+      },
+      {
+       "height": 1.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "2f7dde55": {
+   "name": "Lean-to beside the coffee shop",
+   "front": "Dark red awning over tables.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#6d2f30",
+     "trim": "#4f2425",
+     "glass": "#3a3030",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.2,
+       "kind": "openings",
+       "window": {
+        "wide": 3.4,
+        "high": 2.9,
+        "sill": 0.05
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "ec0f640c": {
+   "name": "Corner block with a coffee shop",
+   "front": "Four storeys of small mustard-yellow tiles: rows of windows sunk in deep white frames, over a coffee shop. The side wall is stained white with few windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899897"
+   ],
+   "height": 14.6,
+   "design": [
+    {
+     "wall": "#a98f55",
+     "trim": "#dcd9d0",
+     "glass": "#3f4746",
+     "finish": "tiles",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8f7f5c"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 2.2,
+        "high": 1.4,
+        "sill": 1.1
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "deep": 0.45
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "14d3ecb8": {
+   "name": "Corner block with a coffee shop",
+   "front": "Four storeys of small mustard-yellow tiles: rows of windows sunk in deep white frames, over a coffee shop. The side wall is stained white with few windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899897"
+   ],
+   "height": 14.6,
+   "design": [
+    {
+     "wall": "#a98f55",
+     "trim": "#dcd9d0",
+     "glass": "#3f4746",
+     "finish": "tiles",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8f7f5c"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 2.2,
+        "high": 1.4,
+        "sill": 1.1
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "deep": 0.45
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "01f3536c": {
+   "name": "Corner block with a coffee shop",
+   "front": "Four storeys of small mustard-yellow tiles: rows of windows sunk in deep white frames, over a coffee shop. The side wall is stained white with few windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899897"
+   ],
+   "height": 14.6,
+   "design": [
+    {
+     "wall": "#a98f55",
+     "trim": "#dcd9d0",
+     "glass": "#3f4746",
+     "finish": "tiles",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8f7f5c"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 2.2,
+        "high": 1.4,
+        "sill": 1.1
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "deep": 0.45
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "bc71e9c5": {
+   "name": "Grey block with deep frames",
+   "front": "Four storeys in blue-grey: a grid of thick frames with dark, deep openings, behind trees.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900057"
+   ],
+   "height": 14.6,
+   "design": [
+    {
+     "wall": "#8d979f",
+     "trim": "#9aa4ab",
+     "glass": "#343b41",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "openings",
+       "window": {
+        "wide": 2.8,
+        "high": 3,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "openings",
+       "times": 3,
+       "window": {
+        "wide": 2.7,
+        "high": 2.4,
+        "sill": 0.6
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "39e6bba5": {
+   "name": "Hotel striped in red and cream",
+   "front": "Five storeys of cream walls with wide windows, cut by upright bands of deep red with small ones. A grey louvred panel hangs over the entrance and red pillars line a terrace on the ground floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900057",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900073",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900025",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885993321"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#dcd8ca",
+     "trim": "#c9c5b7",
+     "glass": "#5b7078",
+     "sections": [
+      {
+       "wide": 5,
+       "bay": 5,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 3.2,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 3,
+       "bay": 1.5,
+       "wall": "#a83a4a",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 1.0,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 0.7,
+          "high": 0.9,
+          "sill": 1.2
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 6,
+       "bay": 6,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 3.4,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 2.4,
+       "bay": 2.4,
+       "wall": "#a83a4a",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 1.9,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 0.8,
+          "high": 0.9,
+          "sill": 1.2
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 4,
+       "bay": 4,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 2.8,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "bay": 3,
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 2.4,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 14.7,
+         "kind": "louvres",
+         "window": {
+          "high": 13.8,
+          "sill": 0.4
+         },
+         "trim": "#8c9296"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "0f4ed8bc": {
+   "name": "Hotel striped in red and cream",
+   "front": "The other half of the striped hotel: cream with wide windows between deep red bands, red pillars below and a dark name board at the corner.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900057",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900073",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900025",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885993321"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#dcd8ca",
+     "trim": "#c9c5b7",
+     "glass": "#5b7078",
+     "sections": [
+      {
+       "wide": 4.5,
+       "bay": 4.5,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 3,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 3.4,
+       "bay": 1.7,
+       "wall": "#a83a4a",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 1.2,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 0.7,
+          "high": 0.9,
+          "sill": 1.2
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 9,
+       "bay": 4.5,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 3.2,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 2.6,
+       "bay": 2.6,
+       "wall": "#a83a4a",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 2.1,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 0.8,
+          "high": 0.9,
+          "sill": 1.2
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 9,
+       "bay": 4.5,
+       "wall": "#dcd8ca",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 3.2,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "bay": 1.8,
+       "wall": "#a83a4a",
+       "floors": [
+        {
+         "height": 3.9,
+         "kind": "openings",
+         "window": {
+          "wide": 1.3,
+          "high": 3.2,
+          "sill": 0.05
+         },
+         "wall": "#8f3040"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 0.7,
+          "high": 0.9,
+          "sill": 1.2
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "91c1c286": {
+   "name": "Flats and an old corner block",
+   "front": "Five storeys in white and grey with tall bays of teal glass and narrow balconies, over a walk behind white pillars. The end by the lane is older: four storeys of stained cream tiles on black pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885993321",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900121",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900153"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#d3d7d8",
+     "trim": "#b9bfc2",
+     "glass": "#3c8f8a",
+     "sections": [
+      {
+       "bay": 3.4,
+       "wide": 29,
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "columns",
+         "wall": "#d6d8d8",
+         "bay": 3.4,
+         "deep": 2
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "window": {
+          "wide": 2.8,
+          "high": 2.9,
+          "sill": 0.3
+         },
+         "panes": [
+          3,
+          2
+         ]
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "window": {
+          "wide": 2.8,
+          "high": 2.9,
+          "sill": 0.3
+         },
+         "panes": [
+          3,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "bay": 4.4,
+       "wall": "#cbc6b6",
+       "trim": "#26282a",
+       "glass": "#3b4344",
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "columns",
+         "wall": "#26282a",
+         "bay": 4.4,
+         "deep": 2
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 4,
+         "window": {
+          "wide": 2.2,
+          "high": 1.5,
+          "sill": 1
+         },
+         "panes": [
+          2,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "017195bc": {
+   "name": "Corner shophouse of 1960",
+   "front": "Three storeys in cream with dark brown wooden windows under small roofs, over a café with a brown awning and a railing.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900153",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961385"
+   ],
+   "height": 11.6,
+   "design": [
+    {
+     "wall": "#d9d3bf",
+     "trim": "#4a4036",
+     "glass": "#3a3a38",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#5a463c"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.4,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "ledge": {
+        "out": 0.45,
+        "high": 0.12,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "c0708346": {
+   "name": "Shophouse of 1960",
+   "front": "Cream front with an open balcony on dark balusters and a white grille above it.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900153",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961385",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961353"
+   ],
+   "height": 11.6,
+   "design": [
+    {
+     "wall": "#d9d3bf",
+     "trim": "#c5bfab",
+     "glass": "#33322f",
+     "bay": 5.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8c4a38"
+      },
+      {
+       "height": 3.6,
+       "kind": "balconies",
+       "times": 2
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "c2d49c3f": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Five storeys: tall piers of pale stone with bronze-brown panels and dark windows between them, over high shop windows behind a ramp with a brown railing.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961353",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961401",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "b9e7aa32": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Five storeys: tall piers of pale stone with bronze-brown panels and dark windows between them, over high shop windows behind a ramp with a brown railing.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961353",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961401",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "da1b5e58": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Part of a five-storey row: tall piers of pale stone, bronze-brown balconies and dark windows between them, over high shop windows and a ramp.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "379f82c0": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Part of a five-storey row: tall piers of pale stone, bronze-brown balconies and dark windows between them, over high shop windows and a ramp.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "634a73ff": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Part of a five-storey row: tall piers of pale stone, bronze-brown balconies and dark windows between them, over high shop windows and a ramp.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "25a6fa5f": {
+   "name": "Stone-fronted flats with a high ground floor",
+   "front": "Part of a five-storey row: tall piers of pale stone, bronze-brown balconies and dark windows between them, over high shop windows and a ramp.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#d2c8b8",
+     "trim": "#dcd3c4",
+     "glass": "#38424d",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35,
+      "colour": "#d6ccbc"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "glass",
+       "bay": 3.6,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.8,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "wall": "#3b2f2e",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "1f9faf6e": {
+   "name": "Shophouse",
+   "front": "Cream corner house with green-blue glass in white frames under a hipped roof of orange tiles, over a fruit shop with a wide green awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961401",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417"
+   ],
+   "height": 9.4,
+   "design": [
+    {
+     "wall": "#ddd6c4",
+     "trim": "#dcdcd6",
+     "glass": "#5f9490",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#2f7a62"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.3,
+        "high": 1.5,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "hip",
+    "roofColour": "#b0603f",
+    "kind": "block"
+   },
+   "sides": "same"
+  },
+  "83c74aef": {
+   "name": "Shophouse",
+   "front": "Salmon pink with three brown wooden windows and a blue-grey name board.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417"
+   ],
+   "height": 10.9,
+   "design": [
+    {
+     "wall": "#dc9c84",
+     "trim": "#7a4a3c",
+     "glass": "#54382f",
+     "bay": 1.45,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1,
+        "high": 1.5,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "a3f7dbda": {
+   "name": "Shophouse",
+   "front": "White with three dark brown windows and a pale blue name board.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 10.9,
+   "design": [
+    {
+     "wall": "#dcdad3",
+     "trim": "#5a4338",
+     "glass": "#3f322d",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.05,
+        "high": 1.5,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "002d09e2": {
+   "name": "Shophouse",
+   "front": "White with green-blue windows in white frames over a dark brown name board.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 10.1,
+   "design": [
+    {
+     "wall": "#dbd9d2",
+     "trim": "#dcdcd8",
+     "glass": "#5c8f8b",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#3a2f2a"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.6,
+        "high": 1.4,
+        "sill": 0.8
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "4f2a6b0b": {
+   "name": "Shophouse",
+   "front": "Pale yellow with grey-green windows in blue-grey frames, over an awning and stacks of goods.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 10.1,
+   "design": [
+    {
+     "wall": "#dccb8a",
+     "trim": "#7d8f98",
+     "glass": "#56686c",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#c4a75c"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.5,
+        "sill": 0.7
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "69975085": {
+   "name": "Shophouse",
+   "front": "Pale yellow with grey-green windows in blue-grey frames, over an awning and stacks of goods.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 9.3,
+   "design": [
+    {
+     "wall": "#dccb8a",
+     "trim": "#7d8f98",
+     "glass": "#56686c",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#c4a75c"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.5,
+        "sill": 0.7
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "44bba4c7": {
+   "name": "Shophouse",
+   "front": "Old cream front with small brown-framed windows between moulded piers, and a pink edge under the eave.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 9.3,
+   "design": [
+    {
+     "wall": "#d5c8b0",
+     "trim": "#b98d7f",
+     "glass": "#4d3d37",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#c9b79c"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#a5563f",
+    "ridge": "across"
+   }
+  },
+  "25c07807": {
+   "name": "Corner house with a restaurant",
+   "front": "White four-storey house with dark green windows that open outwards, over a salmon pink ground floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169"
+   ],
+   "height": 13.6,
+   "design": [
+    {
+     "wall": "#d9dbda",
+     "trim": "#3f5a50",
+     "glass": "#5d7a70",
+     "bay": 3.1,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#d98a78",
+       "ledge": {
+        "out": 1.4,
+        "high": 0.2,
+        "colour": "#b5323a",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.3,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.3,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      },
+      {
+       "height": 3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.1,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "6357050a": {
+   "name": "Corner house with a restaurant",
+   "front": "White corner house of four storeys with dark green barred windows, over a restaurant in salmon pink with long red awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169"
+   ],
+   "height": 13.6,
+   "design": [
+    {
+     "wall": "#d9dbda",
+     "trim": "#3f5a50",
+     "glass": "#5d7a70",
+     "bay": 3.1,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#d98a78",
+       "ledge": {
+        "out": 1.4,
+        "high": 0.2,
+        "colour": "#b5323a",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.3,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.3,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      },
+      {
+       "height": 3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.1,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "512a842e": {
+   "name": "Corner block in yellow and brown",
+   "front": "Three storeys in pale yellow, cut by dark brown upright strips: long windows with slanting ends, over a red and white striped awning and lanterns.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#dccb8c",
+     "trim": "#c9b878",
+     "glass": "#3d4340",
+     "sections": [
+      {
+       "wide": 3,
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "shops",
+         "ledge": {
+          "out": 1.2,
+          "high": 0.2,
+          "colour": "#b5383a",
+          "at": "top"
+         }
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 2,
+         "window": {
+          "high": 1.2,
+          "sill": 1
+         }
+        }
+       ]
+      },
+      {
+       "wide": 1.8,
+       "wall": "#43302f",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "blank",
+         "wall": "#c9b878"
+        },
+        {
+         "height": 3.4,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 1.2,
+          "high": 1.4,
+          "sill": 1
+         }
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "shops",
+         "ledge": {
+          "out": 1.2,
+          "high": 0.2,
+          "colour": "#b5383a",
+          "at": "top"
+         }
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 2,
+         "window": {
+          "high": 1.2,
+          "sill": 1
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "554be373": {
+   "name": "Offices with boxed windows",
+   "front": "Three storeys: cream boxes round wide windows, set between plain upright strips of dusky pink-brown, over small shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185"
+   ],
+   "height": 11.2,
+   "design": [
+    {
+     "wall": "#dbd3c0",
+     "trim": "#c9c0ab",
+     "glass": "#4d6058",
+     "sections": [
+      {
+       "wide": 1.7,
+       "wall": "#c0a08c",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "blank",
+         "wall": "#d6cdb8"
+        },
+        {
+         "height": 7,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "bay": 2.8,
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "shops",
+         "wall": "#d6cdb8"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 2.3,
+          "high": 1.3,
+          "sill": 1.2
+         },
+         "panes": [
+          3,
+          1
+         ],
+         "deep": 0.4,
+         "ledge": {
+          "out": 0.45,
+          "high": 0.2,
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "3a34c5fb": {
+   "name": "Offices with boxed windows",
+   "front": "Three storeys: cream boxes round wide windows, set between plain upright strips of dusky pink-brown, over small shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185"
+   ],
+   "height": 11.2,
+   "design": [
+    {
+     "wall": "#dbd3c0",
+     "trim": "#c9c0ab",
+     "glass": "#4d6058",
+     "sections": [
+      {
+       "wide": 1.7,
+       "wall": "#c0a08c",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "blank",
+         "wall": "#d6cdb8"
+        },
+        {
+         "height": 7,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "bay": 2.8,
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "shops",
+         "wall": "#d6cdb8"
+        },
+        {
+         "height": 3.5,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 2.3,
+          "high": 1.3,
+          "sill": 1.2
+         },
+         "panes": [
+          3,
+          1
+         ],
+         "deep": 0.4,
+         "ledge": {
+          "out": 0.45,
+          "high": 0.2,
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "5216ca4c": {
+   "name": "Offices with long windows",
+   "front": "Three storeys in cream white: long bands of dark windows under thin eaves, over a café and a restaurant.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#dcd6c6",
+     "trim": "#cfc9b8",
+     "glass": "#36403f",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#6d757c"
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.6,
+        "sill": 0.9
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.14,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "36f0c2ed": {
+   "name": "Offices with long windows",
+   "front": "Three storeys in cream white: long bands of dark windows under thin eaves, over a café and a restaurant.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#dcd6c6",
+     "trim": "#cfc9b8",
+     "glass": "#36403f",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#d9d5ca"
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.6,
+        "sill": 0.9
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.14,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "db57e860": {
+   "name": "Flats in grey and brown",
+   "front": "Five storeys: glass balconies between tall grey pipes and white slats, over a brown-grey frame with shops under white louvres.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964041",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964233",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#b9b7b3",
+     "trim": "#8f8580",
+     "glass": "#59686d",
+     "bay": 4.8,
+     "ribs": {
+      "wide": 0.35,
+      "out": 0.6,
+      "colour": "#a9adb0"
+     },
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "shops",
+       "wall": "#75665f",
+       "ledge": {
+        "out": 0.3,
+        "high": 0.5,
+        "colour": "#cfd2d3",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "balconies",
+       "times": 4
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "443235f0": {
+   "name": "Flats over a restaurant",
+   "front": "Five storeys in white: window boxes in grey-lilac frames and small balconies, over shops behind thick blue-grey pillars under a canopy of white slats and blue glass.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885963865",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901209"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#d3d1cc",
+     "trim": "#8f93a0",
+     "glass": "#56708a",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "wall": "#7f8b98",
+       "ledge": {
+        "out": 0.9,
+        "high": 0.6,
+        "colour": "#c3c8cb",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "window": {
+        "wide": 2,
+        "high": 2,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        2
+       ]
+      },
+      {
+       "height": 3.5,
+       "kind": "balconies"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "window": {
+        "wide": 2,
+        "high": 2,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        2
+       ]
+      },
+      {
+       "height": 3.5,
+       "kind": "balconies"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "830050a4": {
+   "name": "Corner canopy of the flats",
+   "front": "Rounded canopy of pale slats on blue-grey pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901209"
+   ],
+   "height": 4.6,
+   "design": [
+    {
+     "wall": "#c3c8cb",
+     "trim": "#8f9ba5",
+     "glass": "#454b50",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "openings",
+       "window": {
+        "wide": 3.4,
+        "high": 3.4,
+        "sill": 0.02
+       },
+       "wall": "#7f8b98"
+      },
+      {
+       "height": 0.9,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "b6fd3b58": {
+   "name": "Outline on a lawn",
+   "front": "Open grass in the photos. The outline is not drawn.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886458601",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885973017",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886458585",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886458617"
+   ],
+   "hide": true,
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "772eadfa": {
+   "name": "Shophouse of the 1960s",
+   "front": "Three storeys in orange-red: rounded solid balconies on both upper floors turn the corner, under a thin flat roof and over red awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901161",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885963865",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901209"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#cf5a3c",
+     "trim": "#cf5a3c",
+     "glass": "#3d4748",
+     "bay": 6.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#a8362e",
+       "ledge": {
+        "out": 1.2,
+        "high": 0.2,
+        "colour": "#b03030",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "balconies",
+       "times": 2
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "64fa4a20": {
+   "name": "Shophouse of the 1960s",
+   "front": "Three storeys in bright turquoise with wide solid balconies, over a restaurant with red awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901161",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885963865"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#7cc9cc",
+     "trim": "#7cc9cc",
+     "glass": "#3d4748",
+     "bay": 6.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#4a4240",
+       "ledge": {
+        "out": 1.2,
+        "high": 0.2,
+        "colour": "#b03030",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "balconies",
+       "times": 2
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "5936ad67": {
+   "name": "Shophouse with a timber lattice",
+   "front": "Three storeys in dark grey: a wide box of honey-coloured lattice on the first floor and a long strip of windows above it, over a grocer with red awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901161",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885963865"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#7c7f83",
+     "trim": "#5f6266",
+     "glass": "#3a4046",
+     "bay": 1.3,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "ledge": {
+        "out": 1.2,
+        "high": 0.2,
+        "colour": "#b03030",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "blank",
+       "mix": [
+        "#b08e5c",
+        "#a88655",
+        "#b89765"
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "window": {
+        "high": 1.6,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "blank",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "d3a9f774": {
+   "name": "Loft flats",
+   "front": "Five storeys in cream white: rows of balconies with thin railings between upright panels of red-brown slats, over shops behind white pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964233",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964281",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888901161"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#dad8cf",
+     "trim": "#c3c1b8",
+     "glass": "#4e6264",
+     "sections": [
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      },
+      {
+       "bay": 4.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies",
+         "times": 4
+        }
+       ]
+      },
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "7a31e80c": {
+   "name": "Loft flats",
+   "front": "End of the loft flats: cream white with a tall bay of windows at the corner of the lane, and red-brown slats.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964041",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964233"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#dad8cf",
+     "trim": "#c3c1b8",
+     "glass": "#4e6264",
+     "sections": [
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      },
+      {
+       "bay": 4.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies",
+         "times": 4
+        }
+       ]
+      },
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "b92898fc": {
+   "name": "Loft flats",
+   "front": "End of the loft flats: cream white with a tall bay of windows at the corner of the lane, and red-brown slats.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964041",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964233"
+   ],
+   "height": 18.6,
+   "design": [
+    {
+     "wall": "#dad8cf",
+     "trim": "#c3c1b8",
+     "glass": "#4e6264",
+     "sections": [
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      },
+      {
+       "bay": 4.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies",
+         "times": 4
+        }
+       ]
+      },
+      {
+       "wide": 2.2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops"
+        },
+        {
+         "height": 14,
+         "kind": "louvres",
+         "window": {
+          "high": 13.4,
+          "sill": 0.3
+         },
+         "trim": "#6d4a42"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "e45b5983": {
+   "name": "Corner building with a coffee shop",
+   "front": "Three storeys of white panels with bright teal joints that step down the front, and small teal windows. Over the coffee shop runs a dark green awning, with yellow pillars below.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964041"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "wall": "#dcdedd",
+     "trim": "#2f9a94",
+     "glass": "#3a4f50",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops",
+       "wall": "#d9b32f",
+       "ledge": {
+        "out": 1.5,
+        "high": 0.2,
+        "colour": "#1f6e5a",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.7,
+        "high": 1.5,
+        "sill": 1
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "ledge": {
+        "out": 0.08,
+        "high": 0.15,
+        "colour": "#2f9a94",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "ab4095e7": {
+   "name": "Offices with white fins, and a bay of blue glass",
+   "front": "Left, three storeys with long white fins over the windows, an upright panel of dark red-brown slats and white struts under the roof. Right, a tall white bay with blue windows, yellow bands and an arched top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964201"
+   ],
+   "height": 13.8,
+   "design": [
+    {
+     "wall": "#dcdddb",
+     "trim": "#c3c5c4",
+     "glass": "#2d4f74",
+     "sections": [
+      {
+       "wide": 2,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops",
+         "wall": "#5c6062"
+        },
+        {
+         "height": 9,
+         "kind": "louvres",
+         "window": {
+          "high": 8.6,
+          "sill": 0.2
+         },
+         "trim": "#5f3a35"
+        }
+       ]
+      },
+      {
+       "wide": 10,
+       "bay": 10,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops",
+         "wall": "#5c6062"
+        },
+        {
+         "height": 1.2,
+         "kind": "blank"
+        },
+        {
+         "height": 3,
+         "kind": "louvres",
+         "window": {
+          "high": 1.8,
+          "sill": 0.6
+         },
+         "trim": "#c9cdc6"
+        },
+        {
+         "height": 3,
+         "kind": "louvres",
+         "window": {
+          "high": 1.8,
+          "sill": 0.6
+         },
+         "trim": "#c9cdc6"
+        },
+        {
+         "height": 1.8,
+         "kind": "glass",
+         "panes": [
+          6,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "bay": 4.4,
+       "wall": "#dfe2e2",
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops",
+         "wall": "#c9bfa0"
+        },
+        {
+         "height": 3.2,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 3.3000000000000003,
+          "high": 2.5,
+          "sill": 0.35
+         },
+         "panes": [
+          5,
+          2
+         ],
+         "ledge": {
+          "out": 0.1,
+          "high": 0.35,
+          "colour": "#dcc760",
+          "at": "top"
+         }
+        },
+        {
+         "height": 3.4,
+         "kind": "holes",
+         "window": {
+          "wide": 3.3000000000000003,
+          "high": 2.8,
+          "sill": 0.2
+         },
+         "arch": true,
+         "panes": [
+          5,
+          2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "b16ca5c5": {
+   "name": "Middle of the arched offices",
+   "front": "Open landings behind a curved white frame, over an arched doorway with a dark blue fan.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185"
+   ],
+   "height": 13.8,
+   "design": [
+    {
+     "wall": "#dfe2e2",
+     "trim": "#9fb0c0",
+     "glass": "#3b4a58",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "openings",
+       "window": {
+        "wide": 2,
+        "high": 3.2,
+        "sill": 0.05
+       },
+       "arch": true
+      },
+      {
+       "height": 3.2,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 3,
+        "high": 2.7,
+        "sill": 0.3
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 3,
+        "high": 2.9,
+        "sill": 0.2
+       },
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "960734cf": {
+   "name": "Second bay of the arched offices",
+   "front": "Tall white bay with blue windows, yellow bands and an arched top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964185"
+   ],
+   "height": 13.8,
+   "design": [
+    {
+     "wall": "#dfe2e2",
+     "trim": "#dcdfe0",
+     "glass": "#2d4f74",
+     "sections": [
+      {
+       "bay": 4.4,
+       "wall": "#dfe2e2",
+       "floors": [
+        {
+         "height": 4,
+         "kind": "shops",
+         "wall": "#c9bfa0"
+        },
+        {
+         "height": 3.2,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 3.3000000000000003,
+          "high": 2.5,
+          "sill": 0.35
+         },
+         "panes": [
+          5,
+          2
+         ],
+         "ledge": {
+          "out": 0.1,
+          "high": 0.35,
+          "colour": "#dcc760",
+          "at": "top"
+         }
+        },
+        {
+         "height": 3.4,
+         "kind": "holes",
+         "window": {
+          "wide": 3.3000000000000003,
+          "high": 2.8,
+          "sill": 0.2
+         },
+         "arch": true,
+         "panes": [
+          5,
+          2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "4d1871b0": {
+   "name": "Old warehouse with long windows",
+   "front": "Three storeys in cream white: two long bands of windows under ribbed ledges and a plain band for the name, over wide grey roller shutters.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885964169"
+   ],
+   "height": 11.8,
+   "design": [
+    {
+     "wall": "#dbd8cc",
+     "trim": "#c5c2b5",
+     "glass": "#5f7672",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "openings",
+       "window": {
+        "wide": 5.4,
+        "high": 3.3,
+        "sill": 0.05
+       },
+       "bay": 6,
+       "mix": [
+        "#a9a8a2",
+        "#b0afa9"
+       ]
+      },
+      {
+       "height": 1.6,
+       "kind": "blank",
+       "over": 0.5
+      },
+      {
+       "height": 2.6,
+       "kind": "strip",
+       "window": {
+        "high": 1.4,
+        "sill": 0.6
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.25,
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.2,
+       "kind": "strip",
+       "window": {
+        "high": 1.4,
+        "sill": 1
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.25,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "3d8abb19": {
+   "name": "Two blocks of small flats",
+   "front": "Five storeys: the left half white, with glass balconies between pale grey piers, the right half dark grey with deep balconies in black and teal glass. Both stand over shops behind white pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961513"
+   ],
+   "height": 18.8,
+   "design": [
+    {
+     "wall": "#d8dad8",
+     "trim": "#9ca3a5",
+     "glass": "#5a8f8c",
+     "sections": [
+      {
+       "wide": "1/2",
+       "bay": 4.2,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "columns",
+         "wall": "#d9dbda",
+         "bay": 4.2,
+         "deep": 2
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies",
+         "times": 4
+        }
+       ]
+      },
+      {
+       "bay": 4.2,
+       "wall": "#6c7074",
+       "trim": "#8f9599",
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "columns",
+         "wall": "#a9adaf",
+         "bay": 4.2,
+         "deep": 2
+        },
+        {
+         "height": 3.5,
+         "kind": "balconies",
+         "times": 4
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "437dbcb3": {
+   "name": "Dark grey shophouse",
+   "front": "Three storeys in dark blue-grey with two strips of teal windows in white frames, over a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481"
+   ],
+   "height": 11.2,
+   "design": [
+    {
+     "wall": "#6d727b",
+     "trim": "#d9dcdd",
+     "glass": "#4fa09a",
+     "bay": 1.3,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#26272a",
+       "ledge": {
+        "out": 1.4,
+        "high": 0.25,
+        "colour": "#202124",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.2,
+        "sill": 1.2
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "b9ff73d1": {
+   "name": "White shophouse",
+   "front": "Three plain white storeys with green window frames and small blocks of pierced green brick.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433"
+   ],
+   "height": 11.2,
+   "design": [
+    {
+     "wall": "#dbdbd6",
+     "trim": "#3f8a6e",
+     "glass": "#5d7f74",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#cfcac0"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "69c69c8e": {
+   "name": "Corner hotel with rounded walls",
+   "front": "Five storeys: thick grey frames round dark slatted windows, some with lime green sides, over a white ground floor behind thin pillars. The side wall is a grid of small windows in beige and pale blue.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961433",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961481"
+   ],
+   "height": 18.8,
+   "design": [
+    {
+     "wall": "#83878b",
+     "trim": "#9a9ea2",
+     "glass": "#383d42",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 4.8,
+       "kind": "columns",
+       "wall": "#d3d5d5",
+       "bay": 3.4,
+       "deep": 2
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.7,
+        "high": 2.7,
+        "sill": 0.35
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "mix": [
+        "#383d42",
+        "#7f9a3f",
+        "#383d42",
+        "#42474d"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "840c9e1c": {
+   "name": "Flats in beige and brown",
+   "front": "Five storeys in pale beige with dusky brown bays, wide windows in groups and white mouldings. A higher ground floor with its own cornice stands forward behind a hedge.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888900153",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961353",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885961417"
+   ],
+   "height": 18,
+   "design": [
+    {
+     "wall": "#d3c0ac",
+     "trim": "#e0d8cc",
+     "glass": "#4b4640",
+     "bay": 4,
+     "ribs": {
+      "wide": 1,
+      "out": 0.4,
+      "colour": "#85706a",
+      "every": 2
+     },
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "holes",
+       "window": {
+        "wide": 2.6,
+        "high": 2,
+        "sill": 1.2
+       },
+       "panes": [
+        4,
+        2
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.5,
+        "colour": "#ddd3c4",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.5,
+        "high": 2,
+        "sill": 0.8
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "822784ab": {
+   "name": "Small electricity station",
+   "front": "Low box in bright orange-pink with white edges and a grey roller shutter, half hidden by trees.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899897"
+   ],
+   "height": 3.8,
+   "design": [
+    {
+     "wall": "#dd7a60",
+     "trim": "#dcdad4",
+     "glass": "#7d8283",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3,
+       "kind": "openings",
+       "window": {
+        "wide": 2.8,
+        "high": 2.6,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 0.7,
+       "kind": "blank",
+       "wall": "#dcdad4"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "959a9d7f": {
+   "name": "Outline on an overgrown plot",
+   "front": "Trees and creepers in the photos. The outline is not drawn.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "hide": true,
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "bd6bbdef": {
+   "name": "Shophouse",
+   "front": "End of an old row: cream with round-headed windows and a white wooden edge under a red tiled roof, with a one-storey supermarket front built out below. The side wall is bare and white.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "height": 10.2,
+   "design": [
+    {
+     "wall": "#d9cfb2",
+     "trim": "#dcd9cc",
+     "glass": "#4b453c",
+     "bay": 1.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#cfc29c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.95,
+        "high": 1.7,
+        "sill": 0.7
+       },
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#8f4a3a",
+    "ridge": "across"
+   }
+  },
+  "91c593d8": {
+   "name": "Shophouse",
+   "front": "Cream with three round-headed windows and a white wooden edge under a red tiled roof, over a supermarket.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "height": 10.2,
+   "design": [
+    {
+     "wall": "#d9cfb2",
+     "trim": "#dcd9cc",
+     "glass": "#4b453c",
+     "bay": 1.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#cfc29c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.95,
+        "high": 1.7,
+        "sill": 0.7
+       },
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#8f4a3a",
+    "ridge": "across"
+   }
+  },
+  "163d12be": {
+   "name": "Shophouse",
+   "front": "Old cream front with a gallery behind white bars and balusters under a red tiled roof, over a dark gate.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899881"
+   ],
+   "height": 10.1,
+   "design": [
+    {
+     "wall": "#d6cbb0",
+     "trim": "#dcd7c8",
+     "glass": "#5a4f45",
+     "bay": 4.4,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#4a4440"
+      },
+      {
+       "height": 3.6,
+       "kind": "balconies"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#8f4a3a",
+    "ridge": "across"
+   }
+  },
+  "6653085c": {
+   "name": "Shophouse",
+   "front": "Bright teal gallery with round fans under a red tiled roof, over a fish shop with a wide blue awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817"
+   ],
+   "height": 10.1,
+   "design": [
+    {
+     "wall": "#3fb3a4",
+     "trim": "#5cc6b8",
+     "glass": "#2f7a78",
+     "bay": 3.8,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#2f8fc0"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 3,
+        "high": 2.1,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "roof": "gable",
+    "roofColour": "#8f4a3a",
+    "ridge": "across"
+   }
+  },
+  "ec67e5ac": {
+   "name": "Shophouse of the 1950s",
+   "front": "White with two wide dark windows and slits for air above them, a flat high parapet and a black awning. The side wall above the old row is dusky lilac.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817"
+   ],
+   "height": 8.2,
+   "design": [
+    {
+     "wall": "#dcdcda",
+     "trim": "#dcdcda",
+     "glass": "#3f4b50",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8f9294"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.3,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.14,
+        "at": "top"
+       }
+      },
+      {
+       "height": 1,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "87acbf3c": {
+   "name": "Shophouses in front of a tall block",
+   "front": "Two flat-topped houses of the 1950s along the street, one weathered grey, one white over dark timber. Behind them rises a plain cream block of six storeys with green glass windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489",
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899817"
+   ],
+   "height": 21.6,
+   "design": [
+    {
+     "wall": "#d3c9b4",
+     "trim": "#cfd2ce",
+     "glass": "#4f8a80",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#6d625a"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "window": {
+        "wide": 1.8,
+        "high": 1.3,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "wall": "#cfccc2"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#b9b3a5"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 1.6,
+        "high": 1.3,
+        "sill": 1
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "tower": {
+    "from": 8.2,
+    "back": {
+     "Rangoon Road": 6
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "5e1c45a3": {
+   "name": "White house with a terrace",
+   "front": "White front with an open terrace on the upper floor behind black iron railings, over a dark green edge and shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899865",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489"
+   ],
+   "height": 7.6,
+   "design": [
+    {
+     "wall": "#d9d9d5",
+     "trim": "#2f3133",
+     "glass": "#4c4f50",
+     "bay": 2.9,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "ledge": {
+        "out": 0.8,
+        "high": 0.2,
+        "colour": "#1f6e5a",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "balconies"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  },
+  "5a97e8fa": {
+   "name": "Tower of flats on a slatted car park",
+   "front": "Four storeys of parking behind upright slats in dark and pale grey. Above them a slim grey tower with stacked balconies and tall concrete frames.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1888899865",
+    "2023-05 https://api.kartaview.org/2.0/photo/1885960489"
+   ],
+   "height": 71.6,
+   "design": [
+    {
+     "wall": "#a4a8ab",
+     "trim": "#c9cdcf",
+     "glass": "#54626b",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 2.8,
+        "high": 2.9,
+        "sill": 0.05
+       },
+       "wall": "#55565a"
+      },
+      {
+       "height": 10.4,
+       "kind": "louvres",
+       "window": {
+        "high": 10.2,
+        "sill": 0.05
+       },
+       "trim": "#6b6d71"
+      },
+      {
+       "height": 3.4,
+       "kind": "balconies",
+       "times": 17
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "tower": {
+    "from": 13.8,
+    "back": 3
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   }
+  }
+ }
+}

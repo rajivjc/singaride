@@ -1,0 +1,1207 @@
+{
+  "street": "Mayo Street",
+  "notes": [
+    "One-way street between Perak Road and Jalan Besar, with cars parked along it.",
+    "The mosque's side, with its low wall, gate and minarets, takes up the middle of the north-east side. Its look is in landmarks/masjid-abdul-gafoor.ts.",
+    "On the south-west side blocks of five storeys stand between older houses."
+  ],
+  "buildings": {
+    "662c3e7b": {
+      "front": "White hotel of two storeys on Perak Road, with square pillars, small white bracket lights, windows with white shutters and green-black bars, and rows of potted bushes at the open walk along the street. Low hip roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#eeefee",
+          "trim": "#dddfdf",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "shutters": "#e2e4e4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ce85169f": {
+      "front": "Pinkish beige corner house of two storeys with brown lattice shutters, pierced air blocks and red signs. Orange tiled roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e0c8b4",
+          "trim": "#cbb09a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#9a7a68"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "0b0c3ea2": {
+      "address": "46 Mayo Street",
+      "front": "Cream corner house of two storeys with two dark metal windows, a black sign board with gold letters and a white one below. Roof edge of dark tiles that hangs far out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ece6db",
+          "trim": "#d8d1c4",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9542b3c6": {
+      "address": "44 Mayo Street",
+      "front": "Pale grey-white house of two storeys with dark metal windows, only partly seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfdcd5",
+          "trim": "#cdc9c0",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.6,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9661f143": {
+      "address": "42 Mayo Street",
+      "front": "White house of two storeys with ochre-yellow shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8e5dd",
+          "trim": "#d5d1c7",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c48a35"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b924e1cb": {
+      "address": "40 Mayo Street",
+      "front": "White house of two storeys with two worn grey-blue shutters in black frames, and a glass door below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ebe8e2",
+          "trim": "#d8d4cb",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#a9b3bb"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "dca0460d": {
+      "address": "38 Mayo Street",
+      "front": "White end house of two storeys with open white shutters lined in green, a grey ground floor with a panel of pierced blocks, and a sagging tiled roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ebe8e2",
+          "trim": "#8b8d95",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "wall": "#9294a0"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.3
+              },
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "0ea32797": {
+      "front": "Bright yellow house of two storeys, plaster and all, with closed cream shutters under pierced fan lights and a white roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ead94a",
+          "trim": "#d9c63c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e6d3a6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "45c49f1c": {
+      "front": "White house of two storeys with dark grey shutters, leaf capitals and a dark sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eceef0",
+          "trim": "#d8dbde",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.2
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#6b7380"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "156fb834": {
+      "front": "House in the same row, not clearly seen; taken to be white with pale shutters like its neighbours.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8e9ea",
+          "trim": "#d5d7d9",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c9cdd2"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "f974fc89": {
+      "front": "White house of two storeys with pale shutters, with a round sign and many small notices below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8e9ea",
+          "trim": "#d5d7d9",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0.6
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#dfe2e4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "c5f5417e": {
+      "front": "White house of two storeys with closed white shutters in all windows and a cloth banner over a shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eceef0",
+          "trim": "#d8dbde",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e6e8ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "9f629136": {
+      "front": "Grey-mauve end house of two storeys with tall black folding shutters, a low green railing and pale pink ribbed pillars. A plain side wall on the lane.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#8e8b9c",
+          "trim": "#b9a6b8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0.6
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#3a3a42"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "eb10f061": {
+      "front": "One of a row of sky blue houses of two storeys on Perak Road, with bright teal shutters in white frames, white capitals and bands, darker blue pillars and a tiled roof with small raised lights. Potted palms in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#7fb3e6",
+          "trim": "#eef1f4",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#1f8f9f"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3ba5b140": {
+      "front": "One of a row of sky blue houses of two storeys on Perak Road, with bright teal shutters in white frames, white capitals and bands, darker blue pillars and a tiled roof with small raised lights. Potted palms in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/289/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#7fb3e6",
+          "trim": "#eef1f4",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#1f8f9f"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2fd053b7": {
+      "front": "Beige house of two storeys at 33 Perak Road, in the row with the blue ones, with two pale pink shutters, a green and white sign board and a dark one below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#d3b79c",
+          "trim": "#c2a68b",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.1
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#ecbfae"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "aae404d6": {
+      "front": "Brown-grey house of two storeys in the same row on Perak Road, only partly seen, with pale shutters and a dark hanging sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/291/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#b9a28e",
+          "trim": "#a8927f",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#d8d3cc"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "700f8fa9": {
+      "front": "Cream-white house of two storeys with garlands and leaf capitals, dark windows with blue-green glass over white slats, a canopy of red-brown tiles over the five-foot way, and a bright orange door.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/287/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ece8df",
+          "trim": "#dcd6ca",
+          "glass": "#2f4a5e",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9763a",
+              "canopy": 1.0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "67f61bb9": {
+      "address": "29 Mayo Street",
+      "front": "Beige building of five storeys, stained, with square pillars and wide square windows with pale teal blinds in white frames. Rolled bamboo blinds over the glass ground floor; number 29 in large figures.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/287/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#dfd6c9",
+          "trim": "#cfc5b7",
+          "glass": "#8fbab4",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 2.5,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ef99f2bd": {
+      "front": "White half of a long old house of two storeys with an unbroken band of cream lattice shutters under a brown tiled roof with vents; white pillars, a dark sign board and a glass shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/287/track-info",
+        "2023-07 https://kartaview.org/details/8334265/285/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeece6",
+          "trim": "#dcd8cd",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "sign": 1.0
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#cdb692"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#8d5b45",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f0f4245c": {
+      "front": "Brown half of the same long old house of two storeys: grey-brown pillars, an unbroken band of cream lattice shutters over a white band, a brown tiled roof with vents and a dark brown awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/285/track-info",
+        "2023-07 https://kartaview.org/details/8334265/283/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeece6",
+          "trim": "#8b7466",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.25,
+            "colour": "#8b7466"
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#cdb692"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#8d5b45",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6c8d5963": {
+      "front": "White block with rows of dark square windows and shallow frames round each pair; pale glass on the ground floor under a high grey glass band.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#eff1f3",
+          "trim": "#dfe2e5",
+          "glass": "#3a424b",
+          "bay": 2.7,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#dbe2e4"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 2.0,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "cb75c8e2": {
+      "front": "White block of five storeys with rows of dark windows, over a bright red shop front with a white slatted screen beside it.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/283/track-info",
+        "2023-07 https://kartaview.org/details/8334265/281/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#eff1f3",
+          "trim": "#dfe2e5",
+          "glass": "#3a424b",
+          "bay": 2.7,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#b2343a"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 2.0,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "bd70b965": {
+      "front": "White block of five storeys whose upper floors hang out over the pavement on beams. Long dark windows, air-conditioners, a wide band of white slats over the ground floor and small red letters on a grey board.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/281/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#eff1f3",
+          "trim": "#dfe2e5",
+          "glass": "#3d3a36",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "shops"
+            },
+            {
+              "height": 1.8,
+              "kind": "louvres",
+              "trim": "#e6e8ea"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "over": 0.9
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "b74dbcf1": {
+      "front": "White block of five storeys at the lane, its upper floors hanging out, with long dark windows set deep in frames. Glass shop fronts, a white screen with a small pierced pattern and brown boards above.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/281/track-info",
+        "2023-07 https://kartaview.org/details/8334265/279/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#eff1f3",
+          "trim": "#dfe2e5",
+          "glass": "#4d453c",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "shops",
+              "sign": 0.8
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 3.5,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "over": 0.9
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9d874921": {
+      "name": "Hotel 81",
+      "front": "Hotel of five storeys in pale blue, in the style of the 1930s: long white bands with round ends under rows of windows in bright green glass, slats above them, a tall green strip window over a white-framed door in the middle, and a flat slab over the door. Open blue spiral fire stairs at the back.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/279/track-info",
+        "2023-07 https://kartaview.org/details/8334265/277/track-info",
+        "2023-07 https://kartaview.org/details/8334265/377/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#a3bbe0",
+          "trim": "#eef1f5",
+          "glass": "#3f9f5a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 2.3,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.18,
+                "colour": "#eef1f5",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

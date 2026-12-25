@@ -34,7 +34,9 @@ def clean(shape, smallest):
 def opened(shape, wide):
     """Without the parts that are narrower than `wide`."""
     shape = unary_union(parts(shape))
-    return shape.buffer(-wide / 2, join_style="mitre").buffer(wide / 2 + 0.01, join_style="mitre").intersection(shape)
+    grown = shape.buffer(-wide / 2, join_style="mitre").buffer(wide / 2 + 0.01, join_style="mitre")
+    # Sharp corners can make the grown outline cross itself.
+    return shapely.make_valid(grown).intersection(shape)
 
 
 def prepare(rows, shapes, area):

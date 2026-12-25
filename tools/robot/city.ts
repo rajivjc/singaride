@@ -260,7 +260,7 @@ export class Drawn {
 
   /** Whether a copy of a model from this layer, or from its details layer, stands within `reach` of a point. */
   copyNear(x: number, z: number, y: number, reach: number, layer: string): boolean {
-    const wanted = [layer, `${layer}-details`].map((name) => this.layers.indexOf(name));
+    const wanted = [layer, `${layer}-details`, `${layer.replace(/s$/, '')}-details`].map((name) => this.layers.indexOf(name));
     for (let gz = Math.floor((z - reach) / CELL); gz <= Math.floor((z + reach) / CELL); gz++) {
       for (let gx = Math.floor((x - reach) / CELL); gx <= Math.floor((x + reach) / CELL); gx++) {
         const list = this.copies.get(gz * 1e6 + gx) ?? NONE;

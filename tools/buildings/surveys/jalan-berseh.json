@@ -1,0 +1,53 @@
+{
+  "street": "Jalan Berseh",
+  "notes": [
+    "Two lanes with cars parked along the north-east side in front of the shopping block. On the south-west side, past the food centre, lies a wide open grass field behind a green wire fence (2023).",
+    "Over the field one sees the public flats of Kelantan Road with red stripes and the numbers 25 and 26, a white and salmon car park of five decks, a white office block of six storeys and a pink one with round bay corners."
+  ],
+  "buildings": {
+    "17522eb3": {
+      "name": "Teck Heng Long Industrial Building",
+      "front": "White factory building of four storeys with long ribbon windows between plain bands, seen at an angle behind the shopping block.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6148/track-info"
+      ],
+      "height": 15,
+      "design": [
+        {
+          "wall": "#dfe0de",
+          "trim": "#cfd0ce",
+          "glass": "#565d60",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shutters"
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "times": 3,
+              "window": {
+                "high": 1.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

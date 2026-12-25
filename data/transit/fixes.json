@@ -43,5 +43,14 @@
   "30960_34717": { "stairs": [{ "path": [[30948.04, 34735.29], [30980.92, 34751.53]], "width": 6.6 }, { "path": [[30968.3, 34678.75], [30982.07, 34681.51]], "width": 2.8 }], "why": "A corner of the south landing is not stairs" },
   "32116_35328": { "stairs": [
     { "path": [[32095.97, 35331.46], [32095.2, 35325.9], [32092.03, 35326.35], [32093.47, 35336.75]], "width": 2.0 },
-    { "path": [[32135.99, 35325.93], [32135.18, 35320.1], [32138.85, 35319.6], [32140.29, 35330.0]], "width": 2.0 }], "why": "The stairs turn back beside themselves at both ends" }
+    { "path": [[32135.99, 35325.93], [32135.18, 35320.1], [32138.85, 35319.6], [32140.29, 35330.0]], "width": 2.0 }], "why": "The stairs turn back beside themselves at both ends" },
+  "29443_32389": { "skip": true, "why": "Neither end has room for its stairs. The ground tiles draw the mapped bridge instead" },
+  "30594_33309": { "skip": true, "why": "The north end has no room for stairs. The ground tiles draw the mapped bridge instead" },
+  "30803_34045": { "skip": true, "why": "Long ramps at both ends. The ground tiles draw the mapped bridge instead" },
+  "30960_33297": { "skip": true, "why": "The deck and a folded ramp are one survey. The ground tiles draw the mapped bridge instead" },
+  "28936_33750": { "stairs": [
+    { "path": [[28931.69, 33746.31], [28928.95, 33752.6], [28927.2, 33751.85], [28929.3, 33747.0]], "width": 1.6 },
+    { "path": [[28961.65, 33757.56], [28973.03, 33762.53]], "width": 2.2 }], "why": "The west stairs turn back beside themselves" },
+  "28928_33941": { "skip": true, "why": "The outline ends in the middle of the road. The ground tiles draw the mapped bridge instead" },
+  "28930_32668": { "hidden": true, "why": "It leads over the edge of the map. Draw it when the tiles to the west join" }
 }

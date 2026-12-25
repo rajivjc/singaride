@@ -1,4 +1,4 @@
-import { DISTRICTS, type District } from './list.ts';
+import { AREAS, type Area } from './list.ts';
 
 /**
  * One glazed tile for each district, painted here rather than downloaded. All are the
@@ -9,9 +9,9 @@ export const CELL = 256;
 /** Tiles across and down the sheet. */
 export const SHEET = { across: 4, down: 3 } as const;
 
-const ORDER = Object.keys(DISTRICTS) as District[];
+const ORDER = Object.keys(AREAS) as Area[];
 /** Where a district's tile is on the sheet, counted from the top left. */
-export const cellOf = (district: District): { across: number; down: number } => {
+export const cellOf = (district: Area): { across: number; down: number } => {
   const i = ORDER.indexOf(district);
   return { across: i % SHEET.across, down: Math.floor(i / SHEET.across) };
 };
@@ -66,7 +66,7 @@ function star(c: Pen, colour: string, points: number, outer: number, inner: numb
   });
 }
 
-const PAINT: Record<District, (c: Pen) => void> = {
+const PAINT: Record<Area, (c: Pen) => void> = {
   /** Waves, with a lotus for the museum on the water. */
   bay(c) {
     corners(c, () => ['#1c5f96', CREAM, '#3f8fbd', CREAM, '#1c5f96'].forEach((colour, i) => disc(c, colour, 88 - i * 17)));
@@ -179,12 +179,28 @@ const PAINT: Record<District, (c: Pen) => void> = {
     disc(c, CREAM, 21);
     round(c, 6, () => petal(c, '#e0682f', 3, 18, 6));
   },
+  /** A marigold on a pattern of dots and petals, as drawn with rice flour before a door. */
+  littleindia(c) {
+    corners(c, () => {
+      disc(c, '#e0791f', 62);
+      disc(c, CREAM, 49);
+      disc(c, '#c23a7c', 38);
+      disc(c, '#f3b52e', 15);
+    });
+    round(c, 4, () => petal(c, '#1d8a84', 60, 126, 20));
+    round(c, 8, () => petal(c, '#c23a7c', 40, 92, 22, 0.6));
+    round(c, 8, () => petal(c, CREAM, 52, 78, 8, 0.6));
+    round(c, 16, () => petal(c, '#e0791f', 14, 58, 11, 0.7), 0.5);
+    round(c, 12, () => petal(c, '#f3b52e', 8, 40, 10, 0.7));
+    disc(c, '#a3400f', 12);
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
-const BAND: Record<District, string> = {
+const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
+  littleindia: '#7a2168',
 };
 const BAND_WIDE = 17;
 

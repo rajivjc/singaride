@@ -20,7 +20,7 @@ import config as cfg
 from geo import project
 
 FOLDER = Path(__file__).parent / "places"
-KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "solid", "level", "why"}
+KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "points", "solid", "level", "why"}
 
 
 def requests():
@@ -90,7 +90,30 @@ def remove_ways(net):
                 away = np.hypot(*(net[at] - foot).T) - flat
                 here = np.isin(net[node], low) & (away < length)
                 net[y] = np.where(here, top * np.clip(away / length, 0, 1), net[y])
+        elif "points" in request:
+            set_points(net, request)
     return {k: v if k == "info" else v[keep] for k, v in net.items()}
+
+
+def set_points(net, request):
+    """Give single points of the ways a height, and move those that also name a new place."""
+    pick = chosen(net, request)
+    ids = np.r_[net["na"][pick], net["nb"][pick]]
+    at = np.r_[net["pa"][pick], net["pb"][pick]]
+    for lat, lon, height, *to in request["points"]:
+        here = spot([[lat, lon]])[0]
+        away = np.hypot(*(at - here).T)
+        if not len(away) or away.min() > 50:
+            continue  # it lies in an area that isn't being built now
+        if away.min() > 1.5:
+            raise ValueError(f"{request['ways']}: no point within 1.5 m of {lat}, {lon}")
+        node = ids[away.argmin()]
+        for y, n, p in (("ya", "na", "pa"), ("yb", "nb", "pb")):
+            net[y] = np.where(net[n] == node, height, net[y])
+            if to:
+                net[p] = np.where((net[n] == node)[:, None], spot([to])[0], net[p])
+    net["line"] = shapely.linestrings(np.stack([net["pa"], net["pb"]], axis=1))
+    net["flat"] = (np.maximum(np.abs(net["ya"]), np.abs(net["yb"])) <= cfg.FLAT) & (net["level"] == 0)
 
 
 def set_ways(net):

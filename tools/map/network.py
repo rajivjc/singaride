@@ -193,12 +193,18 @@ def lowest(n, a, b, cost, nodes, values, top):
 
 
 def in_towns(xy):
-    """Which points lie in or near an area where paths may not lift roads."""
-    inside = np.zeros(len(xy), bool)
-    for west, south, east, north in (cfg.AREAS[a] for a in cfg.TOWNS):
-        low, high = np.array([west, south]) * cfg.TILE - TOWN_MARGIN, np.array([east + 1, north + 1]) * cfg.TILE + TOWN_MARGIN
-        inside |= np.all((xy > low) & (xy < high), axis=1)
-    return inside
+    """Which points lie in or near an area where paths may not lift roads.
+
+    An area without the town rules keeps its own heights up to its edge, so that its tiles still
+    fit when a town is added beside it.
+    """
+    def within(area, margin=0):
+        west, south, east, north = cfg.AREAS[area]
+        low, high = np.array([west, south]) * cfg.TILE - margin, np.array([east + 1, north + 1]) * cfg.TILE + margin
+        return np.all((xy >= low) & (xy <= high), axis=1)
+
+    town = np.any([within(a, TOWN_MARGIN) for a in cfg.TOWNS], axis=0)
+    return town & ~np.any([within(a) for a in cfg.AREAS if a not in cfg.TOWNS], axis=0)
 
 
 def solve():

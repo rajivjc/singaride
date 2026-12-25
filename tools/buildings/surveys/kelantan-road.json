@@ -1,0 +1,769 @@
+{
+  "street": "Kelantan Road",
+  "notes": [
+    "Kelantan Lane, which leaves it to the north-east, is in this file too: a one-way lane between commercial blocks of six storeys and a public car park.",
+    "Kelantan Road itself has parking bays and a row of four coloured houses. Its south side was fenced off in 2022."
+  ],
+  "buildings": {
+    "3302f4f2": {
+      "front": "Turquoise house of two storeys, plaster and all, with dark metal windows and a roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1657/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1655/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1653/track-info"
+      ],
+      "height": 8.3,
+      "design": [
+        {
+          "wall": "#5ec3c4",
+          "trim": "#4fb0b2",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.2,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "964fab70": {
+      "front": "Yellow house of two storeys with a small balcony railing, dark windows and a grey corrugated canopy.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1657/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1655/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1653/track-info"
+      ],
+      "height": 8.3,
+      "design": [
+        {
+          "wall": "#e6cc74",
+          "trim": "#d6b95c",
+          "glass": "#3f4346",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "openings",
+              "canopy": 1.4,
+              "window": {
+                "wide": 2.4,
+                "high": 3.0,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "6ad4a700": {
+      "front": "Cream-white house of two storeys with small dark windows with black shutters, and a white and black striped awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1655/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1653/track-info"
+      ],
+      "height": 8.3,
+      "design": [
+        {
+          "wall": "#ece8df",
+          "trim": "#d9d3c6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "shutters": "#3b3a3c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "cfc503dc": {
+      "front": "Pale yellow corner house of two storeys with stronger yellow pillars and ground floor, small metal windows, air-conditioners and an open store along Kelantan Lane. Brown tiled roof with a wide edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1655/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1653/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1628/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1626/track-info"
+      ],
+      "height": 8.3,
+      "design": [
+        {
+          "wall": "#efe0a9",
+          "trim": "#e0c54e",
+          "glass": "#4a5a55",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "wall": "#e2bf3c",
+              "trim": "#e0c54e"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.3,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "205d5671": {
+      "front": "Restaurant of one storey with five steep sloping roofs of dull red tiles between white upright walls, brown-framed glass doors up a few steps, dark side panels and green tents beside it. A white wall with black gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1564/track-info",
+        "2022-09 https://kartaview.org/details/8315609/805/track-info",
+        "2022-09 https://kartaview.org/details/8315609/797/track-info"
+      ],
+      "height": 6,
+      "design": [
+        {
+          "wall": "#dcd6cc",
+          "trim": "#eceae5",
+          "glass": "#2f3234",
+          "bay": 4.2,
+          "ribs": {
+            "wide": 0.4,
+            "out": 0.5,
+            "colour": "#eceae5"
+          },
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "glass",
+              "trim": "#4a4d50"
+            }
+          ]
+        }
+      ],
+      "roofShape": "gabled",
+      "roofColour": "#8d4a48",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "4832f25f": {
+      "front": "Closed technical building clad in light grey metal panels in wide bands, with thin white stripes, one copper-orange stripe about 4 m up, and square fields of dark green slats high up on each side. Slim trees and a hedge round it. The map guesses 22 m.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1655/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1653/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1564/track-info"
+      ],
+      "height": 13.5,
+      "design": [
+        {
+          "wall": "#a9b0b8",
+          "trim": "#c96f3f",
+          "finish": "metal",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "blank",
+              "wall": "#9aa1a9"
+            },
+            {
+              "height": 0.6,
+              "kind": "blank",
+              "wall": "#c0703f"
+            },
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "kind": "louvres",
+              "wall": "#a9b0b8",
+              "trim": "#4f8078"
+            },
+            {
+              "height": 0.6,
+              "kind": "blank",
+              "wall": "#c5cacf"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "cfe621ff": {
+      "front": "White commercial block of six storeys with square windows over panels of teal, deep green glass at the south corner, and a glass box in glittering pink frames in front of the ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1626/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1624/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "glass",
+              "trim": "#d63f86",
+              "wall": "#d63f86"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ],
+          "wall": "#ebe8ea",
+          "trim": "#4fa09c",
+          "glass": "#6f8f96"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "f5375857": {
+      "front": "Commercial block of six storeys in stained pale pink-grey, with thick half-round columns up the front between windows in blue-green glass, and a dull pink stone frame round the two lowest storeys.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1623/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "wall": "#c3a199",
+              "trim": "#b5918a"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ],
+          "wall": "#dcd6d6",
+          "trim": "#c3a199",
+          "glass": "#7fb8b4",
+          "ribs": {
+            "wide": 0.7,
+            "out": 0.4,
+            "colour": "#cdb3ad"
+          }
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "53c37cbe": {
+      "front": "Narrow front of six storeys between pale yellow and grey-blue uprights, with green glass and glass balconies.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1623/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#ece2a6",
+          "trim": "#8f97b3",
+          "glass": "#4f8f84",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.4,
+              "kind": "glass",
+              "times": 5,
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ffa89bf5": {
+      "name": "Kim Hoe Centre",
+      "front": "Commercial block of six storeys in cream stone. Below, a row of wide low arches with stepped edges; above them long blue windows, then smaller windows in stepped frames, slim uprights and pale yellow panels at the end.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1623/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1621/track-info"
+      ],
+      "height": 22.2,
+      "design": [
+        {
+          "wall": "#e6dfd2",
+          "trim": "#d3cabb",
+          "glass": "#3f86a9",
+          "finish": "stone",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "sign": 1.0
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 4,
+              "window": {
+                "wide": 2.0,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#e6dfd2",
+                "#e6dfd2",
+                "#e8cf95"
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ff382821": {
+      "front": "Part of a white building of about six storeys whose upper floors hang out over a loading bay, with wide dark brown-framed windows in two rows of panes on each floor. The map calls it 8 m.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1621/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1619/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#dfe0e2",
+          "trim": "#c9cacd",
+          "glass": "#33383f",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 3.8,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.8,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "66b53a12": {
+      "front": "Part of a white building of about six storeys whose upper floors hang out over a loading bay, with wide dark brown-framed windows in two rows of panes on each floor. The map calls it 8 m.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1621/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1619/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#dfe0e2",
+          "trim": "#c9cacd",
+          "glass": "#33383f",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 3.8,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.8,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "b000fedb": {
+      "front": "Narrow part of six storeys closed with fine grey-brown slats from top to bottom, beside a white strip with small upright windows. The map calls it 8 m.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1619/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#dfe0e2",
+          "trim": "#8f867f",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 3.8,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "louvres",
+              "times": 5
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "bcd867b0": {
+      "name": "Pausean Building",
+      "front": "White building of six storeys with wide white-framed windows, red raised letters on a white band, and a dark open entrance below. The map calls it 8 m.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1619/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#dfe0e2",
+          "trim": "#c9cacd",
+          "glass": "#33383f",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "sign": 1.2,
+              "wall": "#d6d7da"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.6,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c6e087e7": {
+      "name": "Kim Hoe Point",
+      "front": "White-grey commercial block of six storeys at the corner of Jalan Besar's back lane, with a cut corner and grids of large windows, some panes purple or green, over a closed ground floor with roller shutters and raised grey letters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1619/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6127/track-info"
+      ],
+      "height": 21.8,
+      "design": [
+        {
+          "wall": "#dfe2e6",
+          "trim": "#cfd3d8",
+          "glass": "#4a4a5c",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shutters",
+              "wall": "#c3c8cf"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.8,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "mix": [
+                "#dfe2e6"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

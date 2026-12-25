@@ -1,11 +1,11 @@
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
-import { DISTRICTS, type District } from '../stories/list.ts';
+import { AREAS, type Area } from '../stories/list.ts';
 import type { GlyphName } from './glyphs.ts';
 
 /** Somewhere that gives a stamp to whoever rides past. */
 export interface StampPlace {
   id: GlyphName;
-  page: District;
+  page: Area;
   name: string;
   /** What it looks like, for those who have been and those who are looking for it. */
   about: string;
@@ -24,7 +24,7 @@ type Entry = [id: GlyphName, name: string, lat: number, lon: number, reach: numb
  * districts of the stories. When a new area opens, add its district there and its places here.
  * `node tools/passport/check.ts` says whether a bike can get close enough to each.
  */
-const PAGES: Record<District, Entry[]> = {
+const PAGES: Record<Area, Entry[]> = {
   bay: [
     ['merlion', 'Merlion', 1.28692, 103.85430, 60, 'A lion with the tail of a fish, spouting water into the bay.'],
     ['fullerton', 'Fullerton Hotel', 1.28621, 103.85306, 85, 'A grey hotel with rows of tall columns, where the river meets the bay.'],
@@ -101,13 +101,22 @@ const PAGES: Record<District, Entry[]> = {
     ['lorong-5', 'Lorong 5 Food Centre', 1.33602, 103.85296, 65, 'Food stalls under round brown arches.', 'hawker'],
     ['lorong-8', 'Lorong 8 Food Centre', 1.34026, 103.85440, 75, 'Four long roofs in a row, with food stalls by the road and a market behind.', 'hawker'],
   ],
+  littleindia: [
+    ['tekka', 'Tekka Centre', 1.30601, 103.85072, 75, 'A lilac block over a market full of food stalls.', 'hawker'],
+    ['tan-teng-niah', 'House of Tan Teng Niah', 1.30716, 103.85101, 50, 'An old villa painted in every colour there is.'],
+    ['arcade', 'Little India Arcade', 1.30551, 103.85146, 60, 'Yellow shophouses with a stepped gable on the corner.'],
+    ['veeramakaliamman', 'Sri Veeramakaliamman Temple', 1.30790, 103.85251, 55, 'A gate tower full of painted figures, over red and white stripes.'],
+    ['perumal', 'Sri Srinivasa Perumal Temple', 1.31330, 103.85628, 60, 'The highest gate tower on Serangoon Road, on a striped wall.'],
+    ['sakya-muni', 'Sakya Muni Buddha Gaya Temple', 1.31457, 103.85676, 55, 'A yellow temple with a wide gable, on Race Course Road.'],
+    ['sikh-temple', 'Central Sikh Temple', 1.31876, 103.86053, 70, 'A great ribbed dome in white and gold.'],
+  ],
 };
 
-export const PAGE_IDS = Object.keys(DISTRICTS) as District[];
+export const PAGE_IDS = Object.keys(AREAS) as Area[];
 
 export const STAMPS: readonly StampPlace[] = PAGE_IDS.flatMap((page) => PAGES[page].map(([id, name, lat, lon, reach, about, hawker]) => {
   const { e, n } = wgs84ToSvy21(lat, lon);
   return { id, page, name, about, reach, ...svy21ToWorld(e, n), ...(hawker && { hawker: true as const }) };
 }));
 
-export const stampsOn = (page: District): StampPlace[] => STAMPS.filter((s) => s.page === page);
+export const stampsOn = (page: Area): StampPlace[] => STAMPS.filter((s) => s.page === page);

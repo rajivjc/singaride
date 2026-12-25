@@ -60,6 +60,8 @@ def pieces(shape, most=12):
     turns = directions(shape)
     centre = shape.centroid
     for _ in range(most):
+        if left.is_empty:
+            break
         best = None
         for angle in turns:
             turned = affinity.rotate(left, -angle, origin=centre)

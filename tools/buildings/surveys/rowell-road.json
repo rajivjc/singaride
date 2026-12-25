@@ -1,0 +1,3944 @@
+{
+  "street": "Rowell Road",
+  "notes": [
+    "Narrow road with parked vans. East of Kampong Kapor Road the north-east side is a row of old shophouses; the south-west side has public flats set back behind grass and trees, then terraces of old houses in red brick and white plaster.",
+    "The row of shophouses ends at a small garden with trees, a wooden shelter and a sheltered way to the public flats. The end wall there carries a mural in pink and red.",
+    "The brick houses have small front yards with red brick posts, iron gates and potted plants.",
+    "The map cuts the north-east side into equal plots that do not match the houses: 25 plots for 22 houses west of Kampong Kapor Road, and 26 for 29 houses east of it. Houses are placed by measured distance; three plots in the west repeat a neighbour, and three houses in the east are left out."
+  ],
+  "buildings": {
+    "6bbd3894": {
+      "front": "Old house of two storeys. White with two small windows in one thick red-brown frame over vents; pale yellow boards below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e9e9",
+          "trim": "#a5472f",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e6d98a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ],
+          "glass": "#6f8a96"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "51e1ebe7": {
+      "front": "Plain old house of two storeys with two tall windows. Cream with cream shutters; closed folding grille under a white sign with black and red letters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ddd5c8",
+          "trim": "#c9c0b2",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#7f766c"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#ddd6cb"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "d08f46e3": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Ornate: grey-violet and white with bright coral-red pillars, bands and round-topped windows, pierced eaves.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#d8c9d0",
+          "trim": "#e2563f",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c94f3f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#4a4f5a"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "1262ce65": {
+      "front": "Old house of two storeys. Grey-brown with bright turquoise ornament and one wide window in a turquoise frame; brown pub front with gold letters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#8f857d",
+          "trim": "#4fc0ae",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5a4a42"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.3,
+                "sill": 1.2
+              }
+            }
+          ],
+          "glass": "#3a3d42"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "758c34d7": {
+      "front": "Old house of two storeys. White, ornate, with two modern windows over pierced panels; yellow-framed shop front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9ebee",
+          "trim": "#d5d8dc",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#cfd0cf"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ],
+          "glass": "#5f8aa6"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "e7feb928": {
+      "front": "Old house of two storeys. End house: white, ornate, with two modern windows and a red and black sign on the corner; yellow-framed shop front. The end wall carries a large mural in pink and red.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info",
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9ebee",
+          "trim": "#d5d8dc",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#cfd0cf"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ],
+          "glass": "#5f8aa6"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "4e0ffc1b": {
+      "front": "No house stands here in 2023: the row ends one house further west, and a garden with a fence, trees and a wooden shelter fills the gap to the public flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info",
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "hide": true
+    },
+    "32c2aa6a": {
+      "front": "No house stands here in 2023: the row ends one house further west, and a garden with a fence, trees and a wooden shelter fills the gap to the public flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info",
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "hide": true
+    },
+    "b4162b58": {
+      "front": "No house stands here in 2023: the row ends one house further west, and a garden with a fence, trees and a wooden shelter fills the gap to the public flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info",
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "hide": true
+    },
+    "f7ce2dd4": {
+      "front": "Plain white service building of two storeys with a flat roof slab, rows of vents and a stair at the side, on the lawn of the public flats.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 6.5,
+      "design": [
+        {
+          "wall": "#dfe2e8",
+          "trim": "#cfd3da",
+          "glass": "#5a5a5c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 0.9,
+                "sill": 1.6
+              },
+              "panes": [
+                8,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9eb69bec": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "17328721": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "7f98c678": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/57/track-info",
+        "2023-07 https://kartaview.org/details/8334265/59/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "53fb9d52": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "00d2f383": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "29312791": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/59/track-info",
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "4d6b5eb0": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/61/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "bd3e2a5b": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/61/track-info",
+        "2023-07 https://kartaview.org/details/8334265/63/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "e42d7cc0": {
+      "front": "One of a terrace of nine houses of two storeys: thick red brick piers, a deep porch below and a balcony above with a white slatted parapet, dark green doors and windows with cream shutters, and a wide white eave under a green edge and a tiled roof. Striped or bamboo blinds hang in some balconies; a low yard with brick posts and iron gates in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/63/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f5f54"
+        }
+      }
+    },
+    "c52b8f52": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge. Its long side along Rowell Road is a plain cream-white wall, high at the front and stepping down in a curve to the yard wall at the back.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info",
+        "2023-07 https://kartaview.org/details/8334265/53/track-info",
+        "2023-07 https://kartaview.org/details/8334265/55/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "faces": [
+            "north-east"
+          ],
+          "wall": "#ebe8e4",
+          "trim": "#2f5f54",
+          "bay": 8,
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "36e9b9f4": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info",
+        "2023-07 https://kartaview.org/details/8334265/53/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "28c42095": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "7529b5c6": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "ad60b2db": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "826c0321": {
+      "front": "One of a terrace of houses of two storeys that faces the lane by the public flats: red brick piers, white walls, a porch below and a closed balcony with dark windows with small panes above, under a wide eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e2da",
+          "trim": "#ece9e2",
+          "glass": "#2f5a4a",
+          "bay": 5.6,
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.35,
+            "colour": "#a2503c"
+          },
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "deep": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "glass": "#3a4a46"
+            }
+          ]
+        }
+      ],
+      "roofColour": "#a8664a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "e20d725d": {
+      "front": "Plain old house of two storeys with two tall windows. White with tall windows with glass slats in grey-blue frames; black awning over a dark shop front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#dcdfe6",
+          "trim": "#9a86b0",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9c9cc"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#5b5866"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "6edf96a9": {
+      "front": "Plain old house of two storeys with two tall windows. Pale grey-blue with dark green frames with cream panels; red and white sign over a crowded hardware shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#c6cdd6",
+          "trim": "#adb5bf",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#6f6a62"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#3f7f76"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b28de1c8": {
+      "front": "Plain old house of two storeys with two tall windows. Cream-white with black shutters; white sign, closed shutter with coloured posters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e0ddd3",
+          "trim": "#c9c6bb",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9c9c6"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#2f2a2e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "28d74698": {
+      "front": "Plain old house of two storeys with two tall windows. White with windows framed in bright blue and shutters striped in red, yellow and green; dark front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6445/track-info",
+        "2023-07 https://kartaview.org/details/8334265/53/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e8ea",
+          "trim": "#2f62a8",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5a4a44"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#7fa86a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "4ad794c2": {
+      "front": "Plain old house of two storeys with two tall windows. White with strong blue pillars, shutters striped in red, yellow and green in blue frames, and a small white statue on the pillar; blue awning and sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/53/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e8ea",
+          "trim": "#2f5fa5",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.6,
+              "wall": "#4a4a55"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#7fa86a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "cd3051d8": {
+      "front": "Plain old house of two storeys with two tall windows. Bright orange boards with two blue shutters; red awning, orange door and pillars with pictures of dishes.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/53/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#eba02e",
+          "trim": "#d98a1e",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.6,
+              "wall": "#e0922a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "shutters": "#3a8fb0"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "a83caf95": {
+      "front": "Plain old house of two storeys with two tall windows. White with dark brown shutters; yellow sign over a hardware shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/53/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e8e8e8",
+          "trim": "#d3d3d4",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#cfc9b4"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#5b4248"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "4ef9db8c": {
+      "front": "Plain old house of two storeys with two tall windows. White with pale blue-grey shutters and pillars; closed shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/55/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e7e0",
+          "trim": "#a9bcc6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9d6cd"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#a5bdc6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ee9f902d": {
+      "front": "Old house of two storeys. Bright turquoise-green all over, with two dark windows in one frame.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/55/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#12ab8c",
+          "trim": "#0e9279",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#0f9a80"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ],
+          "glass": "#2f3f4a"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "13d74f23": {
+      "front": "Plain old house of two storeys with two tall windows. Cream-white with dark brown shutters; a bright blue shutter below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/55/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e2d6",
+          "trim": "#cfcabc",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4f7fb0"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#54424a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "30131c03": {
+      "front": "Plain old house of two storeys with two tall windows. Sand-coloured, with cream shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/55/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#cdbfae",
+          "trim": "#b9aa98",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#b5a896"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#ddd6cc"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b95e4512": {
+      "front": "Old house of two storeys with two tall round-topped windows. Corner house in violet with bright red shutters, bands and pillar heads and a scalloped eave; long black awning of an eating house round the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/44/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#6f62ad",
+          "trim": "#d9453f",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#5f55a0"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e0473a"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "daad3ade": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream with old brown shutters with small slats under a red-brown scalloped eave; shop with shelves on the pavement.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/44/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6dcc9",
+          "trim": "#cfc3ad",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8a7d6c"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#75604f"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "58c2a6d3": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream with red-brown shutters under a red-brown scalloped eave.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/44/track-info",
+        "2023-07 https://kartaview.org/details/8334265/46/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6dcc9",
+          "trim": "#cfc3ad",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9bfae"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8f5a4c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "6ed0e653": {
+      "front": "Old house of two storeys. Cream with red-brown windows, one with white shutters; orange sign and dark blue awning of a paint shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/46/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e8e0d0",
+          "trim": "#d3c9b6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5f5a58"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#93494a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "70d1a5ee": {
+      "front": "Plain old house of two storeys with two tall windows. Cream with tall shutters in cream with dusty red frames; barber's.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/46/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e8e0d0",
+          "trim": "#d3c9b6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d6d0c6"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "shutters": "#c98a80"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "8525348d": {
+      "front": "Old house of two storeys. White with two windows in one thick frame and plants on the ledge; barred gate below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e2e0",
+          "trim": "#d0ccca",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d6d0ca"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "42e261ea": {
+      "front": "Old house of two storeys. Smooth beige with two dark windows over plain panels; dark grey awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#d6c9b2",
+          "trim": "#c4b69e",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#6a6560"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "83cf3db6": {
+      "front": "Old house of two storeys. White with two windows in one thick white frame under pierced vents; red and yellow banner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e6e4",
+          "trim": "#d0d0ce",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#a8a29a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "74552a35": {
+      "front": "Old house of two storeys. White with two dark windows in one thick white frame over vents; orange signs and awning of a paint shop between bright green pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info",
+        "2023-07 https://kartaview.org/details/8334265/50/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e6e4",
+          "trim": "#d0d0ce",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.6,
+              "wall": "#2fa874"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "fe80f655": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info",
+        "2023-07 https://kartaview.org/details/8334265/32/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "330359d7": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/32/track-info",
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5c5a8457": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3218d5f6": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/33/track-info",
+        "2023-07 https://kartaview.org/details/8334265/35/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8b1fd1fd": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d684d2f4": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info",
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "674e38b7": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c394bffd": {
+      "front": "Part of a long plain terrace of houses of two storeys in cream-white, with wide windows with dark green frames and white shutters, open porches with black gates and white pillars, and a thin eave with a green edge. End house; its side wall is plain.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/36/track-info",
+        "2023-07 https://kartaview.org/details/8334265/37/track-info"
+      ],
+      "height": 7.6,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#d6d0c0",
+          "glass": "#3a5a4a",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "openings",
+              "window": {
+                "wide": 2.0,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "shutters": "#cfdccf"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.2,
+          "colour": "#4f7d63"
+        }
+      },
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e10ca0ae": {
+      "front": "Small lodging block of three storeys painted sea green, with wide windows with roller blinds over rows of vents, orange and black doors below, and a pitched roof seen from the side.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/37/track-info",
+        "2023-07 https://kartaview.org/details/8334265/38/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#3f8f7a",
+          "trim": "#357a68",
+          "glass": "#5f7f94",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "wall": "#2f7564"
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 3.6,
+                "high": 1.7,
+                "sill": 1.3
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "a47ae8f8": {
+      "front": "Hotel of three storeys in white, with groups of windows with open brown and white shutters, a red sign board and white doors. The long side wall beside the lawn is plain cream with a painted picture at the bottom.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/38/track-info",
+        "2023-07 https://kartaview.org/details/8334265/39/track-info",
+        "2023-07 https://kartaview.org/details/8334265/40/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "faces": "Rowell Road",
+          "wall": "#e8e6ea",
+          "trim": "#d6d4d8",
+          "glass": "#5a5f66",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#e6e4e6"
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 1.2
+              },
+              "shutters": "#8a5038"
+            }
+          ]
+        },
+        {
+          "wall": "#e6dfc0",
+          "trim": "#d6cfb0",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 11.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a4710282": {
+      "front": "Part of the plain white service building on the lawn of the public flats, with a flat roof slab and rows of vents high in the wall.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info",
+        "2023-07 https://kartaview.org/details/8334265/50/track-info"
+      ],
+      "height": 6.5,
+      "design": [
+        {
+          "wall": "#dfe2e8",
+          "trim": "#cfd3da",
+          "glass": "#5a5a5c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 0.9,
+                "sill": 1.6
+              },
+              "panes": [
+                8,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "same"
+    },
+    "b15dec06": {
+      "front": "Part of the plain white service building on the lawn of the public flats, with a flat roof slab and rows of vents high in the wall.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/48/track-info",
+        "2023-07 https://kartaview.org/details/8334265/50/track-info"
+      ],
+      "height": 6.5,
+      "design": [
+        {
+          "wall": "#dfe2e8",
+          "trim": "#cfd3da",
+          "glass": "#5a5a5c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 0.9,
+                "sill": 1.6
+              },
+              "panes": [
+                8,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "same"
+    },
+    "8f75260b": {
+      "front": "Old house of two storeys with two tall round-topped windows. End house beside the terrace: white with two tall salmon and cream shutters; green awning, sign and pillars of an eating house.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info",
+        "2023-07 https://kartaview.org/details/8334265/32/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e8e4e0",
+          "trim": "#d5d0cb",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.8,
+              "wall": "#1f7a52"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#dfa583"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "0a27e0c7": {
+      "front": "Old house of two storeys. White with two small dark windows; long red sign and dark red awning of an eating house, with orange pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e4e4",
+          "trim": "#d1cfcf",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#d9702c"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c03eb5d8": {
+      "front": "Old house of two storeys. Corner house, all bright turquoise, with two small shuttered windows over vents; orange pillars and dark awnings of a shop round the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/40/track-info",
+        "2023-07 https://kartaview.org/details/8334265/42/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#17b094",
+          "trim": "#0f957d",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.8,
+              "wall": "#d9582f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#d6c3b2"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "d103d5ec": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream-white with red-brown bands and brown windows with small panes; dark blue awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/40/track-info",
+        "2023-07 https://kartaview.org/details/8334265/42/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e0d6",
+          "trim": "#6a4044",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.8,
+              "wall": "#d9cfc2"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8a6058"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "1b74369e": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Pale yellow with turquoise edges, turquoise windows with small panes and lilac pillar heads; barber's with a grey front. A third storey stands back above it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/39/track-info",
+        "2023-07 https://kartaview.org/details/8334265/40/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#efe39a",
+          "trim": "#d9cb80",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#7f8286"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#5f9f9f"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "5e95cd20": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream with red-brown bands and shutters over white vents; cream front with barred windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/39/track-info",
+        "2023-07 https://kartaview.org/details/8334265/40/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ebe2d3",
+          "trim": "#6a3f42",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e6dbc4"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#7a3f42"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "29186435": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream with red-brown bands and shutters over white vents; cream front with barred windows. The map has one plot more here than there are houses, so this plot repeats its neighbour.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/39/track-info",
+        "2023-07 https://kartaview.org/details/8334265/40/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ebe2d3",
+          "trim": "#6a3f42",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e6dbc4"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#7a3f42"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "e61a0e89": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Pale blue-grey with white lines, grey glazed windows and a closed folding gate.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/38/track-info",
+        "2023-07 https://kartaview.org/details/8334265/39/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#c3cdd1",
+          "trim": "#e6e9ea",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#a9b5ba"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#a3aeb2"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "864b1775": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. White with dark glazed windows down to the floor; red sign of a machine shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/38/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e8e8ea",
+          "trim": "#d5d5d8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d3cfca"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#2f3b47"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ad490e6c": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Bright yellow with red-brown bands and shutters and yellow balusters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/37/track-info",
+        "2023-07 https://kartaview.org/details/8334265/38/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ecd84f",
+          "trim": "#6f3a3f",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e6d04a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#7a3f46"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "9c8edd36": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Dark blue with orange and green pillars and bands and dark blue glazed windows; bright blue awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/37/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#24365f",
+          "trim": "#e0913a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#24365f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#33465f"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "b599b27f": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. Cream-orange with pale blue-green columns and windows boarded in white; dark green awning of a grocery.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/36/track-info",
+        "2023-07 https://kartaview.org/details/8334265/37/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ead2a6",
+          "trim": "#d9b27a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.5,
+              "wall": "#d3cdc0"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#eeeeec"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "4fd0493e": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. White, stained, with dark windows and white balusters; closed folding gate.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/36/track-info",
+        "2023-07 https://kartaview.org/details/8334265/37/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e4e3e2",
+          "trim": "#cfcdcb",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9c3b8"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#3a4450"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9b8a6104": {
+      "front": "Old house of two storeys. White, stained, with three square dark windows between vents; yellow folding gate.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e4e3e2",
+          "trim": "#cfcdcb",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d6cfb4"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.4,
+                "sill": 1.2
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "f7f09753": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. White with tall dark brown glazed windows with small panes; pale pink door and shutters below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info",
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e2df",
+          "trim": "#d3cfcb",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e3c4ba"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#2f3f55"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "021b04ac": {
+      "front": "Old house of two storeys with three round-topped windows between pillars. White with tall dark brown glazed windows with small panes; pale pink door and shutters below. The map has one plot more here than there are houses, so this plot repeats its neighbour.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info",
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e2df",
+          "trim": "#d3cfcb",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e3c4ba"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#2f3f55"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9ac09df5": {
+      "front": "Old house of two storeys. All bright turquoise-green, with two small square windows, boards with pictures and a tiled ledge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info",
+        "2023-07 https://kartaview.org/details/8334265/36/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#14b694",
+          "trim": "#0f9f82",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#12ab8a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "cf8878fd": {
+      "front": "Old house of two storeys with two tall round-topped windows. White with striped plum pillars and two tall plum shutters; red ledge and orange sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/35/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e4e6",
+          "trim": "#5f3f48",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9cfca"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#5f434c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "6a0a7321": {
+      "front": "Old house of two storeys with two tall round-topped windows. One of a pair in white with glazed white shutters, green glazed tiles over the walkway, red signs and brown closed shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e8ec",
+          "trim": "#d6d5da",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8a6a44"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e3e3e6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "f2465568": {
+      "front": "Old house of two storeys with two tall round-topped windows. One of a pair in white with glazed white shutters, green glazed tiles over the walkway, red signs and brown closed shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e8ec",
+          "trim": "#d6d5da",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8a6a44"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e3e3e6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "5f0f39df": {
+      "front": "Old house of two storeys with two tall round-topped windows. Cream-white with two tall windows framed in bright blue; dark green awning of an eating house.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/32/track-info",
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e6e0d4",
+          "trim": "#3f86ad",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#8a8478"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true
+            }
+          ],
+          "glass": "#33445c"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "78cbb075": {
+      "front": "Old house of two storeys. Weathered cream-white with two small windows with worn white shutters; plain closed shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/32/track-info",
+        "2023-07 https://kartaview.org/details/8334265/33/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#ded8cf",
+          "trim": "#c9c2b7",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#cfc8bc"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1.3
+              },
+              "shutters": "#d9d5cd"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ea91750b": {
+      "front": "Old house of two storeys with two tall round-topped windows. Grey-green with white lines and white shutters, and green glazed tiles over the walkway; self-service laundry.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info",
+        "2023-07 https://kartaview.org/details/8334265/32/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#6f9c8b",
+          "trim": "#4f7d6d",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#b9c4bd"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "a329d744": {
+      "front": "Old house of two storeys with two tall round-topped windows. Grey-green with white lines and white shutters, and green glazed tiles over the walkway; self-service laundry. The map has one plot more here than there are houses, so this plot repeats its neighbour.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info",
+        "2023-07 https://kartaview.org/details/8334265/32/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#6f9c8b",
+          "trim": "#4f7d6d",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#b9c4bd"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.6,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "b93556a4": {
+      "front": "Plain old house of two storeys with two tall windows. White, with two tall dark brown windows with small panes, a red-brown sheet roof over the walkway and a red banner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#e9e8ea",
+          "trim": "#d3d2d6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.3,
+              "wall": "#cfccc8"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.3,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "e11d7457": {
+      "front": "Old house of two storeys with two tall round-topped windows. Bright turquoise with white lines and two small windows over vents; barber's with a white sign on a dark blue front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/31/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#37c9a4",
+          "trim": "#dfeae6",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#27356f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

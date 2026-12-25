@@ -1,0 +1,347 @@
+{
+  "street": "Verdun Road",
+  "notes": [
+    "Two lanes. The covered footbridge of the department store crosses it, and a wide marble-clad link with the entrances on both sides runs over the road at the first upper floor.",
+    "Between Sam Leong Road and Kitchener Road the north-west side is an open car park with big trees, a hedge and green railings, in front of the hotel's white base.",
+    "The south-east side has a wide pavement with trees, bicycles along green railings, and eating houses."
+  ],
+  "buildings": {
+    "749bba24": {
+      "name": "Mustafa Centre, link",
+      "front": "Link of the department store over Verdun Road: a box in turquoise glass between white bands, with a pale panelled underside, that spans the road between the two entrances.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5986/track-info",
+        "2023-07 https://kartaview.org/details/8334265/192/track-info",
+        "2023-07 https://kartaview.org/details/8334265/194/track-info"
+      ],
+      "height": 10.5,
+      "design": [
+        {
+          "wall": "#d9dadc",
+          "trim": "#b9bcc0",
+          "glass": "#3f9fa6",
+          "bay": 1.6,
+          "floors": [
+            {
+              "height": 1.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "kind": "glass"
+            },
+            {
+              "height": 0.7,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "base": 5,
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c9bea83f": {
+      "name": "Spa Building",
+      "front": "Part of a block with a jeweller's below: a base of two storeys in beige stone with a band of gold-brown pierced metal and dark windows under a thick brown edge, and set-back upper floors in pale mint green with planted balconies.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5989/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5991/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5993/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#a99c8d",
+          "trim": "#8d7a66",
+          "glass": "#4a4a4c",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 2.0,
+              "kind": "blank",
+              "wall": "#8a7354",
+              "finish": "metal"
+            },
+            {
+              "height": 2.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#857468"
+            },
+            {
+              "height": 3.3,
+              "kind": "openings",
+              "times": 3,
+              "wall": "#bfe0cf",
+              "window": {
+                "wide": 2.4,
+                "high": 1.8,
+                "sill": 1.0
+              },
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "45e5238c": {
+      "name": "Spa Building",
+      "front": "Part of a block with a jeweller's below: a base of two storeys in beige stone with a band of gold-brown pierced metal and dark windows under a thick brown edge, and set-back upper floors in pale mint green with planted balconies.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5989/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5991/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5993/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#a99c8d",
+          "trim": "#8d7a66",
+          "glass": "#4a4a4c",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 2.0,
+              "kind": "blank",
+              "wall": "#8a7354",
+              "finish": "metal"
+            },
+            {
+              "height": 2.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#857468"
+            },
+            {
+              "height": 3.3,
+              "kind": "openings",
+              "times": 3,
+              "wall": "#bfe0cf",
+              "window": {
+                "wide": 2.4,
+                "high": 1.8,
+                "sill": 1.0
+              },
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "684e6297": {
+      "front": "Corner block of six storeys at Sam Leong Road in cream-white, with long window rows with many panes, one salmon upright strip and pipes at the corner, over an open eating house with a blue awning, round tables and red stools.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5993/track-info",
+        "2023-05 https://kartaview.org/details/8351257/266/track-info"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "wall": "#e6e1d9",
+          "trim": "#d99a80",
+          "glass": "#5b7268",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "canopy": 2.4,
+              "wall": "#e3dcd0",
+              "window": {
+                "wide": 3.2,
+                "high": 3.6,
+                "sill": 0.0
+              },
+              "deep": 4
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "times": 5,
+              "window": {
+                "high": 1.5,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "805160cc": {
+      "front": "Building of six storeys, number 18: dark red and black granite pillars, a white screen of thin upright slats hanging over the entrance, dark windows, and a brightly lit restaurant below.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/266/track-info"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "wall": "#4b3a3c",
+          "trim": "#7a3a36",
+          "glass": "#33373d",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#7a3a36"
+            },
+            {
+              "height": 5.0,
+              "kind": "louvres",
+              "wall": "#d5d6d8",
+              "trim": "#d5d6d8"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 2.6,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "f71b658c": {
+      "front": "Building of six storeys in small pale blue-grey tiles, with rows of dark windows in white frames, over a brightly lit roast meat shop with a long white sign with red letters.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/266/track-info",
+        "2023-05 https://kartaview.org/details/8351257/268/track-info"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "wall": "#b9c0c8",
+          "trim": "#d5d8db",
+          "glass": "#2f343b",
+          "finish": "tiles",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#e0dcd2",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "times": 5,
+              "window": {
+                "wide": 2.1,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

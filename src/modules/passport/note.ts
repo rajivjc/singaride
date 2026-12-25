@@ -1,6 +1,6 @@
 import { element } from '../screens/element.ts';
 import { tilePicture } from '../stories/picture.ts';
-import { DISTRICTS, type District } from '../stories/list.ts';
+import { AREAS, type Area } from '../stories/list.ts';
 import type { Passport } from './passport.ts';
 import { stampsOn, type StampPlace } from './places.ts';
 import { paintStamp } from './stamp.ts';
@@ -12,7 +12,7 @@ const LEAVES = 0.6;
 const LOW = matchMedia('(max-height: 46rem) and (orientation: portrait) and (pointer: coarse)');
 
 /** The round tile that stands for a finished page. */
-export function badge(page: District, earned: boolean): HTMLElement {
+export function badge(page: Area, earned: boolean): HTMLElement {
   const tile = element('i', earned ? 'passport-badge' : 'passport-badge passport-bare');
   if (earned) tilePicture(tile, page);
   return tile;
@@ -35,13 +35,13 @@ export class StampNote {
     const { page, name } = place;
     this.waiting.push(() => {
       const picture = paintStamp(place, Math.round(76 * Math.min(devicePixelRatio, 3)));
-      this.show(picture, name, `${DISTRICTS[page]}: ${this.passport.countOn(page)} of ${stampsOn(page).length} stamps`);
+      this.show(picture, name, `${AREAS[page]}: ${this.passport.countOn(page)} of ${stampsOn(page).length} stamps`);
       onShow();
     });
   }
 
-  addBadge(page: District): void {
-    this.waiting.push(() => this.show(badge(page, true), `${DISTRICTS[page]} badge`, 'You have every stamp on this page'));
+  addBadge(page: Area): void {
+    this.waiting.push(() => this.show(badge(page, true), `${AREAS[page]} badge`, 'You have every stamp on this page'));
   }
 
   private show(picture: HTMLElement, title: string, text: string): void {

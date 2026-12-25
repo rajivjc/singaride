@@ -5,7 +5,7 @@ import { kept } from '../ride/keep.ts';
 import { ride } from '../ride/progress.ts';
 import { dateWords, distance, inWords } from '../ride/words.ts';
 import { Found, browserStorage } from '../stories/found.ts';
-import { DISTRICTS, STORIES, type District } from '../stories/list.ts';
+import { AREAS, STORIES, type Area } from '../stories/list.ts';
 import { tilePicture } from '../stories/picture.ts';
 import { badge } from './note.ts';
 import { wayTo, type Passport } from './passport.ts';
@@ -18,7 +18,7 @@ export const notes = kept<boolean>('ride-stamp-notes', 1, true, (v) => (typeof v
 const STAMP = 128;
 
 /** A page for each part of the city, with a stamp for every place the rider has passed. */
-export function createPassportWindow(app: AppContext, passport: Passport, onChange: () => void): { toggle(page?: District): void } {
+export function createPassportWindow(app: AppContext, passport: Passport, onChange: () => void): { toggle(page?: Area): void } {
   const summary = element('p', 'passport-summary');
   const pages = element('nav', 'passport-pages');
   pages.setAttribute('aria-label', 'Pages');
@@ -40,7 +40,7 @@ export function createPassportWindow(app: AppContext, passport: Passport, onChan
   );
   const { dialog, open } = createDialog(app, 'passport-window', 'Kopi passport', summary, pages, sheet);
 
-  let current: District = 'bay';
+  let current: Area = 'bay';
   let picked: HTMLElement | null = null;
 
   const read = (place: StampPlace, button: HTMLElement): void => {
@@ -64,19 +64,20 @@ export function createPassportWindow(app: AppContext, passport: Passport, onChan
     return button;
   };
 
-  const turnTo = (page: District): void => {
+  const turnTo = (page: Area): void => {
     current = page;
     picked = null;
     const places = stampsOn(page);
     const count = passport.countOn(page);
     dialog.style.setProperty('--passport-ink', inkOf(page));
-    title.textContent = DISTRICTS[page];
+    title.textContent = AREAS[page];
     progress.textContent = passport.hasBadge(page) ? 'Every stamp is here, and the badge is yours.' : `${count} of ${places.length} stamps`;
     grid.replaceChildren(...places.map(stamp));
     reader.textContent = count === 0 ? 'Ride past a place to get its stamp. Pick one to see where it is.' : 'Pick a stamp to read about the place, or an empty one to see where it is.';
     // Read again each time, because the stories keep their own list.
     const found = new Found(browserStorage());
     const here = STORIES.filter((s) => s.district === page);
+    stories.hidden = here.length === 0;
     stories.replaceChildren(
       element('span', 'passport-tiles', {}, ...here.map(({ id }) => {
         const tile = element('i', found.has(id) ? 'stories-tile' : 'stories-tile stories-clay');
@@ -90,7 +91,7 @@ export function createPassportWindow(app: AppContext, passport: Passport, onChan
         turnTo(id);
         sheet.scrollTop = 0;
         pages.querySelector<HTMLElement>('[aria-current]')?.focus({ preventScroll: true });
-      } }, badge(id, passport.hasBadge(id)), element('span', '', {}, element('b', '', { textContent: DISTRICTS[id] }), element('small', '', { textContent: `${passport.countOn(id)} of ${stampsOn(id).length}` })));
+      } }, badge(id, passport.hasBadge(id)), element('span', '', {}, element('b', '', { textContent: AREAS[id] }), element('small', '', { textContent: `${passport.countOn(id)} of ${stampsOn(id).length}` })));
       if (id === page) button.setAttribute('aria-current', 'page');
       return button;
     }));
@@ -98,7 +99,7 @@ export function createPassportWindow(app: AppContext, passport: Passport, onChan
     if (tab) pages.scrollTo({ left: tab.offsetLeft - (pages.clientWidth - tab.offsetWidth) / 2 });
   };
 
-  const build = (page: District): void => {
+  const build = (page: Area): void => {
     const { metres } = ride.lifetime;
     const badges = passport.badges;
     summary.textContent = [
@@ -130,7 +131,7 @@ export function createPassportWindow(app: AppContext, passport: Passport, onChan
   };
 
   /** The page for where the rider is. */
-  const nearest = (): District => {
+  const nearest = (): Area => {
     const { x, z } = app.rider.position;
     return STAMPS.reduce((a, b) => (Math.hypot(b.x - x, b.z - z) < Math.hypot(a.x - x, a.z - z) ? b : a)).page;
   };

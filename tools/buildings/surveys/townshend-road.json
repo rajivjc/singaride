@@ -1,0 +1,97 @@
+{
+  "street": "Townshend Road",
+  "notes": [
+    "Short street between Jalan Berseh and Maude Road. Only its south end was seen; the blocks between Syed Alwi Road and Maude Road, and the church at the north end, have no photo yet."
+  ],
+  "buildings": {
+    "d0126a86": {
+      "front": "Corner eating house of two storeys at Syed Alwi Road, in very pale blue-white, with tall narrow windows with open pale lattice shutters over a pane of green glass, a wide roof edge, a dark sign with raised Chinese letters, and a deep green awning over open tables.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/2366/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfe3ea",
+          "trim": "#cdd3dd",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "openings",
+              "sign": 1.1,
+              "canopy": 1.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.7,
+                "sill": 0.2
+              },
+              "shutters": "#d3d8de"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2c387f5a": {
+      "front": "Cream building of three storeys or four with a large plain side wall with raised Chinese letters, brown-framed windows, and a low dark awning over stacked timber.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2022-09 https://kartaview.org/details/8315609/837/track-info",
+        "2022-09 https://kartaview.org/details/8315609/839/track-info"
+      ],
+      "height": 12,
+      "design": [
+        {
+          "wall": "#e4d9cd",
+          "trim": "#d1c4b6",
+          "glass": "#5a504a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shutters",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "times": 2,
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

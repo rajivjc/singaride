@@ -1,5 +1,5 @@
 import { kept, type Kept } from '../ride/keep.ts';
-import type { District } from '../stories/list.ts';
+import type { Area } from '../stories/list.ts';
 import { PAGE_IDS, STAMPS, stampsOn, type StampPlace } from './places.ts';
 
 /** When each stamp was given, in milliseconds since 1970. */
@@ -28,12 +28,12 @@ export class Passport {
     return STAMPS.filter(({ id }) => id in stamped).length;
   }
 
-  countOn(page: District): number {
+  countOn(page: Area): number {
     const stamped = this.store.get();
     return stampsOn(page).filter(({ id }) => id in stamped).length;
   }
 
-  hasBadge(page: District): boolean {
+  hasBadge(page: Area): boolean {
     return this.countOn(page) === stampsOn(page).length;
   }
 

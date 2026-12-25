@@ -1,0 +1,310 @@
+{
+  "street": "Beatty Road",
+  "notes": [
+    "Two lanes with grass verges. On the north-east side low white walls and posts with railings, green pavement railings and school-like blocks stand back behind forecourts; on the south-west side the white and dark grey garden wall of the flats runs up to Sturdee Road.",
+    "East of Sturdee Road there is a public car park under big old trees, behind the houses of Jalan Besar.",
+    "The map guessed 106 m for the two school-like blocks, taken from the towers across the road. They have four storeys."
+  ],
+  "buildings": {
+    "84b17915": {
+      "name": "Singapore Indian Development Association",
+      "front": "Former school of four storeys in cream with old-pink bands: three wings with plain gable walls towards the road, long classrooms with rows of dark windows between them, open corridors at the back and shallow dark tiled roofs with wide eaves. The middle gable is pink and has a dark red canopy beside it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/416/track-info",
+        "2023-05 https://kartaview.org/details/8351257/418/track-info",
+        "2023-05 https://kartaview.org/details/8351257/420/track-info",
+        "2023-05 https://kartaview.org/details/8351257/422/track-info",
+        "2023-05 https://kartaview.org/details/8351257/424/track-info",
+        "2023-05 https://kartaview.org/details/8351257/426/track-info",
+        "2023-05 https://kartaview.org/details/8351257/428/track-info",
+        "2023-05 https://kartaview.org/details/8351257/430/track-info"
+      ],
+      "height": 16,
+      "design": [
+        {
+          "faces": [
+            "Beatty Road",
+            "south-west"
+          ],
+          "wall": "#e4dccf",
+          "trim": "#a8565e",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "times": 3
+            }
+          ]
+        },
+        {
+          "wall": "#e2dcd2",
+          "trim": "#a8565e",
+          "glass": "#4a4c50",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 3.0,
+                "high": 2.2,
+                "sill": 0.6
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 3.1,
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "colour": "#a8565e",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "roofColour": "#5b4a48",
+      "sides": "same"
+    },
+    "b313cd2d": {
+      "name": "Umar Pulavar Tamil Language Centre",
+      "front": "Second block of the same former school, seen only at an angle; drawn like the first.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/426/track-info",
+        "2023-05 https://kartaview.org/details/8351257/428/track-info"
+      ],
+      "height": 16,
+      "design": [
+        {
+          "wall": "#e2dcd2",
+          "trim": "#a8565e",
+          "glass": "#4a4c50",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 3.0,
+                "high": 2.2,
+                "sill": 0.6
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 3.1,
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "colour": "#a8565e",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "roofColour": "#5b4a48",
+      "sides": "same"
+    },
+    "3b51b254": {
+      "front": "Low hall with a wide gable wall in plain beige, pierced by three rows of small square holes, and a grey metal roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/414/track-info",
+        "2023-05 https://kartaview.org/details/8351257/416/track-info"
+      ],
+      "height": 7,
+      "design": [
+        {
+          "wall": "#c9b99c",
+          "trim": "#b5a589",
+          "bay": 1.4,
+          "floors": [
+            {
+              "height": 2.4,
+              "kind": "blank"
+            },
+            {
+              "height": 1.0,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 0.35,
+                "high": 0.35,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "roofColour": "#8d8f8d",
+      "sides": "same"
+    },
+    "e1723f13": {
+      "front": "Small guard house in cream with a dark red tiled hipped roof beside the gate.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/418/track-info",
+        "2023-05 https://kartaview.org/details/8351257/420/track-info"
+      ],
+      "height": 3.6,
+      "design": [
+        {
+          "wall": "#e6e0d4",
+          "trim": "#a8565e",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 1.5,
+                "high": 1.3,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#7d4a44",
+      "sides": "same"
+    },
+    "8aeb4b92": {
+      "name": "Wu De Building",
+      "front": "Association building of four storeys in white, with wide dark windows in deep openings, round holes in the stair wall, gold letters and air-conditioners on the ledges. Cars stand under it behind black railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351257/414/track-info",
+        "2023-05 https://kartaview.org/details/8351257/416/track-info"
+      ],
+      "height": 15,
+      "design": [
+        {
+          "wall": "#e6e7e6",
+          "trim": "#d5d7d6",
+          "glass": "#30343a",
+          "bay": 5.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 4.8,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 4.4,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.7
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

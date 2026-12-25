@@ -1,0 +1,5049 @@
+{
+  "street": "Dunlop Street",
+  "notes": [
+    "Narrow one-way street of old shophouses, nearly all of two storeys, painted in strong colours, with awnings, hanging signs and goods in front.",
+    "House numbers rise from Jalan Besar towards Serangoon Road: even on the north-east side, odd on the south-west. Houses were matched by those numbers.",
+    "Seen on a sunny morning and in July 2023; paint and shops may have changed."
+  ],
+  "buildings": {
+    "5aff7642": {
+      "address": "134 Dunlop Street",
+      "front": "Purple house of two storeys with a blue band, red window frames and a pierced band under the tiled roof; yellow sign boards.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#6f5fb0",
+          "trim": "#4f63c4",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#8a3a35"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "81cfebf6": {
+      "address": "132 Dunlop Street",
+      "front": "Bright orange house of two storeys between purple pillars, with one wide window of three panes, a blue sign board and a deep blue awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8703a",
+          "trim": "#7464b4",
+          "bay": 5.0,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 1.4,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "83d8c236": {
+      "address": "128 Dunlop Street",
+      "front": "Pale yellow building with flats above: windows with slanted white bars, slats above them and sloping hoods. A green awning over the shop. More than two storeys; the top is cut off in the photo.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#ece7a6",
+          "trim": "#e0d99a",
+          "glass": "#4a5358",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 1.6
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.5,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.15,
+                "colour": "#ece7a6",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8ca56712": {
+      "address": "126 Dunlop Street",
+      "front": "Dark green building with white window frames, slats and hoods above, a yellow sign board and a green awning. The top is cut off in the photo.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#1f5f5c",
+          "trim": "#f0efe8",
+          "glass": "#39434c",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 1.6
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.5,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.15,
+                "colour": "#1f5f5c",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1e4a457d": {
+      "address": "124 Dunlop Street",
+      "front": "Peach building with brown window frames, slats and dark hoods, and a yellow sign board. The top is cut off in the photo.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#efcfa8",
+          "trim": "#7a5a4c",
+          "glass": "#39434c",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 1.6
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.5,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.15,
+                "colour": "#efcfa8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "974c89d8": {
+      "address": "122 Dunlop Street",
+      "front": "Taller terracotta-orange building with a deep grid of square frames over the whole front, and big raised letters on it; a green sign board below.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#dba07c",
+          "trim": "#c98d6c",
+          "glass": "#4a4a4c",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "sign": 1.1
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.7,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d26feff7": {
+      "address": "120 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has three pairs of pale yellow shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.45,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#d9cf8e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9d60d21e": {
+      "address": "118 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has two pairs of teal shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#1f8f94"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0200cc0c": {
+      "address": "116 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has dark blue shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#35448c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "056a2b30": {
+      "address": "114 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has blue shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#4a74b4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1959f4e9": {
+      "address": "112 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has two pairs of pale yellow shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#d9cf8e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "80d723bc": {
+      "address": "110 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has two pairs of sky blue shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2f8fce"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6109935d": {
+      "address": "108 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has two pairs of sky blue shutters. White square pillars in front of an open five-foot way.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2f8fce"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5bccdb0d": {
+      "address": "106 Dunlop Street",
+      "front": "One of a row of eight white houses of two storeys with gold-yellow pillars and bands, small square air holes and a brown tiled roof; this one has pink shutters. White square pillars in front of an open five-foot way. The plain cream side wall on the lane carries a wide mural of coloured hills, with one small window under its own little roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info",
+        "2023-07 https://kartaview.org/details/8334265/313/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeeceb",
+          "trim": "#d3a83c",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "wall": "#eeeceb"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#e59aa8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6f3758f6": {
+      "address": "104 Dunlop Street",
+      "front": "Dark red corner house of two storeys, side and all, with a painted figure and lettering on the side wall, small windows with pale bamboo blinds, and white shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/313/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#b03a48",
+          "trim": "#8f2f3b",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e9e4da"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "4d39ca31": {
+      "address": "102 Dunlop Street",
+      "front": "Red house of two storeys with pale pink-white shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/313/track-info",
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#c8414c",
+          "trim": "#a83440",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#ecd3d3"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "83a64ba5": {
+      "address": "100 Dunlop Street",
+      "front": "Sage green house of two storeys with darker green pillars, open white shutters and a blue sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#7fa896",
+          "trim": "#2f7a63",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#efefec"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b569151d": {
+      "address": "98 Dunlop Street",
+      "front": "Sage green house of two storeys, twin of the next, with darker green pillars, white shutters, a white sign board and a small raised light on the roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#7fa896",
+          "trim": "#2f7a63",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#efefec"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "9b864bdd": {
+      "address": "96 Dunlop Street",
+      "front": "Orange-yellow house of two storeys with near-black shutters, a wide black sign board and a roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eda84c",
+          "trim": "#d9943c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#2b3142"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ad95a53c": {
+      "address": "94 Dunlop Street",
+      "front": "Yellow house of two storeys with a hanging dark purple sign, mostly out of view.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info",
+        "2023-07 https://kartaview.org/details/8334265/309/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e6c877",
+          "trim": "#d3b263",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#7f7a5c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "71610095": {
+      "address": "92 Dunlop Street",
+      "front": "Beige-yellow house of two storeys with brown frames and pale shutters, a green sign board and pale green pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ead3a4",
+          "trim": "#d9c08e",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#8a7d70"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "054ca736": {
+      "address": "90 Dunlop Street",
+      "front": "White house of two storeys with fan ornaments over two grey shutters, a coloured sign board and a red awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efeeea",
+          "trim": "#dad8d0",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8d9296"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "babe4993": {
+      "address": "88 Dunlop Street",
+      "front": "Pale yellow house of two storeys with dark navy lines and arches over fan windows, brown shutters, a floral mark in the middle and a white sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info",
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f1dca0",
+          "trim": "#2d3a55",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8a4a35"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "e15d5723": {
+      "address": "86 Dunlop Street",
+      "front": "White house of two storeys with plaster fans over two pale blue shutters, a purple sign board and a green awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eeedf0",
+          "trim": "#dddce2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8fa9cb"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "29d07169": {
+      "address": "84 Dunlop Street",
+      "front": "Pinkish white house of two storeys with plaster fans over two pale blue shutters, and green and pink sign boards.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efe6e2",
+          "trim": "#dfd4cf",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#b3cbdf"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "63aa786c": {
+      "address": "82 Dunlop Street",
+      "front": "White house of two storeys with plaster fans over grey-blue shutters and a dark purple sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e4e6ec",
+          "trim": "#d2d5dd",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8d97a8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "fef12ce6": {
+      "address": "80 Dunlop Street",
+      "front": "Cream-yellow house of two storeys with pink fan ornaments over two teal shutters, and a yellow and red sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/305/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f0dab0",
+          "trim": "#dcc394",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#3f7f78"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "dd5d2369": {
+      "address": "78 Dunlop Street",
+      "front": "Lilac-pink house of two storeys with fan ornaments and red roses in plaster, bright blue shutters, dark red-brown bands and a white sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/305/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dcb6dd",
+          "trim": "#6b3f55",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#2f86c0"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "5930545f": {
+      "address": "76 Dunlop Street",
+      "front": "Wide, weathered grey-white house of two storeys with two far-apart arched windows, brown-mauve shutters, a flower mark and raised red letters in the middle, and a plain white sign band over a dark shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/305/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e6e3e2",
+          "trim": "#cfcbc9",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8a7078"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "5a931817": {
+      "address": "70 Dunlop Street",
+      "front": "White house of two storeys, a little higher than those beside it, with two wide dark red shutters, a red sign board and slits for air.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8e4dd",
+          "trim": "#d2cdc3",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#a32f42"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "5aea3ddb": {
+      "address": "68 Dunlop Street",
+      "front": "Low yellow house of two storeys with dark blue bands, two bright red shutters, a dark sign board and a white roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f0dd90",
+          "trim": "#34477a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#b3283a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b03f5bcd": {
+      "address": "66 Dunlop Street",
+      "front": "Low white house of two storeys with dark blue bands, near-black brown shutters and a green sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#34477a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#2f2529"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "59eb492e": {
+      "address": "64 Dunlop Street",
+      "front": "Low blue house of two storeys with yellow shutters, yellow bands and a dark sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#4a68a8",
+          "trim": "#d9b84c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e2c04c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "0391f834": {
+      "address": "56 Dunlop Street",
+      "front": "Cream house of two storeys, higher than its neighbour, with two green folding metal windows, a pierced band above, a far roof edge in red and white, and a blue folding gate below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecdcc2",
+          "trim": "#d8c6a8",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "18fa1373": {
+      "address": "54 Dunlop Street",
+      "front": "Dusty pink-grey house of two storeys with two pale shutters, two sign boards and a brown tiled roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#c5b4b0",
+          "trim": "#b3a19d",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#dcd0cc"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "bc56b22e": {
+      "address": "52 Dunlop Street",
+      "front": "Lilac-grey corner house of two storeys, with a long plain side wall in blue-grey on Perak Road that has small white shutters, under a red tiled roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#9599ad",
+          "trim": "#83879b",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c9ccd6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ab1d29cb": {
+      "address": "58 Dunlop Street",
+      "front": "Two low houses in one outline: a red one with gold ornament on the left, and an ochre-brown one with one wide window of many panes and a white sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "trim": "#94723f",
+          "bay": 3.7,
+          "sections": [
+            {
+              "wall": "#a8323a",
+              "floors": [
+                {
+                  "height": 4.1,
+                  "kind": "shops",
+                  "sign": 1.0
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 2.1,
+                    "sill": 0.5
+                  },
+                  "shutters": "#7f2a30"
+                }
+              ]
+            },
+            {
+              "wall": "#b08a55",
+              "floors": [
+                {
+                  "height": 4.1,
+                  "kind": "shops",
+                  "sign": 1.2
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.3,
+                    "sill": 1.0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "865a7c01": {
+      "address": "50 Dunlop Street",
+      "front": "One of three pale grey-white houses of two storeys with white shutters, small pierced air blocks and a dark green sign board over a glass eating house. The end wall on Perak Road carries a blue mural of planets and stars, above a white ground floor with small green awnings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dcdfe8",
+          "trim": "#eceef2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#f1f2f4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "f6c05736": {
+      "address": "50 Dunlop Street",
+      "front": "One of three pale grey-white houses of two storeys with white shutters, small pierced air blocks and a dark green sign board over a glass eating house.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dcdfe8",
+          "trim": "#eceef2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#f1f2f4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "dfeab9e7": {
+      "address": "50 Dunlop Street",
+      "front": "One of three pale grey-white houses of two storeys with white shutters, small pierced air blocks and a dark green sign board over a glass eating house.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7837/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dcdfe8",
+          "trim": "#eceef2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.1,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#f1f2f4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "fd35ff84": {
+      "address": "48 Dunlop Street",
+      "front": "White house of two storeys with three arched windows side by side between small columns, pale shutters, a yellow sign board, and orange brick round the open front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7837/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e9ecf0",
+          "trim": "#f4f5f7",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0,
+              "wall": "#c8693f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#dfe4ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "d6f116e9": {
+      "address": "46 Dunlop Street",
+      "front": "White house of two storeys with three arched windows whose shutters are orange-red, yellow and blue, leaf capitals, a green sign board and a roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7837/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eceae6",
+          "trim": "#f6f5f2",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#c9693f"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "d74d8879": {
+      "address": "44 Dunlop Street",
+      "front": "Blue-teal house of two storeys with white arches, capitals and garlands and pale shutters, only partly seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7837/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#6fa3b3",
+          "trim": "#eef0ee",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#eef0ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "23058997": {
+      "address": "42 Dunlop Street",
+      "front": "Bright orange-yellow house of two storeys with three arched windows, white capitals, white shutters, garlands, and a small canopy of dark green tiles.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f0a93a",
+          "trim": "#f2efe8",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.3
+              },
+              "arch": true,
+              "shutters": "#e3e4ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "34d41e09": {
+      "address": "40 Dunlop Street",
+      "front": "Pale aqua-white house of two storeys with two arched windows with cream shutters in light blue frames, a canopy of green tiles, and dark green cloths hung in front of the shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e6eeee",
+          "trim": "#f1f4f3",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0.9
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8fc4c9"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "11032bce": {
+      "address": "38 Dunlop Street",
+      "front": "Dusty pink house of two storeys with two arched windows, green and white shutters, white leaf capitals and a canopy of orange tiles.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#d3a0a4",
+          "trim": "#ecd3d2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0.9
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#4f9a78"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "98906bb1": {
+      "address": "36 Dunlop Street",
+      "front": "Dark grey-green house, only its edge seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#6c7672",
+          "trim": "#8d9692",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#c9cdc8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "31d6e2be": {
+      "address": "34 Dunlop Street",
+      "front": "Grey-white house with arched windows, pale blue-white shutters and a round hanging sign, only partly seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#d9d6d2",
+          "trim": "#c9c5c0",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#d5dbe6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "8034c262": {
+      "address": "32 Dunlop Street",
+      "front": "White house of two storeys with red ends to its bands, two arched windows with green glass and rose-red shutters, a small round hole between them, and white pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efeaf0",
+          "trim": "#c23a48",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#d0485a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "da8aa86e": {
+      "address": "30 Dunlop Street",
+      "front": "Wide grey house of two storeys whose closed shutters are painted grey like the wall, over a rust-red ground floor with thick pillars, a small black sign with gold letters and wood panels inside.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#9d9fae",
+          "trim": "#a8543f",
+          "bay": 3.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0,
+              "wall": "#a8543f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#9396a6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "73fd4c42": {
+      "address": "28 Dunlop Street",
+      "front": "Pale yellow house of two storeys with grey-blue shutters and a purple awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7831/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efdc84",
+          "trim": "#dcc86c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c3cbd8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "001d3068": {
+      "address": "26 Dunlop Street",
+      "front": "Pale yellow house of two storeys with two pairs of light blue-grey shutters, small square air holes, white and grey pillars and potted plants in the open walk.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7831/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f0e08a",
+          "trim": "#e0cf74",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "columns",
+              "sign": 0,
+              "canopy": 0,
+              "wall": "#e9ebee"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c3cfdf"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c02510d7": {
+      "address": "22 Dunlop Street",
+      "front": "White house of two storeys with brown pillars and bands, two dark square windows with a brown panel between, a pale sign board and a striped awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7831/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ece6e2",
+          "trim": "#7f4a35",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "68908f1f": {
+      "address": "20 Dunlop Street",
+      "front": "Peach-orange house of two storeys with two small dull red shutters, pierced air blocks, a turquoise sign board and a dark red awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7831/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efa27c",
+          "trim": "#dc8d67",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c2746a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "435ffec5": {
+      "address": "18 Dunlop Street",
+      "front": "Strong blue house of two storeys with coral red shutters, a dark blue sign board and a green awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#2a5da6",
+          "trim": "#24508f",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e0605c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "61e642be": {
+      "address": "16 Dunlop Street",
+      "front": "White house of two storeys with teal shutters, one pair open over a small white balustrade, and red cloth over the door.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8ecf4",
+          "trim": "#dfe4ea",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0.6,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#159184"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "39c0e1c5": {
+      "address": "14 Dunlop Street",
+      "front": "Bright lime green house of two storeys, shutters, pillars and all, with a blue sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#bcc81e",
+          "trim": "#a9b51a",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#b3bf1c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "93676476": {
+      "address": "12 Dunlop Street",
+      "front": "Grey house of two storeys with white pillars and white shutters, a pale sign board and a dark round awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#8f929c",
+          "trim": "#e6e7ea",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#dfe1e5"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "6dab59e7": {
+      "address": "10 Dunlop Street",
+      "front": "Pinkish beige house of two storeys with white shutters in thin ochre frames, white capitals and a white sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e2d6cd",
+          "trim": "#eceae8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#efece8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ab74ee7b": {
+      "address": "8 Dunlop Street",
+      "front": "Grey house of two storeys with white pillars, two modern windows in white frames and a dark open ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a6a8b0",
+          "trim": "#eceae8",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.3,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "58e4bdb3": {
+      "address": "6 Dunlop Street",
+      "front": "Grey house of two storeys with white pillars and two white shutters, over a dark folding shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7825/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a6a8b0",
+          "trim": "#eceae8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e9e9ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "a10f9c41": {
+      "address": "4 Dunlop Street",
+      "front": "Grey end house of two storeys at the lane, with white pillars, two modern windows in white frames, a black sign board and barber's poles on both sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7825/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a6a8b0",
+          "trim": "#eceae8",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.3,
+                "sill": 1.0
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "28062f3f": {
+      "address": "151 Dunlop Street",
+      "front": "White house of two storeys with brown-red shutters set lower than next door, a bright red sign board and dark tiled canopies.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eae7e6",
+          "trim": "#d6d2d0",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#9a4a46"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "d6dccc78": {
+      "address": "149 Dunlop Street",
+      "front": "White house of two storeys with two tall red-brown shutters and a wide dark brown awning with garlands sold under it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebec",
+          "trim": "#d9d8d9",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 1.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#a86a5e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "9d77c2d0": {
+      "address": "147 Dunlop Street",
+      "front": "Pale green house of two storeys with khaki shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7866/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a5dba4",
+          "trim": "#93c792",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#b3a37a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "9ba741f1": {
+      "address": "145 Dunlop Street",
+      "front": "Bright yellow-orange house of two storeys with khaki-brown shutters, a yellow sign board and a dark awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efb02c",
+          "trim": "#dc9f24",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#ab8a4a"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "94477101": {
+      "address": "143 Dunlop Street",
+      "front": "Pale yellow-green house of two storeys with dark red-brown pillars, two orange-brown windows and a wide dark purple sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e3e3a0",
+          "trim": "#6b3a3c",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.4,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "dbb2cc2b": {
+      "address": "141 Dunlop Street",
+      "front": "Grey-blue house of two storeys with grey shutters, only partly seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7864/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#8fa3bd",
+          "trim": "#7e92ac",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#9fa9b6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "e87b0620": {
+      "address": "137 Dunlop Street",
+      "front": "Weathered pink house of two storeys with two pink shutters and a blue sign board over an open phone shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e9b9b4",
+          "trim": "#d9a7a2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#dfa9a0"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "9b3869c7": {
+      "address": "135 Dunlop Street",
+      "front": "Pink house of two storeys with two pink shutters, a grey striped awning and an open phone shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8bcc3",
+          "trim": "#d8a9b1",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e3a9aa"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "3a8776cc": {
+      "address": "133 Dunlop Street",
+      "front": "White house of two storeys with two dark teal shutters, a hanging pink sign and an open money changer's shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e6e9f0",
+          "trim": "#d5d9e2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#3f6a72"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "18839efd": {
+      "address": "131 Dunlop Street",
+      "front": "Light green house of two storeys with orange-pink pillars, like the corner building beside it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a9dcae",
+          "trim": "#dd8a66",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#1f9080"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "c677eba9": {
+      "address": "123 Dunlop Street",
+      "front": "White house of two storeys with two light blue shutters, small lights hung from the roof, a green and white sign board and a pale awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/313/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#eef0f3",
+          "trim": "#dfe2e6",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#a9bcd6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "130ecef0": {
+      "address": "119 Dunlop Street",
+      "front": "Beige house of two storeys with fan ornaments over pale pink shutters and mauve pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8c9a4",
+          "trim": "#d8b78f",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#e6d6dc"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "31fc550a": {
+      "address": "117 Dunlop Street",
+      "front": "White house of two storeys with plaster arches over two mint-blue shutters, a magenta sign board and pink-mauve pillars.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f0f0ee",
+          "trim": "#dededa",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0,
+              "wall": "#c76fae"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#a9dcd8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "2f05d5b9": {
+      "address": "115 Dunlop Street",
+      "front": "Red house of two storeys, pillars and all, with plaster arches over two white shutters, and black and red sign boards.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#cf4a48",
+          "trim": "#b93d3c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#f0efec"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "78af1561": {
+      "address": "113 Dunlop Street",
+      "front": "Sea green house of two storeys with plaster arches and white shutters, and a dark red hanging sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/311/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#4cc49e",
+          "trim": "#3fae8b",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#ecefec"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "0d78228a": {
+      "address": "111 Dunlop Street",
+      "front": "White house of two storeys with fan ornaments in pale green and grey-blue shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e8ebee",
+          "trim": "#c9d8d2",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8fa6bd"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "7c071461": {
+      "address": "109 Dunlop Street",
+      "front": "White house of two storeys with three tall, pale blue-white shutters side by side, a green and orange striped awning and yellow pillars beside a roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#f1f2f3",
+          "trim": "#dfe1e4",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 0,
+              "canopy": 1.4,
+              "wall": "#e2cf52"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "shutters": "#dfe6ea"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "cb7c70b2": {
+      "address": "107 Dunlop Street",
+      "front": "Pale pink house of two storeys with three pale shutters in pink frames, slits for air, a sea green band, awning and ground floor, and barber's poles.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/309/track-info",
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#efdfd8",
+          "trim": "#17806c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4,
+              "wall": "#17806c"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.8,
+                "sill": 0.5
+              },
+              "shutters": "#dfe9e8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "d99dfa97": {
+      "address": "105 Dunlop Street",
+      "front": "Low house of two storeys with an upper floor of light blue boards, three brown wooden windows, a rusty dark canopy and deep pink pillars below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#7f9fd0",
+          "trim": "#e8e6e4",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 1.8,
+              "wall": "#c2266a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.6
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "2babda90": {
+      "address": "127 Dunlop Street",
+      "front": "Corner building of two storeys: light green walls with orange-pink pillars and mouldings, small teal shutters, a star and crescent in plaster, a red tiled roof hung with small lights, a wide green sign board and a deep dark green awning over fruit and vegetables.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7860/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7862/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a9dcae",
+          "trim": "#dd8a66",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 2.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.6,
+                "sill": 0.7
+              },
+              "shutters": "#1f9080"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "abd28acd": {
+      "address": "125 Dunlop Street",
+      "front": "Pale sage green corner house of two storeys with three small windows with bars under pierced panels, a wide yellow sign board and a deep awning in dark green and orange stripes. A flower stall at the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/313/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#cfe0cb",
+          "trim": "#b9cfb8",
+          "bay": 1.5,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shutters",
+              "sign": 1.0,
+              "canopy": 2.0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.4,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "88e6e2e6": {
+      "front": "House with a high plain pale pink side wall above the lower blue house; its front was not seen. A dark green sign for a beauty shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/307/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e9c9c2",
+          "trim": "#d6b4ad",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#d9cfc8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "e6eccd74": {
+      "address": "81 Dunlop Street",
+      "front": "Corner building of four storeys in bright turquoise: tall fins between narrow windows with white bars, yellow-cream panels between the windows, thin turquoise columns under a white band, and a closed brown ground floor. Set back on its columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/305/track-info",
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 13.5,
+      "design": [
+        {
+          "wall": "#1fa8a6",
+          "trim": "#1f9896",
+          "glass": "#d7dcd8",
+          "bay": 2.5,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.45,
+            "colour": "#1fa8a6"
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "wall": "#a98472",
+              "trim": "#1f9896"
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 1.2,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#d7dcd8",
+                "#efcf97"
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "same"
+    },
+    "c96bea14": {
+      "address": "79 Dunlop Street",
+      "front": "Half of a grey-white building of two storeys dated 1940: a high stepped parapet with fluted blocks and the date in raised figures, flat hoods over wide windows with white frames and small green panes, slats, and a green awning over a fruit shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 10,
+      "design": [
+        {
+          "wall": "#d9d6d3",
+          "trim": "#c6c2be",
+          "glass": "#7f9a90",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "sign": 1.4,
+              "canopy": 2.0
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.25,
+                "colour": "#cbc7c3",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#cbc7c3"
+        },
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bb82fe14": {
+      "address": "77 Dunlop Street",
+      "front": "Half of a grey-white building of two storeys dated 1940: a high stepped parapet with fluted blocks and the date in raised figures, flat hoods over wide windows with white frames and small green panes, slats, and a green awning over a fruit shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/303/track-info"
+      ],
+      "height": 10,
+      "design": [
+        {
+          "wall": "#d9d6d3",
+          "trim": "#c6c2be",
+          "glass": "#7f9a90",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "sign": 1.4,
+              "canopy": 2.0
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.25,
+                "colour": "#cbc7c3",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#cbc7c3"
+        },
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d5502b0e": {
+      "address": "73 Dunlop Street",
+      "front": "White building, higher than its neighbours, with a wide opening behind a white balustrade on the upper floor, slats above, and a heavy moulded edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 10.5,
+      "design": [
+        {
+          "wall": "#eceff1",
+          "trim": "#dde1e4",
+          "glass": "#5a6a78",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "openings"
+            },
+            {
+              "height": 4.0,
+              "kind": "balconies"
+            },
+            {
+              "height": 1.4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#dde1e4"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "e1fae63b": {
+      "address": "71 Dunlop Street",
+      "front": "Black house of two storeys with salmon pink shutters, lines of small lights, painted flowers on the pillars and a white canopy with a sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#2b2a2d",
+          "trim": "#3a393c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e08a78"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "1fc56e42": {
+      "address": "69 Dunlop Street",
+      "front": "White house of two storeys with two arched windows and white shutters between small columns, a dark sign board with gold letters and a glass salon.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ebe9e6",
+          "trim": "#f3f2ef",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#e6e5e1"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "c0342aac": {
+      "address": "67 Dunlop Street",
+      "front": "Dark brown-grey house of two storeys with arched windows, taupe shutters, pale leaf capitals and a dark sign board.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#4a443f",
+          "trim": "#8a8378",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8d8378"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "2f60adcb": {
+      "address": "65 Dunlop Street",
+      "front": "House not seen; taken to be like number 67 beside it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/301/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#4a443f",
+          "trim": "#8a8378",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "arch": true,
+              "shutters": "#8d8378"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "arches"
+      }
+    },
+    "68e7aae1": {
+      "address": "63 Dunlop Street",
+      "front": "White corner house of two storeys with near-black brown shutters in yellow frames, yellow lines, a red ground floor with an arch, and a long side on Perak Road with a striped brown awning and red pillars, tables below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d2a83c",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "arcade",
+              "sign": 1.0,
+              "canopy": 0,
+              "wall": "#d8322f"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#3a2f2c"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8fc6ca49": {
+      "name": "Sandpiper Hotel",
+      "front": "Hotel of three or four storeys on the corner of Perak Road: white walls with broad purple bands, pillars and top floor, a rounded corner tower with a curved row of windows, small windows with purple hoods, teal curtains behind the glass, and deep bright red awnings along the ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7839/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7837/track-info"
+      ],
+      "height": 12,
+      "design": [
+        {
+          "wall": "#efeff0",
+          "trim": "#5f4373",
+          "glass": "#35607a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 2.4
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#5f4373",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "times": 1,
+              "wall": "#5f4373",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "same"
+    },
+    "e9f9769d": {
+      "front": "One of two low old houses of one storey with a long slope of orange tiles, dark wood edges and thick white-grey pillars in front of small shops.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 5,
+      "design": [
+        {
+          "wall": "#d6d7da",
+          "trim": "#c4c6ca",
+          "bay": 4.0,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns"
+            }
+          ]
+        }
+      ],
+      "roofShape": "gabled",
+      "roofColour": "#c8764a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "7b9718bf": {
+      "front": "One of two low old houses of one storey with a long slope of orange tiles, dark wood edges and thick white-grey pillars in front of small shops.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7835/track-info"
+      ],
+      "height": 5,
+      "design": [
+        {
+          "wall": "#d6d7da",
+          "trim": "#c4c6ca",
+          "bay": 4.0,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns"
+            }
+          ]
+        }
+      ],
+      "roofShape": "gabled",
+      "roofColour": "#c8764a",
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      }
+    },
+    "66e6e5d1": {
+      "front": "House of the same black and white row, not clearly seen. Two storeys, under one long tiled roof with a black edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfdfe5",
+          "trim": "#2c2b30",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2a292e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "6e9469ac": {
+      "front": "White house with black lines, two black shutters with white slats, and doors with plants in front. Two storeys, under one long tiled roof with a black edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfdfe5",
+          "trim": "#2c2b30",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2a292e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "e8e9a3ba": {
+      "front": "White house with black lines, two black shutters with white slats, and a yellow sign board over a motorcycle shop. Two storeys, under one long tiled roof with a black edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfdfe5",
+          "trim": "#2c2b30",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2a292e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "525f3972": {
+      "front": "White end house beside the mosque's wall, with black lines, two black shutters with white slats, a blue-green sign board and a dark green awning. Two storeys, under one long tiled roof with a black edge.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7833/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dfdfe5",
+          "trim": "#2c2b30",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "shutters": "#2a292e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "ccc318ef": {
+      "address": "15 Dunlop Street",
+      "front": "Dusty pink end house of two storeys with brown shutters and a hanging sign. Its high plain side wall beside the mosque is mint green.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7831/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#d3b0a8",
+          "trim": "#e2d9d4",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#7c5a50"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "2d8ebb8a": {
+      "address": "13 Dunlop Street",
+      "front": "Grey-white house with brown shutters and a round hanging sign, only partly seen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ddd8d6",
+          "trim": "#c9c4c1",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#7c6460"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "03385850": {
+      "address": "11 Dunlop Street",
+      "front": "White house of two storeys with two dark brown shutters, a cream sign board and a dark awning over a butcher's shop.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#dbdad8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 1.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#6f5a55"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "3f06b6fb": {
+      "address": "9 Dunlop Street",
+      "front": "White house of two storeys with two taupe shutters, and a glass front with a pierced wooden screen.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#dbdad8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#8d8272"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "69d896b9": {
+      "address": "7 Dunlop Street",
+      "front": "White house of two storeys with open shutters, one pair pale yellow and one red, small wooden balustrades in the windows and a dark glass front with a round sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7829/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#dbdad8",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#c23a44"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "a774e9e3": {
+      "address": "5 Dunlop Street",
+      "front": "White house of two storeys with open shutters, one pair blue and one sea green, black slats above, a large figure 5 and a black glass front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#e6e8ec",
+          "trim": "#dfe1e5",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#2aa09e"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "b1ab2bf1": {
+      "address": "3 Dunlop Street",
+      "front": "Dark red house of two storeys with two tall white shutters under slats, a purple sign board and a black ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7827/track-info",
+        "2023-07 https://kartaview.org/details/8334233/7825/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#8c2f33",
+          "trim": "#7a272b",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0,
+              "wall": "#2b2730"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#e6e6e6"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    },
+    "959f3ea4": {
+      "address": "1 Dunlop Street",
+      "front": "Raspberry red corner house of two storeys with open dark red shutters, slats above and a blue sign board. The side wall on the lane is white at the top with a large mural in sky blue and yellow.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/7825/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#a53f55",
+          "trim": "#932f46",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.1,
+              "kind": "shops",
+              "sign": 1.0,
+              "canopy": 0
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "shutters": "#7a3040"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "wall": "shutters"
+      }
+    }
+  }
+}

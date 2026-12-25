@@ -4,7 +4,7 @@ import { element, icon } from '../screens/element.ts';
 import { extras } from '../screens/extras.ts';
 import { letPushesThrough } from '../ride/thumb.ts';
 import { additions } from '../ride/window.ts';
-import type { District } from '../stories/list.ts';
+import type { Area } from '../stories/list.ts';
 import { StampNote } from './note.ts';
 import { Passport } from './passport.ts';
 import { STAMPS } from './places.ts';
@@ -26,7 +26,7 @@ export default {
   init(app) {
     const passport = new Passport();
     let telling = notes.get();
-    let page: District | undefined;
+    let page: Area | undefined;
     const book = createPassportWindow(app, passport, () => {
       telling = notes.get();
       note.clear();

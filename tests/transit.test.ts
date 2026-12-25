@@ -38,7 +38,7 @@ beforeAll(async () => {
     groundAt: (x: number, z: number, y: number) => ground.groundAt(x, z, y),
     blockersNear: (x: number, z: number, r: number) => blockers.near(x, z, r),
   } as unknown as World;
-  plans = await json('data/transit/plan.json');
+  plans = (await json<(Plan & { hidden?: boolean })[]>('data/transit/plan.json')).filter((p) => !p.hidden); // the build draws no hidden ones
   entrances = await json('data/transit/entrances.json');
 });
 

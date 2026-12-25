@@ -10,6 +10,7 @@ Points are latitude, longitude. Lengths are metres.
 | `{"ways": ["The Helix"], "raised": true, "do": "leave to layer"}` | Leaves out decks, sides and railings, because your layer has them. The street lines stay |
 | `{"ways": ["1a2b3c4d"], "do": "flatten"}` | Lays the ways at ground level |
 | `{"ways": ["The Helix"], "slope": [1.28, 103.85, 25, 84, 6.8]}` | Sets the height of the ways near a point: level for the first 25 m around it, then up to 6.8 m over the next 84 m |
+| `{"ways": ["1a2b3c4d"], "points": [[1.28, 103.85, 0.6], [1.29, 103.85, 5.3, 1.29001, 103.85]]}` | Sets the height above the land of single points on the ways, and moves a point that gives a second place |
 | `{"ways": ["1a2b3c4d"], "width": 9.4}` | Sets the full width. Use `[left, right]` if it is not centred |
 | `{"ways": ["1a2b3c4d"], "railing": false}` | Keeps the wall that stops the bike, but draws no railing, because your layer does |
 | `{"area": [[1.28, 103.85], ...], "from": ["land"], "to": "plaza"}` | Changes the surface inside an outline |

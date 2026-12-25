@@ -1,0 +1,764 @@
+{
+  "street": "Sturdee Road",
+  "notes": [
+    "Two lanes with grass verges and young trees. On the north-east side runs one long clipped hedge about 2 m high with dense trees behind it, up to the blue-glass tower.",
+    "The houses stand on the south-west side only, with green railings, potted flowers and a concrete forecourt in front.",
+    "Between the two groups of houses, behind bdf6303b, and again after f655fdfc lie empty grass plots with green wire fences, over which the white backs of the Petain Road terrace show."
+  ],
+  "buildings": {
+    "629d49f9": {
+      "front": "White corner house of two storeys with blue-framed windows in two groups and a plain white side wall.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/1730/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6046/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e6e8ea",
+          "trim": "#d2d5d8",
+          "glass": "#3d6472",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 1.0
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "panes": [
+                3,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "47d1b54c": {
+      "front": "House of two storeys in warm orange-yellow with one wide pale turquoise window, white grilles under it, and a dark red blind over a porch full of plants.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/1730/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6046/track-info"
+      ],
+      "height": 8,
+      "design": [
+        {
+          "wall": "#e3a951",
+          "trim": "#d8993f",
+          "glass": "#a9d6d6",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 4.6,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 1.6
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 4.6,
+                "high": 1.9,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "e9ae2baa": {
+      "front": "White house with a wide brown-framed window over an open porch with flowering bushes. A third floor stands back.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/1730/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6046/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#e5e7e9",
+          "trim": "#d5d8da",
+          "glass": "#4a4240",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 4.6,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 1.6
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 4.6,
+                "high": 1.9,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c9fc39aa": {
+      "front": "House with an open balcony with white pierced panels and plants, over a grey-brown porch with white shutters and doors. A third floor stands back.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/1730/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6046/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6048/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#cdbdb2",
+          "trim": "#b9a89d",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "wall": "#8f8078",
+              "window": {
+                "wide": 4.6,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 1.6
+            },
+            {
+              "height": 3.5,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "bdf6303b": {
+      "front": "White house with fine dark lines across the upper wall and a wide blue-framed window, over an open porch. The high end wall towards the empty plot is plain white.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6048/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6049/track-info"
+      ],
+      "height": 11,
+      "design": [
+        {
+          "wall": "#e8eaec",
+          "trim": "#d8dbde",
+          "glass": "#3a4258",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 4.6,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 1.6
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 4.6,
+                "high": 1.9,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "6086748c": {
+      "front": "Half of a rough white block of three storeys, rain-stained, with two wide windows on each floor under a line of small round knobs, and pale blue tiles on the pillars of the porch. It stands by the empty plot.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6050/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6052/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#d9d8d2",
+          "trim": "#c4c3bd",
+          "glass": "#4c5560",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2.6,
+                "sill": 0.0
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 2.3,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "b1d4ca60": {
+      "front": "Half of a rough white block of three storeys, rain-stained, with two wide windows on each floor under a line of small round knobs, and pale blue tiles on the pillars of the porch. It stands by the empty plot.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6050/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6052/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#d9d8d2",
+          "trim": "#c4c3bd",
+          "glass": "#4c5560",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2.6,
+                "sill": 0.0
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 2.3,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "806d025d": {
+      "front": "Smooth grey house with two red-brown windows, a flat white canopy across the whole front and a porch faced with rough brown stone strips.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6052/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#a9aab2",
+          "trim": "#e8e8e8",
+          "glass": "#7c8a92",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "wall": "#7d6552",
+              "canopy": 2.6,
+              "window": {
+                "wide": 2.9,
+                "high": 3.0,
+                "sill": 0.0
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 2,
+              "window": {
+                "wide": 1.6,
+                "high": 1.3,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "4762af54": {
+      "front": "House of three storeys framed in black, with white open balconies whose fronts are pierced in a pattern, and short white battens hanging over them; white porch.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6052/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6054/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#2a2f39",
+          "trim": "#e9ebec",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "wall": "#e6e7e8",
+              "window": {
+                "wide": 4.8,
+                "high": 2.7,
+                "sill": 0.0
+              },
+              "deep": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "times": 2
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "dac8fef6": {
+      "front": "Small temple in a white house of two storeys: a wide grey-framed window upstairs, a deep white metal canopy, a red cloth with gold letters, red lanterns, and dark wooden doors between painted door gods.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6054/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#dedbd4",
+          "trim": "#c9c6bf",
+          "glass": "#7e8a8d",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "openings",
+              "wall": "#e8e4dd",
+              "canopy": 3.0,
+              "window": {
+                "wide": 5.0,
+                "high": 3.0,
+                "sill": 0.0
+              },
+              "deep": 2.0
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 5.2,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                6,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "f655fdfc": {
+      "front": "Small temple in a grey house of two storeys with a wide dark window, a red cloth over a front of red grilles, and a tall red burner like a pagoda beside the door. Bushes and potted plants towards the empty plot.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/6054/track-info"
+      ],
+      "height": 8.5,
+      "design": [
+        {
+          "wall": "#8f9198",
+          "trim": "#7d7f86",
+          "glass": "#3c3a3f",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "openings",
+              "wall": "#6e3a34",
+              "canopy": 1.6,
+              "window": {
+                "wide": 5.0,
+                "high": 2.8,
+                "sill": 0.0
+              },
+              "deep": 1.0
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 4.8,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "7216ea0e": {
+      "name": "Sturdee Residences",
+      "front": "Tower of flats of about thirty storeys in light and dark grey with tall strips of blue glass and rows of white-fronted balconies, on a raised planted deck. A clipped hedge about 2 m high runs along Sturdee Road; along Beatty Road there is a light grey wall with slanting cut-outs filled with uneven white bars, and a guarded driveway.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/1721/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6046/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6048/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6049/track-info",
+        "2023-05 https://kartaview.org/details/8351161/6050/track-info",
+        "2023-05 https://kartaview.org/details/8351257/430/track-info",
+        "2023-05 https://kartaview.org/details/8351257/432/track-info"
+      ],
+      "height": 106,
+      "design": [
+        {
+          "wall": "#c9cbce",
+          "trim": "#e4e5e6",
+          "glass": "#4f86a8",
+          "sections": [
+            {
+              "wide": "1/4",
+              "bay": 1.3,
+              "floors": [
+                {
+                  "height": 9,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.25,
+                  "kind": "glass",
+                  "times": 30
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "bay": 4.6,
+              "floors": [
+                {
+                  "height": 9,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.25,
+                  "kind": "balconies",
+                  "times": 30
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "bay": 1.3,
+              "wall": "#8f949a",
+              "floors": [
+                {
+                  "height": 9,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.25,
+                  "kind": "glass",
+                  "times": 30
+                }
+              ]
+            },
+            {
+              "bay": 4.6,
+              "floors": [
+                {
+                  "height": 9,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.25,
+                  "kind": "balconies",
+                  "times": 30
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31293,
+              103.85855
+            ],
+            [
+              1.31244,
+              103.85918
+            ]
+          ],
+          "high": 2.0,
+          "colour": "#3f6b35"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31296,
+              103.85855
+            ],
+            [
+              1.31343,
+              103.85895
+            ]
+          ],
+          "high": 2.0,
+          "colour": "#3f6b35",
+          "gates": [
+            {
+              "at": 12.2,
+              "wide": 3,
+              "leaf": "open"
+            }
+          ]
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.31345,
+              103.85898
+            ],
+            [
+              1.31317,
+              103.85929
+            ],
+            [
+              1.31291,
+              103.85962
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#b9babf",
+          "gates": [
+            {
+              "at": 6,
+              "wide": 28.5,
+              "leaf": "open"
+            },
+            {
+              "at": 64,
+              "wide": 8,
+              "leaf": "open"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}

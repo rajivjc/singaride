@@ -11,12 +11,15 @@ from collections import defaultdict
 import numpy as np
 import pyogrio
 import shapely
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 from shapely import STRtree
 from shapely.geometry import Polygon, box
 from shapely.ops import unary_union
 
 import config as cfg
 from fetch import lta_path
+from geo import load
 
 APRON = 1.8  # concrete round a block of flats
 SLIVER = 1.0  # lawns narrower than this are paved instead
@@ -28,10 +31,11 @@ STAIRS = 0.2  # steeper than any ramp
 CYCLE_WIDTH = 2.0  # where LTA gives none
 FLATS = {"apartments", "residential", "dormitory"}
 TALL = 12.0  # homes at least this high are flats
+YARD = 12.0  # in mixed areas, how far the paving round other buildings goes
 
 
-def in_town(tile):
-    return any(w <= tile[0] <= e and s <= tile[1] <= n for w, s, e, n in (cfg.AREAS[a] for a in cfg.TOWNS))
+def in_town(tile, among=cfg.TOWNS):
+    return any(w <= tile[0] <= e and s <= tile[1] <= n for w, s, e, n in (cfg.AREAS[a] for a in among))
 
 
 def lta(kind, bounds, columns=()):
@@ -82,10 +86,49 @@ def prepare(bounds, area, buildings):
         elif b["class"] in FLATS and (b["height"] or 0) >= TALL and shape.intersection(shops).area < 0.3 * shape.area:
             is_flats.add(b["id"])
             flats.append(shape)
+    yards = []
+    if in_town((west, south), cfg.MIXED):
+        gardens = garden_homes(buildings, area) - is_flats
+        flats += [b["shape"] for b in buildings if b["id"] in gardens]
+        is_flats |= gardens
+        home = STRtree(flats)
+        for b in buildings:
+            if b["id"] in is_flats or b["base"] > 2.5:
+                continue
+            yard = b["shape"].buffer(YARD, join_style="mitre", mitre_limit=2)
+            near = home.query(yard, predicate="intersects")
+            if len(near):
+                lawn = shapely.union_all([flats[i].buffer(YARD) for i in near])
+                yard = yard.difference(lawn).union(b["shape"].buffer(APRON, join_style="mitre", mitre_limit=2))
+            yards.append(yard)
+        # Factories, warehouses and the port have concrete between their buildings.
+        rows, shapes = load("land_use", ["class"])
+        yards += [shapely.make_valid(shapes[i]) for i in STRtree(shapes).query(area, predicate="intersects")
+                  if rows[i]["class"] == "industrial" and shapes[i].geom_type in ("Polygon", "MultiPolygon")]
     floors = flats + [s for s, g in blocks if g == "shops"]
     walks, _ = lta("linkway", area.bounds)
     walks = [w.buffer(WALK_EDGE, join_style="mitre") for w in shapely.make_valid(walks) if w.area > 1]
-    return {"open": through, "flats": is_flats, "shapes": floors, "tree": STRtree(floors), "walks": walks, "walk_tree": STRtree(walks)}
+    return {"open": through, "flats": is_flats, "shapes": floors, "tree": STRtree(floors), "walks": walks, "walk_tree": STRtree(walks),
+            "yards": yards, "yard_tree": STRtree(yards)}
+
+
+def garden_homes(buildings, area):
+    """Houses and condominium blocks that stand on their own, or in twos, on land mapped as homes.
+
+    Terraces and shophouses stand in longer rows, and are paved all round.
+    """
+    rows, shapes = load("land_use", ["class"])
+    homes = [shapely.make_valid(shapes[i]) for i in STRtree(shapes).query(area, predicate="intersects")
+             if rows[i]["class"] == "residential" and shapes[i].geom_type in ("Polygon", "MultiPolygon")]
+    if not homes or not buildings:
+        return set()
+    outlines = [b["shape"] for b in buildings]
+    i, j = STRtree(outlines).query(outlines, predicate="dwithin", distance=0.4)
+    row = connected_components(coo_matrix((np.ones(len(i)), (i, j)), shape=(len(outlines),) * 2), directed=False)[1]
+    alone = np.bincount(row)[row] <= 2
+    inside = np.zeros(len(outlines), bool)
+    inside[STRtree(shapely.centroid(outlines)).query(homes, predicate="contains")[1]] = True
+    return {b["id"] for b, yes in zip(buildings, alone & inside) if yes}
 
 
 def cycling(net, area):
@@ -100,8 +143,11 @@ def cycling(net, area):
     return out
 
 
-def lay_lawns(ground, blocks, repaint):
-    """Concrete under and round each block, and grass on the bare ground that is left."""
+def lay_lawns(ground, blocks, repaint, yards):
+    """Concrete under and round each block, and grass on the bare ground that is left.
+
+    `yards` is the ground round other buildings in mixed areas, which stays paved.
+    """
     if not blocks.is_empty:
         repaint(ground, blocks, {"land", "grass"}, "plaza")
         repaint(ground, blocks.buffer(APRON, join_style="mitre", mitre_limit=2), {"land"}, "footpath")
@@ -119,7 +165,8 @@ def lay_lawns(ground, blocks, repaint):
         if slivers:
             repaint(ground, unary_union(slivers).buffer(0.02), {"land"}, "footpath")
     west, north, east, south = land.bounds
-    repaint(ground, box(west - 1, north - 1, east + 1, south + 1), {"land"}, "grass")
+    yards = yards.buffer(4, quad_segs=3).buffer(-8, quad_segs=3).buffer(4, quad_segs=3)
+    repaint(ground, box(west - 1, north - 1, east + 1, south + 1).difference(yards), {"land"}, "grass")
 
 
 def landings(net):

@@ -1,0 +1,833 @@
+{
+  "street": "Horne Road",
+  "notes": [
+    "Two lanes with a double row of young rain trees on the stadium side, a strip of grass with parked bicycles, and a side lane with cars along the stand.",
+    "On the church side a low white wall with posts and black iron railings, with small trees behind it."
+  ],
+  "buildings": {
+    "99fc04e4": {
+      "name": "Holy Trinity Church",
+      "front": "Church in a Chinese style: white above and pale pink below, with a carved key-pattern band between, dark green lattice windows, small green-tiled roofs over the doors, and green tiled roofs with turned-up ridges and a lion at the end. At the south corner stands a square white tower of about 18 m with a cross-shaped window and a double green tiled roof with a cross; at the north corner another plain high block.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5236/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5238/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5240/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5242/track-info"
+      ],
+      "height": 11.5,
+      "design": [
+        {
+          "wall": "#e6e8ec",
+          "trim": "#d3b8a8",
+          "glass": "#1f5a4a",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "wall": "#e0c4b2",
+              "window": {
+                "wide": 2.4,
+                "high": 3.2,
+                "sill": 0.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "canopy": 1.2
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 2.2,
+                "sill": 1.2
+              },
+              "panes": [
+                4,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "roofColour": "#2f8a6a",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "sides": "same"
+    },
+    "a6a9b0d9": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a corner eating house behind plants.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5242/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5244/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#c9a86a",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ab3d9e75": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a baker's with a long black awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5244/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#33353a",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "89e368f5": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over workshops with folding grilles and yellow signs.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5244/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#c9b13f",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "a945553c": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a workshop with a yellow sign and blue grille and a black-painted hairdresser's.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5245/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#33353a",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "711fab6d": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a hardware shop with a bright red folding gate and a yellow sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5245/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5247/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#c43a3a",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "f06e77b7": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a dark grey shop front and a pet fish shop with a yellow-brown sign.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5247/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#4a4c50",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "aef4c8db": {
+      "front": "One of a row of eight flats over shops, four storeys, in pale cream: windows in thick square frames next to wide closed-in balconies with dark panes or white grilles, air-conditioners outside, over a bar with a black awning, and at the corner of Cavan Road an eating house with an orange sign and a green awning.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5247/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5249/track-info"
+      ],
+      "height": 14,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#d6ceb8",
+          "glass": "#3a4148",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "wall": "#4a4a44",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.12,
+                "colour": "#d6ceb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "7e479b70": {
+      "front": "Corner building of four storeys at Cavan Road, white with grey fields, long dark windows with grey louvre bands under them, round grey columns and folding grilles below, and a big dense mango tree in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5249/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5250/track-info",
+        "2023-05 https://kartaview.org/details/8351161/2452/track-info"
+      ],
+      "height": 15,
+      "design": [
+        {
+          "wall": "#d5d7d8",
+          "trim": "#8f9396",
+          "glass": "#30343a",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "trim": "#8f9396"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 2,
+              "wall": "#a3a7aa",
+              "window": {
+                "wide": 3.8,
+                "high": 1.2,
+                "sill": 1.6
+              },
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.8,
+                "high": 1.2,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "a6f0a422": {
+      "front": "White building of four storeys with square dark windows between sloping white uprights; a shop with a dark awning below.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5249/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5250/track-info",
+        "2023-05 https://kartaview.org/details/8351161/2452/track-info"
+      ],
+      "height": 15,
+      "design": [
+        {
+          "wall": "#e3e5e6",
+          "trim": "#cfd2d4",
+          "glass": "#30343a",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.6,
+            "colour": "#e8eaeb"
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "times": 3,
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "81b8cac5": {
+      "name": "Jalan Besar Stadium",
+      "front": "Back of the stadium's long stand: a sloping white concrete underside carried by curved brackets about every 7 m, with a railing and lamp frames along the top edge. Between the brackets are grey sliding gates and fields painted strong blue.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5244/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5245/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5247/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5249/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5250/track-info",
+        "2023-05 https://kartaview.org/details/8351161/2452/track-info"
+      ],
+      "height": 9,
+      "design": [
+        {
+          "wall": "#dfe1e4",
+          "trim": "#cfd2d6",
+          "glass": "#7d858c",
+          "bay": 7,
+          "ribs": {
+            "wide": 0.5,
+            "out": 1.2,
+            "colour": "#e2e4e7"
+          },
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shutters",
+              "wall": "#2456b8"
+            },
+            {
+              "height": 3.2,
+              "kind": "blank",
+              "wall": "#b9bdc3"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "3063e443": {
+      "front": "Low white service wing between the car park and the stand: a flat roof on posts over a yard, louvres and plain white walls.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8351161/5242/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5244/track-info",
+        "2023-05 https://kartaview.org/details/8351161/5245/track-info"
+      ],
+      "height": 4.5,
+      "design": [
+        {
+          "wall": "#e0e2e5",
+          "trim": "#cfd2d6",
+          "glass": "#6a6f75",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "openings",
+              "window": {
+                "wide": 3.0,
+                "high": 1.0,
+                "sill": 2.2
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    }
+  }
+}
