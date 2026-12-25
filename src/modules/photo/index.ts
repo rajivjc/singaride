@@ -3,8 +3,9 @@ import { settle } from '../../core/taps.ts';
 import { keyOf } from '../../core/keys.ts';
 import { loading } from '../../core/loading.ts';
 import { resume } from '../../core/resume.ts';
-import type { TiledWorld } from '../../world/world.ts';
+import { lookFrom } from '../../world/look.ts';
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
+import { arriveAt } from '../screens/arrive.ts';
 import { element, icon } from '../screens/element.ts';
 import { placeNear } from '../screens/places.ts';
 import { TravelCover } from '../screens/travel.ts';
@@ -28,11 +29,8 @@ const MOVES: Record<string, Partial<Push>> = {
   KeyE: { up: 1 }, KeyQ: { up: -1 },
 };
 const FAST = ['ShiftLeft', 'ShiftRight'];
-/** Before a shared view opens: this much of the city has to be there, or this many seconds have to go by. */
-const ENOUGH = 0.97;
+/** Seconds until a shared view opens, whatever is still missing. */
 const LONGEST_WAIT = 20;
-/** Seconds for people and cars to take their places. */
-const SETTLE = 1.5;
 
 const query = new URLSearchParams(location.search);
 
@@ -276,9 +274,18 @@ function createPhotoMode(app: AppContext): () => void {
   app.events.on('spawn', joinRow);
 
   const shot = shotIn(app.params);
-  if (cover) openLink(app, cover, () => {
-    if (shot) openShot(shot);
-  });
+  if (cover) {
+    const { position: { x, z }, heading } = app.rider;
+    const aspect = innerWidth / innerHeight;
+    const looks = [lookFrom({ x, z, heading }, aspect)];
+    if (shot) {
+      looks.push(lookFrom({ x: x + shot.east, z: z + shot.south, heading: shot.heading }, aspect, (fovFor(shot, aspect) * Math.PI) / 180));
+    }
+    arriveAt(app, looks, LONGEST_WAIT, () => {
+      if (shot) openShot(shot);
+      cover.hide();
+    });
+  }
 
   function openShot(shot: Shot): void {
     open('Ride from here');
@@ -305,26 +312,6 @@ function createPhotoMode(app: AppContext): () => void {
     rig.update(dt, push);
     rig.apply(app.camera);
   };
-}
-
-/** Keeps the cover up until the city around the rider is there and has come to life. */
-function openLink(app: AppContext, over: TravelCover, arrived: () => void): void {
-  const release = app.holdControls();
-  let since = 0;
-  app.events.on('spawn', () => (since ||= performance.now()));
-  let ready = 0;
-  const timer = setInterval(() => {
-    if (!since) return;
-    const now = performance.now();
-    const { ready: there, pending } = (app.world as TiledWorld).streamer.counts;
-    if (loading.has('picture')) loading.reach('tiles', there / (there + pending || 1) / ENOUGH);
-    if (!ready && there / (there + pending || 1) >= ENOUGH) ready = now;
-    if ((!ready || now - ready < SETTLE * 1000) && now - since < LONGEST_WAIT * 1000) return;
-    clearInterval(timer);
-    release();
-    arrived();
-    over.hide();
-  }, 100);
 }
 
 let update: (() => void) | null = null;

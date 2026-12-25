@@ -3,9 +3,10 @@ import {
   PlaneGeometry, type BufferGeometry, type Material, type Vector3,
 } from 'three';
 import { shadowOnly } from '../../look/cast.ts';
-import { sculpt, type Detail } from './body.ts';
+import { LIGHTER, sculpt, type Detail } from './body.ts';
 import type { Look } from './looks.ts';
 import { PIECES } from './pieces.ts';
+import { shareOut } from './wardrobe.ts';
 import { createPatchMaterial, createPeopleMaterial, createPeopleShadowMaterial } from './material.ts';
 
 /** Everything the picture needs to know about one person this frame. */
@@ -29,22 +30,23 @@ export interface Figure {
 }
 
 /**
- * Metres at which each simpler model takes over, and how many of each fit. A draw sends every piece that
- * any of its people wear, so people dressed alike share one: `draws` is how many such groups there are.
- * The nearest have one each, because their clothes have the most corners.
+ * Metres at which each simpler model takes over, how many of each fit, and how many draws they may take.
+ * The nearest have one each, because their clothes have the most corners. The others share theirs:
+ * see wardrobe.ts.
  */
-const LEVELS = [{ to: 10, room: 8, draws: 8 }, { to: 26, room: 40, draws: 4 }, { to: 60, room: 110, draws: 3 }, { to: Infinity, room: 330, draws: 2 }] as const;
+const LEVELS = [{ to: 10, room: 8, draws: 8 }, { to: 26, room: 40, draws: 7 }, { to: 60, room: 110, draws: 4 }, { to: Infinity, room: 330, draws: 2 }] as const;
 /** Someone this near casts a real shadow, which can fall into the picture from outside it. */
 export const SHADOW_REACH = LEVELS[0].to;
 /** Moving things cast real shadows only this near. See light.ts. */
 const SHADOW_NEAR = 8;
 const FLOATS = 12;
 const INTS = 8;
+/** Frames after which clothes are shared out again, because other people have come near. */
+const SHARE_AGAIN = 30;
 
 /** The corners of each piece of a model, by its bit. */
-function cornersByPiece(model: BufferGeometry): Uint16Array[] {
+function cornersByPiece(model: BufferGeometry, all: ArrayLike<number> & Iterable<number> = model.index!.array): Uint16Array[] {
   const part = model.getAttribute('part');
-  const all = model.index!.array;
   const lists: number[][] = Array.from({ length: Object.keys(PIECES).length }, () => []);
   for (const corner of all) lists[part.getW(corner)]!.push(corner);
   return lists.map((l) => Uint16Array.from(l));
@@ -53,23 +55,23 @@ function cornersByPiece(model: BufferGeometry): Uint16Array[] {
 /** Puts people in much the same clothes next to each other: first by what is on their legs, then by top, then by hair and hat. */
 const outfit = (mask: number): number => ((mask >>> 5) & 63) * 32768 + (mask & 31) * 1024 + ((mask >>> 11) & 1023);
 
-/** People dressed much alike, drawn together. */
+/** Some pieces, drawn for everyone who wears any of them. */
 class Outfits {
   readonly mesh: Mesh;
   private readonly floats: InstancedInterleavedBuffer;
   private readonly ints: InstancedInterleavedBuffer;
   private readonly geometry: InstancedBufferGeometry;
-  private readonly pieces: Uint16Array[];
-  /** The pieces in the index now, and those worn by the people added so far. */
+  private readonly versions: Uint16Array[][];
+  /** The pieces in the index now, as a mask, and in which version. */
   private held = 0;
-  private worn = 0;
+  private version = 0;
   count = 0;
 
   /** With `shadow`, this level is seen only as the shadow it casts. */
-  constructor(model: BufferGeometry, pieces: Uint16Array[], room: number, material: Material, shadow: Material | null = null) {
+  constructor(model: BufferGeometry, versions: Uint16Array[][], room: number, material: Material, shadow: Material | null = null) {
     const g = new InstancedBufferGeometry();
     for (const name of ['position', 'normal', 'part', 'tone']) g.setAttribute(name, model.getAttribute(name));
-    this.pieces = pieces;
+    this.versions = versions;
     g.setIndex(new BufferAttribute(new Uint16Array(model.index!.count), 1).setUsage(DynamicDrawUsage));
     this.floats = new InstancedInterleavedBuffer(new Float32Array(room * FLOATS), FLOATS).setUsage(DynamicDrawUsage) as InstancedInterleavedBuffer;
     this.ints = new InstancedInterleavedBuffer(new Uint32Array(room * INTS), INTS).setUsage(DynamicDrawUsage) as InstancedInterleavedBuffer;
@@ -106,7 +108,6 @@ class Outfits {
     a[i + 10] = f.headTurn;
     a[i + 11] = f.headTilt;
     b[j] = look.mask;
-    this.worn |= look.mask;
     b[j + 1] = f.pose;
     b[j + 2] = look.skin;
     b[j + 3] = look.top;
@@ -117,19 +118,16 @@ class Outfits {
     this.count++;
   }
 
-  start(): void {
+  /** Empties the draw, and sets which pieces it sends for each person added after this. */
+  start(pieces: number, version = 0): void {
     this.count = 0;
-    this.worn = 0;
-  }
-
-  /** Leaves out the pieces that nobody here is wearing. */
-  private wear(): void {
-    if (this.worn === this.held) return;
-    this.held = this.worn;
+    if (pieces === 0 || (pieces === this.held && version === this.version)) return;
+    this.held = pieces;
+    this.version = version;
     const index = this.geometry.index!;
     let n = 0;
-    this.pieces.forEach((corners, bit) => {
-      if (((this.worn >>> bit) & 1) === 0) return;
+    this.versions[version]!.forEach((corners, bit) => {
+      if (((pieces >>> bit) & 1) === 0) return;
       (index.array as Uint16Array).set(corners, n);
       n += corners.length;
     });
@@ -140,7 +138,6 @@ class Outfits {
   }
 
   end(): void {
-    if (this.count > 0) this.wear();
     this.geometry.instanceCount = this.count;
     this.mesh.visible = this.count > 0;
     for (const [buffer, size] of [[this.floats, FLOATS], [this.ints, INTS]] as const) {
@@ -154,32 +151,60 @@ class Outfits {
 /** Everyone drawn with one model. */
 class Level {
   readonly groups: Outfits[];
-  private readonly people: Figure[] = [];
+  private readonly people: { f: Figure; version: number }[] = [];
   private readonly room: number;
+  private readonly triangles: number[];
+  /** With a draw for each person, nothing is sent that isn't worn, and each can have their own version of the model. */
+  private readonly alone: boolean;
+  /** The pieces that each draw sends, those in any of them, and for how many frames. */
+  private shares: number[] = [];
+  private shared = 0;
+  private age = 0;
 
   constructor(model: BufferGeometry, room: number, draws: number, material: Material, shadow: Material | null = null) {
     this.room = room;
+    this.alone = draws >= room;
     const pieces = cornersByPiece(model);
-    this.groups = Array.from({ length: draws }, () => new Outfits(model, pieces, Math.ceil(room / draws), material, shadow));
+    this.triangles = pieces.map((corners) => corners.length / 3);
+    const lighter = (model.userData.lighter ?? []) as Uint16Array[];
+    const versions = [pieces, ...lighter.map((index) => cornersByPiece(model, index))];
+    this.groups = Array.from({ length: draws }, () => new Outfits(model, versions, this.alone ? 1 : room, material, shadow));
   }
 
   start(): void {
     this.people.length = 0;
   }
 
-  add(f: Figure): boolean {
+  add(f: Figure, version = 0): boolean {
     if (this.people.length >= this.room) return false;
-    this.people.push(f);
+    this.people.push({ f, version });
     return true;
   }
 
   end(): void {
     const { people, groups } = this;
-    people.sort((a, b) => outfit(a.look.mask) - outfit(b.look.mask));
-    const each = Math.ceil(people.length / groups.length);
+    if (this.alone) {
+      // In the same order every frame, so that few draws change their clothes.
+      people.sort((a, b) => outfit(a.f.look.mask) - outfit(b.f.look.mask));
+      groups.forEach((g, i) => {
+        const one = people[i];
+        g.start(one ? one.f.look.mask >>> 0 : 0, one?.version);
+        if (one) g.add(one.f);
+        g.end();
+      });
+      return;
+    }
+    let worn = 0;
+    for (const { f } of people) worn |= f.look.mask;
+    if (++this.age >= SHARE_AGAIN || (worn & ~this.shared) !== 0) {
+      this.age = 0;
+      this.shared = worn;
+      this.shares = shareOut(people.map(({ f }) => f.look.mask), this.triangles, groups.length);
+    }
     groups.forEach((g, i) => {
-      g.start();
-      for (let k = i * each; k < Math.min(people.length, (i + 1) * each); k++) g.add(people[k]!);
+      const pieces = this.shares[i] ?? 0;
+      g.start(pieces);
+      for (const { f } of people) if ((f.look.mask & pieces) !== 0) g.add(f);
       g.end();
     });
   }
@@ -196,13 +221,15 @@ export class PeopleView {
   private patchCount = 0;
   /** Below 1, the simpler models take over nearer than usual. */
   reach = 1;
+  /** Everyone near gets the finest model. For photos, which can be zoomed in. */
+  finest = false;
 
   constructor(sun: Vector3) {
     this.group.name = 'people';
     const material = createPeopleMaterial();
     this.levels = LEVELS.map(({ room, draws }, i) => new Level(sculpt(i as Detail), room, draws, material));
     // Fingers and folds don't show in a shadow, so the second model casts it for the first.
-    this.shadows = new Level(sculpt(1), LEVELS[0].room, 2, new MeshBasicMaterial({ colorWrite: false, depthWrite: false }), createPeopleShadowMaterial());
+    this.shadows = new Level(sculpt(1), LEVELS[0].room, 3, new MeshBasicMaterial({ colorWrite: false, depthWrite: false }), createPeopleShadowMaterial());
     const plane = new PlaneGeometry(1, 1);
     this.patchGeometry.setAttribute('position', plane.getAttribute('position'));
     this.patchGeometry.setIndex(plane.index);
@@ -231,9 +258,11 @@ export class PeopleView {
         return;
       }
       let level = LEVELS.findIndex(({ to }) => d < to * this.reach);
-      while (level < this.levels.length && !this.levels[level]!.add(f)) level++;
+      const version = this.finest ? 0 : LIGHTER.filter(({ from }) => d >= from * this.reach).length;
+      while (level < this.levels.length && !this.levels[level]!.add(f, version)) level++;
       if (level === 0) this.shadows.add(f);
-      if (this.patchCount >= 450) return;
+      // Swimmers lie in the water, where no shade falls under them.
+      if (this.patchCount >= 450 || f.look.legs === 'swim') return;
       const i = this.patchCount++ * 6;
       p[i] = f.x;
       p[i + 1] = f.y;

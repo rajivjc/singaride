@@ -15,9 +15,17 @@ const grid = (top: number, across: number, w: number, h: number) => (i: number):
   [(i % across) * w + GAP, top + Math.floor(i / across) * h + GAP, w - GAP * 2, h - GAP * 2];
 
 /** Halves of name boards: names first, then trades. Two side by side make a board. */
-export const HALVES = 156;
-export const halfCell = grid(0, 12, 341, 120);
-/** Upright boards, one for each trade, for pillars and for signs that hang over the pavement. */
+export const HALVES = 171;
+const LARGE_HALVES = 156;
+const largeHalf = grid(0, 12, 341, 120);
+/** The last ones are a little smaller, in the places that the rooms leave over. */
+export function halfCell(i: number): Cell {
+  if (i < LARGE_HALVES) return largeHalf(i);
+  const [left, top] = roomCell(ROOMS.length * 2 + SIDES.length + WIDE.length);
+  const [across, k, w, h] = [5, i - LARGE_HALVES, 327, 100];
+  return [left + (k % across) * w, top + Math.floor(k / across) * h, w - GAP * 2, h - GAP * 2];
+}
+/** Upright boards, one for each of the first trades, for pillars and for signs that hang over the pavement. */
 export const UPRIGHTS = 54;
 export const uprightCell = grid(1560, 36, 113, 294);
 /** The last six places for upright boards lie side by side, and hold more words for the names of office buildings. */

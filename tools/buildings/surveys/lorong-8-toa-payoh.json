@@ -1,0 +1,5512 @@
+{
+ "street": "Lorong 8 Toa Payoh",
+ "notes": [
+  "Two lanes each way under tall rain trees, with hedges in the middle. Walks with green tiled roofs on blue posts follow the pavement near the village and the school; coconut palms stand in front of the blocks at the eastern end.",
+  "By Kim Keat canal the road runs beside railings, with a round concrete footbridge over it.",
+  "The factory land in the east has walls of red brick close to the road, on a strip of grass.",
+  "Block 210 with its market and the other HDB blocks belong to other files."
+ ],
+ "buildings": {
+  "e8387771": {
+   "name": "Hindu temple with a sand-coloured gate tower",
+   "front": "A wall in the colour of sand with carved panels of figures and a row of small domes on top. Behind its gate stands a slender tower of eight low storeys full of carvings, all in sand and cream, with one niche of painted figures. The tower and the carvings are in landmarks/toa-payoh-worship.ts.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867184889",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867184713"
+   ],
+   "height": 6,
+   "design": [
+    {
+     "faces": [
+      "north",
+      "north-west",
+      "north-east"
+     ],
+     "wall": "#d6c193",
+     "trim": "#dccba3",
+     "glass": "#6b5638",
+     "bay": 5.2,
+     "floors": [
+      {
+       "height": 6,
+       "kind": "blank"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "south",
+      "east",
+      "west",
+      "south-east",
+      "south-west"
+     ],
+     "wall": "#d9cba8",
+     "trim": "#cdb585",
+     "glass": "#5a5040",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.4,
+        "high": 1.5,
+        "sill": 1
+       }
+      },
+      {
+       "height": 2.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "2581835f": {
+   "name": "Community club with a round white front",
+   "front": "Two high storeys in white: a wide balcony under a curved roof edge, red-brown pillars at the ground, and a grey tower with a pointed roof and a dark round window.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo",
+    "edge": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867184713"
+   ],
+   "height": 9.6,
+   "design": [
+    {
+     "wall": "#d8d8d4",
+     "trim": "#c4c5c3",
+     "glass": "#454d55",
+     "bay": 4,
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "openings",
+         "window": {
+          "wide": 3.2,
+          "high": 3.3,
+          "sill": 0.05
+         },
+         "wall": "#a35a4c"
+        },
+        {
+         "height": 4,
+         "kind": "balconies"
+        },
+        {
+         "height": 1.4,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "wide": 8,
+       "rise": 2,
+       "out": 0.4,
+       "wall": "#9ea3a8",
+       "bay": 4,
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "openings",
+         "window": {
+          "wide": 3,
+          "high": 3.4,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 5.4,
+         "kind": "holes",
+         "window": {
+          "wide": 1.8,
+          "high": 1.8,
+          "sill": 1.6
+         }
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "window": {
+        "wide": 2,
+        "high": 1.8,
+        "sill": 1
+       }
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 2,
+        "high": 1.6,
+        "sill": 1
+       }
+      },
+      {
+       "height": 1.4,
+       "kind": "blank"
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#c9cac8"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same",
+   "edge": [
+    {
+     "kind": "wall and railing",
+     "line": [
+      [
+       1.33516,
+       103.85922
+      ],
+      [
+       1.33517,
+       103.85931
+      ],
+      [
+       1.33519,
+       103.85942
+      ],
+      [
+       1.33524,
+       103.85954
+      ]
+     ],
+     "high": 1.6,
+     "low": 0.8,
+     "colour": "#8c3a38",
+     "metal": "#7a3a38",
+     "posts": {
+      "every": 5,
+      "wide": 0.4,
+      "high": 1.8,
+      "colour": "#8c3a38"
+     }
+    }
+   ]
+  },
+  "5917309a": {
+   "name": "Car showroom in grey and dark glass",
+   "front": "Three storeys: a gently curved front of dark glass under a white edge, a white pillar wall, and dark grey metal panels with blue-grey windows beside it.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849"
+   ],
+   "height": 11.4,
+   "design": [
+    {
+     "faces": [
+      "north",
+      "north-west",
+      "north-east"
+     ],
+     "wall": "#555c64",
+     "trim": "#747b83",
+     "glass": "#26323c",
+     "bay": 4,
+     "sections": [
+      {
+       "wide": "1/2",
+       "wall": "#d5d8da",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "glass",
+         "times": 3,
+         "panes": [
+          3,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 5,
+       "bay": 5,
+       "wall": "#d5d8da",
+       "out": 0.3,
+       "floors": [
+        {
+         "height": 11.4,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "glass": "#3f647e",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "glass",
+         "panes": [
+          2,
+          2
+         ]
+        },
+        {
+         "height": 3.8,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 3,
+          "high": 2.4,
+          "sill": 0.8
+         },
+         "panes": [
+          3,
+          2
+         ]
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "glass",
+       "times": 3,
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "faces": [
+      "east",
+      "west",
+      "south",
+      "south-east",
+      "south-west"
+     ],
+     "wall": "#555c64",
+     "trim": "#747b83",
+     "glass": "#3f647e",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 2.6,
+        "high": 2,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.2,
+     "high": 0.6,
+     "colour": "#c9cdd0"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "d32a4db8": {
+   "name": "Car showroom with blue glass",
+   "front": "Five storeys: grey car decks with metal bands on one side and a curved wall of blue glass on the other, over a glass ground floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181945"
+   ],
+   "height": 18.5,
+   "design": [
+    {
+     "wall": "#cfd2d4",
+     "trim": "#a7adb2",
+     "glass": "#3a6fa3",
+     "bay": 4,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "openings",
+         "window": {
+          "wide": 3.4,
+          "high": 3.7,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 3.5,
+         "kind": "louvres",
+         "times": 4,
+         "trim": "#9da3a8",
+         "wall": "#b9bdc0"
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ]
+        },
+        {
+         "height": 3.5,
+         "kind": "glass",
+         "times": 4,
+         "panes": [
+          2,
+          2
+         ]
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "window": {
+        "wide": 3.4,
+        "high": 3.7,
+        "sill": 0.05
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 4,
+       "window": {
+        "high": 1.4,
+        "sill": 1.1
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "322378ba": {
+   "name": "Blue factory with scattered white squares",
+   "front": "Six high storeys in bright blue metal tiles with white and pale blue squares strewn over them, thin strips of green-blue glass, a grey band low down and a wide red end behind a grey line.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181945",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870306857"
+   ],
+   "height": 24.4,
+   "design": [
+    {
+     "wall": "#2a5bb0",
+     "trim": "#8d949b",
+     "glass": "#4f8f9a",
+     "bay": 1.5,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "openings",
+       "window": {
+        "wide": 4,
+        "high": 3.8,
+        "sill": 0.05
+       },
+       "bay": 5
+      },
+      {
+       "height": 1.8,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.6,
+       "kind": "louvres",
+       "wall": "#6d747b",
+       "trim": "#7d848b",
+       "bay": 5
+      },
+      {
+       "height": 1.2,
+       "kind": "strip",
+       "window": {
+        "high": 1,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.2,
+       "kind": "strip",
+       "window": {
+        "high": 1,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      },
+      {
+       "height": 1.35,
+       "kind": "blank",
+       "mix": [
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#2a5bb0",
+        "#d3d9df",
+        "#2a5bb0",
+        "#2a5bb0"
+       ]
+      }
+     ],
+     "sections": [
+      {
+       "wide": 7,
+       "wall": "#c04048",
+       "bay": 7,
+       "floors": [
+        {
+         "height": 4.6,
+         "kind": "openings",
+         "window": {
+          "wide": 5,
+          "high": 3.8,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 20,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "wide": 1.6,
+       "wall": "#8d949b",
+       "bay": 1.6,
+       "floors": [
+        {
+         "height": 25,
+         "kind": "blank"
+        }
+       ]
+      },
+      {}
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.2,
+     "high": 0.5,
+     "colour": "#27365c"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "40c649f7": {
+   "name": "Dark glass shop building with a red balcony",
+   "front": "Three storeys of black-blue glass that jut out over a white wall with an awning, and one bright red-orange box at the corner.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181945",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870306857"
+   ],
+   "height": 12.4,
+   "design": [
+    {
+     "wall": "#d3d5d6",
+     "trim": "#3f5872",
+     "glass": "#1f2f42",
+     "bay": 3.4,
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops"
+        },
+        {
+         "height": 4,
+         "kind": "glass",
+         "times": 2,
+         "panes": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 6,
+       "bay": 3,
+       "wall": "#c94a35",
+       "out": 0.8,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "glass",
+         "panes": [
+          2,
+          1
+         ]
+        },
+        {
+         "height": 1.2,
+         "kind": "blank"
+        },
+        {
+         "height": 2.6,
+         "kind": "glass",
+         "panes": [
+          2,
+          1
+         ]
+        },
+        {
+         "height": 4.2,
+         "kind": "blank",
+         "wall": "#24364a"
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "window": {
+        "wide": 2.4,
+        "high": 3,
+        "sill": 0.05
+       }
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.5,
+        "sill": 1
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "fa59fc4b": {
+   "name": "Primary school with wide flat roofs",
+   "front": "Four storeys in white and pale grey: a cream front hall with a row of small square windows under a flat roof that juts far out, classrooms behind grey sun-screens with dots, and a wing in bright orange near the village.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368313"
+   ],
+   "height": 14.3,
+   "design": [
+    {
+     "wall": "#dcdad2",
+     "trim": "#a9acae",
+     "glass": "#4a5560",
+     "bay": 4,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "holes",
+         "window": {
+          "wide": 1.2,
+          "high": 1.2,
+          "sill": 1.3
+         }
+        },
+        {
+         "height": 3.5,
+         "kind": "strip",
+         "window": {
+          "high": 1.5,
+          "sill": 1
+         }
+        },
+        {
+         "height": 3.5,
+         "kind": "louvres",
+         "times": 2,
+         "wall": "#b4b8bc",
+         "trim": "#9fa4a9"
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "openings",
+         "window": {
+          "wide": 3.2,
+          "high": 2.9,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 3.5,
+         "kind": "louvres",
+         "times": 3,
+         "wall": "#b4b8bc",
+         "trim": "#9fa4a9"
+        }
+       ]
+      },
+      {
+       "wide": "1/4",
+       "wall": "#d58237",
+       "floors": [
+        {
+         "height": 3.8,
+         "kind": "openings",
+         "window": {
+          "wide": 3.2,
+          "high": 2.9,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 3.5,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1
+         }
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "openings",
+       "window": {
+        "wide": 3.2,
+        "high": 2.9,
+        "sill": 0.05
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 3,
+       "window": {
+        "high": 1.6,
+        "sill": 1
+       },
+       "wall": "#cfd1cf"
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 1.3,
+     "high": 0.35,
+     "colour": "#7f868c"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "ad8fef6e": {
+   "name": "White building with sweeping balconies",
+   "front": "Four storeys in white: wide curved balcony bands, one of them pierced with a pattern of small leaves, stand out by different amounts over a dark ground floor, under a thin round roof with openings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368313",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545"
+   ],
+   "height": 15.8,
+   "design": [
+    {
+     "wall": "#dcdcd6",
+     "trim": "#d3d3cd",
+     "glass": "#3f4648",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "window": {
+        "wide": 4,
+        "high": 3.4,
+        "sill": 0.05
+       },
+       "wall": "#a79a87"
+      },
+      {
+       "height": 2,
+       "kind": "blank",
+       "wall": "#dedfd9",
+       "over": 0.8
+      },
+      {
+       "height": 2,
+       "kind": "openings",
+       "window": {
+        "wide": 4.6,
+        "high": 1.6,
+        "sill": 0.2
+       }
+      },
+      {
+       "height": 1.6,
+       "kind": "louvres",
+       "wall": "#d3d4ce",
+       "trim": "#c0c2bc"
+      },
+      {
+       "height": 2,
+       "kind": "openings",
+       "window": {
+        "wide": 4.6,
+        "high": 1.6,
+        "sill": 0.2
+       }
+      },
+      {
+       "height": 1.5,
+       "kind": "blank"
+      },
+      {
+       "height": 2.3,
+       "kind": "openings",
+       "window": {
+        "wide": 4.6,
+        "high": 1.9,
+        "sill": 0.2
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 1.8,
+     "high": 0.35,
+     "colour": "#d5d8d3"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "b10ab5af": {
+   "name": "White convent and retreat house",
+   "front": "Three to four storeys in white with thin flat roofs and rounded balconies full of hanging plants. Upright stripes of beige and brown stand between tall windows, and a round glass tower with white ribs marks the entrance.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo",
+    "edge": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368713",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368585",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368761"
+   ],
+   "height": 12.4,
+   "design": [
+    {
+     "wall": "#dcdcd7",
+     "trim": "#d3d4d0",
+     "glass": "#4a5357",
+     "bay": 2.8,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "window": {
+        "wide": 1.4,
+        "high": 3.2,
+        "sill": 0.3
+       },
+       "wall": "#b7a595"
+      },
+      {
+       "height": 1.1,
+       "kind": "blank",
+       "wall": "#dedfda",
+       "over": 0.7
+      },
+      {
+       "height": 2.8,
+       "kind": "openings",
+       "window": {
+        "wide": 2.5,
+        "high": 2.4,
+        "sill": 0.1
+       }
+      },
+      {
+       "height": 1.1,
+       "kind": "blank",
+       "wall": "#dedfda"
+      },
+      {
+       "height": 3.2,
+       "kind": "openings",
+       "window": {
+        "wide": 2.5,
+        "high": 2.7,
+        "sill": 0.1
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 1.4,
+     "high": 0.3,
+     "colour": "#cfd2ce"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same",
+   "edge": [
+    {
+     "kind": "slats",
+     "line": [
+      [
+       1.34024,
+       103.85739
+      ],
+      [
+       1.34035,
+       103.85738
+      ]
+     ],
+     "high": 2,
+     "low": 0.9,
+     "colour": "#d3d2cd",
+     "metal": "#5a4038",
+     "posts": {
+      "every": 5,
+      "wide": 0.3,
+      "high": 2.05,
+      "colour": "#d3d2cd"
+     }
+    },
+    {
+     "kind": "slats",
+     "line": [
+      [
+       1.34045,
+       103.85737
+      ],
+      [
+       1.3408,
+       103.85733
+      ]
+     ],
+     "high": 2,
+     "low": 0.9,
+     "colour": "#d3d2cd",
+     "metal": "#5a4038",
+     "posts": {
+      "every": 5,
+      "wide": 0.3,
+      "high": 2.05,
+      "colour": "#d3d2cd"
+     }
+    },
+    {
+     "kind": "slats",
+     "line": [
+      [
+       1.34086,
+       103.85733
+      ],
+      [
+       1.34101,
+       103.85732
+      ]
+     ],
+     "high": 2,
+     "low": 0.9,
+     "colour": "#d3d2cd",
+     "metal": "#5a4038",
+     "posts": {
+      "every": 5,
+      "wide": 0.3,
+      "high": 2.05,
+      "colour": "#d3d2cd"
+     }
+    }
+   ]
+  },
+  "e5619cce": {
+   "name": "White factory offices",
+   "front": "Seven storeys in white with wide dark green-grey windows in even rows, set above the road behind a grass bank with parked cars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368713",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368585",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545"
+   ],
+   "height": 25.5,
+   "design": [
+    {
+     "wall": "#d6d9da",
+     "trim": "#b9bdbf",
+     "glass": "#3f5a60",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 3.4,
+        "high": 1.9,
+        "sill": 0.9
+       },
+       "panes": [
+        4,
+        2
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 6,
+       "window": {
+        "wide": 3,
+        "high": 1.4,
+        "sill": 1.1
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "bf7d14ce": {
+   "name": "White factory offices",
+   "front": "The same white block with even rows of windows, seen from Lorong 8.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368713",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368585",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545"
+   ],
+   "height": 25.5,
+   "design": [
+    {
+     "wall": "#d6d9da",
+     "trim": "#b9bdbf",
+     "glass": "#3f5a60",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 3.4,
+        "high": 1.9,
+        "sill": 0.9
+       },
+       "panes": [
+        4,
+        2
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 6,
+       "window": {
+        "wide": 3,
+        "high": 1.4,
+        "sill": 1.1
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "14df7a77": {
+   "name": "Polyclinic behind trees",
+   "front": "Low pale building with a curved grey roof, partly hidden.",
+   "known": {
+    "colours": "guess",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867184889"
+   ],
+   "height": 11.2,
+   "design": [
+    {
+     "wall": "#d3d5d3",
+     "trim": "#b9bdbd",
+     "glass": "#55666c",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "glass",
+       "panes": [
+        3,
+        1
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.6,
+        "sill": 1
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "dee6bd72": {
+   "name": "New industrial block",
+   "front": "Under scaffolding in the photos of 2023: eight storeys in pale grey with rows of blue windows and open lorry decks at the end. Drawn finished, by guess.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 34.5,
+   "design": [
+    {
+     "wall": "#cfd2d2",
+     "trim": "#aab0b2",
+     "glass": "#4584b0",
+     "bay": 4.4,
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 6,
+         "kind": "openings",
+         "window": {
+          "wide": 3.6,
+          "high": 4.8,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "times": 7,
+         "window": {
+          "wide": 3.6,
+          "high": 1.9,
+          "sill": 1
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "1/4",
+       "wall": "#b9bcbb",
+       "bay": 6,
+       "floors": [
+        {
+         "height": 6,
+         "kind": "openings",
+         "window": {
+          "wide": 5,
+          "high": 4.8,
+          "sill": 0.05
+         }
+        },
+        {
+         "height": 4,
+         "kind": "openings",
+         "times": 7,
+         "window": {
+          "wide": 5.2,
+          "high": 2.4,
+          "sill": 1.1
+         }
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 6,
+       "kind": "openings",
+       "window": {
+        "wide": 3.6,
+        "high": 4.8,
+        "sill": 0.05
+       }
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "times": 7,
+       "window": {
+        "wide": 3.6,
+        "high": 1.9,
+        "sill": 1
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "09d5be3d": {
+   "name": "Red brick workshops",
+   "front": "One high storey of red brick with a plain wall to the road, a grey strip of slats and a blue metal roof above. Workshops with shutters open to the side lanes.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870314921"
+   ],
+   "height": 6.4,
+   "design": [
+    {
+     "faces": [
+      "west",
+      "south-west",
+      "north-west",
+      "east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#4a4e50",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "blank"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#a9aca9",
+       "finish": "paint"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north",
+      "south",
+      "north-east",
+      "south-east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shutters"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 1.2,
+       "kind": "louvres",
+       "window": {
+        "high": 0.9,
+        "sill": 0.1
+       },
+       "trim": "#9aa19f",
+       "wall": "#a9aca9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "roofColour": "#3f5f8f"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.35,
+     "colour": "#3f5f8f"
+    }
+   },
+   "sides": "same"
+  },
+  "47002739": {
+   "name": "Red brick workshops",
+   "front": "One high storey of red brick with a plain wall to the road, a grey strip of slats and a blue metal roof above. Workshops with shutters open to the side lanes.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870314921"
+   ],
+   "height": 6.4,
+   "design": [
+    {
+     "faces": [
+      "west",
+      "south-west",
+      "north-west",
+      "east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#4a4e50",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "blank"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#a9aca9",
+       "finish": "paint"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north",
+      "south",
+      "north-east",
+      "south-east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shutters"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 1.2,
+       "kind": "louvres",
+       "window": {
+        "high": 0.9,
+        "sill": 0.1
+       },
+       "trim": "#9aa19f",
+       "wall": "#a9aca9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "roofColour": "#3f5f8f"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.35,
+     "colour": "#3f5f8f"
+    }
+   },
+   "sides": "same"
+  },
+  "999c4c4f": {
+   "name": "Red brick workshops",
+   "front": "One high storey of red brick with a plain wall to the road, a grey strip of slats and a blue metal roof above. Workshops with shutters open to the side lanes.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870314921"
+   ],
+   "height": 6.4,
+   "design": [
+    {
+     "faces": [
+      "west",
+      "south-west",
+      "north-west",
+      "east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#4a4e50",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "blank"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#a9aca9",
+       "finish": "paint"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north",
+      "south",
+      "north-east",
+      "south-east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shutters"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 1.2,
+       "kind": "louvres",
+       "window": {
+        "high": 0.9,
+        "sill": 0.1
+       },
+       "trim": "#9aa19f",
+       "wall": "#a9aca9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "roofColour": "#3f5f8f"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.35,
+     "colour": "#3f5f8f"
+    }
+   },
+   "sides": "same"
+  },
+  "54e7fe42": {
+   "name": "Red brick workshops",
+   "front": "One high storey of red brick with a plain wall to the road, a grey strip of slats and a blue metal roof above. Workshops with shutters open to the side lanes.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870314921"
+   ],
+   "height": 6.4,
+   "design": [
+    {
+     "faces": [
+      "west",
+      "south-west",
+      "north-west",
+      "east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#4a4e50",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "blank"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#a9aca9",
+       "finish": "paint"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north",
+      "south",
+      "north-east",
+      "south-east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shutters"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 1.2,
+       "kind": "louvres",
+       "window": {
+        "high": 0.9,
+        "sill": 0.1
+       },
+       "trim": "#9aa19f",
+       "wall": "#a9aca9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "roofColour": "#3f5f8f"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.35,
+     "colour": "#3f5f8f"
+    }
+   },
+   "sides": "same"
+  },
+  "7d763a81": {
+   "name": "Red brick workshops",
+   "front": "One high storey of red brick with a plain wall to the road, a grey strip of slats and a blue metal roof above. Workshops with shutters open to the side lanes.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870314921"
+   ],
+   "height": 6.4,
+   "design": [
+    {
+     "faces": [
+      "west",
+      "south-west",
+      "north-west",
+      "east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#4a4e50",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "blank"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#a9aca9",
+       "finish": "paint"
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north",
+      "south",
+      "north-east",
+      "south-east"
+     ],
+     "wall": "#b06352",
+     "trim": "#4d7a66",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shutters"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 1.2,
+       "kind": "louvres",
+       "window": {
+        "high": 0.9,
+        "sill": 0.1
+       },
+       "trim": "#9aa19f",
+       "wall": "#a9aca9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "roofColour": "#3f5f8f"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.35,
+     "colour": "#3f5f8f"
+    }
+   },
+   "sides": "same"
+  },
+  "1a68936c": {
+   "name": "Red brick eating house",
+   "front": "Low red brick front with wide openings between brick pillars under a high dark grey metal edge.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "photo",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315129"
+   ],
+   "height": 5.4,
+   "design": [
+    {
+     "wall": "#b06352",
+     "trim": "#55595c",
+     "glass": "#3a3d3f",
+     "finish": "brick",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "openings",
+       "window": {
+        "wide": 4,
+        "high": 3.2,
+        "sill": 0.05
+       }
+      },
+      {
+       "height": 1.6,
+       "kind": "louvres",
+       "window": {
+        "high": 1.4,
+        "sill": 0.05
+       },
+       "wall": "#4d5256",
+       "trim": "#5d6266",
+       "finish": "metal"
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.3,
+     "high": 0.2,
+     "colour": "#4d5256"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "8a0c19da": {
+   "name": "Covered walk by Block 225",
+   "front": "Long low shelter with a green roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368313"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#50575a",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.2,
+       "kind": "openings",
+       "window": {
+        "wide": 3.4,
+        "high": 2.9,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.4,
+     "high": 0.3,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "28deb8b9": {
+   "name": "Small building beside the road",
+   "front": "Low orange building at the school fence.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#cf7c35",
+     "trim": "#d9d6cb",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#d9d6cb"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "ba4681da": {
+   "name": "Small building beside the road",
+   "front": "Low orange building at the school fence.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#cf7c35",
+     "trim": "#d9d6cb",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#d9d6cb"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "e390f56e": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "04d4a485": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "76d9bb19": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "48932b59": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "75790134": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "faec606a": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "e73f39d4": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "16ab7225": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "344765ea": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "3ff8b576": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "b3131be2": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "142f48d0": {
+   "name": "Small building beside the road",
+   "front": "Small house between the blocks with a green metal roof edge.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367705",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886367897",
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d9d6cb",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "a797d9e8": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "a5d30696": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "3e49c8a1": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "1c2bf80f": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "9f619370": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "a567d9ac": {
+   "name": "Small building beside the road",
+   "front": "Low shelter with a green metal roof.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368025",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867171545",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870315417"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d5d5cf",
+     "trim": "#3f8f78",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#3f8f78"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "e8724c54": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "fde58ec4": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "29ea5e91": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "d5d505d2": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "7703a4f7": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "4e1e08fe": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "f254fb1d": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "aa3d7e3b": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "017b0a3f": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "710b6e64": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "eb49aee4": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "74480d5e": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "30018ed2": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "c8169820": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "3bc4d189": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "8332c579": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "004b421c": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "db3a7f92": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "d1d7faa3": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "8f55e8a0": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "5c579f79": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "8d17d069": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "35fd6933": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "03ab40fb": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "aa8183eb": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "7f467840": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "b4518212": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "41d0a8a4": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "54efb95a": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "5e02ca4f": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "515a3a4f": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "f6106e81": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "b340750e": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "3c000c27": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "9613f66c": {
+   "name": "Small building beside the road",
+   "front": "Small pale house with a flat roof beside the road, seen in passing.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-06 https://api.kartaview.org/2.0/photo/1886368905",
+    "2023-01 https://api.kartaview.org/2.0/photo/1867181849",
+    "2023-01 https://api.kartaview.org/2.0/photo/1870317817"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7cf",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "top": {
+    "cornice": {
+     "out": 0.35,
+     "high": 0.25,
+     "colour": "#bfbdb4"
+    }
+   },
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  },
+  "90c41858": {
+   "name": "White shelter beside the temple gate",
+   "front": "Low white shelter with a light canvas roof, used as an office, beside the way in.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-01 https://api.kartaview.org/2.0/photo/1867184889"
+   ],
+   "height": 3.4,
+   "design": [
+    {
+     "wall": "#d8d7d2",
+     "trim": "#bfbdb4",
+     "glass": "#4a4e4e",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 2.2,
+        "high": 2.4,
+        "sill": 0.05
+       }
+      }
+     ],
+     "faces": [
+      "north",
+      "north-east",
+      "east",
+      "south-east",
+      "south",
+      "south-west",
+      "west",
+      "north-west"
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "sides": "same"
+  }
+ }
+}

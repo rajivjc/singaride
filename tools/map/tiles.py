@@ -17,6 +17,7 @@ from shapely.geometry import LineString, MultiPolygon, Polygon, box
 from shapely.ops import substring, unary_union
 
 import config as cfg
+import estates
 import junctions
 import kerbs
 import places
@@ -118,10 +119,14 @@ def prepare(bounds):
     guess_heights(S["buildings"])
     attach_parts()
     S["points"] = load_points(area)
+    S["town"] = estates.prepare(bounds, area, S["buildings"])
     net = leave_buildings(places.remove_ways(net))
     net = lay_roads(net, bounds)
     S["homes"] = verges.prepare(*load("land_use", ["class"]), area)
-    S["repaint"], S["gaps"] = places.repaint(net), places.gaps()
+    if S["town"]:
+        S["town"]["cycling"] = estates.cycling(net, area)
+        S["town"]["cycling_tree"] = STRtree(S["town"]["cycling"])
+    S["repaint"], S["gaps"], S["ponds"] = places.repaint(net), places.gaps(), places.ponds()
     S["shared"] = places.shared(net)
     S["net"] = net
     S["net_tree"] = STRtree(net["line"])
@@ -130,13 +135,15 @@ def prepare(bounds):
 def lay_roads(net, bounds):
     """Ground-level road and footpath areas, from LTA's lines where it has them."""
     area = box(*bounds).buffer(200, join_style="mitre").bounds
-    lines = {kind: kerbs.load(kind, area) for kind in cfg.LTA_LAYERS}
+    lines = {kind: kerbs.load(kind, area) for kind in ("kerb", "footpath", "marking")}
     kerb = kerbs.Pieces(lines["kerb"])
     height = kerbs.kerb_heights(kerb, net)
     roads, share = kerbs.measure(net, kerb, height)
     places.set_ways(net)
     net = junctions.smooth(net)
     room_to_keep_left(net)
+    if S["town"]:
+        print(f"  {estates.landings(net)} pieces of stairs moved for level landings")
     # Pieces that were evened out down to ground level are now part of the ground.
     short = net["flat"] & (net["surface"] == "road") & (shapely.length(net["line"]) <= junctions.FINE)
     roads = unary_union([roads, *junctions.surfaces(net, np.flatnonzero(short))])
@@ -255,7 +262,8 @@ def leave_buildings(net):
     """
     main = np.array([c in cfg.MAIN_ROADS for c in net["info"][:, 1]])[net["seg"]]
     opened = tuple(places.open_buildings())
-    solid = [p["shape"] for b in S["buildings"] if not (opened and b["id"].startswith(opened)) for p in solids(b)]
+    through = S["town"]["open"] if S.get("town") else set()
+    solid = [p["shape"] for b in S["buildings"] if b["id"] not in through and not (opened and b["id"].startswith(opened)) for p in solids(b)]
     solid += places.solid_shapes()
     minor = np.flatnonzero(net["flat"] & ~net["covered"] & ~main)
     pairs = STRtree(solid).query(net["line"][minor], predicate="intersects")
@@ -268,6 +276,9 @@ def leave_buildings(net):
     if closed:
         for m, home in STRtree(closed).query(net["line"][passages], predicate="intersects").T:
             touching[passages[m]].append(closed[home])
+    if S.get("town"):
+        for i, flight in estates.under_stairs(net):
+            touching[i].append(flight)
     for i in dead_ends(net, passages, solid):
         touching[i].append(net["line"][i].buffer(0.1))
     source, ends = [], []
@@ -584,7 +595,30 @@ def load_points(area):
 # --- One tile -------------------------------------------------------------------
 
 
-def make_tile(tile):
+def make_tile(tile, coarser=0.0):
+    out = draw_tile(tile, coarser)
+    # A few dense tiles are drawn once more with calmer outlines, a few centimetres off.
+    if coarser < 0.7 and sum(len(m["index"]) for m in out["meshes"]) / 3 > cfg.MOST_TRIANGLES:
+        return make_tile(tile, coarser + 0.1)
+    return out
+
+
+def calmer(ground, edge, by):
+    """The same surfaces with fewer corners. Their shared edges move together, and the tile's own edge stays."""
+    inside = {k: polygonal(shapely.intersection(g, edge, grid_size=GRID)) for k, g in ground.items()}
+    lines = shapely.union_all([g.boundary for g in inside.values()], grid_size=GRID)
+    faces = np.array(shapely.get_parts(shapely.polygonize(shapely.get_parts(lines))), dtype=object)
+    spots = shapely.point_on_surface(faces)
+    calm = shapely.coverage_simplify(faces, by, simplify_boundary=False)
+    out = {}
+    for kind, shape in inside.items():
+        shapely.prepare(shape)
+        within = polygonal(shapely.union_all(calm[shapely.intersects(shape, spots)], grid_size=GRID))
+        out[kind] = polygonal(shapely.union_all([within, shapely.difference(ground[kind], edge, grid_size=GRID)], grid_size=GRID))
+    return out
+
+
+def draw_tile(tile, coarser):
     tx, ty = tile
     west, north = tx * cfg.TILE, (ty + 1) * cfg.TILE
     edge = box(0, 0, cfg.TILE, cfg.TILE)
@@ -612,6 +646,11 @@ def make_tile(tile):
     for kind, (shapes, tree) in S["cover"].items():
         for i in tree.query(around_svy, predicate="intersects"):
             areas[kind].append(polygonal(shapely.make_valid(local(shapes[i]).intersection(around))))
+
+    town = S["town"]
+    if town:
+        areas["footpath"] += [local(town["walks"][i]) for i in town["walk_tree"].query(around_svy, predicate="intersects")]
+        areas["cyclepath"] += [local(town["cycling"][i]) for i in town["cycling_tree"].query(around_svy, predicate="intersects")]
 
     # Open ramps down to tunnels are holes in the ground.
     decks = [k for k in S["deck_tree"].query(around_svy.buffer(12), predicate="intersects")]
@@ -642,22 +681,43 @@ def make_tile(tile):
         ground[kind] = polygonal(shapely.intersection(shape, left, grid_size=GRID))
         left = polygonal(shapely.difference(left, shape, grid_size=GRID))
     ground["land"] = polygonal(left)
+    # Turf by the kerb waits until the gaps along buildings are paved, or it would change how they are.
+    turf = [r for r in S["repaint"] if is_turf(r) and r[0].intersects(around_svy)]
     for area, old, new, near_what, within in S["repaint"]:
-        if not area.intersects(around_svy):
+        if not area.intersects(around_svy) or is_turf((area, old, new)):
             continue
         area = local(area)
         if near_what:
             area = area.intersection(ground.get(near_what, Polygon()).buffer(within, quad_segs=3))
         repaint(ground, area, old, new)
     buildings = near_buildings(around_svy, local)
+    blocks = [local(town["shapes"][i]) for i in town["tree"].query(around_svy, predicate="intersects")] if town else []
     subclass = net["info"][:, 2][net["seg"][near]]
     crossings = [local(net["line"][i]).buffer(net["width"][i] / 2) for i, s in zip(near, subclass) if s in ("crosswalk", "cycle_crossing")]
-    verges.lay(ground, local(S["homes"].intersection(around_svy.buffer(20))), buildings, crossings, cfg.TILE, repaint)
+    verges.lay(ground, local(S["homes"].intersection(around_svy.buffer(20))), unary_union([buildings, *blocks]), crossings, cfg.TILE, repaint)
     pave_gaps(ground, buildings)
-    grass_edges(ground)
+    for area, old, new, near_what, within in turf:
+        beside = local(area)
+        if near_what:
+            beside = beside.intersection(ground.get(near_what, Polygon()).buffer(within, quad_segs=3))
+        # Paved where people step off the kerb to cross.
+        repaint(ground, beside.difference(unary_union([c.buffer(1) for c in crossings])), old, new)
+    if town:
+        estates.lay_lawns(ground, unary_union(blocks), repaint)
+    else:
+        grass_edges(ground)
     pave_stops(ground, bus_stops(tile))
+    if coarser:
+        ground = calmer(ground, edge, coarser)
 
     sea = not decks and {k for k, g in ground.items() if g.intersects(edge.buffer(-0.1))} <= {"water"}
+
+    ponds = [(local(area), level) for area, level in S["ponds"] if area.intersects(around_svy)]
+
+    def water_level(shape):
+        """The sea and the rivers are at one height. A pond may be higher."""
+        inside = shape.representative_point()
+        return next((level for area, level in ponds if area.contains(inside)), cfg.WATER_Y)
 
     meshes = defaultdict(Mesh)
     meshes["wall"], meshes["kerb"] = Mesh(sharp=True), Mesh(sharp=True)
@@ -669,10 +729,9 @@ def make_tile(tile):
         surface[shapely.contains_xy(shape, cx, cz)] = ident
         if kind == "none":
             continue
-        y = cfg.WATER_Y if kind == "water" else cfg.LAND_Y + rise
         for polygon in parts(shapely.intersection(shape, edge, grid_size=GRID)):
             if polygon.area > 0.05:
-                meshes[kind].flat(polygon, y)
+                meshes[kind].flat(polygon, water_level(polygon) if kind == "water" else cfg.LAND_Y + rise)
 
     # The bike looks up the ground in whole square metres. One that a ramp starts in
     # keeps its ground, or there is nothing under the wheel just before the ramp.
@@ -685,10 +744,11 @@ def make_tile(tile):
     # stays at land height. Otherwise paths along the shore would sag.
     water = ground.get("water", Polygon())
     height = np.full((65, 65), cfg.LAND_Y)
-    deep = water.buffer(-6)
-    if not deep.is_empty:
-        gx, gz = np.meshgrid(np.arange(65) * 4.0, np.arange(65) * 4.0)
-        height[shapely.intersects_xy(deep, gx, gz)] = cfg.WATER_Y
+    gx, gz = np.meshgrid(np.arange(65) * 4.0, np.arange(65) * 4.0)
+    for pool in parts(water):
+        deep = pool.buffer(-6)
+        if not deep.is_empty:
+            height[shapely.intersects_xy(deep, gx, gz)] = water_level(pool)
 
     walls = []
 
@@ -707,8 +767,9 @@ def make_tile(tile):
 
     # Shorelines: a visible quay face, and a wall for the bike.
     if not water.is_empty:
-        for a, b in outline(shapely.intersection(water, edge, grid_size=GRID), -1):
-            meshes["wall"].fence(a, b, (cfg.WATER_Y,) * 2, (cfg.LAND_Y,) * 2)
+        for pool in parts(shapely.intersection(water, edge, grid_size=GRID)):
+            for a, b in outline(pool, -1):
+                meshes["wall"].fence(a, b, (water_level(pool),) * 2, (cfg.LAND_Y,) * 2)
         shore = water.boundary.intersection(edge.buffer(-1e-3))
         landings = low + [local(g) for g in S["gaps"] if g.intersects(around_svy)]
         open_shore = shore.difference(unary_union(landings)) if landings else shore
@@ -729,6 +790,11 @@ def make_tile(tile):
     }
 
 
+def is_turf(request):
+    """Whether a request lays grass where there is pavement."""
+    return request[2] == "grass" and "footpath" in request[1]
+
+
 def repaint(ground, area, old, new):
     """Turn part of some surfaces into another one."""
     moved = []
@@ -742,7 +808,8 @@ def repaint(ground, area, old, new):
 
 def near_buildings(around, local):
     found = S["building_tree"].query(around, predicate="intersects")
-    return unary_union([local(S["buildings"][i]["shape"]) for i in found if S["buildings"][i]["class"] not in OPEN_SIDED])
+    flats = S["town"]["flats"] if S.get("town") else set()
+    return unary_union([local(S["buildings"][i]["shape"]) for i in found if S["buildings"][i]["class"] not in OPEN_SIDED and S["buildings"][i]["id"] not in flats])
 
 
 def pave_gaps(ground, buildings):
@@ -851,26 +918,36 @@ def corridors(pieces, local, reach, cap="flat"):
 
 
 def open_up(walls, pieces, local):
-    """Cut gaps in walls wherever a road or path runs through them at that height."""
+    """Cut gaps in walls wherever a road or path runs through them at that height.
+
+    Above a rider's head the wall stays, because it is the railing of what is up there.
+    """
     if len(walls) == 0 or len(pieces) == 0:
         return walls
     net = S["net"]
     strips, _ = corridors(pieces, local, 1.2, "square")
     lines = shapely.linestrings(np.array([w[:4] for w in walls], float).reshape(-1, 2, 2))
-    gaps = defaultdict(list)
+    gaps, heads = defaultdict(list), defaultdict(list)
     for w, p in STRtree(strips).query(lines, predicate="intersects").T:
         i = pieces[p]
         spot = local(net["line"][i]).project(lines[w].centroid, normalized=True)
         y = cfg.LAND_Y + net["ya"][i] + (net["yb"][i] - net["ya"][i]) * spot
         if walls[w][4] - 1.2 < y < walls[w][5] - 0.3:
             gaps[w].append(strips[p])
+            heads[w].append(y + HEADROOM + 0.3)
     out = []
     for w, wall in enumerate(walls):
         if w not in gaps:
             out.append(wall)
             continue
-        for line in parts(lines[w].difference(unary_union(gaps[w])), "LineString"):
+        gap = unary_union(gaps[w])
+        for line in parts(lines[w].difference(gap), "LineString"):
             out.append([*line.coords[0], *line.coords[-1], *wall[4:]])
+        head = min(heads[w])
+        if len(wall) == 6 and wall[5] - RAIL > head:
+            higher = [g for g, h in zip(gaps[w], heads[w]) if h > head + 0.5]
+            for line in parts(lines[w].intersection(gap).difference(unary_union(higher)), "LineString"):
+                out.append([*line.coords[0], *line.coords[-1], head, wall[5]])
     return out
 
 

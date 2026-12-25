@@ -195,6 +195,39 @@ const palm = (s: PalmShape): Grow => (b, r, detail) => {
   }
 };
 
+/** A short trunk with a loose crown, from which long switches of narrow leaves hang on every side. */
+const willow: Grow = (b, r, detail) => {
+  const colour = new Color('#efeeb2');
+  tree({
+    bark: '#6f6353', girth: 0.22, fork: 2.9, limbs: 6,
+    clumps: (c) => spread(c, 11, 3.1, [1.15, 0.8], (d) => 8 - 1.7 * d ** 2),
+    crown: { sprite: 'feather', colour: '#d9e8a4', leaf: 0.6, cards: 130 },
+  })(b, r, detail);
+  const own = random(77);
+  const levels = thinned(78, 44, 20);
+  const width: readonly number[] = [0.8, 1.05, 1.6];
+  for (let i = 0; i < 78; i++) {
+    const a = i * 2.39996 + own() * 0.4;
+    const out = 1 + 2.75 * Math.sqrt((i + 0.5) / 78) + own() * 0.3;
+    const top = 8.5 - 1.9 * (out / 4) ** 2 + own() * 0.5;
+    const tip = 2.05 + own() * own() * 3.2;
+    const sway = (own() - 0.5) * 0.5;
+    const shade = 0.68 + 0.4 * (out / 4) + own() * 0.16;
+    if (!levels[detail]!.includes(i)) continue;
+    /** Arches out of the crown, then falls straight. */
+    const curve = (steps: number): Vector3[] => Array.from({ length: steps + 1 }, (_, k) => {
+      const t = k / steps;
+      const reach = Math.min(4.05, out * (0.62 + 0.38 * Math.min(1, t * 2.4) ** 0.6) + 0.1 * t);
+      const turn = a + sway * t * 0.35;
+      return v(Math.cos(turn) * reach, top + (tip - top) * t ** 1.35, Math.sin(turn) * reach);
+    });
+    const [steps, fewer] = [[4, 3], [3, 2], [2]][detail]! as [number, number?];
+    const path = curve(steps);
+    const next = fewer && (levels[detail + 1]!.includes(i) ? coarser(curve(fewer), [width[detail + 1]!, width[detail + 1]!], path.length) : furl(path));
+    b.frond(path, width[detail]!, 'palm', colour, shade, 0.1, v(Math.cos(a), 0.2, Math.sin(a)), next || undefined);
+  }
+};
+
 const fan: Grow = (b, r, detail) => {
   const base = 2.2;
   b.limb([v(0, -0.3, 0), v(0, base, 0)], [0.24, 0.2], SIDES[detail], new Color('#8d8064'), 0.9);
@@ -309,6 +342,7 @@ const GROW: Record<KindId, Grow> = {
     clumps: (r) => spread(r, 9, 2.6, [0.85, 0.55], (d) => 4.4 - 1.5 * d ** 2),
     crown: { sprite: 'frangipani', colour: '#f0f6da', leaf: 0.55, cards: 150 },
   }),
+  willow,
   royalPalm: palm({
     bark: '#b5afa2', height: 10.6, girth: [0.3, 0.27, 0.2], lean: 0, fronds: 21, length: 3.9, width: 1.5, hang: 0.85,
     colour: '#d6ebae', shaft: 1.5,

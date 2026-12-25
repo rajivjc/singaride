@@ -121,12 +121,13 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
     const street = known?.nearest(x, z);
     if (ground !== 'open') {
       if (!street || street.away > TOO_FAR) {
-        say(ground === 'water' ? `That is open water. ${press} a spot on land` : `There is no way in. ${press} a street`);
+        say(ground === 'unbuilt' ? `This part isn't built yet. ${press} a street on the map`
+          : ground === 'water' ? `That is open water. ${press} a spot on land` : `There is no way in. ${press} a street`);
         return;
       }
       choose(
         { name: known!.nameOf(street.x, street.z), about: '', x: street.x, z: street.z, y: street.y, heading: facing(street.heading, street.x, street.z), spare: spareFor(x, z) },
-        ground === 'water' ? 'The nearest path to that water' : 'The nearest street to that building',
+        ground === 'unbuilt' ? 'The nearest street that is built' : ground === 'water' ? 'The nearest path to that water' : 'The nearest street to that building',
       );
       return;
     }

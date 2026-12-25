@@ -52,14 +52,6 @@ function samsung(site: Site): void {
   mast(site.mesh, (c.a[0] + c.b[0]) / 2 - c.n[0] * 8, (c.a[1] + c.b[1]) / 2 - c.n[1] * 8, top - 8, 18, 0.3, STEEL);
 }
 
-/** Capital Square: a broad pale block with a curved front. */
-function capitalSquare(site: Site): void {
-  tower(site, {
-    tile: '116_115', id: '35fda7e6', top: 98, skin: paint('#c4bfb1', 'alloy', 'aluminium', 126),
-    lobby: { height: 11, back: 2.4, stone: '#cbbd9f', gap: 9, square: true }, belts: { step: 4, tall: 0.3, out: 0.3, colour: '#cfcabd' }, crown: 'step', crownTall: 7,
-  });
-}
-
 /** One George Street: two offset slabs with planted sky gardens stepping up the front. */
 function george(site: Site): void {
   const { mesh, city } = site;
@@ -98,7 +90,6 @@ export default {
     { name: 'Hong Leong Building', tile: '117_114', build: hongLeong },
     { name: 'AIA Tower', tile: '117_114', build: aia },
     { name: 'Samsung Hub', tile: '116_115', build: samsung },
-    { name: 'Capital Square', tile: '116_115', build: capitalSquare },
     { name: 'One George Street', tile: '115_116', build: george },
     { name: 'One Marina Boulevard', tile: '117_114', build: ntuc },
   ],
@@ -108,7 +99,6 @@ export default {
     fcc32f85: { look: { kind: 'block', wall: 'slots', street: 'lobby', colour: '#8f7a69', roof: 'flat' }, why: 'The foot of Hong Leong Building' },
     a6519dbe: HIDE('AIA Tower'),
     '118bd8c9': HIDE('Samsung Hub'),
-    '35fda7e6': HIDE('Capital Square'),
     bf8f8088: HIDE('One George Street'),
     '60177e5d': HIDE('One Marina Boulevard'),
   },

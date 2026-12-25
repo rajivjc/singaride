@@ -15,7 +15,9 @@ Points are latitude, longitude. Lengths are metres.
 | `{"area": [[1.28, 103.85], ...], "from": ["land"], "to": "plaza"}` | Changes the surface inside an outline |
 | `{"circle": [1.28, 103.85, 9], "from": ["plaza"], "to": "water"}` | The same, for a circle with a radius |
 | `{"along": ["Haji Lane"], "within": 9, "from": ["land"], "to": "plaza"}` | The same, for everything near the named ways. With `"road"` in `from`, the lane gets no kerb across its mouth |
+| `"to": "water", "level": 2.5` | Fills a pond to a height of its own. Land is at 3, and the sea and the rivers at 0.8 |
 | `"near": "water", "within": 30` | Added to an `area`, limits it to what is near another surface |
+| `"from": ["footpath"], "to": "grass"` | Lays turf after everything else is paved. With `"near": "road"` it keeps to the kerb. Bus stops and crossings stay paved |
 | `{"gap": [1.28, 103.85, 4]}` | Opens shoreline walls within a radius, where a ramp or steps land |
 | `{"open": ["1a2b3c4d"]}` | Keeps streets that run through a building |
 | `{"closed": ["cbe79fd4"]}` | Removes the paths mapped inside a building that has no way through |

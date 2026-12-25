@@ -4,12 +4,13 @@ import { tileId, tileOrigin, worldToTile } from '../../world/grid.ts';
 import type { Tile } from '../../world/tilefile.ts';
 import { walkLight, type SignalRow } from '../street/catalogue.ts';
 import type { Figure } from './draw.ts';
-import { dress, poseBits, withPiece, type Role } from './looks.ts';
+import { dress, poseBits, withPiece, type Look, type Role } from './looks.ts';
 import { PathNetwork, distanceTo, isOn, pointOn, type Junction, type Path, type Spot } from './paths.ts';
 import { PIECES, type Arms, type Legs, type Piece } from './pieces.ts';
 import { PHOTO_SPOTS, SQUARES, placeAt, type Mix, type Square } from './places.ts';
 import { pick, randomFrom, seedOf, weigh, type Random } from './random.ts';
 import { keepWithin, parted, roomOn } from './room.ts';
+import { Sports, type Ball, type Play } from './sport.ts';
 
 /** People appear when their path comes this near, and go once they are this far. Metres. */
 const APPEAR = 150;
@@ -46,12 +47,16 @@ export interface Post {
   square?: true;
   /** Behind the counter of a stall, so without a bag. */
   sells?: true;
+  /** A cook, in an apron and a cap. */
+  apron?: boolean;
 }
 
 export interface Person extends Figure {
   role: Role;
   path: Path | null;
   post: Post | null;
+  /** On a running track, in a pool or on a pitch. */
+  sport: Play | null;
   /** 1 towards the end of the path, -1 towards its start. */
   way: 1 | -1;
   /** Metres along the path. */
@@ -113,6 +118,7 @@ export class People {
   private squares = SQUARES.map((square) => ({ square, done: false }));
   /** Paths near by that nobody has looked at yet. */
   private readonly unknown: Path[] = [];
+  private readonly sports = new Sports((...who) => this.person(...who));
   private evening = false;
   private sincePlan = Infinity;
   /** How much of the crowd is out, from 0 to 1. */
@@ -132,6 +138,7 @@ export class People {
 
   addTile(tile: Tile): void {
     if (tile.layer === 'ground') this.network.add(tile);
+    this.sports.addTile(tile);
     if (tile.blockers || tile.decks) {
       this.network.recheck(tile.tx, tile.ty);
       // Something may have arrived where people were standing already.
@@ -152,8 +159,9 @@ export class People {
       const random = randomFrom(seed);
       if (random() > share) return;
       const left = diner ? pick(random, ['table', 'table', 'talk', 'strap'] as const) : 'strap';
-      const right = pick(random, diner ? ['table', 'table', 'talk', 'phone'] as const : ['phone', 'table', 'talk'] as const);
-      const mix = diner ? { evening: 60, tourist: 25, office: 15 } : placeAt(x, z).mix;
+      const { mix: usual, eaters } = placeAt(x, z);
+      const right = pick(random, diner && eaters ? ['eat', 'eat', 'eat', 'table', 'talk', 'phone'] as const : diner ? ['table', 'table', 'talk', 'phone'] as const : ['phone', 'table', 'talk'] as const);
+      const mix = diner ? eaters ?? { evening: 60, tourist: 25, office: 15 } : usual;
       posts.push({ x, y: seat, z, yaw, mix, legs: 'sit', left, right, piece: right === 'phone' ? 'phone' : undefined, seed, person: null });
     };
     const s = data.seats ?? [];
@@ -166,10 +174,11 @@ export class People {
       const seed = seedOf(`${x.toFixed(1)}/${z.toFixed(1)}`);
       const random = randomFrom(seed);
       const sells = at[i + 4] === 1;
+      const { eaters } = placeAt(x, z);
       if (random() > (sells ? 0.8 : 0.35)) continue;
       posts.push({
-        x, y, z, yaw: at[i + 3]! + (random() - 0.5) * (sells ? 0.8 : 0.4), mix: sells ? { resident: 55, elder: 45 } : { tourist: 66, resident: 22, elder: 12 }, legs: 'walk',
-        left: random() < 0.25 ? 'strap' : 'swing', right: random() < (sells ? 0.35 : 0.45) ? 'talk' : 'swing', seed, person: null, ...(sells && { sells: true, left: 'swing' }),
+        x, y, z, yaw: at[i + 3]! + (random() - 0.5) * (sells ? 0.8 : 0.4), mix: sells ? { resident: 55, elder: 45 } : eaters ?? { tourist: 66, resident: 22, elder: 12 }, legs: 'walk',
+        left: random() < 0.25 ? 'strap' : 'swing', right: random() < (sells ? 0.35 : 0.45) ? 'talk' : 'swing', seed, person: null, ...(sells && { sells: true, left: 'swing', apron: !!eaters }),
       });
     }
 
@@ -212,6 +221,7 @@ export class People {
 
   removeTile(layer: string, tx: number, ty: number): void {
     if (layer === 'ground') this.network.remove(tx, ty);
+    this.sports.removeTile(layer, tx, ty);
     const key = `${layer}/${tileId(tx, ty)}`;
     for (const post of this.posts.get(key) ?? []) if (post.person) post.person.gone = true;
     this.posts.delete(key);
@@ -220,6 +230,7 @@ export class People {
 
   /** The rider has jumped somewhere else. */
   clear(): void {
+    this.sports.clear();
     for (const p of this.list) this.forget(p);
     this.list.length = 0;
     for (const p of this.network.paths) p.filled = false;
@@ -267,7 +278,7 @@ export class People {
     return {
       look, role, pose: poseBits(look.legs, look.left, look.right, look.pattern), x, y, z, yaw, groundY: y,
       phase: random() * TAU, stride: 0, lean: look.stoop, headTurn: 0, headTilt: 0, sunlit: 1, sun: 1,
-      path: null, post: null, way: 1, at: 0, lane: 0.15 + random() * 0.75, speed: look.pace, with: null, beside: 0, behind: 0, friend: null, steps: 0.92 + random() * 0.16,
+      path: null, post: null, sport: null, way: 1, at: 0, lane: 0.15 + random() * 0.75, speed: look.pace, with: null, beside: 0, behind: 0, friend: null, steps: 0.92 + random() * 0.16,
       waiting: false, alarm: 0, sideX: 0, sideZ: 0, nudgeX: 0, nudgeZ: 0, turnToCheck: Math.floor(random() * 60), gone: false, soundX: NaN, soundZ: NaN, held: 0,
     };
   }
@@ -310,7 +321,8 @@ export class People {
   }
 
   private takePost(post: Post): void {
-    const random = randomFrom(post.seed);
+    // Whether anyone is here was decided with the same seed, so who it is needs another.
+    const random = randomFrom(post.seed ^ 0x2f6e2b1);
     let p = this.person(weigh(random, post.mix), random, post.x, post.y, post.z, post.yaw);
     // High stools are at bars, with beer on the tables, so nobody in a headscarf is put there.
     const floor = this.world.groundAt(post.x, post.z, post.y)?.height ?? post.y;
@@ -322,6 +334,7 @@ export class People {
     if (look.legs !== 'walk') Object.assign(look, dress('resident', random));
     look.mask = withPiece(withPiece(withPiece(look.mask, 'umbrella', false), 'phone', false), 'shopping', post.legs !== 'sit' && !post.sells && look.left === 'swing' && random() < 0.1);
     if (post.legs === 'sit' || post.sells) look.mask = withPiece(withPiece(look.mask, 'backpack', false), 'tote', false);
+    if (post.apron) this.cook(look, random);
     if (post.piece) look.mask = withPiece(look.mask, post.piece);
     [look.legs, look.left, look.right] = [post.legs, post.left ?? 'swing', post.right ?? 'swing'];
     if (post.legs === 'walk') this.stand(p, random);
@@ -332,6 +345,14 @@ export class People {
     p.post = post;
     post.person = p;
     this.list.push(p);
+  }
+
+  private cook(look: Look, random: Random): void {
+    look.accent = pick(random, [0x2b3a55, 0x7a2430, 0x2f5a45, 0x26272b, 0xe9e6dc]);
+    look.pattern = 'apron';
+    const bare = !(['headscarf', 'turban', 'sunHat', 'cap'] as Piece[]).some((piece) => (look.mask >>> PIECES[piece]) & 1);
+    if (bare && random() < 0.6) look.mask = withPiece(look.mask, 'cap');
+    for (const piece of ['drape', 'lanyard'] as Piece[]) look.mask = withPiece(look.mask, piece, false);
   }
 
   /** Hands that would only hang down find something to do. */
@@ -588,6 +609,7 @@ export class People {
   private plan(rx: number, rz: number): void {
     this.gatherAt(rx, rz);
     this.fillSquares(rx, rz);
+    this.list.push(...this.sports.plan(rx, rz, this.share));
     const near: Path[] = [];
     let wanted = 0;
     this.unknown.length = 0;
@@ -647,7 +669,7 @@ export class People {
     if (share === this.share) return;
     this.share = share;
     for (const p of this.list) {
-      if (!p.with && Math.hypot(p.x - rx, p.z - rz) > 45 && (p.post ? !this.isOut(p.post) : this.random() > share)) p.gone = true;
+      if (!p.with && !p.sport && Math.hypot(p.x - rx, p.z - rz) > 45 && (p.post ? !this.isOut(p.post) : this.random() > share)) p.gone = true;
     }
     this.sincePlan = Infinity;
   }
@@ -670,6 +692,11 @@ export class People {
 
   // --- What they do -----------------------------------------------------------
 
+  /** Footballs in play. */
+  balls(): Iterable<Ball> {
+    return this.sports.balls();
+  }
+
   /** `clock` is the time the traffic signals go by. */
   update(dt: number, rider: Readonly<Rider>, clock: number): void {
     const { x: rx, z: rz } = rider.position;
@@ -689,12 +716,13 @@ export class People {
     this.lookAhead(this.list.length ? 40 : 1500);
     const near = this.list.filter((p) => Math.hypot(p.x - rx, p.z - rz) < NEAR);
     this.keepApart(near);
+    this.sports.update(dt, rider);
     for (const p of this.list) this.step(p, dt, rider, clock);
 
     let kept = 0;
     for (const p of this.list) {
       if (p.friend?.gone) p.friend = null;
-      if (p.gone || p.with?.gone || Math.hypot(p.x - rx, p.z - rz) > GO) this.forget(p);
+      if (p.gone || p.with?.gone || (!p.sport && Math.hypot(p.x - rx, p.z - rz) > GO)) this.forget(p);
       else this.list[kept++] = p;
     }
     this.list.length = kept;
@@ -726,6 +754,7 @@ export class People {
     p.sunlit += (p.sun - p.sunlit) * Math.min(1, dt * 2);
 
     const { look } = p;
+    if (look.legs === 'swim') return;
     if (look.legs === 'sit') {
       p.phase = (p.phase + dt * 1.4) % (TAU * 10);
       this.lookAtBike(p, rider, away, dt, away < 9);
@@ -748,6 +777,7 @@ export class People {
       if (l.speed > 0.1) [vx, vz] = [-Math.sin(l.yaw) * l.speed * 0.85, -Math.cos(l.yaw) * l.speed * 0.85];
       if (e > 0.08) [vx, vz] = [vx + (ex / e) * v, vz + (ez / e) * v];
     } else if (p.path) [vx, vz] = this.follow(p, dt, clock, away);
+    else if (p.sport) [vx, vz] = this.sports.steer(p, dt);
     else if (p.post) {
       // Back to where they were standing.
       const [ex, ez] = [p.post.x - p.x, p.post.z - p.z];

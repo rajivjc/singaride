@@ -76,41 +76,51 @@
     "17c9fe70": {
       "name": "SMRT Headquarters, part on North Bridge Road",
       "address": "251 North Bridge Road",
-      "front": "Not seen from Victoria Street. Drawn like the other part, which has the same name on the map.",
-      "known": {},
+      "front": "An old white house of three storeys with round-arched windows on every floor, thin ledges, an orange-red tiled roof and a triangular gable. Seen down the lane from Victoria Street; which outline on the map it belongs to follows from the direction of the photo.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
       "sources": [
-        "2023-07 https://kartaview.org/details/8343753/3464/track-info"
+        "2023-07 https://kartaview.org/details/8343753/3466/track-info"
       ],
       "design": [
         {
-          "wall": "#cfc8ba",
-          "trim": "#ddd7ca",
-          "glass": "#3f484c",
-          "finish": "tiles",
-          "bay": 3.8,
+          "wall": "#e9e8e4",
+          "trim": "#f4f3f0",
+          "glass": "#4a5054",
+          "bay": 3.0,
           "floors": [
             {
-              "height": 4.4,
-              "kind": "columns",
-              "deep": 3
+              "height": 4.6,
+              "kind": "arcade",
+              "back": "wall",
+              "deep": 1.6
             },
             {
               "height": 4.0,
               "times": 2,
               "kind": "holes",
               "window": {
-                "wide": 2.5,
-                "high": 1.7,
-                "sill": 1.0
+                "wide": 1.4,
+                "high": 2.3,
+                "sill": 0.8
               },
               "panes": [
-                3,
-                1
+                2,
+                3
               ],
+              "arch": true,
               "ledge": {
-                "out": 0.6,
-                "high": 0.3,
-                "at": "top"
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#f4f3f0",
+                "at": "sill"
               }
             }
           ]
@@ -119,10 +129,10 @@
       "sides": "same",
       "look": {
         "kind": "block",
-        "roof": "flat",
-        "roofColour": "#b9663f"
+        "roof": "hip",
+        "roofColour": "#c0633f"
       },
-      "height": 15,
+      "height": 21.5,
       "floors": 3
     },
     "cfe94e30": {

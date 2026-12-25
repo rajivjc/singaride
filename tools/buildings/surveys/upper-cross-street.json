@@ -1,0 +1,3330 @@
+{
+  "street": "Upper Cross Street",
+  "notes": [
+    "Four to five lanes one way to the west. Red brick pavement and black and white kerbs on the south side. On the north side a long strip of lawn with trees, clipped shrubs and hedges runs in front of Hong Lim Complex and Chinatown Point.",
+    "Hong Lim Complex (white round arches over a grey-green base with round arches, and orange stair towers) belongs to the HDB blocks, and so do blocks 34 and 51 opposite the courts.",
+    "West of New Bridge Road the pavements are red brick with clipped hedges and lawn in front of the courts, a hedge with a green railing under block 34, and a covered footbridge with arches and flowers near Chin Swee Road."
+  ],
+  "buildings": {
+    "e90ef3f6": {
+      "name": "Hotel 81 Chinatown",
+      "address": "Upper Cross Street, south side",
+      "front": "Sky blue all over, four storeys, with rows of white windows in threes, small vents above them, plaster lines between the storeys and broad round arches at the street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1504/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1507/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1502/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#83a5d2",
+          "trim": "#a3bfe2",
+          "glass": "#e8ecee",
+          "bay": 1.53,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#a3bfe2",
+            "every": 3
+          },
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.2,
+              "bay": 4.6
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#a3bfe2",
+                "at": "sill"
+              },
+              "shutters": "#e4e8ea"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#a3bfe2"
+        },
+        "parapet": {
+          "high": 0.7,
+          "colour": "#83a5d2"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7ca79d21": {
+      "name": "Bliss Hotel",
+      "address": "Upper Cross Street, south side",
+      "front": "Dark grey, four storeys, with rows of white windows in threes, one bay of round-topped ones, and broad round arches at the street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1502/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1500/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#7b7e82",
+          "trim": "#8f9296",
+          "glass": "#e8ecee",
+          "bay": 1.53,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#8f9296",
+            "every": 3
+          },
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.2,
+              "bay": 4.6
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#8f9296",
+                "at": "sill"
+              },
+              "shutters": "#e4e8ea"
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#7b7e82",
+          "trim": "#7b7e82",
+          "glass": "#7f8a8e",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 1.1,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#8f9296"
+        },
+        "parapet": {
+          "high": 0.7,
+          "colour": "#7b7e82"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e96222d9": {
+      "address": "Upper Cross Street, south side",
+      "front": "White, four storeys, with rows of windows in threes, many standing open and dark, tall red banners of characters between them, and black awnings over the arches.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1500/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1498/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#d8d6d3",
+          "trim": "#c9c6c3",
+          "glass": "#5a5654",
+          "bay": 1.53,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#c9c6c3",
+            "every": 3
+          },
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.2,
+              "bay": 4.6
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#c9c6c3",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#d8d6d3",
+          "trim": "#d8d6d3",
+          "glass": "#7f8a8e",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 1.1,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#c9c6c3"
+        },
+        "parapet": {
+          "high": 0.7,
+          "colour": "#d8d6d3"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "16561eec": {
+      "address": "Upper Cross Street, south side",
+      "front": "Light blue-grey, four storeys, with rows of white windows in threes, one bay of round-topped ones in the middle, and dark-lined round arches at the street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1496/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1498/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a9b0b9",
+          "trim": "#b9c0c8",
+          "glass": "#e8ecee",
+          "bay": 1.53,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#b9c0c8",
+            "every": 3
+          },
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.2,
+              "bay": 4.6
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#b9c0c8",
+                "at": "sill"
+              },
+              "shutters": "#e4e8ea"
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#a9b0b9",
+          "trim": "#a9b0b9",
+          "glass": "#7f8a8e",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 1.1,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#b9c0c8"
+        },
+        "parapet": {
+          "high": 0.7,
+          "colour": "#a9b0b9"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1239be12": {
+      "address": "Upper Cross Street, south side",
+      "front": "Deep red all over, four storeys, with dark brown windows in threes, a middle bay with pointed black arches, and broad round arches at the street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1493/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1496/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a02a30",
+          "trim": "#b0343a",
+          "glass": "#54382f",
+          "bay": 1.53,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#b0343a",
+            "every": 3
+          },
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.2,
+              "bay": 4.6
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#b0343a",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#b84a48",
+          "trim": "#b84a48",
+          "glass": "#54382f",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 17,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#b0343a"
+        },
+        "parapet": {
+          "high": 0.7,
+          "colour": "#a02a30"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c7c126bd": {
+      "address": "Upper Cross Street, south side",
+      "front": "Bright turquoise, three storeys, ornate: three round-topped windows a storey between slim columns, pale plaster garlands and a balustrade on the roof. Its side wall to the lane is plain turquoise.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1491/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1493/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#4fc3ae",
+          "trim": "#a9e2d6",
+          "glass": "#8fd0c4",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#45b09d"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7fd6c5",
+              "arch": true
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7fd6c5",
+              "arch": true
+            }
+          ],
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.15,
+            "colour": "#a9e2d6",
+            "every": 3
+          },
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#4fc3ae",
+          "trim": "#4fc3ae",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#a9e2d6"
+        },
+        "cornice": {
+          "out": 0.4,
+          "high": 0.3,
+          "colour": "#a9e2d6"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5f8a41aa": {
+      "address": "Upper Cross Street, south side",
+      "front": "Orange, three storeys, with three round-topped windows with cream shutters on each upper storey and a dark red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1491/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1493/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#cf6a34",
+          "trim": "#e3b27a",
+          "glass": "#5a4a44",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#b9502c"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9dcc0",
+              "arch": true
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9dcc0",
+              "arch": true
+            }
+          ],
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.15,
+            "colour": "#d98a4c",
+            "every": 3
+          },
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#cf6a34",
+          "trim": "#cf6a34",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ba9198f8": {
+      "address": "Upper Cross Street, south side",
+      "front": "Mustard yellow, three storeys, with dark red-brown shuttered windows, a high curved gable with red plaster flowers and a blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1491/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#cf9a34",
+          "trim": "#dfb452",
+          "glass": "#5a4a44",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#b9852c"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7a3326"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7a3326"
+            }
+          ],
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.15,
+            "colour": "#dfb452",
+            "every": 3
+          },
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#cf9a34",
+          "trim": "#cf9a34",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.6
+        },
+        "cornice": {
+          "out": 0.4,
+          "high": 0.3,
+          "colour": "#dfb452"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f6e6267e": {
+      "address": "Upper Cross Street, south side",
+      "front": "Grey-cream with many red lines and red garlands, three storeys, with three pale shuttered windows a storey and red pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1491/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#cdbfb4",
+          "trim": "#a8433a",
+          "glass": "#5a4a44",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#a8433a"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cdb3a4"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cdb3a4"
+            }
+          ],
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.15,
+            "colour": "#a8433a",
+            "every": 3
+          },
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#cdbfb4",
+          "trim": "#cdbfb4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f267e3dc": {
+      "address": "Upper Cross Street, south side",
+      "front": "Dark grey plaster rich in patterns, three storeys, with three round-topped windows with pink shutters on each upper storey and a lit wooden shop front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1491/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#777a7d",
+          "trim": "#a9a7a4",
+          "glass": "#5a4a44",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5f5450"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cf8f86",
+              "arch": true
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cf8f86",
+              "arch": true
+            }
+          ],
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.15,
+            "colour": "#94948f",
+            "every": 3
+          },
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#777a7d",
+          "trim": "#777a7d",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "089c4d22": {
+      "address": "Upper Cross Street, south side",
+      "front": "Pale pink-grey, plain and modern, three storeys, with two square dark windows in red-brown frames on each.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3c3be",
+          "trim": "#7a3f38",
+          "glass": "#4a4a4c",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9bab4"
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#d3c3be",
+          "trim": "#d3c3be",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fe589885": {
+      "address": "Upper Cross Street, south side",
+      "front": "Cream-pink, three storeys: a row of deep small openings behind a red-lined balustrade at the top and carved panels between the storeys.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d6c0b0",
+          "trim": "#a8483e",
+          "glass": "#5a4640",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c9b3a4"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#e3d3c4"
+            },
+            {
+              "height": 3.3,
+              "kind": "balconies",
+              "deep": 1.2,
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#a8483e",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#d6c0b0",
+          "trim": "#d6c0b0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "59f4314f": {
+      "address": "Upper Cross Street, south side",
+      "front": "Bright orange-red, three storeys, with dark brown windows under curved hoods, some standing open, and a curved roof edge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1489/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d4502a",
+          "trim": "#8f2f22",
+          "glass": "#3a2f2e",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c24a28"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a2f2e",
+              "arch": true
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a2f2e",
+              "arch": true
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#d4502a",
+          "trim": "#d4502a",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1c1e314c": {
+      "address": "Upper Cross Street, south side",
+      "front": "Half of a pale blue-grey hostel of three storeys and a flat top with a long board: small windows with shutters in red, blue, green and yellow.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ccd3d4",
+          "trim": "#dfe4e4",
+          "glass": "#6a7f88",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9dddd"
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "mix": [
+                "#c0443c",
+                "#4f86b0",
+                "#5f8f6a",
+                "#d9b04a"
+              ]
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#e6ebec",
+              "sign": 0.8
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#ccd3d4",
+          "trim": "#ccd3d4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f96f2cac": {
+      "address": "Upper Cross Street, south side",
+      "front": "Half of a pale blue-grey hostel of three storeys and a flat top with a long board: small windows with shutters in red, blue, green and yellow.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ccd3d4",
+          "trim": "#dfe4e4",
+          "glass": "#6a7f88",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9dddd"
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "mix": [
+                "#c0443c",
+                "#4f86b0",
+                "#5f8f6a",
+                "#d9b04a"
+              ]
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#e6ebec",
+              "sign": 0.8
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#ccd3d4",
+          "trim": "#ccd3d4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e848d2c6": {
+      "address": "Upper Cross Street, south side",
+      "front": "Orange, two storeys, with orange shutters under a tiled roof and a small dark green tiled roof over the shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1487/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#cf7440",
+          "trim": "#b85a30",
+          "glass": "#6a4030",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c96a3a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#b85a30",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f5a46",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#cf7440",
+          "trim": "#cf7440",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3a7e3e9a": {
+      "address": "Upper Cross Street, south side",
+      "front": "White, two storeys, with brown shutters, small vents under a tiled roof with a dormer, and a small dark green tiled roof over the shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#b9b5ac",
+          "glass": "#5a5450",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcd9d2"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8a7a70",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f5a46",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#e2e1dc",
+          "trim": "#e2e1dc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6cff69fb": {
+      "address": "Upper Cross Street, south side",
+      "front": "White, two storeys, with light blue shutters, a tiled roof and a small dark green tiled roof over the shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#c9c9c4",
+          "glass": "#5a5450",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcd9d2"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7fa9c9",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f5a46",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#e6e6e3",
+          "trim": "#e6e6e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f22c80b5": {
+      "address": "Upper Cross Street, south side",
+      "front": "White, two storeys, with white shutters, a tiled roof with a dormer and a small dark green tiled roof over the shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#b9b5ac",
+          "glass": "#5a5450",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcd9d2"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d9d6ce",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f5a46",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#e2e1dc",
+          "trim": "#e2e1dc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bfff7edd": {
+      "address": "Upper Cross Street, south side",
+      "front": "The white corner house by the lane: two storeys, black shutters standing open and a small dark green tiled roof over the shop. A big painting of a dragon in gold is on the house across the lane; it is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1485/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1483/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#b9b5ac",
+          "glass": "#5a5450",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcd9d2"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f2c2b",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f5a46",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "Upper Cross Street"
+        },
+        {
+          "wall": "#e2e1dc",
+          "trim": "#e2e1dc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ebfc3bed": {
+      "name": "Yue Hwa Building",
+      "address": "70 Eu Tong Sen Street",
+      "front": "Cream, six storeys, with dark brown grid windows in pairs, thin red-brown ledges, balconies under a low overhanging tiled roof, and a walkway behind round arches with black lanterns. Red boards with gold characters hang on the corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5436/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3662/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1507/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dccbb0",
+          "trim": "#8a3a30",
+          "glass": "#3a3230",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.6,
+              "bay": 4.8
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.25,
+                "colour": "#8a3a30",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "deep": 1.4,
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "colour": "#8a3a30",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.1,
+          "high": 0.35,
+          "colour": "#7f4a3a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "93e2b11a": {
+      "name": "Yue Hwa Building",
+      "address": "70 Eu Tong Sen Street",
+      "front": "Cream, six storeys, with dark brown grid windows in pairs, thin red-brown ledges, balconies under a low overhanging tiled roof, and a walkway behind round arches with black lanterns. Red boards with gold characters hang on the corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5436/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3662/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1507/track-info"
+      ],
+      "height": 16.8,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dccbb0",
+          "trim": "#8a3a30",
+          "glass": "#3a3230",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 2.6,
+              "bay": 4.8
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.1,
+          "high": 0.35,
+          "colour": "#7f4a3a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "599bd082": {
+      "name": "Yue Hwa Building",
+      "front": "The map has the whole building a second time under this number, without its lower wing. Its two real parts are 93e2b11a and ebfc3bed.",
+      "known": {
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5436/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3662/track-info"
+      ],
+      "hide": true
+    },
+    "47ed2520": {
+      "name": "People's Park Centre",
+      "address": "101 Upper Cross Street",
+      "front": "The long shopping base: brick-red bands along the edges of each storey, big plain white boards over the lower storeys and dark open shops behind a raised walkway.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5436/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1507/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3662/track-info"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#d9d3c6",
+          "trim": "#9c3b34",
+          "glass": "#4a4d50",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.0,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "wall": "#c9bfae"
+            },
+            {
+              "height": 5.6,
+              "kind": "blank",
+              "wall": "#e3e2de"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#9c3b34"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "band": {
+          "high": 0.9,
+          "colour": "#9c3b34"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "11e21ca0": {
+      "name": "People's Park Centre, the tower",
+      "address": "101 Upper Cross Street",
+      "front": "A tower of flats in pale beige concrete, with small windows in deep upright recesses.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1507/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1502/track-info"
+      ],
+      "height": 99,
+      "floors": 30,
+      "design": [
+        {
+          "wall": "#cbbca4",
+          "trim": "#d6c9b4",
+          "glass": "#57606a",
+          "bay": 3.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.3,
+              "times": 30,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.4
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7a885055": {
+      "name": "Family Justice Courts, the Octagon",
+      "address": "3 Havelock Square",
+      "front": "One ring of the eight-sided court of 1975, stepping back as it rises: long plain white concrete bands with dark strips of windows set between them. In the photos it is being repaired behind a painted hoarding, which is not drawn; the court moved in at the end of 2024.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5647/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#d6d6d2",
+          "glass": "#454b50",
+          "bay": 5.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a47b4c0d": {
+      "name": "Family Justice Courts, the Octagon",
+      "address": "3 Havelock Square",
+      "front": "One ring of the eight-sided court of 1975, stepping back as it rises: long plain white concrete bands with dark strips of windows set between them. In the photos it is being repaired behind a painted hoarding, which is not drawn; the court moved in at the end of 2024.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5647/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#d6d6d2",
+          "glass": "#454b50",
+          "bay": 5.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b71f788f": {
+      "name": "Family Justice Courts, the Octagon",
+      "address": "3 Havelock Square",
+      "front": "One ring of the eight-sided court of 1975, stepping back as it rises: long plain white concrete bands with dark strips of windows set between them. In the photos it is being repaired behind a painted hoarding, which is not drawn; the court moved in at the end of 2024.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5647/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#d6d6d2",
+          "glass": "#454b50",
+          "bay": 5.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bc3a0e90": {
+      "name": "Family Justice Courts, the Octagon",
+      "address": "3 Havelock Square",
+      "front": "One ring of the eight-sided court of 1975, stepping back as it rises: long plain white concrete bands with dark strips of windows set between them. In the photos it is being repaired behind a painted hoarding, which is not drawn; the court moved in at the end of 2024.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5647/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#d6d6d2",
+          "glass": "#454b50",
+          "bay": 5.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "334ca8c2": {
+      "name": "Family Justice Courts, the Octagon",
+      "address": "3 Havelock Square",
+      "front": "One ring of the eight-sided court of 1975, stepping back as it rises: long plain white concrete bands with dark strips of windows set between them. In the photos it is being repaired behind a painted hoarding, which is not drawn; the court moved in at the end of 2024.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5647/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#d6d6d2",
+          "glass": "#454b50",
+          "bay": 5.2,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "61ba7845": {
+      "name": "State Courts, the court tower",
+      "address": "1 Havelock Square",
+      "front": "A tower of open white grid: slim white uprights and floors, and behind them green-blue glass next to screens of red clay.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1937/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3673/track-info"
+      ],
+      "height": 178,
+      "floors": 35,
+      "design": [
+        {
+          "wall": "#eceded",
+          "trim": "#f4f5f5",
+          "glass": "#5f8b8a",
+          "bay": 4.6,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.5,
+            "colour": "#f4f5f5",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.55,
+              "times": 39,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 3.7,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#b4604a"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d081fe67": {
+      "name": "State Courts, the office tower",
+      "address": "1 Havelock Square",
+      "front": "A thin tower in a close white grid with dark glass.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3673/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 178,
+      "floors": 35,
+      "design": [
+        {
+          "wall": "#e4e6e7",
+          "trim": "#f1f2f2",
+          "glass": "#56676f",
+          "bay": 2.8,
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.35,
+            "colour": "#f1f2f2",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.55,
+              "times": 39,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 3.7,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bccefe7a": {
+      "name": "State Courts, the base of the towers",
+      "address": "1 Havelock Square",
+      "front": "The base of the two towers: white columns several storeys high in front of green-blue glass and white walls, with a white edge above them and red clay screens higher up.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3670/track-info"
+      ],
+      "height": 38,
+      "floors": 8,
+      "design": [
+        {
+          "wall": "#eceded",
+          "trim": "#f4f5f5",
+          "glass": "#6fa09d",
+          "bay": 4.6,
+          "ribs": {
+            "wide": 0.7,
+            "out": 0.9,
+            "colour": "#f4f5f5",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 15.5,
+              "kind": "strip",
+              "window": {
+                "high": 14.2,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                5
+              ]
+            },
+            {
+              "height": 1.3,
+              "kind": "blank"
+            },
+            {
+              "height": 4.55,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 3.7,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#b4604a"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "351a3803": {
+      "name": "Vent building beside the State Courts",
+      "address": "Upper Cross Street, north side",
+      "front": "A tall box of steel rails and grey glass panels, with a covered walk in front that is not drawn.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3670/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#8f8a84",
+          "trim": "#b4aea6",
+          "glass": "#8b979d",
+          "bay": 2.6,
+          "ribs": {
+            "wide": 0.16,
+            "out": 0.2,
+            "colour": "#b4aea6",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 3.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "11c17f9a": {
+      "address": "Upper Cross Street, north side",
+      "front": "A low entrance of grey glass in front of the State Courts.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3670/track-info"
+      ],
+      "height": 4.4,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#7f868a",
+          "trim": "#a5abae",
+          "glass": "#5f7078",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "strip",
+              "window": {
+                "high": 3.0,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8b150800": {
+      "name": "OG People's Park",
+      "address": "100 Upper Cross Street",
+      "front": "Large walls of pink-brown tiles with thin pale joints and hardly a window, a bay of pale bands with openings by the car park entrance, and lit shop windows between wide stone columns under the bridge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3664/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3666/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3672/track-info"
+      ],
+      "height": 28,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#a5887e",
+          "trim": "#c2a99e",
+          "glass": "#33383c",
+          "bay": 6.5,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "shops",
+              "bay": 6.5
+            },
+            {
+              "height": 3.8,
+              "times": 6,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.05,
+                "high": 0.12,
+                "colour": "#c9b4aa",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "859ff8d2": {
+      "name": "OG People's Park, the bridge over the road",
+      "address": "100 Upper Cross Street",
+      "front": "A shopping bridge over the whole road: a pink-tan band below and above, and one long shop window between them. Dark concrete beams show underneath. The staircase at its side is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/3670/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3664/track-info"
+      ],
+      "height": 11.5,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#b39c92",
+          "trim": "#c6b2a8",
+          "glass": "#7c8d92",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "blank"
+            },
+            {
+              "height": 1.8,
+              "kind": "blank"
+            },
+            {
+              "height": 2.9,
+              "kind": "strip",
+              "window": {
+                "high": 2.7,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 1.8,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "base": 5,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bccbb592": {
+      "name": "Union Square, the base",
+      "address": "20 Havelock Road",
+      "front": "The map already has the finished Union Square here. It replaces Central Square, a low arcaded building that is still in the photos of 2023, and is being built until 2028 or later, so its look is a guess.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/2055/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d3d0c9",
+          "trim": "#e2e0da",
+          "glass": "#5f747c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 1,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7fd068b3": {
+      "name": "Union Square, the base",
+      "address": "20 Havelock Road",
+      "front": "The map already has the finished Union Square here. It replaces Central Square, a low arcaded building that is still in the photos of 2023, and is being built until 2028 or later, so its look is a guess.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/2055/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d3d0c9",
+          "trim": "#e2e0da",
+          "glass": "#5f747c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 1,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4cae6753": {
+      "name": "Union Square, the base",
+      "address": "20 Havelock Road",
+      "front": "The map already has the finished Union Square here. It replaces Central Square, a low arcaded building that is still in the photos of 2023, and is being built until 2028 or later, so its look is a guess.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/2055/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3d0c9",
+          "trim": "#e2e0da",
+          "glass": "#5f747c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6a1ea1b2": {
+      "name": "Union Square, the base",
+      "address": "20 Havelock Road",
+      "front": "The map already has the finished Union Square here. It replaces Central Square, a low arcaded building that is still in the photos of 2023, and is being built until 2028 or later, so its look is a guess.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/2055/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3d0c9",
+          "trim": "#e2e0da",
+          "glass": "#5f747c",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d3021da3": {
+      "address": "Havelock Square, beside the court",
+      "front": "Low site offices with white panels and blue frames in the photos of 2023, which may be gone by now.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5253/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3699/track-info"
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dfe3e4",
+          "trim": "#4f7196",
+          "glass": "#6f8790",
+          "bay": 3.0,
+          "ribs": {
+            "wide": 0.1,
+            "out": 0.05,
+            "colour": "#4f7196",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.1,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bbc6a0c2": {
+      "address": "Havelock Square, beside the court",
+      "front": "The end of the same low site offices.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5253/track-info",
+        "2023-07 https://kartaview.org/details/8334313/3699/track-info"
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dfe3e4",
+          "trim": "#4f7196",
+          "glass": "#6f8790",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 3.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.1,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "73b9e1cc": {
+      "address": "34 Upper Cross Street, in front",
+      "front": "The open eating place on the grass in front of block 34, under a long dark red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1940/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#d9d8d3",
+          "trim": "#7d2f33",
+          "glass": "#4a4a48",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#7d2f33"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

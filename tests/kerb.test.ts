@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { behindKerb } from '../tools/buildings/city.ts';
+import { behindKerb, cornersIn } from '../tools/buildings/city.ts';
 import type { Ring } from '../tools/buildings/shape.ts';
 
 /** Two houses side by side, 5 m wide and 15 m deep, with their fronts at z = 0. */
@@ -18,5 +18,15 @@ describe('rows of shophouses by a kerb', () => {
 
   it('leaves a row behind the kerb alone', () => {
     expect(behindKerb(left, (_, z) => z > 1, [left, right])).toBe(left);
+  });
+});
+
+describe('one corner on a road', () => {
+  it('draws in that corner and leaves the others', () => {
+    const square: Ring = [[20, 0], [20, -20], [0, -20], [0, 0]];
+    const moved = cornersIn(square, (x, z) => x > 17 && z > -3);
+    expect(moved[0]![0]).toBeLessThan(17);
+    expect(moved[0]![1]).toBeLessThan(-2.5);
+    expect(moved.slice(1)).toEqual(square.slice(1));
   });
 });

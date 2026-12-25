@@ -2,14 +2,14 @@
 import type { Site } from '../generic.ts';
 import type { Paint, V3 } from '../mesh.ts';
 import { centroid, inset, scaled } from '../shape.ts';
-import { ROOF, belts, blade, lobby, lowest, rounded, sides, spot } from './downtown-kit.ts';
+import { ROOF, around, belt, belts, blade, lobby, lowest, rounded, sides, spot } from './downtown-kit.ts';
 import type { Landmark } from './index.ts';
 import { LEAVES, ball, paint, resample } from './kit.ts';
 
 const WHITE = paint('#dcddd8');
 const RED = paint('#a8322c');
 const GREEN: Paint = paint('#dfe2dd', 'terrace', 'planting', 41);
-const GLASS: Paint = paint('#86a39a', 'shelves', 'aluminium', 42);
+const GLASS: Paint = paint('#6f9f9c', 'shelves', 'aluminium', 42);
 
 function capitaGreen(site: Site): void {
   const { mesh, details, city } = site;
@@ -67,10 +67,40 @@ function capitaGreen(site: Site): void {
   for (const s of sides(ring)) if (s.length > 9) blade(mesh, ...spot(s, 0.2), s.t, s.n, foot, roof, 0.7, 0.35, WHITE);
 }
 
+/** The low wing at the corner: clear blue-green glass over a tall entrance, with leaning white struts and shelves of plants behind it. */
+function wing(site: Site): void {
+  const { mesh, details, city } = site;
+  const ring = rounded(city.outline('116_114', '96c15b4e', 0), 4);
+  const ground = lowest(site, ring);
+  const foot = lobby(site, ring, { height: 11, back: 3, stone: '#cfc4ad', gap: 9, radius: 0.35, column: WHITE, doors: 1 });
+  const top = ground + 30;
+  const storey = (top - foot) / 4;
+  const glass = paint('#62a394', 'curtain', 'aluminium', 43);
+  for (let f = 0; f < 4; f++) {
+    const y = foot + f * storey;
+    // Every storey has a trough of plants along its edge, under the glass.
+    mesh.walls(ring, y + 1.5, y + storey, glass);
+    mesh.walls(inset(ring, 0.25), y + 0.35, y + 1.5, LEAVES);
+    belt(mesh, ring, y, 0.35, 0.35, WHITE);
+    mesh.floor(ring, y + 1.5, ROOF, [], true);
+  }
+  for (const [i, { at: [x, z], side: { t, n } }] of around(ring, 4).entries()) {
+    const lean = i % 2 ? 1.6 : -1.6;
+    // Struts lean one way and then the other across the glass.
+    details.tube([[x + n[0] * 0.2 - t[0] * lean, foot, z + n[1] * 0.2 - t[1] * lean], [x + n[0] * 0.2 + t[0] * lean, top, z + n[1] * 0.2 + t[1] * lean]], 0.14, 5, WHITE);
+  }
+  mesh.floor(ring, top, ROOF);
+  belt(mesh, ring, top - 0.3, 0.6, 0.3, WHITE);
+  mesh.prism(inset(ring, 1), top, top + 1.3, LEAVES);
+}
+
 export default {
-  models: [{ name: 'CapitaGreen', tile: '116_114', build: capitaGreen }],
+  models: [
+    { name: 'CapitaGreen', tile: '116_114', build: capitaGreen },
+    { name: 'CapitaGreen low wing', tile: '116_114', build: wing },
+  ],
   corrections: {
-    '96c15b4e': { look: { kind: 'tower', wall: 'terrace', street: 'lobby', colour: '#dfe2dd', green: true }, why: 'The low wing of CapitaGreen' },
+    '96c15b4e': { hide: true, why: "CapitaGreen's low wing is modelled by hand" },
     '54214416': { hide: true, why: "CapitaGreen's tower is modelled by hand" },
   },
 } satisfies Landmark;

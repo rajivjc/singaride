@@ -362,8 +362,9 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
 
   for (const line of (source.ground.data?.lines ?? []) as Line[]) {
     const base = STREETS[line.class];
-    if (line.kind !== 'road' || line.level !== 0 || !base || line.width < 5.8) continue;
-    alongStreet({ ...base, ...(line.name ? STREET_CHANGES[line.name] : undefined) }, line);
+    const plan = { ...base, ...(line.name ? STREET_CHANGES[line.name] : undefined) };
+    if (line.kind !== 'road' || line.level !== 0 || !base || line.width < (plan.minWidth ?? 5.8)) continue;
+    alongStreet(plan, line);
     alongGardens(line);
   }
 

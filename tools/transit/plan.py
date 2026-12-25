@@ -1,12 +1,14 @@
 """Step 2. Splits each surveyed bridge into its deck and its stairs.
 
     python3 tools/transit/plan.py
+    python3 tools/transit/plan.py --tiles 110,133,127,143  # only a new area; the other plans stay
 
 LTA surveys a bridge as one outline. This finds the long pieces in it: those over a road are
 the deck, and pieces beside the road are stairs. What it gets wrong is put right by hand in
 data/transit/fixes.json. Writes data/transit/plan.json, in SVY21 metres.
 """
 
+import argparse
 import json
 import math
 
@@ -194,6 +196,8 @@ def lengthen(stair, deck, others):
     push = away * (lack if len(path) == 2 else lack / 2)
     longer = {**stair, "path": [path[0], *[p + push for p in path[1:-1]], path[-1] + (push if len(path) == 2 else 0)]}
     grown = stair_shape(longer).difference(stair_shape(stair).buffer(0.1))
+    if grown.is_empty:
+        return longer
     if free(grown, deck) and not any(grown.intersects(stair_shape(o)) for o in others):
         return longer
     print(f"  steep stairs, {RISE / run:.2f}, at {np.round(path[0], 1).tolist()}")
@@ -277,18 +281,29 @@ def plan(bridge, fix):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--tiles", help="west,south,east,north in tile numbers")
+    args = parser.parse_args()
     bridges = json.loads((OUT / "bridges.json").read_text())
     path = OUT / "fixes.json"
     fixes = json.loads(path.read_text()) if path.exists() else {}
-    plans = []
+    plans, made = [], 0
+    kept = {p["id"]: p for p in json.loads((OUT / "plan.json").read_text())} if args.tiles else {}
     for b in bridges:
         fix = fixes.get(b["id"], {})
+        if args.tiles:
+            w, s, e, n = map(int, args.tiles.split(","))
+            x, y = (int(v) // area.TILE for v in b["id"].split("_"))
+            if not (w <= x <= e and s <= y <= n):
+                plans += [kept[b["id"]]] if b["id"] in kept else []
+                continue
         outline = Polygon(np.array(b["ring"]).reshape(-1, 2)).buffer(0)
         if not fix.get("skip") and area.share(outline, 255) < 0.05:  # not half off the map
             plans.append(plan(b, fix))
+            made += 1
     rows = ",\n".join(json.dumps(p, separators=(",", ":")) for p in plans)
     (OUT / "plan.json").write_text(f"[\n{rows}\n]\n")
-    print(f"{len(plans)} bridges, {sum(len(p['stairs']) for p in plans)} stairs")
+    print(f"{len(plans)} bridges, {made} of them new, {sum(len(p['stairs']) for p in plans)} stairs")
 
 
 if __name__ == "__main__":

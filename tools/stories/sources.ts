@@ -231,6 +231,18 @@ export const SOURCES: Record<string, readonly string[]> = {
     'https://www.roots.gov.sg/places/places-landing/Places/surveyed-sites/Hong-Lim-Park',
     'https://www.nparks.gov.sg/visit/parks/hong-lim-park/special-features/history',
   ],
+  'seap-games': [
+    'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+  ],
+  'five-pools': [
+    'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+  ],
+  // The first page shows and names the parts of the old centre. That it closed is on the second, which could not
+  // be opened when this was written: only what a search showed of it was read.
+  'old-centre': [
+    'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+    'https://www.activesgcircle.gov.sg/facilities/toa-payoh-sport-centre',
+  ],
 };
 
 /** What the sources disagree on, or what is often told and isn't so. */
@@ -644,6 +656,24 @@ export const READ: Record<string, { on: string; pages: readonly string[] }> = {
     on: '2026-12-23',
     pages: [
       'https://www.roots.gov.sg/places/places-landing/Places/surveyed-sites/Hong-Lim-Park',
+    ],
+  },
+  'seap-games': {
+    on: '2026-12-24',
+    pages: [
+      'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+    ],
+  },
+  'five-pools': {
+    on: '2026-12-24',
+    pages: [
+      'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+    ],
+  },
+  'old-centre': {
+    on: '2026-12-24',
+    pages: [
+      'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
     ],
   },
 };

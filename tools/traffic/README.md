@@ -29,9 +29,25 @@ To see each model up close, run `npm run dev` and open `/tools/vehicles/`. It ta
 - On a narrow street, a driver who meets a bike coming the other way pulls to one side and waits, clear of parked cars. If the bike is still held against a vehicle after 4 seconds, it can ride through.
 - Drivers stop for people on crossings, whom the people module lists.
 
+## Where a building stands on the road
+
+Outlines of buildings and LTA's kerbs don't always agree. `pack.ts` bends a lane by up to 0.9 m to pass a wall, or up to 2.4 m if it is the road's only lane. A lane or turn that still goes through a wall is closed, with the lanes that lead only there. If that would close more than 480 m of other lanes it stays open, and `pack.ts` prints the spot, because then the building has to give way. Everything opens again by itself once the building is fixed.
+
+## Where vehicles park
+
+`lanes.py` finds the kerbs and `pack.ts` fills them. A kerb gets a row when:
+
+- the street is quiet (residential, unclassified or living street in the map) and at ground level,
+- LTA has no yellow line there and no arrow painted in the lane beside it, and it is not close to a corner,
+- traffic still fits beside a 2.1 m bay. A one-way street must also be at least 7.4 m wide: photos from 2022 and 2023 show no parked cars on narrower ones, such as Duxton Road.
+
+Where shophouses line the street, 95 of 100 spaces are taken, as in photos of Amoy Street, Purvis Street, Circular Road and Hongkong Street. Elsewhere it is 30 of 100. One-way streets with a row have one lane if less than 6.6 m is left.
+
+A vehicle is left out if it would stand on a pavement or against a pillar, at the mouth of a lane or driveway, on a crossing, or less than 1.2 m from the middle of a lane, or if less than 2.4 m of road stays open beside it. A bike also has to fit past it on every footpath and road line of the map (0.6 m from the line to its side), because riders and the robot cyclist follow those. Some footpath lines are drawn on the road, 1 to 2 m out from the kerb, and then that side stays empty: the south-west side of Purvis Street and the north-east side of Ann Siang Road are two. So a row has gaps where pillars or walls stand past LTA's kerb. They fill by themselves on the next `npm run traffic` once the building or the line is fixed.
+
 ## What is real and what is guessed
 
 - **Real (LTA):** lane positions, bus lanes, turn arrows, stop lines, yellow no-parking lines, taxi stands.
 - **Left out:** Haji Lane, which people fill on foot. The list is `ON_FOOT` in `lanes.py`.
-- **Guessed:** lanes on roads with no paint, turns with no arrows, how many vehicles there are, their colours, and who parks where. Vehicles park only on quiet streets with no yellow line, and only where 2.4 m of road stays open beside them.
+- **Guessed:** lanes on roads with no paint, turns with no arrows, how many vehicles there are, their colours, and who parks where.
 - **Invented:** number plates, whose last letter is always wrong for the number, so that none belongs to a real car. Vehicle shapes are nobody's model, and there are no company logos.

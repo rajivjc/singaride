@@ -14,6 +14,7 @@ const INKS: Record<District, { ink: string; edge: Edge }> = {
   river: { ink: '#22616b', edge: 'petals' },
   downtown: { ink: '#4a3f8c', edge: 'octagon' },
   chinatown: { ink: '#b3263a', edge: 'round' },
+  toapayoh: { ink: '#ad4a17', edge: 'teeth' },
 };
 type Edge = 'round' | 'petals' | 'octagon' | 'teeth' | 'star';
 export const inkOf = (page: District): string => INKS[page].ink;

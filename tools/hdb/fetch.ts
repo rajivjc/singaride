@@ -12,6 +12,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { TILE_SIZE, parseTileId, svy21ToWorld, tileId, tileOrigin, wgs84ToSvy21, worldToTile } from '../../src/world/grid.ts';
+import { groundOf } from './ground.ts';
 import { matchStreets, type Use } from './join.ts';
 import type { HdbBlock } from './types.ts';
 
@@ -88,9 +89,9 @@ for (const { properties: p, geometry } of outlines) {
   const origin = tileOrigin(tx, ty);
   const uses = (['residential', 'commercial', 'market_hawker', 'miscellaneous', 'multistorey_carpark', 'precinct_pavilion'] as const)
     .filter((use) => fact?.[use] === 'Y') as Use[];
+  const known = fact ? { storeys: Number(fact.max_floor_lvl), year: Number(fact.year_completed), units: Number(fact.total_dwelling_units), uses } : {};
   const block: HdbBlock = {
-    id: String(p.ENTITYID), block: p.BLK_NO, ...(street ? { street } : {}),
-    ...(fact ? { storeys: Number(fact.max_floor_lvl), year: Number(fact.year_completed), units: Number(fact.total_dwelling_units), uses } : {}),
+    id: String(p.ENTITYID), block: p.BLK_NO, ...(street ? { street } : {}), ...known, ground: groundOf(known),
     polygons: world.map((rings) => rings.map((ring) => ring.flatMap(({ x, z }) => [round(x - origin.x), round(z - origin.z)]))),
   };
   const list = tiles.get(id);

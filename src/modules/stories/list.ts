@@ -8,6 +8,7 @@ export const DISTRICTS = {
   river: 'Singapore River',
   downtown: 'Raffles Place and Telok Ayer',
   chinatown: 'Chinatown',
+  toapayoh: 'Toa Payoh',
 } as const;
 export type District = keyof typeof DISTRICTS;
 
@@ -86,7 +87,7 @@ export const STORIES: readonly Story[] = [
     hint: 'Beside a giant white flower.',
   },
   {
-    id: 'skypark', district: 'bay', lat: 1.28288, lon: 103.85952, turn: 32,
+    id: 'skypark', district: 'bay', lat: 1.28289, lon: 103.85951, turn: 32,
     title: 'A garden on top of a hotel',
     text: 'The park across the top of these three towers weighs 6.3 million kilograms. It has gardens and a swimming pool, and there are 55 storeys of hotel below it.',
     hint: 'Below three towers with a boat on top.',
@@ -174,7 +175,7 @@ export const STORIES: readonly Story[] = [
     hint: 'On a street that runs from the cathedral to the hill.',
   },
   {
-    id: 'convent-gate', district: 'civic', lat: 1.29530, lon: 103.85147, turn: 43,
+    id: 'convent-gate', district: 'civic', lat: 1.29530, lon: 103.85145, turn: 43,
     title: 'The Gate of Hope',
     text: 'CHIJMES was once a convent. Many babies were left at a small gate here, girls born in the year of the tiger above all, and the sisters took them in.',
     hint: 'On Victoria Street, beside an old convent.',
@@ -410,5 +411,25 @@ export const STORIES: readonly Story[] = [
     title: 'Room to speak',
     text: 'Since September 2000 a part of Hong Lim Park has been Speakers’ Corner. The idea came from the one in Hyde Park, London.',
     hint: 'In a park between Chinatown and the river.',
+  },
+
+  // Toa Payoh
+  {
+    id: 'seap-games', district: 'toapayoh', lat: 1.33087, lon: 103.85230, turn: 35,
+    title: 'Bikes on the running track',
+    text: 'In 1973 this stadium held the track and cycling events of the Southeast Asian Peninsular Games. Go in through the gate and ride a lap of your own.',
+    hint: 'Behind the grandstand of a stadium with a blue-green track.',
+  },
+  {
+    id: 'five-pools', district: 'toapayoh', lat: 1.33069, lon: 103.85091, turn: 92,
+    title: 'Five pools in a new town',
+    text: 'Behind this building were five pools, two of them Olympic-sized. Swimmers, divers and water polo teams competed in them at the 1973 games.',
+    hint: 'Before a long white building with pools behind it.',
+  },
+  {
+    id: 'old-centre', district: 'toapayoh', lat: 1.33064, lon: 103.85161, turn: 95,
+    title: 'As it used to be',
+    text: 'The real sports centre has closed and is being rebuilt. Here you ride through it as it was, with the round hall, the pools and the stadium still open.',
+    hint: 'By a round hall that stands on slanting legs.',
   },
 ];

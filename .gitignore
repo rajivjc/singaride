@@ -59,6 +59,9 @@ public/tiles/shop-goods/
 public/tiles/promenade/
 public/tiles/promenade-details/
 
+# Built from tools/sports in the same way
+public/tiles/sports/
+
 # Built from tools/markings by npm run dev and npm run build
 public/tiles/markings/
 
@@ -67,3 +70,7 @@ public/screens/map/
 
 # Built from tools/trees by npm run dev and npm run build
 public/tiles/trees/
+
+# The clip and its pictures, made by tools/film
+/film/
+/clip.mp4

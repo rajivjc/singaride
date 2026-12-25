@@ -2,6 +2,7 @@ import { Color } from 'three';
 import type { Halo } from '../../look/halos.ts';
 import type { Pool } from '../../look/lamps.ts';
 import { DOMES, onFloor } from '../gardens/layout.ts';
+import { lanterns, townFloods } from './toa-payoh.ts';
 
 /** Light in linear colour, so the strength can go above 1. */
 export const light = (hex: string, strength: number): Color => new Color(hex).multiplyScalar(strength);
@@ -54,6 +55,11 @@ const FLOODS: readonly [name: string, x: number, z: number, radius: number, top:
   ['Raffles Hotel', 378, -870, 40, 28, WARM, 1.2],
   ['National Museum', -245, -1050, 34, 36, WARM, 1.4],
   ['CHIJMES', 105, -885, 28, 50, WARM, 1.4],
+  ['Shuang Lin, forecourt', 713, -4731, 17, 9, WARM, 0.55],
+  ['Shuang Lin, first hall', 715, -4741, 11, 9, WARM, 0.6],
+  ['Shuang Lin, gate', 709, -4707, 12, 10, WARM, 0.9],
+  ['Shuang Lin, inner court', 717, -4772, 17, 13, WARM, 0.7],
+  ['Shuang Lin, pagoda', 764.5, -4717.6, 15, 31, WARM, 1],
   ['Central Fire Station', -175, -560, 24, 40, WARM, 1.2],
   ['Old Hill Street Police Station', -290, -400, 34, 40, WARM, 1.3],
   ['Marina Square plaza, west', 698, -526, 13, 8, WARM, 0.7],
@@ -78,6 +84,8 @@ const FLOODS: readonly [name: string, x: number, z: number, radius: number, top:
   ['Millenia Walk canopy 6', 926, -518, 13, 9, WARM, 0.9],
   ['Millenia Walk canopy 7', 936, -476, 13, 9, WARM, 0.9],
   ['Singapore Flyer', 1365, -250, 60, 178, '#a58cff', 0.35],
+  ['Toa Payoh lookout tower', -244, -4802.6, 9, 29, WHITE, 1.1],
+  ['Toa Payoh Town Park, waterfall', -255, -4746, 6, 6, WHITE, 1.0],
   ['Cavenagh Bridge', 150, 62, 24, 14, WHITE, 1.3],
   ['Anderson Bridge', 225, -8, 24, 14, WARM, 1.3],
 ];
@@ -92,6 +100,7 @@ const domeLamps = DOMES.flatMap((dome) => [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.
 export const floods: readonly Pool[] = [
   ...FLOODS.map(([, x, z, radius, top, hex, strength]) => ({ x, z, radius, top, colour: light(hex, strength) })),
   ...domeLamps,
+  ...townFloods,
 ];
 
 /** The glow of single lamps that belong to a building: world x, y and z, the size of the glow in metres, colour and strength. */
@@ -104,4 +113,5 @@ export const beacons: readonly Halo[] = [
   { x: 1054, y: 7, z: -528, size: 3, colour: light(WARM, 2.4) },
   { x: 1067, y: 7, z: -546, size: 3, colour: light(WARM, 2.4) },
   { x: 1014, y: 7, z: -506, size: 3, colour: light(WARM, 2.4) },
+  ...lanterns,
 ];

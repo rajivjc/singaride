@@ -1,0 +1,1639 @@
+{
+  "street": "Carpenter Street",
+  "notes": [
+    "One narrow lane one way to the south-east, with parking bays on both sides, green wheelie bins, and pavements of red brick with yellow stripes.",
+    "Towards Upper Circular Road, between 15 Carpenter Street and South Bridge Road, a big open car park with rain trees, a low crash barrier and an orange and yellow gate."
+  ],
+  "buildings": {
+    "9046cd05": {
+      "name": "29 Carpenter Street",
+      "address": "29 Carpenter Street",
+      "front": "A corner block of six storeys. On the left a wall of dark grey corrugated metal with small windows; in the middle a recess in deep blue with slanting glass over a red and black bar front under a thin white canopy; on the right corner a strip of green glass from top to bottom.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info"
+      ],
+      "height": 18.6,
+      "floors": 6,
+      "design": [
+        {
+          "faces": [
+            "Carpenter Street",
+            "north-west"
+          ],
+          "wall": "#5f656b",
+          "trim": "#dcdedd",
+          "glass": "#4f7f7a",
+          "finish": "metal",
+          "sections": [
+            {
+              "wide": "1/4",
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.0,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 0.9,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "2/4",
+              "wall": "#1f4a86",
+              "bay": 3.2,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby",
+                  "wall": "#4a1c1c",
+                  "glass": "#2c2526",
+                  "canopy": 1.6
+                },
+                {
+                  "height": 3.0,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ],
+                  "glass": "#5a6f80"
+                },
+                {
+                  "height": 3.0,
+                  "kind": "blank",
+                  "wall": "#6d6a62"
+                },
+                {
+                  "height": 3.0,
+                  "times": 3,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.0,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "af021e5f": {
+      "name": "See Hoy Chan",
+      "address": "31 Carpenter Street",
+      "front": "A beige walk-up of five storeys: balconies with curved white bars, a big panel of grey slats over the ground floor and a dark red front with green plants beside it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cbb893",
+          "trim": "#d9c9a6",
+          "glass": "#5e625c",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "wall": "#6b2a26"
+            },
+            {
+              "height": 3.5,
+              "kind": "louvres",
+              "wall": "#9d9688"
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "balconies",
+              "window": {
+                "wide": 5.0,
+                "high": 2.6,
+                "sill": 0.1
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.7,
+                "colour": "#cbb893"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "91d1153a": {
+      "name": "See Hoy Chan",
+      "address": "32 Carpenter Street",
+      "front": "One half of a dusty pink block of five storeys: round white columns at the pavement, a wide window of many small white panes with slats above it, and curved pink balconies on the storeys above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#c99a92",
+          "trim": "#e6dfda",
+          "glass": "#8b9896",
+          "bay": 6,
+          "ends": [
+            0.4,
+            0.4
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#ecebe6",
+              "back": "wall",
+              "wall": "#3f3a38"
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 5.0,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                8,
+                3
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "colour": "#bd8d85",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "balconies",
+              "window": {
+                "wide": 5.0,
+                "high": 2.4,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.8,
+                "colour": "#c99a92"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "99ba3c7f": {
+      "name": "See Hoy Chan",
+      "address": "33 Carpenter Street",
+      "front": "One half of a dusty pink block of five storeys: round white columns at the pavement, a wide window of many small white panes with slats above it, and curved pink balconies on the storeys above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#c99a92",
+          "trim": "#e6dfda",
+          "glass": "#8b9896",
+          "bay": 6,
+          "ends": [
+            0.4,
+            0.4
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#ecebe6",
+              "back": "wall",
+              "wall": "#3f3a38"
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 5.0,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                8,
+                3
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "colour": "#bd8d85",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "balconies",
+              "window": {
+                "wide": 5.0,
+                "high": 2.4,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.8,
+                "colour": "#c99a92"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8c3143cf": {
+      "address": "35 Carpenter Street",
+      "front": "A narrow front of five storeys in grey-green tiles, nearly without windows, over a dark way in.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#a9b2ae",
+          "trim": "#8f9895",
+          "glass": "#3a4344",
+          "finish": "tiles",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#3a3f40"
+            },
+            {
+              "height": 3.5,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "66d3d8b9": {
+      "name": "36 Carpenter Street",
+      "address": "36 Carpenter Street",
+      "front": "Offices behind a white frame: white square columns and a broad curved white band over a glass ground floor, then dark reflecting glass in black frames over the full width, set back a little, with small trees on the ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/197/track-info",
+        "2023-07 https://kartaview.org/details/8334313/199/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info"
+      ],
+      "height": 18.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e4e5e3",
+          "trim": "#23272b",
+          "glass": "#4a6d86",
+          "bay": 4.6,
+          "ends": [
+            0.8,
+            0.8
+          ],
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#b9bfc4"
+            },
+            {
+              "height": 1.8,
+              "kind": "blank",
+              "over": 0.6
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ],
+              "over": 0
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3c06da4c": {
+      "name": "Hui Seng Building",
+      "address": "38 Carpenter Street",
+      "front": "A front of brown-grey tiles: plain on the left, and on the right bands of upright-ended brown slats above and below a strip of windows on each storey. A dark glass way in with potted trees on both sides.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/199/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info"
+      ],
+      "height": 18.4,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#8f877b",
+          "trim": "#6d6358",
+          "glass": "#7d8d8b",
+          "finish": "tiles",
+          "sections": [
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "times": 4,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "3/4",
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "lobby",
+                  "glass": "#2f3331",
+                  "trim": "#4a4640"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.3,
+                    "sill": 0.1
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 0.9,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.3,
+                    "sill": 0.1
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 0.9,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.3,
+                    "sill": 0.1
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 0.9,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                },
+                {
+                  "height": 1.5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.3,
+                    "sill": 0.1
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 0.9,
+                  "kind": "louvres",
+                  "wall": "#7a6c60"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "249b2023": {
+      "address": "39 Carpenter Street",
+      "front": "A cream walk-up of five storeys with rows of green-blue windows in white frames between two flat piers, over a black shop front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/199/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#d9d3c3",
+          "trim": "#efeee8",
+          "glass": "#7fa79f",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#26282a"
+            },
+            {
+              "height": 3.5,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 5.0,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                2
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e0e96690": {
+      "address": "41 Carpenter Street",
+      "front": "Wrapped for building works in July 2023, so its front is a guess: a plain cream walk-up of four storeys with shuttered windows, like its neighbour.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1801/track-info"
+      ],
+      "height": 16.5,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#d8d2c4",
+          "trim": "#efede6",
+          "glass": "#6f7a78",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.2
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cfd3cc"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "47c140e8": {
+      "name": "Jayleen 1918 Hotel",
+      "address": "42 Carpenter Street",
+      "front": "An ornate old block in cream, two wide shop bays. Each upper storey has three tall windows a bay with white slatted shutters, between fluted pilasters under garlands and a heavy cornice. Dark red awnings over arcades with steps at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1801/track-info"
+      ],
+      "height": 17.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#cfc4b0",
+          "trim": "#e9e2d2",
+          "glass": "#dedbd0",
+          "bay": 1.9,
+          "ends": [
+            0.7,
+            0.7
+          ],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.2,
+            "colour": "#ddd3c0",
+            "every": 3
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.4,
+              "bay": 5.4,
+              "canopy": 1.4
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.5,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                8
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#e9e2d2",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.5,
+          "colour": "#e9e2d2"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7ce3ff70": {
+      "address": "43 Carpenter Street",
+      "front": "A corner block of five storeys in pinkish brown granite: square piers from the pavement to the top, three tall bays of black glass between them, and a deep entrance with steps under a dark board.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1801/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info"
+      ],
+      "height": 18.4,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#a5877a",
+          "trim": "#2c2b2c",
+          "glass": "#3b4147",
+          "finish": "stone",
+          "bay": 4.4,
+          "ribs": {
+            "wide": 0.9,
+            "out": 0.4,
+            "colour": "#a5877a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.4,
+              "back": "wall",
+              "wall": "#4a3b36"
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "aa471c6a": {
+      "name": "21 Carpenter, old part",
+      "address": "21 Carpenter Street",
+      "front": "A block of four storeys from 1936 with a rounded corner and a shallow tiled roof: rows of tall white windows with small panes between flat pilasters, over an open walkway. It was being repaired and still bare grey plaster in July 2023; the finished colour is a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info"
+      ],
+      "height": 16.5,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#cfcdc6",
+          "trim": "#e8e7e1",
+          "glass": "#55605f",
+          "bay": 2.9,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.2,
+            "colour": "#d9d7d0",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.6,
+              "bay": 5.8
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "ledge": {
+                "out": 0.2,
+                "high": 0.15,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ca16f22f": {
+      "name": "21 Carpenter, new part",
+      "address": "21 Carpenter Street",
+      "front": "The new hotel block behind the old one, plain and grey in July 2023; its later front of bronze-green metal panels is a guess.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#7d8274",
+          "trim": "#5f6458",
+          "glass": "#4a5450",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8c5c3547": {
+      "address": "16 Carpenter Street",
+      "front": "A white block of four storeys with a curved front: long strips of green glass split by orange-yellow posts, and white balustrades in a Chinese lattice. Dark red walls with round moon-gate openings behind the covered way. Its side to the lane is plain dark grey plaster with small windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info"
+      ],
+      "height": 16.6,
+      "floors": 4,
+      "design": [
+        {
+          "faces": "Carpenter Street",
+          "wall": "#e6e7e3",
+          "trim": "#eeeeea",
+          "glass": "#3f7a68",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.6,
+              "back": "wall",
+              "wall": "#6a2620"
+            },
+            {
+              "height": 1.0,
+              "kind": "blank"
+            },
+            {
+              "height": 2.9,
+              "kind": "strip",
+              "window": {
+                "high": 2.3,
+                "sill": 0.2
+              },
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "openings",
+              "window": {
+                "wide": 3.9,
+                "high": 0.7,
+                "sill": 0.15
+              },
+              "panes": [
+                8,
+                1
+              ]
+            },
+            {
+              "height": 2.9,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.2
+              },
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "openings",
+              "window": {
+                "wide": 3.9,
+                "high": 0.7,
+                "sill": 0.15
+              },
+              "panes": [
+                8,
+                1
+              ]
+            },
+            {
+              "height": 2.9,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.2
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.12,
+            "colour": "#d79a2f",
+            "every": 1
+          }
+        },
+        {
+          "wall": "#8b8e92",
+          "trim": "#a4a7aa",
+          "glass": "#4a5458",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.3,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1c8bc021": {
+      "address": "18 Carpenter Street",
+      "front": "A narrow front of five storeys in beige plaster with one wide dark window of four panes on each storey, over an entrance in polished red-brown granite.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 17.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cbbcab",
+          "trim": "#2f3032",
+          "glass": "#3f474b",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "lobby",
+              "wall": "#5a2f28",
+              "glass": "#26282a"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "936152bb": {
+      "address": "19 Carpenter Street",
+      "front": "A brown walk-up of five storeys with deep stepped window bays and small balconies in the shade.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/195/track-info",
+        "2023-07 https://kartaview.org/details/8334313/197/track-info"
+      ],
+      "height": 17.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#8d7566",
+          "trim": "#a08876",
+          "glass": "#4d5a55",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.4,
+                "high": 2.5,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.6,
+                "colour": "#93796a"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "643ac19c": {
+      "name": "Hotel Conforto",
+      "address": "20 Carpenter Street",
+      "front": "A dark brown front of four storeys: two groups of white windows on each storey under thin projecting ledges, over a glass entrance with palms in pots.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/197/track-info",
+        "2023-07 https://kartaview.org/details/8334313/199/track-info"
+      ],
+      "height": 16.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#6a5146",
+          "trim": "#e8e6e0",
+          "glass": "#6a7472",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#4a3a33"
+            },
+            {
+              "height": 3.9,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.3,
+                "colour": "#5a443b",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e12d0d26": {
+      "name": "15 Carpenter Street",
+      "address": "15 Carpenter Street",
+      "front": "A white block of five storeys: a grid of thin white fins and ledges with strips of blue-green glass, a navy board across the front, clear shop glass below and a narrow white end with small windows. The wall to the car park is plain white.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/197/track-info",
+        "2023-07 https://kartaview.org/details/8334313/199/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1799/track-info"
+      ],
+      "height": 17.4,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Carpenter Street"
+          ],
+          "wall": "#e9eae7",
+          "trim": "#f0f0ec",
+          "glass": "#4f8ea3",
+          "sections": [
+            {
+              "wide": "4/5",
+              "bay": 4.2,
+              "ribs": {
+                "wide": 0.2,
+                "out": 0.45,
+                "colour": "#eeeeea",
+                "every": 1
+              },
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby",
+                  "glass": "#6f7d7c"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "blank",
+                  "wall": "#24345c"
+                },
+                {
+                  "height": 3.15,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.8,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.15,
+                    "at": "top"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 2.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 1.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.15,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.2,
+                    "high": 1.4,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "12adb599": {
+      "address": "New Bridge Road and Carpenter Street",
+      "front": "A dark grey block of six storeys with a rounded corner and long strips of windows round it. The ground floor was boarded up in July 2023.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1789/track-info",
+        "2023-07 https://kartaview.org/details/8334313/195/track-info"
+      ],
+      "height": 18.6,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#4d4f53",
+          "trim": "#3c3e42",
+          "glass": "#7e93a3",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "shops",
+              "wall": "#3c3e42"
+            },
+            {
+              "height": 2.94,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fa5d84e4": {
+      "name": "CMO Building",
+      "address": "South Bridge Road and Carpenter Street",
+      "front": "A white corner block of four storeys from the 1930s or 1940s with a cut corner, green ribs between small windows over its door, long thin pale green ledges over groups of dark windows with small panes, and plain walls with wide openings at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1692/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1695/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1801/track-info"
+      ],
+      "height": 16.2,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Carpenter Street",
+            "South Bridge Road"
+          ],
+          "wall": "#e7e6df",
+          "trim": "#f0efe9",
+          "glass": "#4d5a5c",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.18,
+                "at": "top",
+                "colour": "#a9c4b4"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#e7e6df",
+          "trim": "#f0efe9",
+          "glass": "#4d5a5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.7,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c1d7bb6a": {
+      "name": "Kingly Building",
+      "address": "South Bridge Road and Carpenter Street",
+      "front": "A corner block of six storeys clad in large white tiles with dark joints, with a cut corner. Four or five green windows a storey towards both streets, few small ones towards the car park. The ground floor is dark brown stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334281/1692/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1801/track-info"
+      ],
+      "height": 19,
+      "floors": 6,
+      "design": [
+        {
+          "faces": [
+            "north-west"
+          ],
+          "wall": "#dcdee0",
+          "trim": "#8f9496",
+          "glass": "#4a5c5a",
+          "finish": "tiles",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "wall": "#4a3631"
+            },
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 0.8,
+                "sill": 1.2
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdee0",
+          "trim": "#7c8a88",
+          "glass": "#4f8478",
+          "finish": "tiles",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops",
+              "wall": "#4a3631"
+            },
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

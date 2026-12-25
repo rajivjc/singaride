@@ -90,6 +90,17 @@ const PAGES: Record<District, Entry[]> = {
     ['duxton-hill', 'Duxton Hill', 1.27943, 103.84370, 60, 'A quiet street of restored shophouses.'],
     ['pinnacle', 'Pinnacle@Duxton', 1.27727, 103.84206, 90, 'Seven tall blocks of flats, joined by bridges in the sky.'],
   ],
+  toapayoh: [
+    ['dragon', 'Dragon Playground', 1.33199, 103.85433, 60, 'An orange dragon with slides for a neck and a tunnel of hoops for a body.'],
+    ['hdb-hub', 'HDB Hub', 1.33253, 103.84929, 90, 'Two green glass towers over the square in the middle of the town.'],
+    ['park-tower', 'Town Park Lookout Tower', 1.33058, 103.84867, 80, 'A thin white tower with eight sides at the top, among trees and ponds.'],
+    ['stadium', 'Toa Payoh Sports Centre', 1.33029, 103.85157, 80, 'A round hall on slanting legs, beside a stadium with a running track.'],
+    ['shuang-lin', 'Shuang Lin Monastery', 1.33010, 103.85730, 90, 'Courtyards behind a tall gate, and a pagoda of seven storeys.'],
+    ['kaliamman', 'Vairavimada Kaliamman Temple', 1.33506, 103.85908, 60, 'A carved wall and a gate tower, all in the colour of sand.'],
+    ['muhajirin', 'Masjid Muhajirin', 1.34299, 103.85206, 75, 'A mosque with red roofs and a green pointed window, on Braddell Road.'],
+    ['lorong-5', 'Lorong 5 Food Centre', 1.33602, 103.85296, 65, 'Food stalls under round brown arches.', 'hawker'],
+    ['lorong-8', 'Lorong 8 Food Centre', 1.34026, 103.85440, 75, 'Four long roofs in a row, with food stalls by the road and a market behind.', 'hawker'],
+  ],
 };
 
 export const PAGE_IDS = Object.keys(DISTRICTS) as District[];

@@ -1,6 +1,7 @@
 import { Refused } from '../core/download.ts';
 import type { LayerSpec } from '../core/module.ts';
 import { TILE_SIZE, inGrid, parseTileId, tileId, tileOrigin, worldToTile } from './grid.ts';
+import { sees, type Look } from './look.ts';
 import type { Source } from './packs.ts';
 import { TILE_VERSION, type LayerIndex, type Tile } from './tilefile.ts';
 
@@ -31,8 +32,10 @@ const SMALL = 400;
 const LOOK_AGAIN = 2;
 /** At the same distance this layer goes first, because the ride starts when the ground is there. */
 const FIRST = 'ground';
-/** Metres. What `early` names comes after everything that is nearer than this. */
+/** Metres. What `early` names and what is in the first view comes after everything that is nearer than this. */
 const EARLY = 60;
+/** Metres. Behind someone who looks at the first view, too, this much is there when they turn round. */
+const BEHIND = 120;
 /** On a slow computer frames are long and few, so this share of them goes to new tiles, up to so many milliseconds. */
 const SHARE = 0.1;
 const MOST = 60;
@@ -47,6 +50,8 @@ interface Entry {
   ty: number;
   state: 'waiting' | 'fetching' | 'fetched' | 'ready' | 'failed';
   distance: number;
+  /** In the first view. */
+  seen: boolean;
   tries: number;
   retryAt: number;
   tile?: Tile;
@@ -88,6 +93,9 @@ export class Streamer {
    * the first view looks at from far away. Streets in between would come long before it.
    */
   early: ReadonlySet<string> = new Set();
+  private looks: readonly Look[] = [];
+  /** Metres at which a layer is too small to see. */
+  private lost: Readonly<Record<string, number>> = {};
   /** When tiles were last put in, and the milliseconds since the time before. */
   private builtAt = Infinity;
   private frame = 0;
@@ -150,10 +158,37 @@ export class Streamer {
     })));
   }
 
-  /** Whether the closest surroundings and what is in `early` are there, as far as they can be. */
+  /**
+   * Someone looks from here first, so what they see comes before the rest. `lost` says from how many metres on
+   * a layer is too small to be missed. Call it with no looks once the ride goes on.
+   */
+  lookFirst(looks: readonly Look[], lost: Readonly<Record<string, number>> = {}): void {
+    this.looks = looks;
+    this.lost = lost;
+    for (const e of this.entries.values()) e.seen = this.inFirstView(e);
+  }
+
+  private inFirstView({ layer, tx, ty }: Pick<Entry, 'layer' | 'tx' | 'ty'>): boolean {
+    return this.looks.some((look) => {
+      const away = distanceToTile(look.x, look.z, tx, ty);
+      return away <= BEHIND || (away < (this.lost[layer] ?? Infinity) && sees(look, tx, ty));
+    });
+  }
+
+  /** The closest surroundings, what is in `early` and what `lookFirst` sees: how many tiles, and how many are there as far as they can be. */
+  get firstView(): { ready: number; all: number } {
+    const wanted = [...this.entries].filter(([key, e]) => e.distance <= EARLY || e.seen || this.early.has(key));
+    return { all: wanted.length, ready: wanted.filter(([, { state }]) => state === 'ready' || state === 'failed').length };
+  }
+
   get firstViewReady(): boolean {
-    const wanted = [...this.entries].filter(([key, e]) => e.distance <= EARLY || this.early.has(key));
-    return wanted.length > 0 && wanted.every(([, { state }]) => state === 'ready' || state === 'failed');
+    const { ready, all } = this.firstView;
+    return all > 0 && ready === all;
+  }
+
+  /** Whether the first view has any of a layer. */
+  inFirst(layer: string): boolean {
+    return [...this.entries.values()].some((e) => e.layer === layer && e.seen);
   }
 
   /** Centre of the closest tile that a layer has. */
@@ -214,7 +249,7 @@ export class Streamer {
           if (!tiles.has(id) || this.entries.has(key)) continue;
           const distance = distanceToTile(x, z, tx, ty);
           if (distance > radius) continue;
-          this.entries.set(key, { layer, tx, ty, distance, state: 'waiting', tries: 0, retryAt: 0 });
+          this.entries.set(key, { layer, tx, ty, distance, seen: this.inFirstView({ layer, tx, ty }), state: 'waiting', tries: 0, retryAt: 0 });
         }
       }
     }
@@ -227,8 +262,9 @@ export class Streamer {
 
   private inState(state: Entry['state']): Entry[] {
     const { early } = this;
+    // Among themselves, the ones that go early go by distance too.
     const turn = (e: Entry): number =>
-      e.distance > EARLY && early.has(`${e.layer}/${tileId(e.tx, e.ty)}`) ? EARLY : e.distance;
+      e.distance > EARLY && (e.seen || early.has(`${e.layer}/${tileId(e.tx, e.ty)}`)) ? EARLY + e.distance / 1e5 : e.distance;
     return [...this.entries.values()].filter((e) => e.state === state).sort(
       (a, b) => turn(a) - turn(b) || Number(b.layer === FIRST) - Number(a.layer === FIRST),
     );

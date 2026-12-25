@@ -19,6 +19,7 @@ const SMALL = '#ffd7a4';
 const PARK = '#ffdfb8';
 const SHOP = '#ffe8cb';
 const STATION = '#f6f3ea';
+const FLOODLIGHT = '#eef3ff';
 
 interface Lamp {
   /** Height of the lamp and how far it stands out in front of its pole. */
@@ -48,6 +49,8 @@ const PROMENADE = {
 const TALL = 5;
 
 const SHOP_POOL = light(SHOP, 1.15);
+/** White tubes under blocks of flats burn all night. */
+const TUBE = light('#f2f0e4', 0.9);
 const TABLE = light('#ffcf96', 0.7);
 /** Low lamps by the paths. Their posts are too small to matter, but walking there in the dark would feel wrong. */
 const WALK = light('#ffdcb4', 0.48);
@@ -89,6 +92,10 @@ export function lampsIn(tile: Pick<Tile, 'layer' | 'tx' | 'ty' | 'instances' | '
   } else if (tile.layer === 'shopfronts') {
     const shops = (tile.data?.['shops'] ?? []) as [number, number, number][];
     for (const [x, y, z] of shops) pools.push({ x: x + o.x, z: z + o.z, radius: 3.4, top: y + 3.6, colour: SHOP_POOL });
+  } else if (tile.layer === 'building-details') {
+    // Tubes on the ceilings of void decks, as x, y and z.
+    const glow = (tile.data?.['glow'] ?? []) as number[];
+    for (let i = 0; i < glow.length; i += 3) pools.push({ x: glow[i]! + o.x, z: glow[i + 2]! + o.z, radius: 4.6, top: glow[i + 1]! + 0.3, colour: TUBE });
   } else if (tile.layer === 'promenade') {
     const list = (tile.data?.['lamps'] ?? []) as (number | number[])[];
     const at = list.flat();
@@ -102,6 +109,12 @@ export function lampsIn(tile: Pick<Tile, 'layer' | 'tx' | 'ty' | 'instances' | '
     // Under the roofs of station entrances and overhead bridges: x, y, z, radius and strength.
     for (const [x, y, z, radius, strength] of (tile.data?.['lamps'] ?? []) as [number, number, number, number, number][]) {
       pools.push({ x: x + o.x, z: z + o.z, radius, top: y + 0.3, colour: light(STATION, strength) });
+    }
+  } else if (tile.layer === 'sports') {
+    // Floodlights: x, y, z, radius and strength of the light on the ground, and size of the glow. Either may be 0.
+    for (const [x, y, z, radius, strength, size] of (tile.data?.['lamps'] ?? []) as [number, number, number, number, number, number][]) {
+      if (radius) pools.push({ x: x + o.x, z: z + o.z, radius, top: y, colour: light(FLOODLIGHT, strength) });
+      if (size) halos.push({ x: x + o.x, y, z: z + o.z, size, colour: light(FLOODLIGHT, 3.2) });
     }
   } else if (tile.layer === 'river-details') {
     // Lanterns and bulbs hang over the tables on the quays. Four numbers a seat, about four seats a table.
@@ -151,7 +164,9 @@ function listStill(at: { x: number; z: number }, world: TiledWorld): void {
   }
   for (const halo of beacons) still.add(halo);
   for (const halo of helix) still.add(halo);
-  for (const [x, y, z] of skypark as [number, number, number][]) still.add({ x, y, z, size: 4, colour: SKYPARK });
+  for (const [x, y, z] of skypark as [number, number, number][]) {
+    if (stands(x, z)) still.add({ x, y, z, size: 4, colour: SKYPARK });
+  }
   const { x, z } = listedAt;
   for (const { pools, halos } of tiles.values()) {
     for (const pool of pools) {

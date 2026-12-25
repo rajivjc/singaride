@@ -95,3 +95,16 @@ test('a file that keeps failing while others arrive is given up', async () => {
   }
   expect(await bad).toBe('given up');
 });
+
+test('what may come last waits until a shared view is there', async () => {
+  const urls: unknown[] = [];
+  const d = new Downloads({ fetch: async (url) => (urls.push(url), new Response('here')), now: () => Date.now() });
+  await d.file('early.mp3', { priority: 'last' });
+  const goOn = d.holdLast();
+  const sound = d.file('sound.mp3', { priority: 'last' });
+  await d.file('signs.webp', { priority: 'low' });
+  expect(urls).toEqual(['early.mp3', 'signs.webp']);
+  goOn();
+  await sound;
+  expect(urls).toEqual(['early.mp3', 'signs.webp', 'sound.mp3']);
+});

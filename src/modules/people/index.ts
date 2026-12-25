@@ -3,11 +3,13 @@ import type { AppModule } from '../../core/module.ts';
 import { SUN_DIRECTION } from '../../look/sky.ts';
 import { View } from '../../world/view.ts';
 import { streetClock } from '../street/clock.ts';
+import { BallView } from './ball.ts';
 import { People, type Person } from './crowd.ts';
 import { PeopleView, SHADOW_REACH } from './draw.ts';
 
 let people: People | null = null;
 let view: PeopleView | null = null;
+let football: BallView | null = null;
 const facing = new Vector3();
 const sight = new View();
 const seen: boolean[] = [];
@@ -24,7 +26,8 @@ export default {
     const drawn = new PeopleView(SUN_DIRECTION);
     people = crowd;
     view = drawn;
-    scene.add(drawn.group);
+    football = new BallView();
+    scene.add(drawn.group, football.mesh);
     events.on('tile-loaded', (tile) => crowd.addTile(tile));
     events.on('tile-unloaded', ({ layer, tx, ty }) => crowd.removeTile(layer, tx, ty));
     const suit = (): void => {
@@ -42,6 +45,7 @@ export default {
     people.update(dt, rider, streetClock.now);
     camera.getWorldDirection(facing);
     const { x, y, z } = camera.position;
+    football?.show(people.balls(), x, z, dt);
     // Two metres more, for a bicycle and for arms.
     sight.aim(camera, 2);
     shown.length = 0;
@@ -61,6 +65,7 @@ export default {
       away.push(from(p));
       seen.push(sight.has(p.x, p.z));
     }
+    view.finest = still;
     view.show(shown, away, seen);
   },
 } satisfies AppModule;

@@ -69,13 +69,17 @@ npm install --prefix tools/shopfronts/art
 node tools/shopfronts/art/bake.ts
 ```
 
-This needs Playwright with Chromium, because Tamil letters must be shaped by a browser. Commit the new `art.webp` and `widths.ts`. The sheet has room for `HALVES` names and trades together, and all of those places are used. The two rows for upright boards are full too: they also hold the pictures for market stalls and words for building names.
+This needs Playwright with Chromium, because Tamil letters must be shaped by a browser. Commit the new `art.webp` and `widths.ts`. The sheet has room for `HALVES` names and trades together, and all of those places are used. The two rows for upright boards are full too: they also hold the pictures for market stalls and words for building names. The last 15 places are a little smaller, and lie where the rooms leave space. Trades after the first `UPRIGHTS` have no upright board, so only the housing estates use them.
 
 All names are invented, with no real brands. The fonts are under the SIL Open Font License 1.1. The interiors, menus and goods are drawn by the code in `art/paint.js`.
 
 The picture sheet reaches the graphics card one strip a frame. Until all 64 strips are there, a
 stand-in an eighth of its size is shown, and signs and shelves look blurred. A script that steps
 the app for pictures must let the browser work between frames (await a timer), for at least 200.
+
+## Housing estates
+
+Shops of the quarter `heartland`, which is everywhere in Toa Payoh and under every HDB block, look different from those downtown. Every board is a lit plastic box as long as its shop (`ESTATE_LOOKS`), frames are aluminium or painted steel, and nothing hangs out over the road but an awning here and there. A trade with an empty `in` is never picked by chance: ask for it by name, as the hawker stalls do.
 
 ## What stops the bike
 

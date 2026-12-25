@@ -2,7 +2,7 @@
  * Shops for the ground floor of any building. Call `shop` for one unit or
  * `shopRow` for a stretch of wall. See README.md.
  */
-import { ROOM_VARIANTS, halfCell, smallCell, uprightCell, wideCell, type Cell, type RoomName, type Small } from '../../src/modules/shopfronts/atlas.ts';
+import { ROOM_VARIANTS, halfCell, smallCell, UPRIGHTS, uprightCell, wideCell, type Cell, type RoomName, type Small } from '../../src/modules/shopfronts/atlas.ts';
 import { svy21ToWgs84, worldToSvy21 } from '../../src/world/grid.ts';
 import { HOUSE_FIRSTS, HOUSE_KINDS, NAMES, TRADES, makeShop, tradeFirst, type Front, type Name, type Quarter, type Shop, type Trade } from './catalogue.ts';
 import type { City } from '../buildings/city.ts';
@@ -95,6 +95,8 @@ export interface Bay {
 }
 
 const WOODS = ['#2f5d50', '#2c4a6b', '#6b3a2a', '#7d2f2a', '#3f7f7a', '#4a4f54', '#8a6a3a'];
+/** Painted steel and bare aluminium, in the housing estates. */
+const FRAMES = ['#8d9294', '#b4b7b3', '#4a4f54', '#3d566b', '#7a7f7c'];
 const CANVAS = ['#a83a30', '#2f6a55', '#2f5580', '#c08a2e', '#7a4468', '#c0623c'];
 const RISERS: Small[] = ['tiles-green', 'tiles-pink', 'tiles-blue'];
 const WHITE = '#ffffff';
@@ -118,6 +120,8 @@ const QUARTERS: [Quarter, number, number, number, number][] = [
   ['quays', 1.2848, 103.8482, 1.2882, 103.8520],
   ['quays', 1.2878, 103.8425, 1.2922, 103.8482],
   ['chinatown', 1.2755, 103.8390, 1.2865, 103.8482],
+  // Toa Payoh.
+  ['heartland', 1.3220, 103.8300, 1.3530, 103.8800],
 ];
 /** The mix of trades at a place in the world. */
 export function quarterAt(x: number, z: number): Quarter {
@@ -154,17 +158,18 @@ export function choose(quarter: Quarter, roll: (n: number) => number, x: number,
   const sign = (n: Name): number => away(`${n.id}/${trade.id}`);
   const list = unused.length ? unused
     : [...names].sort((a, b) => away(b.id) - away(a.id)).slice(0, 7).sort((a, b) => (sign(b) === sign(a) ? 0 : sign(b) - sign(a))).slice(0, 1);
-  return makeShop(NAMES.find((n) => second && n.id === first) ?? pick(list, roll(14)), trade, roll(15));
+  return makeShop(NAMES.find((n) => second && n.id === first) ?? pick(list, roll(14)), trade, roll(15), quarter === 'heartland');
 }
 
-/** Splits a wall into units and puts a shop in each. */
-export function shopRow(site: ShopSite, bay: Bay, unit = 5.6): void {
+/** Splits a wall into units and puts a shop in each. `taken` is a stretch, in metres from `a`, that has another sign over the shops, so those there get no board. */
+export function shopRow(site: ShopSite, bay: Bay, unit = 5.6, taken?: readonly [number, number]): void {
   const length = Math.hypot(bay.b[0] - bay.a[0], bay.b[1] - bay.a[1]);
   const n = Math.max(1, Math.round(length / unit));
   const between = (p: P, q: P, t: number): P => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
   for (let i = 0; i < n; i++) {
     const cutOut = (p: P, q: P): { a: P; b: P } => ({ a: between(p, q, i / n), b: between(p, q, (i + 1) / n) });
-    shop(site, { ...bay, key: `${bay.key}/${i}`, ...cutOut(bay.a, bay.b), ...(bay.pillars ? { pillars: { ...bay.pillars, last: i === n - 1 } } : {}), ...(bay.street ? { street: cutOut(bay.street.a, bay.street.b) } : {}) });
+    const free = !taken || (length * (i + 1)) / n <= taken[0] || (length * i) / n >= taken[1];
+    shop(site, { ...bay, ...(free ? {} : { board: false }), key: `${bay.key}/${i}`, ...cutOut(bay.a, bay.b), ...(bay.pillars ? { pillars: { ...bay.pillars, last: i === n - 1 } } : {}), ...(bay.street ? { street: cutOut(bay.street.a, bay.street.b) } : {}) });
   }
 }
 
@@ -316,24 +321,33 @@ export function shop(site: ShopSite, bay: Bay): Shop | null {
     return chosen;
   }
 
-  const wood = bay.wood ?? pick(WOODS, roll(1));
+  const estate = quarter === 'heartland';
+  // Nobody has old timber doors under a block of flats.
+  const kept: Shop = estate && chosen.front === 'timber' ? { ...chosen, front: 'glazed' } : chosen;
+  const wood = bay.wood ?? pick(estate ? FRAMES : WOODS, roll(1));
   const state = bay.shop ? 'trading' : stateOf(roll(2), chosen);
-  if (state !== 'shut') site.open?.push([cm(x + site.dx), cm(bay.floor), cm(z + site.dz), chosen.room, chosen.front]);
+  if (state !== 'shut') site.open?.push([cm(x + site.dx), cm(bay.floor), cm(z + site.dz), chosen.room, estate && chosen.front === 'timber' ? 'glazed' : chosen.front]);
   const deep = bay.street ? Math.abs(depth(bay.a, bay.street.a, bay.street.b)) : 0;
   const shade = bay.street && deep > 1 ? underRoof(bay, bay.street, deep) : null;
   site.shops.shade = site.goods.shade = shade;
-  facade(door, door.on(site.goods), bay, chosen, wood, state, roll);
+  facade(door, door.on(site.goods), bay, kept, wood, state, roll);
 
   const front = bay.street ? new Frame(site.shops, bay.street.a, bay.street.b) : door;
   const face = bay.street ? 0 : 0.1;
   if (bay.street) {
-    if (deep > 1) walkway(door, door.on(site.goods), bay, deep, roll);
+    if (deep > 1) walkway(door, door.on(site.goods), bay, deep, estate, roll);
     if (deep > 1.4) putGoods(door.on(site.goods), bay.floor, bay.head, deep, chosen, state === 'shut', roll, site);
   }
   site.shops.shade = site.goods.shade = null;
 
   if (bay.pillars) pillars(front, bay, bay.pillars, roll);
   const close = front.on(site.goods);
+  if (estate) {
+    if (bay.board !== false) estateBoard(front, bay.head, face, chosen, roll);
+    if (!bay.flush && front.length > 2.5 && roll(11) < 0.28) awning(front, 0.5, front.length - 0.5, bay.head - 0.06, face, pick(CANVAS, roll(12)), roll);
+    if (bay.street && deep > 1.4 && roll(203) < 0.6) walkSign(close, bay.head, chosen, roll(204));
+    return chosen;
+  }
   // One sign is usual. Some shops have another, more of them in the streets of shops.
   const more = roll(9) / (quarter === 'lanes' ? 0.3 : 0.6);
   const extra = more < 1 ? pick(['upright', 'pillar', 'walk', 'beside'] as const, more) : null;
@@ -364,7 +378,7 @@ function closedHouse(site: ShopSite, bay: Bay, door: Frame, roll: (n: number) =>
     plate(door, shop, (door.length - tall * ratio) / 2, bay.floor + 2.54, tall, 0.05, 0.1);
   }
   if (covered) {
-    walkway(door, close, bay, deep, roll);
+    walkway(door, close, bay, deep, false, roll);
     if (deep > 1.8 && roll(61) < 0.35) barTables(close, bay.floor, deep, holesIn(door.length, roll, bay.arched || undefined).filter((h) => h.kind === 'window').map((h) => (h.s0 + h.s1) / 2), roll, site);
   }
   site.shops.shade = site.goods.shade = null;
@@ -432,11 +446,12 @@ function underRoof(bay: Bay, street: { a: P; b: P }, deep: number): (p: V3) => n
 }
 
 /** The ceiling and the tiled floor of the covered walk. */
-function walkway(f: Frame, close: Frame, bay: Bay, deep: number, roll: (n: number) => number): void {
+function walkway(f: Frame, close: Frame, bay: Bay, deep: number, estate: boolean, roll: (n: number) => number): void {
   const plaster: Coat = { colour: pick(['#cdc6b4', '#c2bfae', '#cfc2a4', '#b9bdb2'], roll(205)) };
   for (const [o0, o1] of [[0, deep * 0.6], [deep * 0.6, deep - 0.02]] as const) f.under(0, f.length, o0, o1, bay.head - 0.025, plaster);
   const n = Math.max(1, Math.round(f.length / 1.7));
-  const tiles = art(wideCell(roll(206) < (bay.quarter === 'kampong-glam' || bay.quarter === 'little-india' ? 0.6 : 0.88) ? 'walk-red' : 'walk-cement'));
+  const red = roll(206) < (estate || bay.quarter === 'kampong-glam' || bay.quarter === 'little-india' ? 0.6 : 0.88);
+  const tiles = estate && !red ? art(smallCell('marble'), { colour: '#b9b5ab' }) : art(wideCell(red ? 'walk-red' : 'walk-cement'));
   for (let i = 0; i < n; i++) for (const row of [0, 1]) close.top((f.length * i) / n, (f.length * (i + 1)) / n, (deep * row) / 2, (deep * (row + 1)) / 2, bay.floor + 0.02, tiles);
 }
 
@@ -577,14 +592,15 @@ function facade(f: Frame, close: Frame, bay: Bay, shop: Shop, wood: string, stat
   }
 }
 
-/** The two halves of a name board, left to right, cut to the lettering, and how wide the whole is for its height. */
-function halves(shop: Shop): { cells: [Cell, Cell]; split: number; ratio: number } {
+/** The two halves of a name board, left to right, cut to the lettering, and how wide the whole is for its height. `ends` are empty board, to its left and right. */
+function halves(shop: Shop): { cells: [Cell, Cell]; ends: [Cell, Cell]; split: number; ratio: number } {
   const [n, t] = [NAMES.indexOf(shop.name), NAMES.length + TRADES.indexOf(shop.trade)];
   const [i, j] = tradeFirst(shop.family) ? [t, n] : [n, t];
   // The lettering of the left half ends at the seam, and that of the right half starts there.
   const cells: [Cell, Cell] = [cut(halfCell(i), 1 - WIDTHS[i]!, 0, 1, 1), cut(halfCell(j), 0, 0, WIDTHS[j]!, 1)];
   const [[, , w0, h], [, , w1]] = cells;
-  return { cells, split: w0 / (w0 + w1), ratio: (w0 + w1) / h };
+  const ends: [Cell, Cell] = [cut(halfCell(i), 0, 0, Math.min(0.1, 1 - WIDTHS[i]!) + 0.01, 1), cut(halfCell(j), Math.max(0.9, WIDTHS[j]!) - 0.01, 0, 1, 1)];
+  return { cells, ends, split: w0 / (w0 + w1), ratio: (w0 + w1) / h };
 }
 const lettered = (shop: Shop, cell: Cell): Coat =>
   art(cell, { colour: shop.board, ink: shop.ink, glow: shop.style === 'lightbox' ? 2 : 0, ...(shop.style === 'enamel' || shop.style === 'lacquer' ? { finish: 'gloss' as const } : {}) });
@@ -592,7 +608,7 @@ const edging = ({ style, board }: Shop): Coat =>
   style === 'lacquer' ? { colour: '#a87c36', finish: 'gloss' } : { colour: style === 'lightbox' ? '#83888a' : style === 'modern' ? '#2b2a28' : shaded(board) };
 
 /** A name board: a box in the colour of its frame, with the lettered halves a little proud of it. */
-function plate(f: Frame, shop: Shop, s0: number, y0: number, tall: number, o0: number, o1: number, back = false): number {
+export function plate(f: Frame, shop: Shop, s0: number, y0: number, tall: number, o0: number, o1: number, back = false): number {
   const { cells, split, ratio } = halves(shop);
   const wide = tall * ratio;
   const edge = Math.min(0.045, tall * 0.08);
@@ -656,6 +672,26 @@ function board(f: Frame, close: Frame, bay: Bay, face: number, shop: Shop, besid
   return false;
 }
 
+/** The board of a shop under a block of flats: a box from one end of the shop to the other, in line with those beside it. */
+function estateBoard(f: Frame, head: number, face: number, shop: Shop, roll: (n: number) => number): void {
+  const { cells, split, ratio, ends } = halves(shop);
+  const [l, r, y0, y1, out] = [0.05, f.length - 0.05, head + 0.02, head + 0.68, face + 0.18];
+  f.box(l, r, face, out, y0, y1, edging(shop), { bottom: true });
+  const [s0, s1, low, high] = [l + 0.03, r - 0.03, y0 + 0.03, y1 - 0.03];
+  const wide = Math.min(s1 - s0, (high - low) * ratio);
+  // A picture of what they sell at one end, where there is room.
+  const aside = shop.menu && s1 - s0 - wide > 1.3;
+  const left = roll(223) < 0.5;
+  const from = aside ? (left ? s0 + 0.12 : s1 - 0.12 - wide) : (s0 + s1 - wide) / 2;
+  // The empty ends of the two pictures fill the rest, so that no seam shows.
+  const at = [s0, from, from + wide * split, from + wide, s1];
+  [ends[0], ...cells, ends[1]].forEach((cell, i) => { if (at[i + 1]! - at[i]! > 0.02) f.front(at[i]!, at[i + 1]!, low, high, out + 0.02, lettered(shop, cell)); });
+  if (aside) {
+    const p = left ? s1 - 0.85 : s0 + 0.1;
+    f.front(p, p + 0.75, low + 0.02, high - 0.02, out + 0.035, art(smallCell(shop.menu!), { glow: 2 }));
+  }
+}
+
 /** A small board across the covered walk, for people on foot. */
 function walkSign(f: Frame, head: number, shop: Shop, t: number): void {
   const { cells, split, ratio } = halves(shop);
@@ -676,14 +712,17 @@ function walkSign(f: Frame, head: number, shop: Shop, t: number): void {
   for (const o of [o1 - 0.15, o1 - wide + 0.15]) f.bar(s, 0.008, o - 0.008, o + 0.008, y + tall, head, { colour: '#3f4245' });
 }
 
-/** The upright board of a trade. */
-const upright = (shop: Shop): Coat => lettered(shop, uprightCell(TRADES.indexOf(shop.trade)));
+/** The upright board of a trade, for those that have one painted. */
+function upright(shop: Shop): Coat | null {
+  const i = TRADES.indexOf(shop.trade);
+  return i < UPRIGHTS ? lettered(shop, uprightCell(i)) : null;
+}
 const SLIM = (() => { const [, , w, h] = uprightCell(0); return w / h; })();
 /** What hangs out over the pavement, where riders coming along the street can see it. */
 function overhead(f: Frame, head: number, face: number, shop: Shop, slung: boolean, hung: boolean, roll: (n: number) => number): void {
   const picture = upright(shop);
   const steel: Coat = { colour: '#4b4f52' };
-  if (hung && f.length > 3) {
+  if (picture && hung && f.length > 3) {
     const tall = 1.1 + roll(230) * 0.45;
     const wide = tall * SLIM;
     const [y, s] = [head + 0.95 + roll(231) * (1.55 - tall), 0.3];
@@ -758,8 +797,10 @@ function awning(f: Frame, s0: number, s1: number, y: number, face: number, colou
 
 /** An upright board on the left pillar. */
 function pillarSign(f: Frame, floor: number, shop: Shop): void {
+  const face = upright(shop);
+  if (!face) return;
   const wide = 0.34;
   const tall = wide / SLIM;
   const s = 0.24;
-  f.box(s - wide / 2, s + wide / 2, 0, 0.07, floor + 1.45, floor + 1.45 + tall, { colour: shop.board }, { bottom: true, face: upright(shop) });
+  f.box(s - wide / 2, s + wide / 2, 0, 0.07, floor + 1.45, floor + 1.45 + tall, { colour: shop.board }, { bottom: true, face });
 }

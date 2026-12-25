@@ -70,6 +70,8 @@ class Walk {
 
 const PLASTIC = ['#b5402e', '#2f6f8f', '#d3a13a', '#3f7f5a'];
 const steel: Coat = { colour: '#6f7476', finish: 'metal' };
+const BRIGHT = ['#c23a34', '#2f78a8', '#3f8f5a', '#e0b83c', '#d9d6cc', '#d9708a'];
+const CLOTHES = ['#a8443c', '#33506e', '#d8d2c2', '#3f6f5a', '#c79a4a', '#2c2f33', '#c98a94', '#6d86a0'];
 const LEAF = ['#3f6b35', '#4f7f40', '#5f8f48', '#35592d'];
 
 /** `deep` is how far it is from the doors to the pillars. People walk along the middle. */
@@ -350,6 +352,56 @@ const PUT: Record<Goods, (spot: Spot) => void> = {
       for (let i = 0; i < 4; i++) f.box(from + 0.06 + i * 0.26, from + 0.27 + i * 0.26, 0.14, 0.38, y + 0.95, y + 1 + roll(110 + i) * 0.12, { colour: ['#8a2f2a', '#2f4f6f', '#c9a860', '#3f5f45'][i]! });
     }
   },
+  /** Fruit, tins and greens as above, and packets over the door. */
+  groceries(spot) {
+    PUT.crates(spot);
+    hung(spot);
+  },
+  /** Pails and basins in stacks, and a rack of small things. */
+  housewares(spot) {
+    const { f, y, roll, walk } = spot;
+    hung(spot);
+    const n = Math.max(1, Math.floor((f.length * 0.4) / 0.46));
+    walk.put(0.35, 0.35 + n * 0.46, 0.1, 0.55, 1);
+    for (let i = 0; i < n; i++) {
+      const [x, , z] = f.at(0.58 + i * 0.46, 0.34, 0);
+      const high = 2 + Math.floor(roll(160 + i) * 4);
+      const [low, wide] = i % 2 ? [0.16, 0.09] : [0.24, 0.13];
+      // One in the other, so only the rims of the upper ones show.
+      for (let k = 0; k < high; k++) {
+        const at = y + k * wide;
+        f.mesh.turned(x, z, [[0.13, at], [0.21, at + low], [0.17, at + low - 0.02], [0, at + 0.06]], 8, { colour: BRIGHT[Math.floor(roll(170 + i * 5 + k) * BRIGHT.length)]!, finish: 'gloss' });
+      }
+    }
+    const [s0, s1] = [f.length * 0.64, f.length - 0.35];
+    walk.put(s0, s1, 0.1, 0.5, 1.7);
+    f.box(s0, s1, 0.1, 0.5, y + 0.05, y + 1.65, steel, { face: art(smallCell('tins')) });
+  },
+  /** Clothes on hangers, on steel rails with wheels. */
+  rails({ f, y, roll, walk }) {
+    for (const [k, [s0, s1]] of ([[0.35, f.length * 0.37], [f.length * 0.63, f.length - 0.35]] as const).entries()) {
+      walk.put(s0, s1, 0.15, 0.6, 1.55);
+      f.box(s0, s1, 0.36, 0.39, y + 1.52, y + 1.55, steel, { bottom: true, back: true });
+      f.box(s0, s1, 0.36, 0.39, y + 0.12, y + 0.15, steel, { back: true });
+      for (const s of [s0, s1 - 0.03]) f.box(s, s + 0.03, 0.36, 0.39, y, y + 1.52, steel, { back: true });
+      const n = Math.max(3, Math.floor((s1 - s0 - 0.1) / 0.15));
+      for (let i = 0; i < n; i++) {
+        const s = s0 + 0.12 + ((s1 - s0 - 0.24) * i) / (n - 1);
+        const [t, shade] = [roll(190 + k * 20 + i), roll(210 + k * 20 + i)];
+        const column = Math.floor(t * 8) / 8 + 0.01;
+        const coat: Coat = shade < 0.6 ? { colour: CLOTHES[Math.floor((shade / 0.6) * CLOTHES.length)]!, finish: 'cloth' } : art(cut(smallCell('cloth'), column, 0, column + 0.1, 0.35), { finish: 'cloth' });
+        const low = y + 0.55 + roll(230 + k * 20 + i) * 0.4;
+        // They hang half turned to whoever comes to the door, and are widest below the shoulders.
+        const [ds, dl] = [k ? 0.16 : -0.16, 0.18];
+        for (const way of [1, -1]) {
+          const at = (part: number, high: number): [number, number, number] => f.at(s + ds * part * way, 0.375 + dl * part * way, high);
+          const [hem, arm, neck] = [0.8, 1, 0.3];
+          f.mesh.quad(at(-hem, low), at(hem, low), at(arm, y + 1.34), at(-arm, y + 1.34), coat);
+          f.mesh.quad(at(-arm, y + 1.34), at(arm, y + 1.34), at(neck, y + 1.5), at(-neck, y + 1.5), coat);
+        }
+      }
+    }
+  },
   bicycles(spot) {
     const { f, roll } = spot;
     for (let i = 0; i < 2; i++) parked(spot, 0.5 + i * (f.length - 2.6), 0.45, BIKES[Math.floor(roll(120 + i) * 4)]!);
@@ -364,6 +416,25 @@ const PUT: Record<Goods, (spot: Spot) => void> = {
     }
   },
 };
+
+/** Bags of snacks, brushes and balls, tied up in a row under the ceiling, above everybody's head. */
+function hung({ f, y, roll }: Spot): void {
+  const [s0, s1, o, top] = [0.45, f.length - 0.45, 0.4, y + 2.42];
+  f.box(s0, s1, o - 0.012, o + 0.012, top, top + 0.024, steel, { bottom: true, back: true });
+  const n = Math.floor((s1 - s0) / 0.3);
+  for (let i = 0; i < n; i++) {
+    const [t, colour] = [roll(260 + i), BRIGHT[Math.floor(roll(290 + i) * BRIGHT.length)]!];
+    const s = s0 + ((s1 - s0) * (i + 0.5)) / n;
+    if (t < 0.14) {
+      const [x, , z] = f.at(s, o, 0);
+      f.mesh.turned(x, z, [[0, top - 0.34], [0.12, top - 0.28], [0.15, top - 0.18], [0.12, top - 0.08], [0, top - 0.02]], 8, { colour, finish: 'gloss' });
+    } else if (t < 0.85) {
+      const [half, low] = [0.08 + (t % 0.1) * 0.5, top - 0.2 - (t % 0.2)];
+      const coat: Coat = t < 0.35 ? art(cut(smallCell('tins'), 0, 0, 0.25, 0.5)) : { colour, finish: 'gloss' };
+      f.box(s - half, s + half, o - 0.03, o + 0.03, low, top - 0.03, coat, { bottom: true, back: true });
+    }
+  }
+}
 
 /** The stackable plastic stool that is everywhere. */
 function stool(f: Frame, x: number, z: number, y: number, colour: string): void {

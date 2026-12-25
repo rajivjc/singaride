@@ -150,7 +150,7 @@ export function createEnvironment(
       light.resize(quality.pick({ low: 1024, medium: 1536, high: 2048 }));
       water.streaks = quality.pick({ low: false, medium: false, high: true });
       water.scale = quality.pick({ low: 0.25, medium: 0.4, high: 0.5 });
-      tooThin.picture = quality.pick({ low: 0.9, medium: 0.5, high: 0.3 });
+      tooThin.picture = quality.pick({ low: 0.9, medium: 0.5, high: 0.5 });
     };
     quality.onChange(suit);
     suit();

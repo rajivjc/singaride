@@ -1,0 +1,5826 @@
+{
+  "street": "Circular Road",
+  "notes": [
+    "One lane one way to the south, with parked cars on one side south of the fork, black iron lamps with two lanterns each, and small street trees on the pavement in front of the bars. Nearly every house has an awning over tables and stools, with green plastic grass, red brick tiles or a dark deck under them.",
+    "Green railings with crossed bars stand along the pavement at South Bridge Road and Upper Circular Road. The kerbs there are painted black and white.",
+    "At the south end a red brick square with planted beds, green-covered tables and big rain trees lies between the last houses and North Canal Road."
+  ],
+  "buildings": {
+    "9bff6cbf": {
+      "name": "Circular House",
+      "address": "1 Circular Road",
+      "front": "A white block of three storeys that bends round the corner. Two bands of narrow upright windows run the whole length in thick rounded black frames, with a plain band between them, over red doors, white sloping piers and a dark red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/893/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1032/track-info"
+      ],
+      "height": 14.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#eceeee",
+          "trim": "#33383c",
+          "glass": "#51626b",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#9c2f22",
+              "bay": 5,
+              "canopy": 2,
+              "trim": "#eceeee"
+            },
+            {
+              "height": 1.3,
+              "kind": "blank"
+            },
+            {
+              "height": 3.0,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.6
+              },
+              "panes": [
+                5,
+                1
+              ]
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.0,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.6
+              },
+              "panes": [
+                5,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "07c6c18f": {
+      "address": "Circular Road, north end",
+      "front": "A small yellow corner shophouse of two storeys with red window frames and a red ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/893/track-info"
+      ],
+      "height": 8.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6d88f",
+          "trim": "#a83328",
+          "glass": "#6d5a52",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#a83328"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1c18a8b7": {
+      "address": "South Bridge Road at the fork with Circular Road",
+      "front": "Pale yellow, two storeys, with a long row of small windows with open red shutters under a tiled roof, over round red pillars and small shops.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/892/track-info",
+        "2023-07 https://kartaview.org/details/8334313/889/track-info"
+      ],
+      "height": 8.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e9dc97",
+          "trim": "#a83328",
+          "glass": "#6d5a52",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#a83328"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#b8372c"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "efe9b75e": {
+      "address": "South Bridge Road at the lane behind Boat Quay",
+      "front": "Half of a bright red front of two storeys with two pointed gables edged in dark green: closed red shutters behind a long balcony with a black iron railing, over red pillars and small shops.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/889/track-info",
+        "2023-07 https://kartaview.org/details/8334313/818/track-info"
+      ],
+      "height": 10.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#b3242c",
+          "trim": "#8f1c24",
+          "glass": "#7d1a22",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#a01f28"
+            },
+            {
+              "height": 4.0,
+              "kind": "balconies",
+              "deep": 0.9,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.35,
+                "colour": "#7d1820"
+              },
+              "panels": "#8f1c24"
+            },
+            {
+              "height": 2.0,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.3,
+          "high": 0.25,
+          "colour": "#24453c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bd550ca7": {
+      "address": "South Bridge Road at the lane behind Boat Quay",
+      "front": "Half of a bright red front of two storeys with two pointed gables edged in dark green: closed red shutters behind a long balcony with a black iron railing, over red pillars and small shops.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/889/track-info",
+        "2023-07 https://kartaview.org/details/8334313/818/track-info"
+      ],
+      "height": 10.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#b3242c",
+          "trim": "#8f1c24",
+          "glass": "#7d1a22",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#a01f28"
+            },
+            {
+              "height": 4.0,
+              "kind": "balconies",
+              "deep": 0.9,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.35,
+                "colour": "#7d1820"
+              },
+              "panels": "#8f1c24"
+            },
+            {
+              "height": 2.0,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.3,
+          "high": 0.25,
+          "colour": "#24453c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "919f0082": {
+      "address": "East side of Circular Road",
+      "front": "White, two storeys, with a black-framed strip of narrow windows between white ledges and black trim along the sloping roof edge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1032/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eaecec",
+          "trim": "#3b4146",
+          "glass": "#55626a",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#4d5256",
+              "trim": "#eaecec",
+              "bay": 4.6
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.6
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#f2f3f3",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2964d47c": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys: dark wine-red panes in a wide window, a grey fence of metal on the roof terrace, and a red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1032/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e3e6e6",
+          "trim": "#6b2f33",
+          "glass": "#4b3336",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#7a3a34"
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                8,
+                3
+              ]
+            },
+            {
+              "height": 3.4,
+              "kind": "blank",
+              "wall": "#8d9497"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7ca1be65": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with a wide window of blue panes on the first floor, a black board on the second and a row of small posts at the top. A black awning over tables.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#eceeec",
+          "trim": "#d9dcda",
+          "glass": "#5b8fa6",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.8,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                2
+              ]
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "wall": "#3a3d42",
+              "window": {
+                "high": 1.0,
+                "sill": 1.6
+              },
+              "panes": [
+                5,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d7fa75d7": {
+      "address": "East side of Circular Road",
+      "front": "Bright yellow, three storeys, with one wide white window of small panes on each upper storey and a flat round-cornered frame. A black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dda92b",
+          "trim": "#efe9d8",
+          "glass": "#7f8a8e",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "49bbfeb0": {
+      "address": "East side of Circular Road",
+      "front": "Dark blue all over, two storeys, with small dark windows, a tiled roof and a blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#2c3d63",
+          "trim": "#3a4d77",
+          "glass": "#28323f",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#2c3d63"
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4939e2d4": {
+      "address": "East side of Circular Road",
+      "front": "Cream, three storeys, narrow, with one wide dark window of upright panes on each upper storey and a dark red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8ddc3",
+          "trim": "#efe8d6",
+          "glass": "#46555c",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9d05785c": {
+      "address": "East side of Circular Road",
+      "front": "Light grey plaster, two storeys, with a white window of many panes in a deep plain frame and a blue and yellow striped awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#b5afa7",
+          "trim": "#dfe0de",
+          "glass": "#6d8590",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                2
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.2,
+                "colour": "#c4beb6",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6a6363b0": {
+      "address": "East side of Circular Road",
+      "front": "Brown, two storeys, with a wide dark window in a thick bright yellow frame and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#7d6a5e",
+          "trim": "#dcb92f",
+          "glass": "#3a4248",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.8,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "afc7831c": {
+      "address": "East side of Circular Road",
+      "front": "White, two high storeys, with one wide window of dark blue panes, a plain band above, stepped plaster at the top corners and a dark red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 10.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e9ebea",
+          "trim": "#44545c",
+          "glass": "#4d707c",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 1.0,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 1.8,
+                "sill": 0.6
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7e3a0b28": {
+      "address": "East side of Circular Road",
+      "front": "Bright sea blue, three storeys, with three white windows side by side between flat blue pilasters on the first floor and round-topped ones above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#2486b4",
+          "trim": "#e6eef2",
+          "glass": "#86a3ad",
+          "bay": 1.55,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "ribs": {
+            "wide": 0.2,
+            "out": 0.15,
+            "colour": "#1f78a3",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#1f6f97"
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e90aac6d": {
+      "address": "East side of Circular Road",
+      "front": "Grey-brown plaster, three storeys, with two white windows on each upper storey and a black board over the ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 12.2,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#8d837b",
+          "trim": "#e4e4e0",
+          "glass": "#96a0a0",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5a4f4a"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "378dcc6a": {
+      "address": "East side of Circular Road",
+      "front": "Pale grey-green, three storeys, with white windows, a board between the storeys and a red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info"
+      ],
+      "height": 12.2,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b3b8b0",
+          "trim": "#e6e8e4",
+          "glass": "#7f8f90",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6c96a7ad": {
+      "address": "East side of Circular Road",
+      "front": "A slate-grey end house of three storeys with pairs of white windows on both upper storeys and a black awning. Its side to the footpath is a plain cream wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info"
+      ],
+      "height": 12.2,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#6c7376",
+          "trim": "#eceeee",
+          "glass": "#96a3a6",
+          "bay": 2.4,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a3d3f"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d8d2c4",
+          "trim": "#d8d2c4",
+          "glass": "#8f9a9a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 12,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b07cefb2": {
+      "address": "East side of Circular Road",
+      "front": "A broad peach-coloured block of three storeys, two bays with one wide window of small milky panes in each and flat ledges between, over a dark red ground floor with yellow boards and tables outside.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e2c1a2",
+          "trim": "#ead0b6",
+          "glass": "#b9b8ac",
+          "bay": 4.7,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5c2430"
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#ead0b6",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dccbb5",
+          "trim": "#dccbb5",
+          "glass": "#8f9a9a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 13,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d2d48f50": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with a wide window on each upper storey and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info",
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfdbd2",
+          "trim": "#eceae4",
+          "glass": "#6d7a80",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ce073270": {
+      "address": "East side of Circular Road",
+      "front": "Grey, two storeys, with a wide window in a thick dark rounded frame, a line of slats, and a black steel roof with glass over the terrace on top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#a9a9a7",
+          "trim": "#3f4346",
+          "glass": "#5d6b70",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4744"
+            },
+            {
+              "height": 1.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.2,
+          "colour": "#33373a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "17cff1e9": {
+      "address": "East side of Circular Road",
+      "front": "Half of a broad white-tiled front of four storeys that curves with the road: a white window strip on each upper storey between two thin black ledges, over a black ground floor with tables and parasols.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 15.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dcdcd6",
+          "trim": "#3b3e41",
+          "glass": "#8fa0a4",
+          "bay": 4.6,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#2f3031"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.15,
+                "colour": "#3b3e41",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4cade045": {
+      "address": "East side of Circular Road",
+      "front": "Half of a broad white-tiled front of four storeys that curves with the road: a white window strip on each upper storey between two thin black ledges, over a black ground floor with tables and parasols.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 15.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dcdcd6",
+          "trim": "#3b3e41",
+          "glass": "#8fa0a4",
+          "bay": 4.6,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#2f3031"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.15,
+                "colour": "#3b3e41",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "62142f3c": {
+      "address": "East side of Circular Road",
+      "front": "White with bright green lines: rounded green ledges over a wide white window of small panes on each of three storeys.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e9efec",
+          "trim": "#1f9a78",
+          "glass": "#8fa6a6",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.5,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                7,
+                3
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.2,
+                "colour": "#1f9a78",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ae07cecf": {
+      "address": "East side of Circular Road",
+      "front": "Pale sky blue, three storeys, with wide windows of small dark panes under white slats and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#a9d0de",
+          "trim": "#cfe0e4",
+          "glass": "#54636a",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a3a45"
+            },
+            {
+              "height": 3.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                3
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "louvres",
+              "wall": "#c4dbe2"
+            },
+            {
+              "height": 3.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                3
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "louvres",
+              "wall": "#c4dbe2"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7ad9729a": {
+      "address": "East side of Circular Road",
+      "front": "White between red pilasters, three storeys: three upright windows with brown shutters on each upper storey and a small green tiled roof between them. The ground floor is red.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ebe8e2",
+          "trim": "#b02b33",
+          "glass": "#6a4038",
+          "bay": 1.6,
+          "ends": [
+            0.35,
+            0.35
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#a3262f"
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "band": {
+          "high": 0.4,
+          "colour": "#b02b33"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4aa028d2": {
+      "address": "East side of Circular Road",
+      "front": "Orange-brown between two dark green pilasters, three storeys with a wide window under slats on each and a stepped top, over a yellow ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b5794f",
+          "trim": "#2f6e50",
+          "glass": "#5d6a66",
+          "bay": 4.8,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#d9c36a"
+            },
+            {
+              "height": 3.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                2
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "louvres",
+              "wall": "#c08a62"
+            },
+            {
+              "height": 3.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                2
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "louvres",
+              "wall": "#c08a62"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8b647da8": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with three upright windows a storey in red frames with green shutters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8e6df",
+          "trim": "#a34238",
+          "glass": "#3f7a56",
+          "bay": 1.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a3634"
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#eeece6",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "290d8e49": {
+      "address": "East side of Circular Road",
+      "front": "White with worn red edges, two high storeys with a plain broad gable-like top, one window with red panes, and a black and white striped awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6e4df",
+          "trim": "#a8443a",
+          "glass": "#7a4540",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3f8f94"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.6,
+                "sill": 0.6
+              },
+              "panes": [
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "band": {
+          "high": 0.3,
+          "colour": "#a8443a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5afd4ae6": {
+      "address": "East side of Circular Road",
+      "front": "Yellow, three storeys, with wide windows in thick dark blue frames under a ledge, and a black sign.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/914/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dccb77",
+          "trim": "#2f3a63",
+          "glass": "#55606c",
+          "bay": 4.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.8,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#e4d68c",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6d376cae": {
+      "address": "East side of Circular Road",
+      "front": "Cream, three storeys, with wide windows behind brown shutters that fold, rounded ledges and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4d9c2",
+          "trim": "#7a4a3c",
+          "glass": "#6d4a40",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                2
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.2,
+                "colour": "#eae0cc",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "af65b0f1": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with three windows with white shutters and dark openings on each upper storey, and a big green awning over planted tubs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e9ebea",
+          "trim": "#cfd3d4",
+          "glass": "#5a5f63",
+          "bay": 1.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dfe2e3"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "54740af4": {
+      "address": "East side of Circular Road",
+      "front": "Light turquoise-blue, two storeys, with one window of white panes and a line of small pierced openings above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#a5d3d6",
+          "trim": "#eceeea",
+          "glass": "#94a6a8",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#8a4434"
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b73d388f": {
+      "address": "East side of Circular Road",
+      "front": "White with a pink pier, three storeys, with windows with dark shutters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ead9d6",
+          "trim": "#e2b4b4",
+          "glass": "#59646a",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#cf9a98"
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5a5f64"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d2c81fcb": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with wide windows of small panes and a blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#d6dadb",
+          "glass": "#76868c",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                6,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0321c5ad": {
+      "address": "East side of Circular Road",
+      "front": "Pale grey-white, three storeys, with two windows a storey between flat pilasters and curved ledges that stand out under them, over a brown awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d5d8dc",
+          "trim": "#e4e6e8",
+          "glass": "#93a2aa",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.4,
+                "colour": "#dde0e3",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d4921b3a": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys that curve with the road: one wide window of small panes on the first floor and three narrow ones above, over a wine-red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e7e8e6",
+          "trim": "#dfe2e2",
+          "glass": "#83929a",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                6,
+                3
+              ]
+            },
+            {
+              "height": 4.1,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6a9e24e7": {
+      "address": "East side of Circular Road",
+      "front": "White, three storeys, with a wide low window of white panes on the top storey and a plain wall below it, over a brown awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e7e8e6",
+          "trim": "#dfe2e2",
+          "glass": "#83929a",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "kind": "blank"
+            },
+            {
+              "height": 4.1,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a93ec291": {
+      "address": "East side of Circular Road",
+      "front": "Behind blue netting in July 2023, so its front is a guess: white, three storeys, like its neighbours.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info",
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfdfda",
+          "trim": "#e8e8e4",
+          "glass": "#76868c",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "da28c97f": {
+      "address": "Circular Road and Canton Street",
+      "front": "A corner house of two high storeys: white panels in thick black frames with a dark window and white slats, over a dark timber bar full of plants. Along Canton Street the wall is a screen of upright orange-red metal ribs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 9.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e9e7e1",
+          "trim": "#2b2a2b",
+          "glass": "#4a525a",
+          "bay": 5.2,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#4b3a34",
+              "canopy": 1.2
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 4.4,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                1
+              ]
+            },
+            {
+              "height": 1.2,
+              "kind": "louvres",
+              "wall": "#e9e7e1"
+            }
+          ]
+        },
+        {
+          "wall": "#b1492e",
+          "trim": "#9b3d26",
+          "glass": "#8e3a26",
+          "bay": 0.5,
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shops",
+              "wall": "#33302e"
+            },
+            {
+              "height": 6,
+              "kind": "strip",
+              "window": {
+                "high": 5.6,
+                "sill": 0.2
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "bay": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c85e85ed": {
+      "address": "Circular Road and Canton Street",
+      "front": "A plain white corner house of three storeys: one wide window of white panes in a shallow frame on each upper storey, a dark green awning and roller shutters. The long side to Canton Street is a bare white wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/921/track-info",
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#eceeee",
+          "trim": "#e2e5e5",
+          "glass": "#a9b4b6",
+          "bay": 5,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shutters",
+              "wall": "#e6e8e8",
+              "canopy": 1.6
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                2
+              ],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.15,
+                "colour": "#f4f5f5",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#e6e8e8",
+          "trim": "#e6e8e8",
+          "glass": "#a9b4b6",
+          "bay": 9,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 1.0,
+                "sill": 1.4
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "17afbfd3": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "White, three storeys, with three tall windows with black shutters and a small green tiled roof under them. The top storey is a deep dark gallery.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8e9e6",
+          "trim": "#2b2d2e",
+          "glass": "#4a4f52",
+          "bay": 1.75,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#4d4a46"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.7,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#26282a",
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.6
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#33312f"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d440f5c6": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "Black and white, three storeys: black shutters side by side over the full width on both upper storeys, a lattice band under the eaves and a green tiled ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/921/track-info",
+        "2023-07 https://kartaview.org/details/8334313/923/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d9dad6",
+          "trim": "#26282a",
+          "glass": "#2f3336",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#3d3a37"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.8,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                6
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.6,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#33312f"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b56a963a": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "White, three storeys, with three tall windows with grey shutters on each upper storey and thin raised lines, over a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#eceeef",
+          "trim": "#8d9296",
+          "glass": "#8b9196",
+          "bay": 1.75,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.3,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.7,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.9,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2cf912d6": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "Pale grey-blue, three storeys, with a wide window of small panes between two darker blue-grey ledges on each upper storey, over a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3d9de",
+          "trim": "#8e9fac",
+          "glass": "#8a9aa2",
+          "bay": 5.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "panes": [
+                8,
+                2
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.25,
+                "colour": "#8e9fac",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "274e66cf": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "Cream, three storeys, with a row of open white windows in two lines of panes on each upper storey and a dark blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info",
+        "2023-07 https://kartaview.org/details/8334313/926/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6dcc6",
+          "trim": "#f0eadb",
+          "glass": "#8395a0",
+          "bay": 5.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ba1529f4": {
+      "name": "Sing Lun",
+      "address": "Circular Road, south of Canton Street",
+      "front": "Cream, three storeys: two square white windows on the first floor, a wide glazed strip at the top, black letters between, and a red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/926/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ede3c6",
+          "trim": "#f3ecd8",
+          "glass": "#8f9f9c",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#7a5240"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b32fabf4": {
+      "name": "Quay House",
+      "address": "Circular Road, south of Canton Street",
+      "front": "Cream, three storeys: three round-topped green shutters in shallow niches on the first floor above a small green tiled roof, then a balcony with fat white balusters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/926/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecdcae",
+          "trim": "#f2e8cb",
+          "glass": "#2a6f66",
+          "bay": 1.75,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#7a3d2f",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.25,
+                "high": 2.6,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                8
+              ],
+              "arch": true,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "balconies",
+              "window": {
+                "wide": 1.3,
+                "high": 2.3,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.8,
+                "colour": "#f2e8cb",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "713a547a": {
+      "address": "Circular Road, south of Canton Street",
+      "front": "Cream, three storeys, with green shutters over the full width of the first floor, a balcony with white balusters above and a green awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/926/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1078/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecdcae",
+          "trim": "#f2e8cb",
+          "glass": "#2a6f66",
+          "bay": 1.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                6
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "balconies",
+              "window": {
+                "wide": 1.3,
+                "high": 2.3,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.8,
+                "colour": "#f2e8cb",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#5c3a30"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "dfd581da": {
+      "address": "Circular Road and Boat Quay",
+      "front": "A cream end house of four storeys: brown folding windows, a balcony with white balusters on the third, a dark timber terrace with a tiled roof on top, and a long cream side wall with pilasters towards the square.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1078/track-info",
+        "2023-07 https://kartaview.org/details/8334313/926/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e2cfa3",
+          "trim": "#ecdfc0",
+          "glass": "#5c3a30",
+          "bay": 1.7,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "window": {
+                "wide": 1.3,
+                "high": 2.3,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.8,
+                "colour": "#f2e8cb",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 1.4,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "wall": "#5c3a30"
+            }
+          ]
+        },
+        {
+          "wall": "#dcc79c",
+          "trim": "#e8dab8",
+          "glass": "#6b5a4c",
+          "bay": 4,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.15,
+            "colour": "#e8dab8",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2,
+              "trim": "#dcc79c",
+              "bay": 4.4
+            },
+            {
+              "height": 3.8,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#5c3a30"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "44502ffc": {
+      "name": "Eating house at the corner",
+      "address": "South Bridge Road and Circular Road",
+      "front": "A white corner shophouse of two storeys with a bright yellow roof edge: tall windows with white shutters and white balusters, over a coffee shop open to both streets, with a dark red awning and orange tables on red tiles. From South Bridge Road the row has pale grey-blue shutters, a few low windows of small panes and a thin dark awning along a raised covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1032/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334313/893/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1037/track-info",
+        "2023-07 https://kartaview.org/details/8334313/236/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eceeee",
+          "trim": "#d9dcdc",
+          "glass": "#aab4ba",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#d9d6cf"
+            },
+            {
+              "height": 0.6,
+              "kind": "blank",
+              "ledge": {
+                "out": 1.4,
+                "high": 0.12,
+                "colour": "#4b4a4c",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dfe3e6"
+            }
+          ],
+          "faces": "South Bridge Road"
+        },
+        {
+          "wall": "#eeeeea",
+          "trim": "#f4f4f0",
+          "glass": "#c9d0d0",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#6a4a3c"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.7,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "shutters": "#eceeec"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.3,
+          "colour": "#d9a72e"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6a57614f": {
+      "address": "West side of Circular Road",
+      "front": "The next part of the same white row: yellow roof edge, tall windows with white shutters, dark red awning and orange tables. From South Bridge Road the row has pale grey-blue shutters, a few low windows of small panes and a thin dark awning along a raised covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1037/track-info",
+        "2023-07 https://kartaview.org/details/8334313/236/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eceeee",
+          "trim": "#d9dcdc",
+          "glass": "#aab4ba",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#d9d6cf"
+            },
+            {
+              "height": 0.6,
+              "kind": "blank",
+              "ledge": {
+                "out": 1.4,
+                "high": 0.12,
+                "colour": "#4b4a4c",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dfe3e6"
+            }
+          ],
+          "faces": "South Bridge Road"
+        },
+        {
+          "wall": "#eeeeea",
+          "trim": "#f4f4f0",
+          "glass": "#c9d0d0",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#6a4a3c"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.7,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "shutters": "#eceeec"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.3,
+          "colour": "#d9a72e"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d82842d3": {
+      "address": "West side of Circular Road",
+      "front": "Yellow, two high storeys, with a white window of upright panes in a thick yellow frame, big raised letters at the top and a grey awning. From South Bridge Road it is mustard yellow with three storeys, two wide windows of small panes with characters between them and a bright yellow board over a roller shutter.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1037/track-info",
+        "2023-07 https://kartaview.org/details/8334313/236/track-info"
+      ],
+      "height": 13.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3a545",
+          "trim": "#e8bf5c",
+          "glass": "#a9b0ac",
+          "bay": 5.4,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#c79a42"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#e3c22e",
+              "sign": 0.8
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 4.4,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                9,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#dcb04e",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 4.4,
+                "high": 1.5,
+                "sill": 1.3
+              },
+              "panes": [
+                9,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#dcb04e",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "South Bridge Road"
+        },
+        {
+          "wall": "#dfaf45",
+          "trim": "#e8bf5c",
+          "glass": "#b9bfb8",
+          "bay": 5.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#35383a"
+            },
+            {
+              "height": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "panes": [
+                8,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#dfaf45"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e9930a56": {
+      "address": "West side of Circular Road",
+      "front": "Brick-red, two storeys, two bays under a tiled roof: a long blue-grey window with white posts in each, black boards and shutters below. At the lane a pink and black round corner tower. From South Bridge Road it is white between black pillars, with a wide black-framed window over a dark covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1039/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1037/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e6e8",
+          "trim": "#2b2d30",
+          "glass": "#4b555c",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.25,
+            "colour": "#2b2d30",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#3a3a3c"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ],
+          "faces": "South Bridge Road"
+        },
+        {
+          "wall": "#a8443a",
+          "trim": "#c9d3da",
+          "glass": "#7d9bb0",
+          "bay": 5.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#26282a",
+              "canopy": 0.8,
+              "trim": "#a8443a",
+              "bay": 5.0
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                7,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0c9672b6": {
+      "address": "West side of Circular Road",
+      "front": "A white corner shophouse of two storeys with red-brown shutters side by side, small pierced openings above, and a red ground floor. Its white side wall to the lane has a big drawing in red lines of houses and a figure, which is left out.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eeece6",
+          "trim": "#b4412f",
+          "glass": "#a8402f",
+          "bay": 1.6,
+          "faces": [
+            "Circular Road"
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#b4412f"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                4
+              ]
+            },
+            {
+              "height": 1.2,
+              "kind": "openings",
+              "window": {
+                "wide": 1.2,
+                "high": 0.45,
+                "sill": 0.3
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#eae7e0",
+          "trim": "#b4412f",
+          "glass": "#8a4a40",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#b4412f"
+            },
+            {
+              "height": 4.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "25fd4173": {
+      "address": "West side of Circular Road",
+      "front": "White, three storeys, narrow, with a wide window of small panes on each upper storey and a green mark at the top, over a blue awning. The right part of the front is hidden by a tree.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1025/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ece7d6",
+          "trim": "#dcc66a",
+          "glass": "#83959a",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ef9add36": {
+      "address": "West side of Circular Road",
+      "front": "One of two white bays under one long tiled roof: three tall windows with dark brown shutters, some open, over a brown awning with orange bar tables.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecedeb",
+          "trim": "#3a3231",
+          "glass": "#4a4240",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a2f2b"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3231"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "811e7012": {
+      "address": "West side of Circular Road",
+      "front": "One of two white bays under one long tiled roof: three tall windows with dark brown shutters, some open, over a brown awning with orange bar tables.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecedeb",
+          "trim": "#3a3231",
+          "glass": "#4a4240",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a2f2b"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3231"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0543d43e": {
+      "address": "West side of Circular Road",
+      "front": "White, two storeys, with dark shuttered windows and a dark ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1023/track-info",
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6e7e4",
+          "trim": "#4a4240",
+          "glass": "#4a4240",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a3836"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3231"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "582ba56c": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "The white tip of the block, three storeys, bent round the corner. Wide openings with sloping piers at the ground, pinkish brick above with long brown shutters, and flat ledges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info",
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ece9e4",
+          "trim": "#d9a896",
+          "glass": "#b98472",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "deep": 2.2,
+              "wall": "#ece9e4",
+              "back": "wall",
+              "bay": 5,
+              "trim": "#ece9e4"
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                6
+              ],
+              "wall": "#d7b3a4",
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "colour": "#efece7",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#ece9e4"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b7f3dfa0": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Pale lilac-white, three storeys, with a wide window of blue-grey panes or white shutters on the first floor, small pierced openings above, and dark pillars at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e3dbe2",
+          "trim": "#d5dbe2",
+          "glass": "#8fa6b4",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#2e3037"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                7,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "openings",
+              "window": {
+                "wide": 1.2,
+                "high": 0.4,
+                "sill": 0.3
+              },
+              "bay": 2
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "bay": 2.2
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fea78d7b": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Pale lilac-white, three storeys, with a wide window of blue-grey panes or white shutters on the first floor, small pierced openings above, and dark pillars at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/909/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8e6ea",
+          "trim": "#d5dbe2",
+          "glass": "#8fa6b4",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#2e3037"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                7,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "openings",
+              "window": {
+                "wide": 1.2,
+                "high": 0.4,
+                "sill": 0.3
+              },
+              "bay": 2
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "bay": 2.2
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "16af4659": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "One of two mint-green bays of three storeys between flat pilasters: two tall windows with yellow-brown timber frames and pink panels, over a dark bar.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b5dccd",
+          "trim": "#b98a4a",
+          "glass": "#9d8a72",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#33353c"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.5,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c70c5636": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "One of two mint-green bays of three storeys between flat pilasters: two tall windows with yellow-brown timber frames and pink panels, over a dark bar.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/911/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b5dccd",
+          "trim": "#b98a4a",
+          "glass": "#9d8a72",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d8c4c2"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.5,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "cd59b0ac": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4a352c"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.4,
+                "sill": 0.7000000000000002
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "145efdc8": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4a352c"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.4,
+                "sill": 0.7000000000000002
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "dd1b3cf6": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5c2a26"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 1.5
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fac7ba2b": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5c2a26"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.6,
+                "sill": 1.5
+              },
+              "panes": [
+                4,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "46793c5d": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5c2a26"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.6,
+                "sill": 1.5
+              },
+              "panes": [
+                4,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fd349aa1": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4a352c"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "123f6ffd": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Part of a long white row of three storeys under one tiled roof, with brown timber windows, two narrow ones or one wide, and dark timber or dark red shop fronts at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/914/track-info",
+        "2023-07 https://kartaview.org/details/8334313/911/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebe8",
+          "trim": "#9a6242",
+          "glass": "#8296a0",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4a352c"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9d1483a8": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "White, two storeys, with two tall windows with yellow-brown frames and balusters, over a beige board and timber doors.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebe6",
+          "trim": "#b98a5a",
+          "glass": "#9fb0b4",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#6a4630",
+              "trim": "#ecebe6",
+              "bay": 4.4
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#cdb99c"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.7,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "821c4140": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Mint green, two storeys under a row of round roof tiles, with two yellow-brown shuttered windows and a white board over a white shop front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#8fcdb0",
+          "trim": "#e8efe9",
+          "glass": "#c39a56",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e4e4de"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#eceeea"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.6,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "46584eff": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Pale white-green, two storeys, with two dark-framed windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/917/track-info",
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dfe8e2",
+          "trim": "#6d7a78",
+          "glass": "#83959a",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "41cd5409": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Cream-white, two high storeys, with three small windows and pierced openings under the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info",
+        "2023-07 https://kartaview.org/details/8334313/917/track-info"
+      ],
+      "height": 10.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6dfcc",
+          "trim": "#ded4bb",
+          "glass": "#83959a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 1.4,
+              "kind": "openings",
+              "window": {
+                "wide": 0.8,
+                "high": 0.6,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e7809a4f": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Pale yellow, two high storeys, with rounded openings and a small balcony with balusters in the top wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ead9a6",
+          "trim": "#f1e8cc",
+          "glass": "#83959a",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "arch": true
+            },
+            {
+              "height": 1.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.1,
+                "high": 0.8,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a45db239": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "Pale yellow, two high storeys: two grey-green windows, three openings with blue-green pierced tiles above them, and a yellow awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 10.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#efe6bf",
+          "trim": "#8fa294",
+          "glass": "#8b9c9c",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4d44"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.6,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 1.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 0.6,
+                "sill": 0.5
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "glass": "#6fa3a6"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "653a5608": {
+      "address": "Between Circular Road and Lorong Telok",
+      "front": "White above and dark grey below, two high storeys: two grey-green windows over a broad blank grey band and a small timber eating place.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#edeae0",
+          "trim": "#8f9c98",
+          "glass": "#a3b0ac",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4b4749"
+            },
+            {
+              "height": 1.8,
+              "kind": "blank",
+              "wall": "#6f6a70"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e5945002": {
+      "address": "Circular Road, at the lane to North Canal Road",
+      "front": "A cream corner house of two high storeys with plaster garlands, grey-green shutters and round openings above, over a black board. Its side to the lane is plain cream.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/919/track-info",
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e8dfca",
+          "trim": "#f0e9d9",
+          "glass": "#6f8272",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#3a3a40",
+              "canopy": 1.2
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5f7a66"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.35,
+          "high": 0.35,
+          "colour": "#f0e9d9"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8b3e0fcd": {
+      "address": "Between Circular Road and North Canal Road",
+      "front": "A cream corner house of two storeys with small yellow-brown windows, a band of plaster and a round corner pillar, over a shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece4d0",
+          "trim": "#c79a5e",
+          "glass": "#a9b2ac",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#e6dcc6"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.1,
+                "sill": 1.4
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4ffa1be4": {
+      "address": "Between Circular Road and North Canal Road",
+      "front": "White, two storeys, with two very tall pale blue shuttered windows over a small black roof and a steel shutter.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebeceb",
+          "trim": "#c6d6e0",
+          "glass": "#cfdfe8",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#4a4c50",
+              "canopy": 1.0,
+              "trim": "#ebeceb",
+              "bay": 4.4
+            },
+            {
+              "height": 4.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 3.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a78be463": {
+      "name": "Molly Malone's",
+      "address": "Between Circular Road and North Canal Road",
+      "front": "Part of a pub over several houses: white above with two windows with dark green frames, and one deep green ground floor with sloping green piers and dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info",
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece8da",
+          "trim": "#1f6e69",
+          "glass": "#7f9a98",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ea92b18f": {
+      "name": "Molly Malone's",
+      "address": "Between Circular Road and North Canal Road",
+      "front": "Part of a pub over several houses: white above with two windows with green frames and a long sign between them, and one deep green ground floor with sloping green piers and dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info",
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece8da",
+          "trim": "#1f6e69",
+          "glass": "#7f9a98",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4981efd7": {
+      "name": "Molly Malone's",
+      "address": "Between Circular Road and North Canal Road",
+      "front": "Part of a pub over several houses: white above with wide green windows of small panes with plaster lattice under them, and one deep green ground floor with sloping green piers and dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info",
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece8da",
+          "trim": "#1f6e69",
+          "glass": "#7f9a98",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                6,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "447b480e": {
+      "address": "Between Circular Road and North Canal Road",
+      "front": "Part of a pub over several houses: white above with green shutters, and a plain cream end wall to the square, and one deep green ground floor with sloping green piers and dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/923/track-info",
+        "2023-07 https://kartaview.org/details/8334313/921/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece8da",
+          "trim": "#1f6e69",
+          "glass": "#7f9a98",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#1f6e69"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#1f6e69"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

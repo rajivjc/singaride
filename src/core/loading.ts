@@ -11,6 +11,7 @@ const NAMES = Object.keys(PARTS) as LoadingPart[];
 export class Loading {
   private readonly done = new Map<LoadingPart, number>();
   private highest = 0;
+  private readonly holds = new Set<object>();
   private readonly listeners = new Set<(share: number) => void>();
 
   /** From 0 to 1. It never goes back. */
@@ -31,6 +32,17 @@ export class Loading {
     if (share <= this.highest) return;
     this.highest = Math.min(1, share);
     for (const fn of this.listeners) fn(this.highest);
+  }
+
+  /** The first view of a shared spot waits until the returned function is called, for something in it that isn't a tile. */
+  hold(): () => void {
+    const one = {};
+    this.holds.add(one);
+    return () => void this.holds.delete(one);
+  }
+
+  get held(): boolean {
+    return this.holds.size > 0;
   }
 
   /** Calls `fn` now and whenever there is more. Returns how to stop. */

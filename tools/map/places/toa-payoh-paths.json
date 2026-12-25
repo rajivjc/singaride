@@ -1,0 +1,14 @@
+[
+  {"ways": ["7a32c60f"], "do": "remove", "why": "Jalan Toa Payoh: a footway mapped inside the ramp up to the flyover, so the ramp cut it off"},
+  {"ways": ["344d50ef"], "circle": [1.343238, 103.858766, 64], "width": [7.2, 4.4], "why": "Braddell Road beside the ramp down to its underpass: it was measured across the ramp, which pulled it 1.2 m down"},
+  {"ways": ["f41b4ef9"], "circle": [1.346358, 103.845461, 5], "do": "remove", "why": "A service road's last 20 m run along the wall of a building"},
+  {"ways": ["f41b4ef9"], "circle": [1.346465, 103.845467, 1.5], "do": "remove", "why": "The same road's bend against that wall"},
+  {"ways": ["08c471a2"], "do": "remove", "why": "A link inside a block, mapped one floor up. It made a ramp under the block that ended at a wall"},
+  {"ways": ["d8ad1ddd"], "do": "remove", "why": "A car park lane mapped straight through the lift cores of two blocks"},
+  {"ways": ["f5680248"], "do": "remove", "why": "A path under block 208A that ends inside its lift core. The open ground floor can be ridden anyway"},
+  {"ways": ["bf11b960"], "do": "remove", "why": "Whampoa: a second flight of stairs, 5 m long, that came down on top of the path beside the slip road"},
+  {"ways": ["40464c9a"], "circle": [1.329365, 103.855863, 25], "do": "flatten", "why": "The path below those stairs dipped and rose by 0.4 m"},
+  {"ways": ["7794a419"], "circle": [1.336864, 103.871696, 3], "do": "remove", "why": "This path lies exactly under the start of the overhead bridge 45b1a143, so the two pulled each other to one height and left a step where a car park lane ends"},
+  {"ways": ["45b1a143"], "slope": [1.336887, 103.871538, 4, 30, 5.3], "why": "The bridge now comes down to the ground at its west end by itself"},
+  {"ways": ["f50bc0c9"], "width": [0.9, 3.2], "why": "A lane beside Balestier Road with a shop's wall 1 m to its west. The road ran on through the corner of the shop"}
+]

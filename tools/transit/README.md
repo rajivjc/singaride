@@ -18,6 +18,8 @@ python3 -m venv .venv && .venv/bin/pip install -r tools/transit/requirements.txt
 .venv/bin/python tools/transit/replaced.py     # needs the map build's cache
 ```
 
+When you add an area, give `plan.py` its `--tiles`, so that the bridges already planned stay as they are. A bridge that the plan gets wrong can be fixed in `fixes.json`, or skipped there, and then the ground tiles keep the mapped bridge.
+
 Then rebuild the ground (`tools/map`), `npm run transit`, `npm run street` and `npm run traffic`, in that order. Nothing here is written for one place: every step works on whatever ground tiles there are.
 
 | Step | File | What it does |

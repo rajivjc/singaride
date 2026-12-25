@@ -83,6 +83,13 @@ export const FACADES = [
   // Advertisements, POSTERS.across by POSTERS.up of them, in the second colour and white.
   { name: 'posters', width: 8, height: 8, cells: [1, 1] },
   { name: 'more-posters', width: 8, height: 8, cells: [1, 1] },
+  // HDB blocks from about 2000 on, and more for the void deck: its floor, a painted wall and notice boards
+  { name: 'hdb-modern', width: 10.8, height: 5.6, cells: [3, 2] },
+  { name: 'void-floor', width: 6, height: 6, cells: [1, 1] },
+  { name: 'mural', width: 8, height: 2.6, cells: [1, 1] },
+  { name: 'notices', width: 2.4, height: 1.2, cells: [1, 1] },
+  // Photos of food for hawker stalls, DISHES.across by DISHES.up of them. The paint is the food's, and the second colour what goes on top.
+  { name: 'dishes', width: 8, height: 8, cells: [1, 1] },
   // Sides and backs of shophouses: few windows, small ones, and never two walls alike
   { name: 'back-shutters', width: 9.6, height: 6.8, cells: [4, 2] },
   { name: 'back-casements', width: 9.6, height: 6.8, cells: [4, 2] },
@@ -104,6 +111,17 @@ export const SIGNS = {
 
 /** Invented advertisements, each twice as tall as it is wide. */
 export const POSTERS = { across: 4, up: 2 } as const;
+
+/** Made-up photos of dishes, as they hang over hawker stalls. */
+export const DISHES = {
+  across: 4,
+  up: 4,
+  names: [
+    'chicken-rice', 'laksa', 'dry-noodles', 'satay', 'nasi-lemak', 'prata', 'carrot-cake', 'fish-soup',
+    'ice-kacang', 'kopi', 'roast-duck', 'fried-noodles', 'curry', 'kueh', 'dumplings', 'fruit',
+  ],
+} as const;
+export type Dish = (typeof DISHES.names)[number];
 
 /** Block numbers and street names. Read along each row, from the bottom row up. */
 export const GLYPHS = { across: 8, up: 5, letters: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ.-'&" } as const;

@@ -21,13 +21,20 @@ interface Layer {
 /** Built in this order. */
 const LAYERS: Layer[] = [
   {
+    name: 'sports tiles',
+    command: 'tools/sports/build.ts',
+    sources: ['tools/sports', 'tools/buildings/shape.ts', 'src/modules/sports/format.ts', 'src/modules/sports/layout.ts', 'src/world/grid.ts', 'src/world/tilefile.ts'],
+    outputs: ['public/tiles/sports/index.json'],
+  },
+  {
     name: 'building tiles',
     command: 'tools/buildings/build.ts',
     sources: [
-      'tools/buildings', 'data/map/buildings', 'data/heights', 'tools/hdb', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
+      'tools/buildings', 'data/map/buildings', 'data/heights', 'tools/hdb', 'tools/hawker', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
       'tools/shopfronts/catalogue.ts', 'tools/shopfronts/goods.ts', 'tools/shopfronts/kit.ts', 'tools/shopfronts/mesh.ts', 'tools/shopfronts/stalls.ts', 'public/tiles/street', 'tools/shopfronts/widths.ts', 'src/modules/shopfronts/atlas.ts',
       'src/world/grid.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts', 'package-lock.json',
       'tools/merlion/merlion.bin', 'src/modules/merlion/place.ts', 'src/modules/merlion/surface.ts',
+      'tools/sports/kit.ts', 'src/modules/sports/layout.ts',
     ],
     outputs: ['public/tiles/buildings/index.json', 'public/tiles/building-details/index.json', 'public/tiles/shopfronts/index.json', 'public/tiles/shop-goods/index.json'],
   },
@@ -59,7 +66,7 @@ const LAYERS: Layer[] = [
     name: 'picture map',
     command: 'tools/screens/map.ts',
     sources: [
-      'tools/screens', 'data/map/buildings', 'data/transit/entrances.json', 'public/tiles/ground',
+      'tools/screens', 'tools/map/land.json', 'data/map/buildings', 'data/transit/entrances.json', 'public/tiles/ground',
       'src/world/grid.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts',
     ],
     outputs: ['public/screens/map/index.json'],
@@ -77,6 +84,8 @@ const LAYERS: Layer[] = [
 ];
 
 async function filesIn(path: string): Promise<string[]> {
+  // Something may be made from a file only where there is one, such as tools/map/land.json.
+  if (!(await exists(path))) return [];
   if (!(await stat(join(ROOT, path))).isDirectory()) return [path];
   const entries = await readdir(join(ROOT, path), { recursive: true, withFileTypes: true });
   return entries.filter((e) => e.isFile()).map((e) => join(e.parentPath, e.name).slice(ROOT.length + 1)).sort();

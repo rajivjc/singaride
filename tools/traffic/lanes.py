@@ -350,7 +350,7 @@ def direction_lanes(r, side, inside):
     stations `inside` the junctions at its ends are measured, because kerbs bend away there.
     """
     found, cars_only, free = [], [], []
-    for left, right, lines, whole in r["cuts"]:
+    for at, (left, right, lines, whole) in enumerate(r["cuts"]):
         lines = [(o, k) for o, k in lines if k not in KERB_PAINT]
         l = left if left is not None else -r["half"]
         g = right if right is not None else r["half"]
@@ -361,6 +361,9 @@ def direction_lanes(r, side, inside):
             near = min(painted or [o for o in other if abs(o - mid) < 1.5], key=lambda o: abs(o - mid), default=mid)
             l, g = (l, near) if side > 0 else (near, g)
         lanes = lanes_between(l, g, [o for o, _ in lines]) if g - l > 2.2 else [((l + g) / 2, g - l)]
+        # Between two rows of parked cars, drivers keep to the middle.
+        if r["one"] and at in r.get("rows", ()) and g - l < 6.6 and len(lanes) > 1:
+            lanes = [((l + g) / 2, min(g - l, 4.2))]
         if side < 0:
             lanes = [(-m, w) for m, w in reversed(lanes)]
             l, g = -g, -l
@@ -435,7 +438,7 @@ def build():
     kerbs, paint, arrows = read_lta([x0 + WORLD[0] - 30, WORLD[1] - z1 - 30, x1 + WORLD[0] + 30, WORLD[1] - z0 + 30])
     print(f"{len(roads)} roads, {len(paint[0]):,} pieces of paint, {len(arrows):,} arrows", flush=True)
     measure(roads, kerbs, paint)
-    kerbside = parking(roads)
+    kerbside = parking(roads, arrows)
 
     # Nodes joined by a very short road are one junction.
     degree = Counter(n for r in roads for n in (r["a"], r["b"]))
@@ -687,7 +690,7 @@ def link_junctions(net, roads, ins, outs, reachable, arrows, degree):
                         if ahead[j] > 0.5 and abs(side[j]) < max(3.0, ahead[j] * 0.45):
                             links.add((i, v["ids"][j], "S"))
                     # Lanes beyond the junction that nobody reaches yet open up from their nearest one.
-                    onto = [l for l in links if l[2] == "S" and l[1] in v["ids"]]
+                    onto = [l for l in sorted(links) if l[2] == "S" and l[1] in v["ids"]]
                     for j in v["ids"]:
                         if not onto or any(l[1] == j for l in onto):
                             continue
@@ -711,7 +714,7 @@ def link_junctions(net, roads, ins, outs, reachable, arrows, degree):
                 kind, t, v = min(ways, key=lambda w: abs(w[1]))
                 near = min(v["ids"], key=lambda j: np.hypot(*(P[j]["p"][0][[0, 2]] - p)))
                 links.add((i, near, kind))
-            for i, j, kind in links:
+            for i, j, kind in sorted(links):
                 add_turn(net, i, j, kind, cluster, u["marked"], end_dir)
     # Slides between sections of a road.
     for i in range(len(P)):
@@ -767,19 +770,24 @@ def conflicts(net):
 # --- parking -------------------------------------------------------------
 
 BAY = 2.1  # width kept free for parked cars
+# One-way streets narrower than this have no parked cars in photos of 2022 and 2023, even without a yellow line (Duxton Road, Handy Road).
+ROOMY = 7.4
 
 
-def parking(roads):
+def parking(roads, arrows):
     """
-    Finds kerbs on quiet streets with room to spare and no yellow line, and
-    moves the road's edge out past the parked cars, so that lanes keep clear.
+    Finds kerbs on quiet streets with room to spare, no yellow line and no
+    arrow in the lane beside them, and moves the road's edge out past the
+    parked cars, so that lanes keep clear.
     """
     rows = []
+    painted = cKDTree([(a[0], a[1]) for a in arrows])
     quiet = {"residential", "unclassified", "living_street"}
     for i, r in enumerate(roads):
         if r["cls"] not in quiet or r["level"] != 0:
             continue
         cuts = r["cuts"]
+        whole = [c[1] - c[0] if c[3] else 0 for c in cuts]
         for side in (0, 1):
             run = []
             for k in range(len(cuts) + 1):
@@ -789,7 +797,11 @@ def parking(roads):
                     left, right, lines, _ = cuts[k]
                     edge = cuts[k][side]
                     paint = any(c in KERB_PAINT and abs(o - edge) < 1.6 for o, c in lines)
-                    good = not paint and right - left - BAY >= (3.1 if r["one"] else 5.9)
+                    x, z = r["q"][k][0] + r["right"][k][0] * edge, r["q"][k][2] + r["right"][k][1] * edge
+                    for j in painted.query_ball_point((x, z), 8):
+                        across = (arrows[j][0] - x) * r["right"][k][0] + (arrows[j][1] - z) * r["right"][k][1]
+                        paint = paint or 0 < (across if side == 0 else -across) < 2.9
+                    good = not paint and whole[k] >= (ROOMY if r["one"] else 0) and right - left - BAY >= (3.1 if r["one"] else 5.9)
                 if good:
                     run.append(k)
                     continue
@@ -800,6 +812,7 @@ def parking(roads):
                         x, y, z = r["q"][j]
                         pts.append([round(float(x + r["right"][j][0] * e), 2), round(float(z + r["right"][j][1] * e), 2), round(float(y), 2)])
                     rows.append({"road": i, "side": side, "one": bool(r["one"]), "edge": pts})
+                    r.setdefault("rows", set()).update(run)
                     for j in run:
                         c = list(cuts[j])
                         c[side] += BAY if side == 0 else -BAY

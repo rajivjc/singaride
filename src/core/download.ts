@@ -18,11 +18,16 @@ const CHANCES = 3;
 /** The file isn't there, or the server won't give it. Trying again won't help. */
 export class Refused extends Error {}
 
+/**
+ * `low` for what the ride is good without for a while. On a slow connection the map then comes first.
+ * `last` also waits while a cover hides a place that is still loading: for sounds, and what is behind a button.
+ */
+export type Priority = 'low' | 'last';
+
 export interface FileOptions {
   /** Stops it. */
   signal?: AbortSignal;
-  /** `low` for what the ride is good without for a while. On a slow connection the map then comes first. */
-  priority?: 'low';
+  priority?: Priority;
   /** `reload` passes over what the browser remembers, such as that the file wasn't there. */
   cache?: 'reload';
 }
@@ -42,6 +47,7 @@ export class Downloads {
   private waiting = new Set<() => void>();
   private troubleSince: number | null = null;
   private told = false;
+  private lastMayCome: Promise<void> | null = null;
   /** Called with true when downloads have been failing for a while, and with false when they work again. */
   onTrouble: (trouble: boolean) => void = () => {};
 
@@ -51,6 +57,13 @@ export class Downloads {
     this.heard = now();
   }
 
+  /** Files with the priority `last` are asked for once the returned function is called. */
+  holdLast(): () => void {
+    let go = (): void => {};
+    this.lastMayCome = new Promise((done) => (go = done));
+    return go;
+  }
+
   /** Downloads have been failing for a while. */
   get inTrouble(): boolean {
     return this.told;
@@ -58,6 +71,7 @@ export class Downloads {
 
   /** The whole file. Rejects if it isn't there, if only this one keeps failing, or if `signal` stops it. */
   async file(url: string, { signal, priority, cache }: FileOptions = {}): Promise<ArrayBuffer> {
+    if (priority === 'last') await this.lastMayCome;
     let chances = CHANCES;
     let last = this.now();
     for (let wait = FIRST_WAIT; ; wait = Math.min(wait * 2, LONGEST_WAIT)) {
@@ -82,7 +96,7 @@ export class Downloads {
     for (const go of [...this.waiting]) go();
   }
 
-  private async once(url: string, signal?: AbortSignal, priority?: 'low', cache?: 'reload'): Promise<ArrayBuffer> {
+  private async once(url: string, signal?: AbortSignal, priority?: Priority, cache?: 'reload'): Promise<ArrayBuffer> {
     const stop = new AbortController();
     const onAbort = (): void => stop.abort(signal!.reason);
     signal?.throwIfAborted();
@@ -92,7 +106,7 @@ export class Downloads {
       if (this.now() - Math.max(since, this.heard) > SILENCE) stop.abort(new Error(`Nothing arrived for ${url}`));
     }, 1000);
     try {
-      const response = await this.fetch(url, { signal: stop.signal, priority, cache });
+      const response = await this.fetch(url, { signal: stop.signal, priority: priority && 'low', cache });
       this.heard = this.now();
       if (!response.ok) {
         const message = `${response.status} for ${url}`;

@@ -28,15 +28,15 @@ const CLOTH = ['#c8412f', '#e0b23c', '#3f8f6a', '#d2703c', '#7a5aa0', '#d65f86',
 const pick = <T>(list: T[], n: number): T => list[((n % list.length) + list.length) % list.length]!;
 
 /** A small painted god, standing or seated, with a tall crown. */
-function figure(mesh: Mesh, at: Place, u: number, v: number, h: number, tall: number, n: number): void {
+function figure(mesh: Mesh, at: Place, u: number, v: number, h: number, tall: number, n: number, sides = 5): void {
   const [x, z] = at.p(u, v);
   const y = at.y + h;
   const cloth = paint(pick(CLOTH, n * 5 + 1));
   const skin = paint(pick(SKIN, n * 7));
   const r = tall * 0.17;
-  mesh.turned(x, z, [[r * 1.15, y], [r * 0.85, y + tall * 0.3], [r * 0.7, y + tall * 0.42]], 5, cloth);
-  mesh.turned(x, z, [[r * 0.7, y + tall * 0.42], [r * 1.05, y + tall * 0.6], [r * 0.35, y + tall * 0.68], [r * 0.55, y + tall * 0.75], [r * 0.4, y + tall * 0.84]], 5, skin);
-  mesh.pyramid(circle(x, z, r * 0.5, 5), y + tall * 0.82, [x, y + tall, z], GOLD);
+  mesh.turned(x, z, [[r * 1.15, y], [r * 0.85, y + tall * 0.3], [r * 0.7, y + tall * 0.42]], sides, cloth);
+  mesh.turned(x, z, [[r * 0.7, y + tall * 0.42], [r * 1.05, y + tall * 0.6], [r * 0.35, y + tall * 0.68], [r * 0.55, y + tall * 0.75], [r * 0.4, y + tall * 0.84]], sides, skin);
+  mesh.pyramid(circle(x, z, r * 0.5, sides), y + tall * 0.82, [x, y + tall, z], GOLD);
   // One arm raised and one lowered. Which is which goes by turns.
   const side = Math.sign(v) || 1;
   for (const s of [-1, 1]) {
@@ -63,8 +63,8 @@ function cow(mesh: Mesh, at: Place, k = 1): void {
   for (const s of [-1, 1]) {
     mesh.tube([at.at(0.42 * k, s * 0.17 * k, 0.09 * k), at.at(0.72 * k, s * 0.2 * k, 0.07 * k)], 0.07 * k, 5, COW);
     mesh.tube([at.at(-0.45 * k, s * 0.24 * k, 0.12 * k), at.at(-0.08 * k, s * 0.3 * k, 0.07 * k)], round([0.13, 0.07]), 5, COW);
-    mesh.tube([at.at(0.5 * k, s * 0.07 * k, 0.92 * k), at.at(0.48 * k, s * 0.13 * k, 1.04 * k), at.at(0.53 * k, s * 0.1 * k, 1.16 * k)], round([0.035, 0.025, 0.006]), 4, GOLD);
-    mesh.tube([at.at(0.48 * k, s * 0.1 * k, 0.86 * k), at.at(0.43 * k, s * 0.27 * k, 0.83 * k)], round([0.05, 0.015]), 4, COW);
+    mesh.tube([at.at(0.5 * k, s * 0.07 * k, 0.92 * k), at.at(0.48 * k, s * 0.13 * k, 1.04 * k), at.at(0.53 * k, s * 0.1 * k, 1.16 * k)], round([0.035, 0.025, 0.006]), 3, GOLD);
+    mesh.tube([at.at(0.48 * k, s * 0.1 * k, 0.86 * k), at.at(0.43 * k, s * 0.27 * k, 0.83 * k)], round([0.05, 0.015]), 3, COW);
   }
 }
 
@@ -107,6 +107,8 @@ function gopuram(site: Site, at: Place): void {
     const k = 1 - t * 0.115;
     const [w, d] = [long * k * 0.9, deep * k * 0.84];
     const tall = 1.95 - t * 0.14;
+    // The upper ones are far above the street.
+    const sides = t < 2 ? 5 : 4;
     at.box(mesh, 0, 0, w - 0.5, d - 0.5, h, h + tall, paint(pick(['#4f7f96', '#6b8f7c', '#a8705f', '#5f8aa0', '#7f9a78'], t)));
     bands(mesh, at.moved(0, 0, h), w, d, [[0, 0.12, 0.05, CREAM], [tall - 0.3, tall - 0.16, 0.12, t % 2 ? paint('#a8705f') : GREEN], [tall - 0.16, tall, 0.26, paint('#b59a86')]]);
     const n = 10 - t;
@@ -116,12 +118,12 @@ function gopuram(site: Site, at: Place): void {
         const middle = Math.abs(u) < 0.95 * k;
         // The window in the middle stays clear, with a guard on each side of it.
         if (Math.abs(u) < 0.36 * k) continue;
-        figure(details, at, u, side * (d / 2 - 0.06), h + 0.12, middle ? tall * 0.98 : tall * (0.76 + (i % 3) * 0.07), i * 3 + t * 5 + side);
+        figure(details, at, u, side * (d / 2 - 0.06), h + 0.12, middle ? tall * 0.98 : tall * (0.76 + (i % 3) * 0.07), i * 3 + t * 5 + side, sides);
       }
       // A niche with a rounded top in the middle of each side.
       at.box(mesh, 0, side * (d / 2 - 0.2), 1.1 * k, 0.3, h, h + tall * 0.92, paint('#b8543f'));
       at.box(mesh, 0, side * (d / 2 - 0.02), 0.62 * k, 0.1, h + 0.12, h + tall * 0.74, paint('#22303a'));
-      for (let i = 0; i < 4; i++) figure(details, at, side * (w / 2 - 0.05), ((i + 0.5) / 4 - 0.5) * (d - 0.3), h + 0.12, tall * 0.7, i * 5 + t + 2);
+      for (let i = 0; i < 4; i++) figure(details, at, side * (w / 2 - 0.05), ((i + 0.5) / 4 - 0.5) * (d - 0.3), h + 0.12, tall * 0.7, i * 5 + t + 2, sides);
       // Little domed shrines along the ledge.
       for (let i = 0; i < n - 2; i++) {
         const [x, z] = at.p(((i + 0.5) / (n - 2) - 0.5) * w, side * (d / 2 + 0.1));

@@ -28,8 +28,11 @@
       "height": 9.5,
       "floors": 2,
       "look": {
-        "kind": "block",
-        "roof": "flat"
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#8f4a38"
       },
       "design": [
         {
@@ -45,6 +48,7 @@
             {
               "height": 4.4,
               "kind": "holes",
+              "shutters": "#d9dbd5",
               "window": {
                 "wide": 1.3,
                 "high": 2,

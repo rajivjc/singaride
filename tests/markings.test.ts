@@ -63,6 +63,15 @@ test('paint follows a sloping road', () => {
   for (const [x, y] of laid.flatMap((l) => l.corners)) expect(y).toBeCloseTo(3 + (x - 20) / 10);
 });
 
+test('paint on one slope is a single piece, and splits only where the slope changes', () => {
+  // The slab is two triangles, which the box lies across.
+  const one = roadsWith([[20, 100, 120, 110, 3, 13]]).lay(box(65, 101, 75, 109), GROUND);
+  expect(one).toHaveLength(1);
+  const two = roadsWith([[20, 100, 70, 110, 3, 8], [70, 100, 120, 110, 8, 8]]).lay(box(65, 101, 75, 109), GROUND);
+  expect(two).toHaveLength(2);
+  expect(size(two)).toBeCloseTo(80);
+});
+
 test('where roads are stacked, paint goes on the level it was surveyed on', () => {
   const roads = roadsWith([[20, 100, 200, 110, 3, 3], [20, 100, 200, 110, -6, -6], [20, 100, 200, 110, 9, 9]]);
   const height = (level: number) => new Set(roads.lay(box(50, 104, 60, 105), level).flatMap((l) => l.corners.map((c) => c[1])));

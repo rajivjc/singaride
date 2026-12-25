@@ -1,0 +1,3241 @@
+{
+  "street": "Eu Tong Sen Street",
+  "notes": [
+    "One way to the north-east, four lanes, with black and white kerbs. Long covered walks with red posts in front of the old school grounds near Kreta Ayer Road, hedges and rows of trees in front of The Central.",
+    "The two parts of The Central stand on both sides of a road that runs under a high white roof on tall white columns. The roof is not drawn.",
+    "Yue Hwa and People's Park Centre are written down with Upper Cross Street."
+  ],
+  "buildings": {
+    "49bb5b65": {
+      "name": "People's Park Complex, the base",
+      "address": "1 Park Road",
+      "front": "The shopping base: a long curved wall of light green tiles with a thin yellow line across it and hardly a window, small bright shops below it. Large advertising boards and the glass front over the entrance are not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1888/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1890/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1894/track-info"
+      ],
+      "height": 25,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#5fae7c",
+          "trim": "#5aa777",
+          "glass": "#2f4a42",
+          "bay": 6,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#3f8f63"
+            },
+            {
+              "height": 4.4,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.9,
+                "high": 0.3,
+                "colour": "#5fae7c",
+                "at": "top"
+              }
+            },
+            {
+              "height": 1.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.1,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "wall": "#d9c27c"
+            },
+            {
+              "height": 0.8,
+              "kind": "blank",
+              "wall": "#e2c98a"
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "band": {
+          "high": 0.7,
+          "colour": "#e2c98a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "63eb946e": {
+      "name": "People's Park Complex, the flats",
+      "address": "1 Park Road",
+      "front": "The slab of flats: cream yellow with a long row of small windows on every storey, and light green shafts from bottom to top that stand out from the back and reach over the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1884/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1894/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1198/track-info",
+        "2023-07 https://kartaview.org/details/8339385/664/track-info"
+      ],
+      "height": 102,
+      "floors": 31,
+      "design": [
+        {
+          "wall": "#e0cc93",
+          "trim": "#d2bd85",
+          "glass": "#5a6360",
+          "bay": 4,
+          "ribs": {
+            "wide": 2.2,
+            "out": 1.6,
+            "colour": "#69ad82",
+            "every": 4
+          },
+          "floors": [
+            {
+              "height": 3.3,
+              "times": 31,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ],
+          "faces": "north-west"
+        },
+        {
+          "wall": "#e0cc93",
+          "trim": "#d2bd85",
+          "glass": "#5a6360",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.3,
+              "times": 31,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "band": {
+          "high": 2.5,
+          "colour": "#5fae7f"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1c4d83e1": {
+      "name": "The Majestic",
+      "address": "80 Eu Tong Sen Street",
+      "front": "The old theatre: white, with slim green windows in groups, a tall middle field of narrow windows over coloured picture panels, a stepped top, and an upright frame of patterned tiles in grey and red round the middle. The ground floor is blue-green.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1902/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1904/track-info"
+      ],
+      "height": 19,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e4e8e8",
+          "trim": "#cfd6d5",
+          "glass": "#2f6b5c",
+          "faces": "Eu Tong Sen Street",
+          "sections": [
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "blank",
+                  "wall": "#4f8f82"
+                },
+                {
+                  "height": 7.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 5.0,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    2,
+                    6
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.0,
+                    "sill": 1.4
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "bay": 3.2
+            },
+            {
+              "wide": 1.3,
+              "out": 0.35,
+              "rise": 2.0,
+              "wall": "#8d7c7f",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank",
+                  "wall": "#4f8f82"
+                },
+                {
+                  "height": 14,
+                  "kind": "blank",
+                  "wall": "#8d7c7f"
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "columns",
+                  "back": "wall",
+                  "wall": "#4f8f82",
+                  "deep": 1.2
+                },
+                {
+                  "height": 6.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 4.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "height": 3.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "bay": 1.05,
+              "out": 0.2,
+              "rise": 2.0
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "columns",
+                  "back": "wall",
+                  "wall": "#4f8f82",
+                  "deep": 1.2
+                },
+                {
+                  "height": 11.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.8,
+                    "high": 10.2,
+                    "sill": 0.4
+                  },
+                  "panes": [
+                    1,
+                    7
+                  ]
+                },
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                }
+              ],
+              "bay": 1.15,
+              "out": 0.2,
+              "rise": 3.4
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "columns",
+                  "back": "wall",
+                  "wall": "#4f8f82",
+                  "deep": 1.2
+                },
+                {
+                  "height": 6.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 4.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    1,
+                    5
+                  ]
+                },
+                {
+                  "height": 3.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "bay": 1.05,
+              "out": 0.2,
+              "rise": 2.0
+            },
+            {
+              "wide": 1.3,
+              "out": 0.35,
+              "rise": 2.0,
+              "wall": "#8d7c7f",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank",
+                  "wall": "#4f8f82"
+                },
+                {
+                  "height": 14,
+                  "kind": "blank",
+                  "wall": "#8d7c7f"
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "blank",
+                  "wall": "#4f8f82"
+                },
+                {
+                  "height": 7.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 5.0,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    2,
+                    6
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.0,
+                    "sill": 1.4
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "bay": 3.2
+            }
+          ]
+        },
+        {
+          "wall": "#e4e8e8",
+          "trim": "#cfd6d5",
+          "glass": "#2f6b5c",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.0,
+                "sill": 2.0
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8f5bee29": {
+      "address": "80 Eu Tong Sen Street, beside",
+      "front": "A low white wing beside the theatre, half under the flower bridge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1902/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4e8e8",
+          "trim": "#cfd6d5",
+          "glass": "#2f6b5c",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank",
+              "wall": "#4f8f82"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a73464d4": {
+      "name": "People's Park Centre, the block behind",
+      "address": "101 Upper Cross Street",
+      "front": "Storeys in long bands: brick red edges and white walls with dark rows of windows between them, stepping up behind the shopping base.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4979/track-info",
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1922/track-info"
+      ],
+      "height": 43,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dfddd6",
+          "trim": "#b03c3c",
+          "glass": "#4a4d50",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 11,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.3
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.9,
+                "colour": "#a83a3c",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "48d2447e": {
+      "name": "Furama City Centre, the base",
+      "address": "60 Eu Tong Sen Street",
+      "front": "The base of the hotel: dark blue-grey, with two storeys of glass between slim pillars that end in low round arches, small shops below, and a plain dark wall above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5117/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1928/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5118/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#4d545d",
+          "trim": "#3f464e",
+          "glass": "#6b5a50",
+          "bay": 6.2,
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#5a4a42"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 5.2,
+                "high": 3.9,
+                "sill": 0.2
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "arch": true
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "af15b1fd": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 64,
+      "floors": 18,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 18,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "06d1aeed": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 67.5,
+      "floors": 19,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 19,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fb050b73": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 71,
+      "floors": 20,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 20,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b2039327": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 74.5,
+      "floors": 21,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 21,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "138ca812": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 78,
+      "floors": 22,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e67c990f": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 81.5,
+      "floors": 23,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 23,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1116a8f6": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 85,
+      "floors": 24,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 24,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e6158c84": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 81.5,
+      "floors": 23,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 23,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ec6261c2": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 78,
+      "floors": 22,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ac1ade41": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 74.5,
+      "floors": 21,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 21,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "431a949d": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 71,
+      "floors": 20,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 20,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "33630962": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 67.5,
+      "floors": 19,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 19,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2624ae18": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 64,
+      "floors": 18,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 18,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "29fbc875": {
+      "name": "Furama City Centre",
+      "address": "60 Eu Tong Sen Street",
+      "front": "One fold of the hotel tower: dark grey, with close upright fins and narrow windows between them, a little higher than the next one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4977/track-info",
+        "2023-07 https://kartaview.org/details/8334313/451/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 64,
+      "floors": 18,
+      "design": [
+        {
+          "wall": "#7b7772",
+          "trim": "#8d8a85",
+          "glass": "#3a4048",
+          "bay": 2.3,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.45,
+            "colour": "#5f636a",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.5,
+              "times": 18,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d65d4d28": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "The shopping base: a white wall of raised diamond-shaped panels with a long strip of green glass, over tall glass shop fronts. The covered walk in front of them is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "lobby"
+            },
+            {
+              "height": 6.0,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "05ee3ad9": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "One step of the office floors, which stand back like stairs: a white band under a long strip of blue-green glass on every storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 15.0,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 11,
+              "kind": "blank"
+            },
+            {
+              "height": 4.0,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e4d6c662": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "One step of the office floors, which stand back like stairs: a white band under a long strip of blue-green glass on every storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 18.5,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 15.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "baf8df26": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "One step of the office floors, which stand back like stairs: a white band under a long strip of blue-green glass on every storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 22.0,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 18.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c9a28eed": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "One step of the office floors, which stand back like stairs: a white band under a long strip of blue-green glass on every storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 25.5,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 22.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f068d016": {
+      "name": "Havelock II",
+      "address": "2 Havelock Road",
+      "front": "One step of the office floors, which stand back like stairs: a white band under a long strip of blue-green glass on every storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1539/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1541/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5134/track-info"
+      ],
+      "height": 29.0,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f3f4f4",
+          "glass": "#3f9a94",
+          "bay": 5,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 25.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.05
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "488bf580": {
+      "name": "The Central, north part",
+      "address": "6 Eu Tong Sen Street",
+      "front": "A long curved shopping front of glass in green, blue and white panels between wide white bands, over a dark base with shops and a glass canopy.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/754/track-info",
+        "2023-07 https://kartaview.org/details/8334313/755/track-info",
+        "2023-07 https://kartaview.org/details/8334313/648/track-info"
+      ],
+      "height": 30,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#e9ecec",
+          "trim": "#f3f5f5",
+          "glass": "#62a6a2",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 6.0,
+              "kind": "shops",
+              "canopy": 2.6,
+              "wall": "#3b4144",
+              "bay": 7
+            },
+            {
+              "height": 4.0,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.7,
+                "sill": 0.7
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "mix": [
+                "#5fa8a3",
+                "#8fbfbd",
+                "#4f7f9f",
+                "#a9c9cb"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0525c109": {
+      "name": "The Central, the entrance",
+      "address": "6 Eu Tong Sen Street",
+      "front": "A round cone of clear glass that widens upwards, with white rings, between the two halves of the shopping centre.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/751/track-info",
+        "2023-07 https://kartaview.org/details/8334313/752/track-info"
+      ],
+      "height": 24,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dfe5e6",
+          "trim": "#eef1f1",
+          "glass": "#7f9aa0",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 6,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6c809df8": {
+      "name": "The Central, between the parts",
+      "address": "6 Eu Tong Sen Street",
+      "front": "Glass and white bands like the parts beside it.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/748/track-info"
+      ],
+      "height": 24,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#e6eaeb",
+          "trim": "#f3f5f5",
+          "glass": "#6d9aa0",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.7,
+                "sill": 0.7
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1a3c2caf": {
+      "name": "The Central, south part",
+      "address": "8 Eu Tong Sen Street",
+      "front": "A tall white wall of square milky glass panels with thin joints and slim steel lines, seven storeys high, with a wide field of blue glass at the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info",
+        "2023-07 https://kartaview.org/details/8334313/585/track-info",
+        "2023-07 https://kartaview.org/details/8334313/587/track-info",
+        "2023-07 https://kartaview.org/details/8334313/744/track-info"
+      ],
+      "height": 30,
+      "floors": 8,
+      "design": [
+        {
+          "wall": "#dfe6e6",
+          "trim": "#eef2f2",
+          "glass": "#4a6f96",
+          "bay": 3.0,
+          "ribs": {
+            "wide": 0.08,
+            "out": 0.12,
+            "colour": "#b9c4c6",
+            "every": 1
+          },
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "lobby",
+              "back": "lobby"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.06,
+                "high": 0.08,
+                "colour": "#b9c4c6",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9cccf2e7": {
+      "name": "The Central, a tower",
+      "address": "6 and 8 Eu Tong Sen Street",
+      "front": "A tower of light blue glass with white lines.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/755/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info",
+        "2023-07 https://kartaview.org/details/8334313/726/track-info"
+      ],
+      "height": 85,
+      "floors": 25,
+      "design": [
+        {
+          "wall": "#c9d8e2",
+          "trim": "#e4ecf0",
+          "glass": "#5f93bd",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.2,
+            "out": 0.2,
+            "colour": "#e4ecf0",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 3.4,
+              "times": 25,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "93d60d8d": {
+      "name": "The Central, a tower",
+      "address": "6 and 8 Eu Tong Sen Street",
+      "front": "A tower of light blue glass with white lines.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/755/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info",
+        "2023-07 https://kartaview.org/details/8334313/726/track-info"
+      ],
+      "height": 85,
+      "floors": 25,
+      "design": [
+        {
+          "wall": "#c9d8e2",
+          "trim": "#e4ecf0",
+          "glass": "#5f93bd",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.2,
+            "out": 0.2,
+            "colour": "#e4ecf0",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 3.4,
+              "times": 25,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e8a1eb19": {
+      "name": "The Central",
+      "address": "6 and 8 Eu Tong Sen Street",
+      "front": "The shopping floors that join the parts: white bands with green glass, five storeys high.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/748/track-info",
+        "2023-07 https://kartaview.org/details/8334313/746/track-info"
+      ],
+      "height": 21,
+      "floors": 5,
+      "podium": 21,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#e6eaeb",
+          "trim": "#f3f5f5",
+          "glass": "#6da09f",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "shops",
+              "wall": "#3b4144",
+              "bay": 7
+            },
+            {
+              "height": 4.0,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 2.7,
+                "sill": 0.7
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "d446c480": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "082fc5b4": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6051af09": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 36,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "dfa08c8c": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 36,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "71b6d8dc": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 36,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2b3d4968": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3bcf9900": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 36,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ceba0e9c": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0c2ca282": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 36,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6501f206": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d3243a70": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b181cb5e": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6253cd0f": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4958ce93": {
+      "name": "Paradox Singapore Merchant Court",
+      "address": "20 Merchant Road",
+      "front": "Pink-tan, with small square windows in pairs, thin red-brown bands every few storeys, and upper storeys that step back under red-brown roof edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1545/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1547/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5732/track-info"
+      ],
+      "height": 18,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcb8a0",
+          "trim": "#b5644a",
+          "glass": "#56707a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.0,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "colour": "#b5644a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.4,
+          "colour": "#b5644a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

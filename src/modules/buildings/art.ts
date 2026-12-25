@@ -1,6 +1,6 @@
 import { freePicture } from '../../look/free.ts';
 import { DataArrayTexture, LinearFilter, LinearMipmapLinearFilter, RGBAFormat, RepeatWrapping, UnsignedByteType } from 'three';
-import { FACADES, GLYPHS, POSTERS, SIGNS, facade, type FacadeName } from './facades.ts';
+import { DISHES, FACADES, GLYPHS, POSTERS, SIGNS, facade, type Dish, type FacadeName } from './facades.ts';
 
 /**
  * Draws the building patterns when the app starts, so there are no image files.
@@ -218,6 +218,141 @@ class Sheet {
     this.text(head, x + w * 0.08, y + h * 0.8, w * 0.84, h * 0.11, 'trim', "'Arial Black', Arial, Helvetica, sans-serif");
     this.rect(x + w * 0.3, y + h * 0.765, w * 0.4, h * 0.008, 'trim', 0.95);
     this.text(foot, x + w * 0.12, y + h * 0.05, w * 0.76, h * 0.04, 'trim', 'Arial, Helvetica, sans-serif');
+    c.restore();
+  }
+
+  /** A plate or bowl seen from a little above, in a square of side `w`. */
+  dish(x: number, y: number, w: number, kind: Dish): void {
+    const c = this.c;
+    c.save();
+    c.beginPath();
+    c.rect(x, y, w, w);
+    c.clip();
+    /** An oval in shares of the square, turned by `turn`. */
+    const oval = (u: number, v: number, a: number, b: number, paint: Paint, light: number, turn = 0): void => {
+      c.fillStyle = this.style(paint, light);
+      c.beginPath();
+      c.ellipse(x + u * w, y + v * w, a * w, b * w, turn, 0, Math.PI * 2);
+      c.fill();
+    };
+    const line = (points: [number, number][], thick: number, paint: Paint, light: number): void => {
+      c.strokeStyle = this.style(paint, light);
+      c.lineWidth = thick * w;
+      c.lineCap = c.lineJoin = 'round';
+      c.beginPath();
+      points.forEach(([u, v]) => c.lineTo(x + u * w, y + v * w));
+      c.stroke();
+    };
+    const r = this.random;
+    const scatter = (n: number, a: number, b: number, draw: (u: number, v: number) => void): void => {
+      for (let i = 0; i < n; i++) {
+        const [t, d] = [r() * Math.PI * 2, Math.sqrt(r())];
+        draw(0.5 + Math.cos(t) * d * a, 0.47 + Math.sin(t) * d * b);
+      }
+    };
+    // A dark table, lit from one side.
+    this.rect(x, y, w, w, 'wall', 0.22);
+    for (let i = 0; i < 6; i++) oval(0.32, 0.78, 0.62 - i * 0.09, 0.44 - i * 0.06, 'wall', 0.25 + i * 0.035);
+    const bowl = ['laksa', 'fish-soup', 'curry', 'ice-kacang', 'dumplings'].includes(kind);
+    oval(0.53, 0.4, 0.45, 0.3, 'wall', 0.1);
+    if (kind === 'kopi') {
+      oval(0.5, 0.33, 0.36, 0.19, 'trim', 1);
+      oval(0.5, 0.35, 0.27, 0.13, 'trim', 0.78);
+      this.rect(x + 0.28 * w, y + 0.38 * w, 0.44 * w, 0.32 * w, 'trim', 1.12);
+      oval(0.5, 0.39, 0.22, 0.1, 'trim', 1.12);
+      this.rect(x + 0.62 * w, y + 0.38 * w, 0.1 * w, 0.32 * w, 'trim', 0.86);
+      line([[0.74, 0.64], [0.87, 0.62], [0.86, 0.47], [0.72, 0.45]], 0.045, 'trim', 1);
+      oval(0.5, 0.7, 0.22, 0.095, 'trim', 1.2);
+      oval(0.5, 0.695, 0.19, 0.075, 'wall', 0.9);
+      oval(0.44, 0.71, 0.09, 0.022, 'wall', 1.27, 0.2);
+      c.restore();
+      return;
+    }
+    if (bowl) {
+      oval(0.5, 0.33, 0.3, 0.15, 'trim', 0.62);
+      oval(0.5, 0.42, 0.43, 0.28, 'trim', 0.88);
+      oval(0.5, 0.52, 0.45, 0.29, 'trim', 1.18);
+      oval(0.5, 0.52, 0.4, 0.25, 'wall', 0.72);
+      oval(0.49, 0.53, 0.38, 0.23, 'wall', 1);
+    } else {
+      oval(0.5, 0.43, 0.46, 0.31, 'trim', 0.75);
+      oval(0.5, 0.46, 0.46, 0.31, 'trim', 1.18);
+      oval(0.5, 0.46, 0.36, 0.235, 'trim', 1.02);
+    }
+    const leaves = (u: number, v: number, n: number, light = 0.9): void => {
+      for (let i = 0; i < n; i++) oval(u + (r() - 0.5) * 0.14, v + (r() - 0.5) * 0.09, 0.05, 0.02, 'accent', light * (0.7 + r() * 0.5), r() * 3);
+    };
+    const slices = (u: number, v: number, n: number, light: number): void => {
+      for (let i = 0; i < n; i++) {
+        oval(u + i * 0.055, v - i * 0.012, 0.05, 0.095, 'wall', light * 0.6, -0.35);
+        oval(u + i * 0.055 + 0.012, v - i * 0.012 + 0.008, 0.04, 0.085, 'wall', light * 1.1, -0.35);
+      }
+    };
+    const strands = (n: number, light: number, paint: Paint = 'wall'): void => {
+      for (let i = 0; i < n; i++) {
+        const [u, v] = [0.27 + r() * 0.46, 0.38 + r() * 0.2];
+        const k = r() * 0.16 - 0.08;
+        line([[u - 0.1, v + k], [u, v - k * 0.5], [u + 0.1, v + k * 0.7]], 0.017, paint, light * (0.75 + r() * 0.45));
+      }
+    };
+    if (kind === 'chicken-rice' || kind === 'roast-duck') {
+      oval(0.62, 0.54, 0.2, 0.15, 'trim', 0.8);
+      scatter(120, 0.17, 0.13, (u, v) => oval(u + 0.12, v + 0.08, 0.014, 0.008, 'trim', 0.95 + r() * 0.3, r() * 3));
+      slices(0.24, 0.42, 6, kind === 'chicken-rice' ? 1.12 : 0.85);
+      leaves(0.7, 0.36, 7);
+    } else if (kind === 'laksa' || kind === 'fish-soup' || kind === 'curry') {
+      strands(kind === 'curry' ? 0 : 26, 1.2, 'trim');
+      scatter(9, 0.28, 0.16, (u, v) => { oval(u, v + 0.04, 0.066, 0.045, 'wall', 0.62, r()); oval(u, v + 0.05, 0.055, 0.036, kind === 'curry' ? 'wall' : 'trim', kind === 'curry' ? 1.24 : 1.05, r()); });
+      scatter(16, 0.32, 0.18, (u, v) => oval(u, v + 0.05, 0.016, 0.01, 'wall', 1.27));
+      leaves(0.5, 0.56, 9);
+    } else if (kind === 'dry-noodles' || kind === 'fried-noodles') {
+      strands(80, kind === 'dry-noodles' ? 1.1 : 0.8);
+      if (kind === 'dry-noodles') for (let i = 0; i < 5; i++) { oval(0.34 + i * 0.07, 0.5, 0.05, 0.03, 'wall', 0.45, 0.5); oval(0.34 + i * 0.07, 0.508, 0.036, 0.02, 'wall', 0.72, 0.5); }
+      else scatter(8, 0.25, 0.14, (u, v) => { oval(u, v, 0.045, 0.028, 'trim', 0.8, r() * 3); oval(u, v + 0.006, 0.03, 0.018, 'trim', 1.05, r() * 3); });
+      leaves(0.66, 0.46, 10);
+    } else if (kind === 'satay') {
+      for (let i = 0; i < 6; i++) {
+        const v = 0.3 + i * 0.058;
+        line([[0.1, v + 0.03], [0.9, v + 0.1]], 0.012, 'trim', 0.75);
+        for (let k = 0; k < 4; k++) { oval(0.42 + k * 0.09, v + 0.06 + k * 0.008, 0.05, 0.027, 'wall', 0.5 + r() * 0.2); oval(0.415 + k * 0.09, v + 0.068 + k * 0.008, 0.036, 0.015, 'wall', 0.95 + r() * 0.3); }
+      }
+      leaves(0.24, 0.55, 5);
+    } else if (kind === 'nasi-lemak') {
+      oval(0.45, 0.5, 0.17, 0.13, 'trim', 0.9);
+      scatter(80, 0.14, 0.1, (u, v) => oval(u - 0.05, v + 0.04, 0.013, 0.007, 'trim', 1 + r() * 0.27, r() * 3));
+      oval(0.68, 0.47, 0.13, 0.08, 'wall', 0.65, 0.4);
+      oval(0.67, 0.485, 0.11, 0.06, 'wall', 1.05, 0.4);
+      oval(0.4, 0.31, 0.075, 0.045, 'trim', 1.2);
+      oval(0.4, 0.315, 0.036, 0.023, 'wall', 1.27);
+      oval(0.58, 0.32, 0.07, 0.035, 'wall', 0.42);
+      for (let i = 0; i < 4; i++) oval(0.23 + i * 0.03, 0.4 - i * 0.02, 0.038, 0.026, 'accent', 0.95);
+    } else if (kind === 'prata') {
+      for (const [u, v, a] of [[0.42, 0.43, 0.24], [0.54, 0.5, 0.22]] as const) {
+        oval(u, v - 0.012, a, a * 0.62, 'wall', 0.6);
+        oval(u, v, a, a * 0.62, 'wall', 1.06);
+        for (let i = 0; i < 16; i++) oval(u + (r() - 0.5) * a * 1.4, v + (r() - 0.5) * a * 0.85, 0.025, 0.012, 'wall', 0.62 + r() * 0.2, r() * 3);
+      }
+      oval(0.78, 0.3, 0.13, 0.08, 'trim', 1.15);
+      oval(0.78, 0.31, 0.105, 0.06, 'wall', 0.75);
+    } else if (kind === 'carrot-cake') {
+      scatter(46, 0.27, 0.16, (u, v) => { const k = 0.03 + r() * 0.02; this.rect(x + (u - k) * w, y + (v - k * 0.6) * w, k * 2 * w, k * 1.3 * w, 'wall', 0.5); this.rect(x + (u - k * 0.8) * w, y + (v - k * 0.3) * w, k * 1.6 * w, k * w, 'wall', 0.8 + r() * 0.45); });
+      leaves(0.5, 0.5, 14);
+    } else if (kind === 'ice-kacang') {
+      for (let i = 0; i < 9; i++) oval(0.5, 0.53 + i * 0.034, 0.33 - i * 0.032, 0.17 - i * 0.012, i % 3 === 0 ? 'wall' : i % 3 === 1 ? 'trim' : 'accent', 1.05 + (i % 2) * 0.12);
+      scatter(40, 0.24, 0.1, (u, v) => oval(u, v + 0.18, 0.02, 0.014, 'trim', 1.2));
+      oval(0.5, 0.84, 0.05, 0.032, 'wall', 0.6);
+    } else if (kind === 'kueh') {
+      for (let j = 0; j < 2; j++) for (let i = 0; i < 3; i++) {
+        const [u, v] = [0.22 + i * 0.2 + j * 0.05, 0.5 - j * 0.17];
+        for (let k = 0; k < 4; k++) this.rect(x + u * w, y + (v + k * 0.028) * w, 0.15 * w, 0.028 * w, (['wall', 'trim', 'accent'] as const)[(k + i) % 3]!, 1.1 - k * 0.05);
+      }
+    } else if (kind === 'dumplings') {
+      scatter(9, 0.27, 0.15, (u, v) => { oval(u, v + 0.045, 0.085, 0.056, 'trim', 0.75, r()); oval(u - 0.01, v + 0.058, 0.07, 0.042, 'trim', 1.12, r()); });
+      leaves(0.5, 0.55, 8);
+    } else {
+      // Cut fruit in fans.
+      for (let i = 0; i < 6; i++) { oval(0.26 + i * 0.07, 0.42, 0.06, 0.13, 'wall', 0.75 + (i % 2) * 0.3, -0.5); oval(0.38 + i * 0.07, 0.56, 0.05, 0.1, i % 2 ? 'accent' : 'trim', 1.05, -0.5); }
+    }
     c.restore();
   }
 
@@ -1042,6 +1177,83 @@ const DRAW: Record<FacadeName, (s: Sheet) => void> = {
     });
   },
 
+  // Newer flats: windows down to a low sill, a coloured panel beside them and a ledge for the air-conditioner.
+  'hdb-modern'(s) {
+    s.weather(0.05);
+    for (let f = 0; f < 2; f++) {
+      const y = f * 2.8;
+      s.rect(0, y, s.w, 0.16, 'wall', 1.1);
+      s.shade(0, y - 0.03, s.w, 0.04, 0.35);
+      for (const [x, w, low, tall, panes] of [[0.35, 2.9, 0.32, 2.1, 3], [4.1, 2.2, 0.62, 1.8, 3], [8.1, 1.5, 1.05, 1.35, 2]] as const) {
+        s.rect(x, y + low, w, tall, 'glass', 0.74);
+        // Rails in front of the low windows.
+        if (low < 0.6) for (let i = 0; i <= 14; i++) s.rect(x + (i * w) / 14, y + low, 0.025, 0.75, 'trim', 0.6);
+        s.rect(x, y + low + (low < 0.6 ? 0.75 : tall * 0.3), w, 0.045, 'trim', 0.7);
+        s.frame(x, y + low, w, tall, 0.05, 'trim', 0.62);
+        for (let i = 1; i < panes; i++) s.rect(x + (i * w) / panes - 0.025, y + low, 0.05, tall, 'trim', 0.62);
+        s.drop(x, y + low + tall, w, 0.35, 0.5);
+      }
+      s.rect(6.45, y + 0.3, 0.75, 2.2, 'accent', 0.95);
+      s.shade(7.18, y + 0.3, 0.05, 2.2, 0.3);
+      s.rect(3.4, y + 0.3, 0.35, 2.2, 'accent', 0.95);
+      for (let i = 0; i < 4; i++) s.rect(9.85, y + 0.55 + i * 0.42, 0.7, 0.2, 'trim', 0.55);
+    }
+  },
+
+  // Cement in big squares, worn paler where people walk, with a drain cover here and there.
+  'void-floor'(s) {
+    s.weather(0.1, 130);
+    for (let i = 0; i < 60; i++) s.blob(s.random() * s.w, s.random() * s.h, 0.1 + s.random() * 0.5, 'wall', 0.95 + s.random() * 0.09);
+    for (let i = 0; i < 4; i++) {
+      for (let j = 0; j < 4; j++) s.shade(i * 1.5, j * 1.5, 1.5, 1.5, s.random() * 0.06);
+      s.shade(i * 1.5, 0, 0.03, s.h, 0.3);
+      s.shade(0, i * 1.5, s.w, 0.03, 0.3);
+    }
+    for (let i = 0; i < 9; i++) s.blob(s.random() * s.w, s.random() * s.h, 0.03 + s.random() * 0.07, 'wall', 0.72);
+    s.rect(3.35, 1.85, 0.5, 0.5, 'wall', 0.7);
+    for (let i = 0; i < 5; i++) s.rect(3.39 + i * 0.09, 1.9, 0.045, 0.4, 'wall', 0.4);
+  },
+
+  // A wall the residents painted: their blocks, trees, a sun and kites.
+  mural(s) {
+    s.rect(0, 0, s.w, s.h, 'trim', 1.05);
+    s.blob(6.6, 1.95, 0.34, 'accent', 1.1);
+    for (let i = 0; i < 9; i++) {
+      const [x, tall] = [0.15 + i * 0.86, 0.9 + s.random() * 1.1];
+      const paint = i % 3 === 0 ? 'accent' : 'wall';
+      const light = 0.62 + s.random() * 0.5;
+      s.rect(x, 0.35, 0.68, tall, paint, light);
+      for (let y = 0.5; y < tall + 0.2; y += 0.2) for (let k = 0; k < 3; k++) s.rect(x + 0.1 + k * 0.19, y, 0.11, 0.1, 'trim', 1.15);
+    }
+    for (let i = 0; i < 11; i++) {
+      const x = i * 0.74 + s.random() * 0.3;
+      s.rect(x - 0.03, 0.2, 0.06, 0.5, 'accent', 0.4);
+      s.blob(x, 0.82, 0.24 + s.random() * 0.12, i % 2 ? 'accent' : 'wall', 0.45 + s.random() * 0.25);
+    }
+    s.rect(0, 0, s.w, 0.32, 'accent', 0.7);
+    for (const [x, y] of [[1.9, 2.25], [4.4, 2.3], [5.1, 2.05]] as const) {
+      s.rect(x, y, 0.16, 0.16, 'accent', 0.9);
+      s.rect(x + 0.07, y - 0.3, 0.015, 0.3, 'accent', 0.5);
+    }
+  },
+
+  // Two glass-fronted boards with notices pinned in them.
+  notices(s) {
+    s.rect(0, 0, s.w, s.h, 'trim', 0.55);
+    for (const x of [0.05, 1.23]) {
+      s.rect(x, 0.05, 1.12, 1.1, 'accent', 0.55);
+      for (let i = 0; i < 4; i++) {
+        for (let j = 0; j < 2; j++) {
+          if (s.random() < 0.18) continue;
+          const [px, py] = [x + 0.06 + i * 0.265 + s.random() * 0.02, 0.12 + j * 0.51 + s.random() * 0.04];
+          s.rect(px, py, 0.22, 0.4, 'trim', 1.05 + s.random() * 0.15);
+          s.rect(px + 0.02, py + 0.27, 0.18, 0.1, s.random() < 0.5 ? 'accent' : 'wall', 0.7 + s.random() * 0.5);
+          for (let k = 0; k < 5; k++) s.rect(px + 0.02, py + 0.04 + k * 0.042, 0.1 + s.random() * 0.08, 0.014, 'trim', 0.5);
+        }
+      }
+    }
+  },
+
   // Concrete vent blocks over the stairs and corridors, with windows between, as on blocks from the sixties.
   breeze(s) {
     s.weather(0.13, 110);
@@ -1135,6 +1347,10 @@ const DRAW: Record<FacadeName, (s: Sheet) => void> = {
 
   'more-posters'(s) {
     s.posters(POSTERS.across * POSTERS.up);
+  },
+
+  dishes(s) {
+    DISHES.names.forEach((name, i) => s.dish((i % DISHES.across) * 2, Math.floor(i / DISHES.across) * 2, 2, name));
   },
 
   signs(s) {

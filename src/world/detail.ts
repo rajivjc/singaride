@@ -23,7 +23,7 @@ const BLOCK = { triangles: 2500, metres: 40 };
 
 /** What counts as too thin, in pixels. */
 export const tooThin = {
-  picture: 0.3,
+  picture: 0.5,
   /** Ripples blur the mirrored picture, and shadow edges are soft. */
   mirror: 2.5,
   shadow: 0.7,

@@ -16,7 +16,8 @@
   font: 500 0.95rem/1.25 var(--screens-font);
   text-align: left;
   cursor: pointer;
-  touch-action: manipulation;
+  /* A push that starts here steers the bike: see ride/thumb.ts. */
+  touch-action: none;
   -webkit-tap-highlight-color: transparent;
   animation: screens-appear 0.4s;
   transition: opacity 0.6s;
@@ -248,6 +249,8 @@ body:not(.screens-touch) .ride-stop > .screens-round {
 }
 
 .passport-stamp {
+  /* Holds the hidden name, which could make a low window scroll. */
+  position: relative;
   display: grid;
   gap: 0.15rem;
   justify-items: center;

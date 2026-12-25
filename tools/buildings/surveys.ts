@@ -4,6 +4,7 @@
  */
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { ACCENT, ACCENTS } from '../../src/modules/buildings/facades.ts';
 import type { Correction } from './city.ts';
 import type { FrontStyle } from './fronts.ts';
 import type { Building, Design, Floor, Known, Street } from './survey-format.ts';
@@ -78,14 +79,34 @@ const everyFloor = (design: Design[] = []): Floor[] => design.flatMap((d) => [..
 const first = <T>(design: Design[] | undefined, get: (d: Design) => T | undefined): T | undefined =>
   design?.flatMap((d) => [d, ...((d.sections ?? []) as Design[])]).map(get).find((v) => v !== undefined);
 
+const SHUTTER_PAINTS = ['white', 'green', 'blue', 'timber', 'oxblood', 'turquoise', 'ochre', 'charcoal', 'mauve', 'aluminium', 'coral', 'olive'] as const;
+/** A colour as the eye sorts it: how light, how red or green, how yellow or blue (CIE Lab). */
+function lab(colour: string): [number, number, number] {
+  const [r, g, b] = [1, 3, 5].map((i) => (parseInt(colour.slice(i, i + 2), 16) / 255) ** 2.2) as [number, number, number];
+  const [x, y, z] = [(0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.9505, 0.2126 * r + 0.7152 * g + 0.0722 * b, (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.089].map(Math.cbrt) as [number, number, number];
+  return [116 * y - 16, 500 * (x - y), 200 * (y - z)];
+}
+/** A grey that turns purple shows more than one that is too light, so lightness counts for half. */
+function nearestAccent(colour: string): (typeof SHUTTER_PAINTS)[number] {
+  const own = lab(colour);
+  const off = (name: (typeof SHUTTER_PAINTS)[number]): number => {
+    const [l, a, b] = lab(ACCENTS[ACCENT[name]]!);
+    return Math.hypot((l - own[0]) / 2, a - own[1], b - own[2]);
+  };
+  // Olive lies close to light browns, but reads as green.
+  return SHUTTER_PAINTS.filter((name) => name !== 'olive' || own[1] < -2).reduce((best, name) => (off(name) < off(best) ? name : best));
+}
+
 /** The part of an entry that works like corrections.json. */
 function correction(entry: Building & { file: string }): Correction | null {
-  const { base, height, floors, wallColour, roofColour, class: kind, roofShape, hide, ignoreParts, podium, tower, design } = entry;
+  const { base, height, floors, wallColour, roofColour, class: kind, roofShape, hide, offRoad, ignoreParts, podium, tower, design } = entry;
   const colour = first(design, (d) => d.wall);
   // Wooden shutters upstairs are for shophouses, which have a builder of their own.
   const shuttered = everyFloor(design).some((f) => f.shutters);
-  const look = { ...(design && !shuttered ? { kind: 'block' as const } : {}), ...(colour ? { colour } : {}), ...entry.look };
-  const all = { base, height, floors, wallColour, roofColour, class: kind, roofShape, hide, ignoreParts, podium, tower, ...(Object.keys(look).length ? { look } : {}) };
+  // From further away the shutters are only painted on the wall, in the nearest colour that the paint has.
+  const shutter = everyFloor(design).find((f) => f.shutters)?.shutters;
+  const look = { ...(design && !shuttered ? { kind: 'block' as const } : {}), ...(colour ? { colour } : {}), ...(shutter ? { accent: nearestAccent(shutter) } : {}), ...entry.look };
+  const all = { base, height, floors, wallColour, roofColour, class: kind, roofShape, hide, offRoad, ignoreParts, podium, tower, ...(Object.keys(look).length ? { look } : {}) };
   const said = Object.entries(all).filter(([, value]) => value !== undefined);
   return said.length ? (Object.fromEntries(said) as Correction) : null;
 }
@@ -110,10 +131,11 @@ export const surveyedFront: FrontStyle = (block, front) => {
   const [wall, trim, shutter] = [first(design, (d) => d.wall), first(design, (d) => d.trim), everyFloor(design).find((f) => f.shutters)?.shutters];
   // A ledge under the first floor's windows is the row of tiles over the five-foot way.
   const under = everyFloor(design).find((f) => f.shutters)?.ledge;
-  // A front with arches has mouldings there instead.
+  // A front with arches has mouldings there instead, and one whose ledge is 0 wide has nothing.
   const arched = design[0]?.floors?.[0]?.kind === 'arcade';
+  const bare = arched || under?.out === 0;
   const tiles = under?.at === 'sill' ? under.colour : undefined;
-  return { ...front, ...(wall ? { body: hex(wall) } : {}), ...(trim ? { trim: hex(trim) } : {}), ...(shutter ? { shutter: hex(shutter) } : {}), ...(tiles ? { tiles: hex(tiles) } : arched ? { tiles: null } : {}) };
+  return { ...front, ...(wall ? { body: hex(wall) } : {}), ...(trim ? { trim: hex(trim) } : {}), ...(shutter ? { shutter: hex(shutter) } : {}), ...(tiles ? { tiles: hex(tiles) } : bare ? { tiles: null } : {}) };
 };
 
 const met = new Set<string>();

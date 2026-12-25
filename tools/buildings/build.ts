@@ -62,7 +62,7 @@ for (const id of [...wanted].sort()) {
   const fronts = new Fronts(FRONTS);
   const [shops, goods] = [new ShopMesh(), new ShopMesh()];
   const copies = new Map<string, number[]>();
-  const site: Site = { mesh, shade, details, carved, carvedDetails, fronts, shops, goods, copies, placed, houses, open: [], standing: [], seats: [], city, blockers, dx: -origin.x, dz: -origin.z };
+  const site: Site = { mesh, shade, details, carved, carvedDetails, fronts, shops, goods, copies, placed, houses, open: [], standing: [], seats: [], bare: [], glow: [], city, blockers, dx: -origin.x, dz: -origin.z };
   for (const block of city.blocks(tx, ty)) build(block, site, DRAWERS, surveyed, hasOpenPodium);
   for (const landmark of MODELS) {
     if (landmark.tile !== id) continue;
@@ -103,7 +103,7 @@ for (const id of [...wanted].sort()) {
         await rm(path, { force: true });
         continue;
       }
-      const extras = layer === LAYER ? { blockers: extra } : layer === DETAILS ? { data: { fronts: fronts.rows, rears: fronts.rears, ...(site.seats?.length ? { seats: site.seats } : {}) } }
+      const extras = layer === LAYER ? { blockers: extra } : layer === DETAILS ? { data: { fronts: fronts.rows, rears: fronts.rears, ...(site.seats?.length ? { seats: site.seats } : {}), ...(site.glow?.length ? { glow: site.glow } : {}), ...(site.bare?.length ? { bare: site.bare } : {}) } }
         : layer === SHOPS ? { data: { shops: site.open, ...(site.standing?.length ? { standing: site.standing } : {}) } } : {};
       const bytes = await packTile({
         layer, tx, ty, meshes: [...meshes], ...(instances.length ? { instances } : {}), ...extras,

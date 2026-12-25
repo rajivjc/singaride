@@ -1,0 +1,3363 @@
+{
+  "street": "China Street",
+  "notes": [
+    "One way, two to three lanes, with brown brick pavements by the shophouses and stone slabs by the square. A high glass and steel roof covers the street where Nankin Street crosses.",
+    "By the car park at the south end are lawns with small trees and shrubs on both sides; between Hokien Street and Church Street a long bed of shrubs with old trees runs in front of Great Eastern Centre."
+  ],
+  "buildings": {
+    "492b01cd": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "A mint green end house of two storeys with dark red shutters in dark green frames, a small green tiled roof over a white shop front and green and white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#b3d3b0",
+          "trim": "#2f5a42",
+          "glass": "#4a3a38",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#eceae6"
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#9c2f33",
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5fbdcbbb": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "White, two storeys, with red-framed windows, red and gold plaster garlands and an eagle on a stepped top, and red-edged white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e8",
+          "trim": "#b52f33",
+          "glass": "#4a4a5a",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#efeeec"
+            },
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "sign": 0.6
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e8",
+          "trim": "#e4e4e8",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        },
+        "cornice": {
+          "out": 0.3,
+          "high": 0.2,
+          "colour": "#b52f33"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "87a42e13": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "Pale lilac-grey, two storeys, with two closed dark red shutters under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#c9cad4",
+          "trim": "#7d2f31",
+          "glass": "#7d2f31",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d6d6dc"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#c9cad4",
+          "trim": "#c9cad4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d8165e5f": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "Pale grey-white, two storeys, with two small windows in red double frames with a panel above each, and an orange-red drainpipe.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dcdde2",
+          "trim": "#b8383a",
+          "glass": "#5a5f70",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9d9dc"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#dcdde2",
+          "trim": "#dcdde2",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3743d11c": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "White, two storeys, with three small red-framed windows over a wide deep green band and a balustrade of dark pierced blocks on the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dfe1e4",
+          "trim": "#a8343a",
+          "glass": "#6a5a50",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#55585a"
+            },
+            {
+              "height": 1.3,
+              "kind": "blank",
+              "wall": "#1f7a4c"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#dfe1e4",
+          "trim": "#dfe1e4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.1,
+          "colour": "#5a6266"
+        },
+        "cornice": {
+          "out": 0.4,
+          "high": 0.2,
+          "colour": "#6e2f33"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5403ad89": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "White, three storeys, with wide rows of red-framed windows and blue-grey and red shutters standing open.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dcdee2",
+          "trim": "#a8343a",
+          "glass": "#5a6a80",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e3e4e6"
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#6a86a6"
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                8,
+                3
+              ]
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#dcdee2",
+          "trim": "#dcdee2",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0a7e7145": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "An ornate pale grey front of three storeys with bright blue pilasters, white plaster and three green and red shuttered windows on each storey, round-topped above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d3dae6",
+          "trim": "#e9edf2",
+          "glass": "#3f3a3c",
+          "bay": 1.65,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.15,
+            "colour": "#3f7fc0",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdfe4"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f6a54"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f6a54",
+              "arch": true
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#d3dae6",
+          "trim": "#d3dae6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#dfe4ec"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d8c45268": {
+      "address": "China Street, east side, between Cross Street and Nankin Street",
+      "front": "A lemon yellow corner house of two storeys with two dark red windows, a flat rounded top and yellow pillars. Its long side to the covered square is yellow with a big painted mural above a glass canopy.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dcc054",
+          "trim": "#9c3030",
+          "glass": "#7a2a2a",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#dcc054"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "sign": 0.4
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        },
+        "cornice": {
+          "out": 0.35,
+          "high": 0.25,
+          "colour": "#d3b54a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b528603b": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "A white end house of two storeys with teal glass behind dark window bars, black ledges and white pillars over an open dining terrace.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e9e9e8",
+          "trim": "#3b3f42",
+          "glass": "#4f7f80",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#2f3032"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#3b3f42",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8083f506": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, two storeys, with bright red shutters edged in white standing open over a black ledge, and white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#6a7376",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#33373a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#3b3f42",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "13959447": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, two storeys, with bright red shutters edged in white standing open over a black ledge, and white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#6a7376",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#33373a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#3b3f42",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a80b2b7d": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, three storeys, with rows of tall red-framed windows, round-topped at the top, a small green tiled roof over the ground floor and a black hanging sign.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#dfe3e4",
+          "bay": 1.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dedddb"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "arch": true
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "896ff009": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "A plain white modern front of three storeys with a row of small deep windows with teal glass on each.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e6e5",
+          "trim": "#d5d5d4",
+          "glass": "#4f8488",
+          "bay": 1.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdbd9"
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.4
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e6e6e5",
+          "trim": "#e6e6e5",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "654673b1": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, two storeys, with tall shutters in white and bright red frames, some standing open, over a thick black ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#dfe0df",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdad6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#34383a",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8018a1c8": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, two storeys, with tall shutters in white and bright red frames, some standing open, over a thick black ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#dfe0df",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdad6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#34383a",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "55223422": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "White, two storeys, with tall shutters in white and bright red frames, some standing open, over a thick black ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1363/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#dfe0df",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdad6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#34383a",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecebea",
+          "trim": "#ecebea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5d70e60f": {
+      "address": "China Street, west side, between Cross Street Exchange and Nankin Street",
+      "front": "The white corner house on the covered end of Nankin Street: two storeys, tall windows with bright red and white shutters on both sides over a black ledge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecebea",
+          "trim": "#d9434a",
+          "glass": "#dfe0df",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcdad6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dd4a50",
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#34383a",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "44c343a9": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "The cream corner house on Nankin Street: two storeys, grey-green ledges, closed cream and grey shutters, round cream pillars and red clay floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1366/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dccf9f",
+          "trim": "#a79f78",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d6c894"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c4bb90"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "353ea703": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Cream, two storeys, with rows of salmon pink shutters standing open.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6d6bd",
+          "trim": "#d9a49a",
+          "glass": "#8a8478",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e3d2b6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dba9a0"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e6d6bd",
+          "trim": "#e6d6bd",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9d61248d": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Sky blue, two storeys, with pale yellow shutters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#7fa3c6",
+          "trim": "#efe3b4",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#6f96bd"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#ece0b0"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#7fa3c6",
+          "trim": "#7fa3c6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "28d4220b": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Pale lilac-grey, two storeys, with grey-green shutters and light green pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1368/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d7d9e0",
+          "trim": "#b9c7a0",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#a9c98c"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#a9b0a4"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#d7d9e0",
+          "trim": "#d7d9e0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a557a7b8": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "White with a tint of lilac, two storeys, with pale grey-green windows and green pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e3e3ea",
+          "trim": "#b9bdb0",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8fbf9a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c9cbbf"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e3e3ea",
+          "trim": "#e3e3ea",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "78c13adf": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Bright yellow, two storeys, with cream shutters and an orange ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecb63e",
+          "trim": "#e9ddae",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e08a34"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e6dcb4"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecb63e",
+          "trim": "#ecb63e",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ce4aab5c": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Cream between bright blue pillars, two storeys, with blue panels under dark slats and a pink shop front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ecdcb0",
+          "trim": "#d6bb6a",
+          "glass": "#4a3a52",
+          "bay": 2.4,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.15,
+            "colour": "#3f74a8",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcaab6"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#4f86aa"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#ecdcb0",
+          "trim": "#ecdcb0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "95d990c5": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Salmon orange, two storeys, with white-framed windows and brown slats, and peach pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e0835a",
+          "trim": "#efe9dc",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e09a62"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7a4a40"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e0835a",
+          "trim": "#e0835a",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "45c6fd58": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "Pale grey-green, two storeys, with yellow-green window frames and cream shutters, and light green pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#c6ccc6",
+          "trim": "#b3bf86",
+          "glass": "#8a8478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#93a78a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c3c49a"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#c6ccc6",
+          "trim": "#c6ccc6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "323c27e1": {
+      "address": "China Street, west side, between Nankin Street and Hokien Street",
+      "front": "The pale yellow corner house on Hokien Street: two storeys, blue panels under dark slats, round yellow pillars, and a long yellow gable wall with small windows and painted figures at its foot.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6d48f",
+          "trim": "#d3bd6c",
+          "glass": "#3a3a40",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#dcc97e"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#4f86aa"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#dccd8c",
+          "trim": "#c9b978",
+          "glass": "#6a7a80",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 1.0,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3e850a72": {
+      "name": "The Chamber",
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "A low garden pavilion of pink-brown speckled granite: broad piers with square openings that follow the curve of the pavement, under a thin green glass roof. The pointed glass cone on its round corner is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 5.4,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#a78a84",
+          "trim": "#7fa39a",
+          "glass": "#4a5a58",
+          "bay": 4.4,
+          "finish": "stone",
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 3.6,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.25,
+          "colour": "#7fa39a"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f7f9ce27": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys and small windows with round vents under the roof, dark brown shutters, white pillars and black shop glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            },
+            {
+              "height": 2.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 0.8,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8d2985e6": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys with small square windows under the roof, dark brown shutters and black shop glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            },
+            {
+              "height": 2.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 0.8,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "65d8ff5f": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys, with tall dark brown shutters and railings, a tiled roof and black shop glass between white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f660f2d5": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys, with tall dark brown shutters and railings, a tiled roof and black shop glass between white pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1373/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "adb3071b": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys, with two smaller dark windows in a broad plain wall, a tiled roof and black shop glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "08285b72": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, two storeys, lower than its neighbours, with three dark brown shuttered windows side by side under a red tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1379/track-info"
+      ],
+      "height": 8.4,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.0,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3661ac88": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, three storeys, with three round-topped dark shuttered windows on each upper storey and a small green tiled roof over the ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1379/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1376/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              },
+              "arch": true,
+              "shutters": "#3a3234"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "35925996": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "White, three storeys, with two dark shuttered windows on each upper storey and a small green tiled roof over the ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1379/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.4,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "sill"
+              },
+              "shutters": "#3a3234"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#e4e4e3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a0d79332": {
+      "address": "China Street, east side, between Nankin Street and Church Street",
+      "front": "The white end house by Church Street: dark brown shutters on the first upper storey and a loggia with a pierced balustrade above it. Its broad gable wall to Church Street is white with five upright red-brown stone strips and a glass canopy over the pavement.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1382/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1379/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4e4e3",
+          "trim": "#f0f0ef",
+          "glass": "#3a3234",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.9,
+                "high": 3.5,
+                "sill": 0.1
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "bay": 5,
+              "glass": "#1f2224"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3234"
+            },
+            {
+              "height": 3.8,
+              "kind": "balconies",
+              "deep": 1.2,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.25,
+                "colour": "#2f6b52",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "China Street"
+        },
+        {
+          "wall": "#e4e4e3",
+          "trim": "#8f7266",
+          "glass": "#3a3234",
+          "bay": 3.2,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.15,
+            "colour": "#8f7266",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "back": "lobby",
+              "deep": 1.2,
+              "wall": "#55504e",
+              "canopy": 2.5
+            },
+            {
+              "height": 3.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3ed1f440": {
+      "name": "Far East Square",
+      "address": "China Street and Cross Street",
+      "front": "A big block of green-blue glass in small squares, held by leaning silver round columns over a grey tiled base and a covered drive with a car park entrance.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/4125/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1357/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1360/track-info"
+      ],
+      "height": 20,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#9a9d9e",
+          "trim": "#c3c7c9",
+          "glass": "#3f8f8a",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "columns",
+              "back": "wall",
+              "deep": 2.5,
+              "wall": "#8f9496",
+              "trim": "#9a9d9e",
+              "bay": 4.4
+            },
+            {
+              "height": 3.7,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

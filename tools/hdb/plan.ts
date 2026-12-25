@@ -5,17 +5,23 @@ import { parseTileId, tileOrigin } from '../../src/world/grid.ts';
 import { ROOT, type Feature } from '../buildings/city.ts';
 import { hash } from '../buildings/look.ts';
 import { area, boundingBox, centroid, contains, orient, rectangle, tidy, toRing, type P, type Ring } from '../buildings/shape.ts';
+import type { GroundFloor } from './ground.ts';
 import type { HdbBlock } from './types.ts';
 
-/** HDB left the ground floor open as a rule from 1973. */
-const VOID_DECKS_FROM = 1973;
+/** Built by hand in Toa Payoh's town centre: HDB Hub, the mall and the bus interchange. */
+const BY_HAND = new Set([
+  ...['480', '490', '500', '520', '530'].map((n) => `${n}|LOR 6 TOA PAYOH`),
+  // Hawker centres, which tools/hawker builds.
+  '75|LOR 5 TOA PAYOH', '210|LOR 8 TOA PAYOH', '74|LOR 4 TOA PAYOH', '22|LOR 7 TOA PAYOH', '127|LOR 1 TOA PAYOH', '93|LOR 4 TOA PAYOH',
+]);
+/** Toa Payoh's dragon playground, which has a model of its own. */
+const DRAGON = '0a12af3e';
 export const STOREY = 2.8;
 /** Floor to floor at the ground, with a ceiling at 3.4 m and a beam above it. */
 export const GROUND_STOREY = 3.9;
 export const SHOP_STOREY = 4;
 
 export type Kind = 'homes' | 'shops' | 'market' | 'carpark' | 'pavilion';
-export type GroundFloor = 'open' | 'shops' | 'homes';
 
 /** One thing to build. Rings are in world metres. */
 export interface Plan {
@@ -115,9 +121,6 @@ function kindOf(b: HdbBlock): Kind {
   return 'homes';
 }
 
-export const groundOf = (b: HdbBlock): GroundFloor =>
-  has(b, 'commercial') || has(b, 'market_hawker') ? 'shops' : (b.year ?? 1980) >= VOID_DECKS_FROM ? 'open' : 'homes';
-
 export interface Playground {
   id: string;
   tile: string;
@@ -140,6 +143,7 @@ export async function makePlans(folders: { blocks?: string; buildings?: string; 
   const plans: Plan[] = [];
   for (const { tile, items } of blocks) {
     for (const block of items) {
+      if (BY_HAND.has(`${block.block}|${block.street}`)) continue;
       block.polygons.forEach((polygon, i) => {
         const [ring, ...holes] = ringsOf(polygon, tile);
         if (!ring || area(ring) < 8) return;
@@ -148,7 +152,7 @@ export async function makePlans(folders: { blocks?: string; buildings?: string; 
         if (kind === 'shops' && (block.storeys ?? 0) > 8) return;
         plans.push({
           block, tile, kind, ring, holes: holes.filter((h) => area(h) > 6), storeys: Math.max(1, block.storeys ?? 12),
-          ground: kind === 'homes' ? groundOf(block) : 'shops', below: 0, seed: hash(`${block.id}/${i}`),
+          ground: kind === 'homes' ? block.ground : 'shops', below: 0, seed: hash(`${block.id}/${i}`),
         });
       });
     }
@@ -190,7 +194,7 @@ export async function makePlans(folders: { blocks?: string; buildings?: string; 
       const long = Math.min(box.along * 0.95, (homes * 95) / (plan.storeys - 1) / 4 / across);
       apart.push(rectangle(box.cx, box.cz, box.ux, box.uz, long, across));
     }
-    const podium: Plan = { ...plan, kind: 'shops', ground: groundOf(block) === 'shops' ? 'shops' : 'open', storeys: Math.min(4, Math.max(2, Math.floor(plan.storeys / 8))) };
+    const podium: Plan = { ...plan, kind: 'shops', ground: block.ground === 'shops' ? 'shops' : 'open', storeys: Math.min(4, Math.max(2, Math.floor(plan.storeys / 8))) };
     plans.splice(plans.indexOf(plan), 1, podium,
       ...apart.map((t, i): Plan => ({ ...plan, ring: t, holes: [], on: podium, below: podium.storeys, ground: 'open', seed: hash(`${block.id}/tower${i}`) })));
   }
@@ -234,6 +238,6 @@ export async function makePlans(folders: { blocks?: string; buildings?: string; 
     return items.map((p): Playground => ({
       id: p.id, tile, at: [p.at[0] + o.x, p.at[1] + o.z], ...(p.outline ? { outline: orient(toRing(p.outline).map(([x, z]): P => [x + o.x, z + o.z])) } : {}),
     }));
-  }).filter((p) => plans.some((b) => Math.hypot(b.ring[0]![0] - p.at[0], b.ring[0]![1] - p.at[1]) < 220));
+  }).filter((p) => !p.id.startsWith(DRAGON)).filter((p) => plans.some((b) => Math.hypot(b.ring[0]![0] - p.at[0], b.ring[0]![1] - p.at[1]) < 220));
   return { plans, replaces: [...replaces].sort(), playgrounds };
 }

@@ -1,10 +1,13 @@
 import { expect, test } from 'vitest';
 import { GLYPHS } from '../src/modules/buildings/facades.ts';
 import { area, orient, type Ring } from '../tools/buildings/shape.ts';
-import { joined, levels } from '../tools/hdb/draw.ts';
+import { joined } from '../tools/hdb/draw.ts';
 import { lettersMatch, matchStreets } from '../tools/hdb/join.ts';
 import { recess, sidesOf } from '../tools/hdb/kit.ts';
-import { groundOf, makePlans, type Plan } from '../tools/hdb/plan.ts';
+import { groundOf } from '../tools/hdb/ground.ts';
+import { makePlans, type Plan } from '../tools/hdb/plan.ts';
+import { SEEN } from '../tools/hdb/seen.ts';
+import { levels } from '../tools/hdb/work.ts';
 
 const { plans, replaces } = await makePlans();
 const find = (block: string): Plan[] => plans.filter((p) => p.block.block === block);
@@ -26,6 +29,9 @@ test('the ground floor follows the year and the uses', () => {
   expect(groundOf({ ...block, year: 1985, uses: ['residential'] })).toBe('open');
   expect(groundOf({ ...block, year: 1965, uses: ['residential'] })).toBe('homes');
   expect(groundOf({ ...block, year: 1985, uses: ['residential', 'commercial'] })).toBe('shops');
+  // The counts of homes say more than the year: 12 on each of 16 storeys, and 4 on each of 24 out of 25.
+  expect(groundOf({ ...block, year: 1973, uses: ['residential'], units: 192, storeys: 16 })).toBe('homes');
+  expect(groundOf({ ...block, year: 1970, uses: ['residential'], units: 96, storeys: 25 })).toBe('open');
 });
 
 test('Hong Lim Complex is towers on a podium', () => {
@@ -64,4 +70,14 @@ test('a road that the map loses under a block of homes is put back, but not a si
   expect(joined([near, road('b', [34, 3, 0], [60, 3, 0])])).toHaveLength(2);
   expect(joined([near, road('a', [34, 3, 8], [34, 3, 40])])).toHaveLength(2);
   expect(joined([near, road('a', [50, 3, 0], [80, 3, 0])])).toHaveLength(2);
+});
+
+test('paint seen in photos is for blocks that exist, and no block has two coats', () => {
+  const real = new Set(plans.map(({ block }) => `${block.block}|${block.street}`));
+  const streets = new Set(plans.map(({ block }) => block.street));
+  const rows = SEEN.flatMap(({ street, blocks }) => (blocks ?? ['']).map((b) => `${b}|${street}`));
+  expect(new Set(rows).size).toBe(rows.length);
+  // Streets of areas that are not on the map yet can't be checked.
+  const lost = SEEN.flatMap(({ street, blocks }) => (streets.has(street) ? (blocks ?? []).map((b) => `${b}|${street}`) : [])).filter((row) => !real.has(row));
+  expect(lost).toEqual([]);
 });

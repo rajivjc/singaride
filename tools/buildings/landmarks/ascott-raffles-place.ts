@@ -10,10 +10,21 @@ const CREAM = paint('#cdc3ae');
 const BLACK = paint('#2b2a29');
 const STOREY = 3.3;
 
+/** The way the long front runs, towards the corner. */
+const ALONG: P = [0.861, 0.509];
+
+/** The outline at street level. The map draws the corner up to 6 m out into Raffles Quay, so here it stands behind the kerb. */
+function streetRing(): P[] {
+  const corner: P = [104.3, 41.65];
+  const [front, back, side]: P[] = [[78.2, 25.9], [64.9, 48.1], [91.57, 63.84]];
+  const broad = rounded([front!, back!, side!, corner], 13, 10).slice(-11);
+  return [...rounded([front!, back!, side!, corner], 3.5, 5).slice(0, -6), ...broad];
+}
+
 function build(site: Site): void {
   const { mesh, details, city, blockers } = site;
-  const ring = rounded(city.outline('117_114', '99c51046'), 3.5, 5);
-  const behind = city.outline('117_114', '99c51046', 1);
+  const ring = streetRing();
+  const behind = city.outline('117_114', '99c51046', 1).map(([x, z]): P => (x > 90 ? [x - ALONG[0] * 3, z - ALONG[1] * 3] : [x, z]));
   const ground = lowest(site, ring);
   const foot = ground + 7.4;
   const top = foot + STOREY * 17;
@@ -52,7 +63,7 @@ function build(site: Site): void {
   roof(mesh, behind, high, CREAM, { parapet: 1.1, plant: 3, shrink: 4 });
 
   // The rounded corner carries on above the roof as a stepped lantern.
-  const [cx, cz]: P = [103.4, 46.6];
+  const [cx, cz]: P = [96.6, 43.2];
   const step = (radius: number, y0: number, y1: number): void => {
     mesh.turned(cx, cz, [[radius, y0], [radius, y1]], 18, CREAM);
     mesh.turned(cx, cz, [[radius, y1], [radius + 0.5, y1], [radius + 0.5, y1 + 0.35], [0, y1 + 0.35]], 18, CREAM);

@@ -77,6 +77,15 @@ export class ShopMesh {
     this.index.push(i, i + 1, i + 2, i, i + 2, i + 3);
   }
 
+  /** One corner in plain paint, for shapes that share corners. Returns its number, for `face`. */
+  point(p: V3, coat: Coat): number {
+    return this.corner(p, 0, 0, this.coat(coat));
+  }
+
+  face(a: number, b: number, c: number): void {
+    this.index.push(a, b, c);
+  }
+
   /** An opening with a painted room behind it. The corners must stand upright. */
   room(a: V3, b: V3, height: number, name: RoomName, depth: number, glazed: boolean, variant = 0): void {
     const width = Math.hypot(b[0] - a[0], b[2] - a[2]);

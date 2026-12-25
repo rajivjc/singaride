@@ -1,3 +1,4 @@
+import type { GroundFloor } from './ground.ts';
 import type { Use } from './join.ts';
 
 /** One HDB block, as written by fetch.ts. Rings are local to the tile: x, z pairs in metres, the outer ring first. */
@@ -11,5 +12,7 @@ export interface HdbBlock {
   /** Homes in the block. */
   units?: number;
   uses?: Use[];
+  /** What is on the ground floor. A bike can ride through an open one. */
+  ground: GroundFloor;
   polygons: number[][][];
 }

@@ -1,8 +1,10 @@
 import { littleMemory } from '../../core/device.ts';
 import { downloads } from '../../core/download.ts';
+import { loading } from '../../core/loading.ts';
 import type { Mesh, Object3D } from 'three';
 import { parseTileId, tileId, tileOrigin } from '../../world/grid.ts';
 import type { AppModule } from '../../core/module.ts';
+import type { TiledWorld } from '../../world/world.ts';
 import { createShopMaterial } from './material.ts';
 import { AS_PAINTED, SlowUpload, preview } from './upload.ts';
 
@@ -50,7 +52,9 @@ export default {
     };
     const stop = app.events.on('spawn', () => {
       stop();
-      load().catch((error: unknown) => console.error('Shop signs could not be loaded:', error));
+      // Someone who opens a link to a street of shops sees it with its signs.
+      const seen = (app.world as TiledWorld).streamer.inFirst('shopfronts') ? loading.hold() : null;
+      load().catch((error: unknown) => console.error('Shop signs could not be loaded:', error)).finally(() => seen?.());
     });
   },
   update(dt, app) {

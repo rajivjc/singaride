@@ -1,0 +1,1256 @@
+{
+ "street": "Robinson Road",
+ "notes": [
+  "Photos of July 2023. Numbers 14, 18 and 112 were behind netting or being rebuilt.",
+  "Royal palms and clipped hedges stand along the north-west side."
+ ],
+ "buildings": {
+  "761eb1d0": {
+   "name": "The House of Eden",
+   "front": "Blue glass offices above three storeys of grey stone with rows of small square windows. A walkway behind square stone pillars runs along the shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880759625",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879209",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880759689",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879241",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879289",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879353"
+   ],
+   "design": [
+    {
+     "wall": "#8f8d8c",
+     "trim": "#6f7173",
+     "glass": "#2f5a72",
+     "finish": "stone",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#4a443f",
+       "trim": "#8f8d8c",
+       "bay": 5.4,
+       "deep": 3
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.6,
+        "high": 1.3,
+        "sill": 1.1
+       },
+       "glass": "#27404c"
+      },
+      {
+       "height": 3.5,
+       "kind": "glass",
+       "times": 9,
+       "panes": [
+        2,
+        2
+       ],
+       "mix": [
+        "#2f5a72",
+        "#3a6a84",
+        "#284c60"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "7856b3be": {
+   "name": "ASO Building",
+   "front": "Being rebuilt in the photos. A tall front of glass behind a lattice of brown and white rods that cross at odd angles, over a dark porch with an orange ceiling.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879113",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879177",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879209",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880759689"
+   ],
+   "design": [
+    {
+     "wall": "#6e6a68",
+     "trim": "#8a5a48",
+     "glass": "#3f5560",
+     "finish": "concrete",
+     "bay": 2.4,
+     "ribs": {
+      "wide": 0.25,
+      "out": 0.6,
+      "colour": "#9a6a54"
+     },
+     "floors": [
+      {
+       "height": 5.5,
+       "kind": "lobby",
+       "wall": "#33302f"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 14,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#3f5560",
+        "#8b6153",
+        "#566a74",
+        "#4a606a"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "plain"
+  },
+  "8f2025f9": {
+   "name": "Far East Finance Building",
+   "address": "14 Robinson Road",
+   "front": "Glass and polished red-brown stone. A deep white soffit hangs over tall shop windows with steps up from the road.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880878953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879113"
+   ],
+   "design": [
+    {
+     "wall": "#6b4a47",
+     "trim": "#55403e",
+     "glass": "#4d7178",
+     "finish": "stone",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "lobby",
+       "wall": "#8a6a5a"
+      },
+      {
+       "height": 2,
+       "kind": "blank",
+       "over": 1.6
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 13,
+       "window": {
+        "high": 2,
+        "sill": 0.9
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "6c1d82f3": {
+   "name": "Robinson Suites",
+   "address": "50 Robinson Road",
+   "front": "Dark grey boxes of concrete that stand out by different amounts over a row of lit shops. The flats rise far above.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880749433",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880773641",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880878425",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880878665"
+   ],
+   "design": [
+    {
+     "wall": "#6c696d",
+     "trim": "#5d5a5e",
+     "glass": "#3f4c54",
+     "finish": "concrete",
+     "bay": 4.2,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "shops",
+       "wall": "#6c696d"
+      },
+      {
+       "height": 2.4,
+       "kind": "blank",
+       "over": 0.6
+      },
+      {
+       "height": 1.9,
+       "kind": "blank",
+       "times": 7,
+       "wall": "#716e73",
+       "ledge": {
+        "out": 0.35,
+        "high": 0.5,
+        "colour": "#7a777c"
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "balconies",
+       "times": 14
+      },
+      {
+       "height": 3.3,
+       "kind": "openings",
+       "times": 25,
+       "window": {
+        "wide": 3.6,
+        "high": 2.72,
+        "sill": 0.12
+       },
+       "deep": 1.1
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "28ef768a": {
+   "name": "Bank of East Asia",
+   "address": "60 Robinson Road",
+   "front": "A tall white-grey tower with a rounded corner wrapped in close upright fins. The bank hall below is glass with red walls.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880791529",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880791689",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880749433",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880773641"
+   ],
+   "design": [
+    {
+     "wall": "#8d9093",
+     "trim": "#c3c6c8",
+     "glass": "#3e4a54",
+     "finish": "metal",
+     "bay": 1.5,
+     "ribs": {
+      "wide": 0.3,
+      "out": 0.6,
+      "colour": "#c3c6c8"
+     },
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "lobby",
+       "wall": "#a02a30"
+      },
+      {
+       "height": 1.4,
+       "kind": "blank",
+       "over": 0.5
+      },
+      {
+       "height": 3.3,
+       "kind": "glass",
+       "times": 26,
+       "panes": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "15104e77": {
+   "name": "80 Robinson Road",
+   "address": "80 Robinson Road",
+   "front": "Long bands of white panels and blue-green glass, floor after floor, stepping in and out along the road. The lower floors are grey stone with a black frame round the entrance.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880791465",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880791513",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880791529"
+   ],
+   "design": [
+    {
+     "wall": "#d3d6d7",
+     "trim": "#b9bdbf",
+     "glass": "#2d6076",
+     "finish": "metal",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "wall": "#6e7073"
+      },
+      {
+       "height": 1.6,
+       "kind": "blank",
+       "wall": "#6e7073"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "window": {
+        "high": 2,
+        "sill": 0.6
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 22,
+       "window": {
+        "high": 1.7,
+        "sill": 0.4
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "204a73de": {
+   "name": "SIF Building",
+   "address": "96 Robinson Road",
+   "front": "Dark green glass in wide sheets, held by round pillars of pale metal over a lit hall three storeys high.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190409",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190537"
+   ],
+   "design": [
+    {
+     "wall": "#4a6660",
+     "trim": "#8fa3a0",
+     "glass": "#245f58",
+     "finish": "metal",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "wall": "#54524a",
+       "trim": "#a4a5a6",
+       "bay": 8,
+       "deep": 3
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 3,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#2f7f75",
+        "#3b9185",
+        "#296f66"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "f522027d": {
+   "name": "Finexis Building",
+   "address": "108 Robinson Road",
+   "front": "Dark glass cut by thin upright metal bars in uneven steps, over a low hall lined with brown wood.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190409",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190537"
+   ],
+   "design": [
+    {
+     "wall": "#4a4a4d",
+     "trim": "#6d6862",
+     "glass": "#3b5a68",
+     "finish": "metal",
+     "bay": 1.5,
+     "ribs": {
+      "wide": 0.2,
+      "out": 0.4,
+      "colour": "#8a8784",
+      "every": 2
+     },
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "lobby",
+       "wall": "#5c4636"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 9,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#3b5a68",
+        "#476a79",
+        "#33505d"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "43040cd1": {
+   "name": "ERH Building",
+   "address": "110 Robinson Road",
+   "front": "A narrow front in a pale grey frame, with one wide dark window on each floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190409"
+   ],
+   "design": [
+    {
+     "wall": "#a3a7aa",
+     "trim": "#8a8e91",
+     "glass": "#2a333a",
+     "bay": 4,
+     "ends": [
+      1.2,
+      1.2
+     ],
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops",
+       "wall": "#8f8578"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "wall": "#55585c"
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 11,
+       "window": {
+        "high": 2.1,
+        "sill": 0.8
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "092a97bd": {
+   "name": "112 Robinson Road",
+   "address": "112 Robinson Road",
+   "front": "Being rebuilt behind blue netting in the photos. Above the netting, green-blue glass with thin upright metal fins.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190345",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190409",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190473"
+   ],
+   "design": [
+    {
+     "wall": "#6f7c80",
+     "trim": "#a4adaf",
+     "glass": "#4a7580",
+     "finish": "metal",
+     "bay": 1.6,
+     "ribs": {
+      "wide": 0.15,
+      "out": 0.5,
+      "colour": "#a4adaf"
+     },
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "wall": "#4a4642"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 12,
+       "panes": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "5842156b": {
+   "name": "TAHIR Building",
+   "address": "138 Robinson Road",
+   "front": "Dark grey metal and glass. Above the glass lower floors stand bands of black slats with creepers hanging over the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880876889",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877097",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880687097"
+   ],
+   "design": [
+    {
+     "wall": "#4c4f52",
+     "trim": "#5b5e61",
+     "glass": "#38484d",
+     "finish": "metal",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "lobby",
+       "wall": "#3a3633"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 2,
+       "panes": [
+        1,
+        2
+       ]
+      },
+      {
+       "height": 1.4,
+       "kind": "louvres",
+       "window": {
+        "high": 1.1,
+        "sill": 0.15
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 14,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#38484d",
+        "#435459",
+        "#323f44"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "83114eaa": {
+   "name": "Robinson Square",
+   "address": "144 Robinson Road",
+   "front": "A sheet of dark blue-green glass over a lit ground floor behind palms.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880876889",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877097"
+   ],
+   "design": [
+    {
+     "wall": "#3b5a5e",
+     "trim": "#5d787a",
+     "glass": "#235860",
+     "finish": "metal",
+     "bay": 2,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "wall": "#55565a"
+      },
+      {
+       "height": 3.2,
+       "kind": "glass",
+       "times": 6,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#235860",
+        "#2a6670",
+        "#1f4d55"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "352ddd35": {
+   "name": "UOI Building",
+   "address": "146 Robinson Road",
+   "front": "Pale grey stone with dark blue round columns, broad white bands and blue glass between them. Stairs lead up in an open hall.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880876889",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877097"
+   ],
+   "design": [
+    {
+     "wall": "#a7a9aa",
+     "trim": "#1f2f72",
+     "glass": "#2f6488",
+     "finish": "stone",
+     "bay": 3.4,
+     "ends": [
+      1.2,
+      1.2
+     ],
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#8d8275",
+       "trim": "#1f2f72",
+       "bay": 5.5,
+       "deep": 2.6
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#c3c1bd"
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 8,
+       "window": {
+        "high": 2.1,
+        "sill": 0.7
+       },
+       "ledge": {
+        "out": 0.2,
+        "high": 0.4,
+        "colour": "#c3c1bd",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "53e131fe": {
+   "name": "Low granite pavilion",
+   "address": "1 Finlayson Green",
+   "front": "Low brown granite building with dark glass between thick piers and a stone band on top, behind flower beds.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879289",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879353"
+   ],
+   "height": 4.2,
+   "design": [
+    {
+     "wall": "#a48c74",
+     "trim": "#7b6656",
+     "glass": "#2f3436",
+     "finish": "stone",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "window": {
+        "wide": 2.8,
+        "high": 2,
+        "sill": 0.5
+       }
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "over": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block"
+   }
+  },
+  "fc727231": {
+   "name": "One Finlayson Green",
+   "address": "1 Finlayson Green",
+   "front": "Brown and pink granite with rich ledges. Tall green-blue windows with crossed bars over dark stone pillars, then small windows with stone sills, then glass bays higher up.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879177",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880759625",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880759689",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879289",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880879353"
+   ],
+   "design": [
+    {
+     "wall": "#a48c74",
+     "trim": "#b7a69a",
+     "glass": "#2a5a5c",
+     "finish": "stone",
+     "bay": 4.4,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#4a3f34",
+       "trim": "#4d423c",
+       "bay": 4.4,
+       "deep": 3
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 3,
+        "high": 2.8,
+        "sill": 0.6
+       },
+       "panes": [
+        3,
+        2
+       ],
+       "trim": "#2f5f4e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.9,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.3,
+        "colour": "#b7a69a",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "over": 0.4,
+       "wall": "#b7a69a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 13,
+       "window": {
+        "wide": 2.8,
+        "high": 2.1,
+        "sill": 0.7
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "b24497bd": {
+   "name": "Robinson Point",
+   "address": "39 Robinson Road",
+   "front": "Pale stone with thin grey grooves and single tall dark windows. Below, two storeys of dark grey-green granite with a wide arch over the lit entrance hall.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877752681",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877897"
+   ],
+   "design": [
+    {
+     "wall": "#a9a8a6",
+     "trim": "#7c807d",
+     "glass": "#24404a",
+     "finish": "stone",
+     "bay": 4.4,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "openings",
+       "window": {
+        "wide": 3.2,
+        "high": 3.9,
+        "sill": 0
+       },
+       "wall": "#6b716c",
+       "glass": "#b98a3a"
+      },
+      {
+       "height": 1.6,
+       "kind": "blank",
+       "wall": "#6b716c",
+       "over": 0.3
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 19,
+       "window": {
+        "wide": 1.9,
+        "high": 2.6,
+        "sill": 0.4
+       },
+       "panes": [
+        1,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "podium": 20,
+   "sides": "same"
+  },
+  "143869ae": {
+   "name": "61 Robinson",
+   "address": "61 Robinson Road",
+   "front": "Folded walls of beige stone, black polished stone at the foot, and between them tall narrow bays screened with a woven pattern of bronze metal. Orange light falls out of the open halls.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190345",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190409",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190425",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190473"
+   ],
+   "design": [
+    {
+     "wall": "#9c9184",
+     "trim": "#6e4638",
+     "glass": "#3a2f2c",
+     "finish": "stone",
+     "bay": 5.2,
+     "ribs": {
+      "wide": 2.6,
+      "out": 0.7,
+      "colour": "#9c9184"
+     },
+     "floors": [
+      {
+       "height": 6.4,
+       "kind": "lobby",
+       "wall": "#8a5a30"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "wall": "#1f2022"
+      },
+      {
+       "height": 3.4,
+       "kind": "blank",
+       "times": 17,
+       "slant": true,
+       "bay": 0.87,
+       "mix": [
+        "#7a4a3b",
+        "#93604c",
+        "#5a342b",
+        "#6a3f34",
+        "#8d5a48",
+        "#7f8d92"
+       ],
+       "finish": "metal"
+      }
+     ]
+    }
+   ],
+   "ignoreParts": true,
+   "sides": "same"
+  },
+  "cc16a374": {
+   "name": "Robinson 77",
+   "address": "77 Robinson Road",
+   "front": "Two big boxes of white glass panels that hang over the pavement on grey columns, with an open round shaft between them. Grey stone with square windows beside it.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190121",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190153",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880876889",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190249",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877097"
+   ],
+   "design": [
+    {
+     "wall": "#b7babb",
+     "trim": "#8e9194",
+     "glass": "#c4c7c8",
+     "finish": "metal",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "columns",
+       "wall": "#6a5745",
+       "trim": "#8e9194",
+       "bay": 6,
+       "deep": 4
+      },
+      {
+       "height": 5,
+       "kind": "blank",
+       "mix": [
+        "#c3c6c7",
+        "#b6b9bb",
+        "#ccced0"
+       ],
+       "over": 0.8
+      },
+      {
+       "height": 5,
+       "kind": "blank",
+       "mix": [
+        "#c3c6c7",
+        "#b6b9bb",
+        "#ccced0"
+       ]
+      },
+      {
+       "height": 1,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "podium": 16.5,
+   "sides": "same"
+  },
+  "45c806ec": {
+   "name": "Robinson 77, tower",
+   "address": "77 Robinson Road",
+   "front": "Grey stone grid with one square dark window in each bay, up to the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190121",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190153",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880877097"
+   ],
+   "design": [
+    {
+     "wall": "#7f858a",
+     "trim": "#6c7277",
+     "glass": "#263442",
+     "finish": "stone",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 16.5,
+       "kind": "blank"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 35,
+       "window": {
+        "wide": 2.4,
+        "high": 2.1,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "0dd9d3c9": {
+   "name": "CapitaSky",
+   "address": "79 Robinson Road",
+   "front": "Close rows of tall dark grey metal fins that lean at different angles, over a high ground floor of shops behind square pale columns.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881189913",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190137",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190121",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190153"
+   ],
+   "design": [
+    {
+     "faces": [
+      "Robinson Road",
+      "north-east",
+      "north-west"
+     ],
+     "wall": "#6a6d72",
+     "trim": "#85888c",
+     "glass": "#33404a",
+     "finish": "metal",
+     "bay": 2.6,
+     "ribs": {
+      "wide": 0.9,
+      "out": 0.9,
+      "colour": "#777a7f"
+     },
+     "floors": [
+      {
+       "height": 7,
+       "kind": "columns",
+       "wall": "#4a4844",
+       "trim": "#b1b3b5",
+       "bay": 8,
+       "deep": 3.4,
+       "ends": [
+        2.5,
+        2.5
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 22,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#33404a",
+        "#3d4c57",
+        "#2b3740"
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#6a6d72",
+     "trim": "#85888c",
+     "glass": "#33404a",
+     "finish": "metal",
+     "bay": 2.6,
+     "ribs": {
+      "wide": 0.9,
+      "out": 0.9,
+      "colour": "#777a7f"
+     },
+     "floors": [
+      {
+       "height": 7,
+       "kind": "lobby",
+       "wall": "#4a4844",
+       "trim": "#b1b3b5",
+       "bay": 4
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 22,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#33404a",
+        "#3d4c57",
+        "#2b3740"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "c110d8c5": {
+   "name": "CapitaSky, tower mapped twice",
+   "front": "A shorter copy of the tower inside it.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881189913",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881190137"
+   ],
+   "hide": true
+  }
+ }
+}

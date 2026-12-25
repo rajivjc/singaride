@@ -1,8 +1,4 @@
 {
-  "859ff8d2": {
-    "base": 5,
-    "why": "A shopping bridge: New Bridge Road runs under it"
-  },
   "ab21fdeb": {
     "base": 5.6,
     "height": 11,
@@ -35,6 +31,7 @@
     "why": "Site office, two storeys"
   },
   "d9fb0e63": {
+    "offRoad": true,
     "look": {
       "kind": "block",
       "wall": "police",
@@ -261,5 +258,21 @@
       "roofColour": "#a5573a"
     },
     "why": "Aliwal Arts Centre, an old school"
+  },
+  "55bd484e": {
+    "hide": true,
+    "why": "A 10 by 30 m outline across three lanes of Sheares Avenue, where LTA has lane markings"
+  },
+  "44383bfd": {
+    "hide": true,
+    "why": "A 4 m wide shelter that lies in the outer lane of Bras Basah Road"
+  },
+  "c6301a1c": {
+    "hide": true,
+    "why": "A shelter that lies in the outer lane of Fullerton Road"
+  },
+  "fa3931d2": {
+    "offRoad": true,
+    "why": "The hut of the swing at Clarke Quay, with a corner in River Valley Road"
   }
 }

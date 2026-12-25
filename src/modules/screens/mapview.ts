@@ -153,8 +153,9 @@ export class MapView {
     return Math.max(this.scale, 0.8);
   }
 
-  /** What the picture shows at a point. Water if there is no picture. */
-  async colourAt(x: number, z: number): Promise<'water' | 'building' | 'open'> {
+  /** What the picture shows at a point. Water if it doesn't arrive. */
+  async colourAt(x: number, z: number): Promise<'water' | 'building' | 'open' | 'unbuilt'> {
+    if (!this.pictures.has(x, z)) return 'unbuilt';
     const c = new OffscreenCanvas(1, 1).getContext('2d', { willReadFrequently: true })!;
     c.fillStyle = this.index.water;
     c.fillRect(0, 0, 1, 1);

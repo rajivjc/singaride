@@ -7,7 +7,7 @@ import { DISTRICTS, type District } from './list.ts';
  */
 export const CELL = 256;
 /** Tiles across and down the sheet. */
-export const SHEET = { across: 4, down: 2 } as const;
+export const SHEET = { across: 4, down: 3 } as const;
 
 const ORDER = Object.keys(DISTRICTS) as District[];
 /** Where a district's tile is on the sheet, counted from the top left. */
@@ -169,12 +169,22 @@ const PAINT: Record<District, (c: Pen) => void> = {
     round(c, 6, () => petal(c, '#f7c4c6', 4, 42, 15, 0.6));
     disc(c, '#f2bd42', 11);
   },
+  /** The bends of a running track, round a sun of mosaic chips. */
+  toapayoh(c) {
+    corners(c, () => ['#12665f', CREAM, '#1f8a7f', CREAM, '#12665f', CREAM, '#e0682f'].forEach((colour, i) => disc(c, colour, 104 - i * 13)));
+    round(c, 4, () => petal(c, '#1f8a7f', 30, 124, 17));
+    round(c, 16, () => petal(c, '#e0682f', 34, 74, 11, 0.6));
+    round(c, 16, () => petal(c, '#f0b13d', 26, 58, 9, 0.6), 0.5);
+    disc(c, '#12665f', 28);
+    disc(c, CREAM, 21);
+    round(c, 6, () => petal(c, '#e0682f', 3, 18, 6));
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
 const BAND: Record<District, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
-  glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438',
+  glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
 };
 const BAND_WIDE = 17;
 

@@ -1,0 +1,285 @@
+{
+  "street": "Church Street",
+  "notes": [
+    "A wide road of four to five lanes one way to the east, with yellow zigzag lines and black and white kerbs. Large old trees and beds of red cordyline and green shrubs line both sides, thickest in front of Capital Square and Prudential Tower."
+  ],
+  "buildings": {
+    "7bca7a8c": {
+      "name": "OCBC Centre South",
+      "address": "Church Street and South Canal Road",
+      "front": "A pale concrete block with round corners: seven storeys of deep dark window strips between smooth bands, a bright red band with the bank's name over the ground floor, and slim columns before dark glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1973/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1977/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1979/track-info"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#c7c2b8",
+          "trim": "#cfcac0",
+          "glass": "#3a4246",
+          "bay": 5.0,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "back": "lobby",
+              "deep": 3,
+              "wall": "#8a8a86",
+              "trim": "#c7c2b8",
+              "bay": 5.0
+            },
+            {
+              "height": 1.3,
+              "kind": "blank",
+              "wall": "#d0312d"
+            },
+            {
+              "height": 3.6,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.5
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.25,
+                "colour": "#cbc6bc",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f72381cc": {
+      "name": "OCBC Centre East",
+      "address": "Church Street, behind Yueh Hai Ching Temple",
+      "front": "The lower bank block behind the temple: grey concrete with long dark window strips and grey slats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1977/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1979/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1983/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#bdbab3",
+          "trim": "#c6c3bc",
+          "glass": "#454d50",
+          "bay": 5.0,
+          "finish": "concrete",
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "back": "lobby",
+              "deep": 2,
+              "wall": "#8a8a86",
+              "trim": "#bdbab3",
+              "bay": 5.0
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.3
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "35fda7e6": {
+      "name": "Capital Square",
+      "address": "23 Church Street",
+      "front": "A broad office block: long bands of blue-green glass between thin pale lines, standing on tall round steel columns before a glass hall two storeys high, with a pale pink-grey granite wall and a curved entrance roof toward Telok Ayer Street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1977/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1979/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1983/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1989/track-info"
+      ],
+      "height": 98,
+      "floors": 16,
+      "design": [
+        {
+          "wall": "#b9b4ad",
+          "trim": "#c4c9ca",
+          "glass": "#4f8f8c",
+          "bay": 6,
+          "finish": "stone",
+          "floors": [
+            {
+              "height": 9.0,
+              "kind": "columns",
+              "back": "lobby",
+              "deep": 3,
+              "wall": "#5f7f80",
+              "trim": "#a4a9ab",
+              "bay": 6
+            },
+            {
+              "height": 5.9,
+              "times": 15,
+              "kind": "strip",
+              "window": {
+                "high": 4.0,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c2c00249": {
+      "name": "Prudential Tower, the tower",
+      "address": "30 Cecil Street",
+      "front": "A base of smooth light grey granite with wide dark grid windows on two storeys and a plain band above; over it light grey bands and long blue-grey window strips, curved toward the crossing.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1996/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1218/track-info",
+        "2023-07 https://kartaview.org/details/8334281/1039/track-info"
+      ],
+      "height": 145,
+      "floors": 30,
+      "design": [
+        {
+          "wall": "#c3c8ca",
+          "trim": "#d3d7d8",
+          "glass": "#5a7484",
+          "bay": 6,
+          "finish": "stone",
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "holes",
+              "wall": "#a9adb0",
+              "window": {
+                "wide": 5.0,
+                "high": 3.8,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                3
+              ]
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "wall": "#a9adb0",
+              "window": {
+                "wide": 5.0,
+                "high": 2.4,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 6.0,
+              "kind": "blank",
+              "wall": "#a9adb0"
+            },
+            {
+              "height": 4.4,
+              "times": 27,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

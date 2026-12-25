@@ -17,6 +17,21 @@ export type Detail = 0 | 1 | 2 | 3;
 /** The models that hold every piece. Specks have only a few. */
 type Whole = Exclude<Detail, 3>;
 
+/**
+ * Simpler versions of the nearest model: how far a surface may move in each, in metres, and from how far away
+ * it is used. That is less than a pixel on a sharp laptop screen.
+ */
+export const LIGHTER = [{ allowed: 0.0015, from: 2.5 }, { allowed: 0.003, from: 5 }, { allowed: 0.005, from: 8 }] as const;
+/** The same for the second model, which has no other version. */
+const SECOND = 0.006;
+/** How far a normal may turn, for each metre that a surface may move. Folds are seen by their shading. */
+const TURN = 60;
+/** Heights at which arms and legs bend. All rows stay there, or skin would show through a bent sleeve. */
+const BENDS: Partial<Record<JointName, readonly (readonly [low: number, high: number])[]>> = {
+  arm: [[FIGURE.elbow - 0.055, FIGURE.elbow + 0.055], [FIGURE.shoulder - 0.075, FIGURE.shoulder + 0.02]],
+  trunk: [[FIGURE.knee - 0.065, FIGURE.knee + 0.065], [FIGURE.hip - 0.1, FIGURE.hip + 0.05]],
+};
+
 interface Brush { piece: Piece; paint: Paint; joint: JointName; side: number; tone: string }
 
 /** Collects the surfaces of every piece. Front is -z, up is y, right is x. */
@@ -26,6 +41,8 @@ class Sculptor {
   readonly part: number[] = [];
   readonly tone: number[] = [];
   readonly index: number[] = [];
+  /** The same corners joined up more simply, for each of LIGHTER. Only the nearest model has these. */
+  readonly lighter: number[][] = LIGHTER.map(() => []);
   private brush: Brush = { piece: 'body', paint: 'skin', joint: 'trunk', side: 0, tone: '#fff' };
   private readonly colour = new Color();
   readonly detail: Whole;
@@ -76,8 +93,68 @@ class Sculptor {
       this.part.push(JOINT[joint], joint === 'trunk' && side === 0 ? lean : side, PAINT[paint], PIECES[piece]);
       this.tone.push(r, g, b);
     }));
-    for (const t of tris) this.index.push(base + t[0], base + t[1], base + t[2]);
+    if (this.detail === 1) this.simplify(rows, base, spans, flip, SECOND, this.index);
+    else for (const t of tris) this.index.push(base + t[0], base + t[1], base + t[2]);
+    if (this.detail === 0) LIGHTER.forEach(({ allowed }, i) => this.simplify(rows, base, spans, flip, allowed, this.lighter[i]!));
     return this;
+  }
+
+  /** Joins up a sheet again without the rows and columns that make little difference. The corners left keep their normals, and so their folds. */
+  private simplify(rows: V3[][], base: number, spans: number, flip: boolean, allowed: number, index: number[]): void {
+    const count = rows[0]!.length;
+    const columns = Array.from({ length: spans + 1 }, (_, k) => k % count);
+    const across = columns.map((k) => rows.map((_, j) => j * count + k));
+    const along = rows.map((_, j) => columns.map((k) => j * count + k));
+    const bends = BENDS[this.brush.joint] ?? [];
+    const js = this.needed(along, base, allowed, (j) => bends.some(([low, high]) => rows[j]!.some(([, y]) => y > low && y < high)));
+    const ks = this.needed(across, base, allowed);
+    const same = (a: number, b: number): boolean => [0, 1, 2].every((i) => Math.abs(this.position[(base + a) * 3 + i]! - this.position[(base + b) * 3 + i]!) < 1e-6);
+    for (let j = 0; j + 1 < js.length; j++) {
+      for (let k = 0; k + 1 < ks.length; k++) {
+        const [low, high] = [js[j]! * count, js[j + 1]! * count];
+        const [left, right] = [columns[ks[k]!]!, columns[ks[k + 1]!]!];
+        const at = [low + left, low + right, high + right, high + left] as const;
+        for (const [a, b, c] of [[at[0], at[1], at[2]], [at[0], at[2], at[3]]] as const) {
+          if (same(a, b) || same(b, c) || same(c, a)) continue;
+          if (flip) index.push(base + a, base + c, base + b);
+          else index.push(base + a, base + b, base + c);
+        }
+      }
+    }
+  }
+
+  /** Which of these lines of corners must stay, so that nothing moves by more than `allowed` metres. The first and last always do, and those that `stay`. */
+  private needed(lines: number[][], base: number, allowed: number, stay?: (line: number) => boolean): number[] {
+    const { position: p, normal: n } = this;
+    const [far, turn] = [allowed * allowed, (allowed * TURN) ** 2];
+    /** Whether one corner between two others would hardly move or turn if it lay on the line between them. */
+    const flat = (a: number, b: number, c: number): boolean => {
+      const [x, y, z] = [p[a]!, p[a + 1]!, p[a + 2]!];
+      const [dx, dy, dz] = [p[c]! - x, p[c + 1]! - y, p[c + 2]! - z];
+      const [ex, ey, ez] = [p[b]! - x, p[b + 1]! - y, p[b + 2]! - z];
+      const long = dx * dx + dy * dy + dz * dz;
+      const t = long > 0 ? Math.min(1, Math.max(0, (dx * ex + dy * ey + dz * ez) / long)) : 0;
+      if ((dx * t - ex) ** 2 + (dy * t - ey) ** 2 + (dz * t - ez) ** 2 > far) return false;
+      const bend = (k: number): number => (n[a + k]! + (n[c + k]! - n[a + k]!) * t - n[b + k]!) ** 2;
+      return bend(0) + bend(1) + bend(2) <= turn;
+    };
+    const near = (from: number, to: number): boolean => {
+      const [first, last] = [lines[from]!, lines[to]!];
+      for (let m = from + 1; m < to; m++) {
+        if (stay?.(m)) return false;
+        const line = lines[m]!;
+        for (let i = 0; i < line.length; i++) if (!flat((first[i]! + base) * 3, (line[i]! + base) * 3, (last[i]! + base) * 3)) return false;
+      }
+      return true;
+    };
+    const kept = [0];
+    while (kept[kept.length - 1]! < lines.length - 1) {
+      const from = kept[kept.length - 1]!;
+      let to = from + 1;
+      while (to + 1 < lines.length && near(from, to + 1)) to++;
+      kept.push(to);
+    }
+    return kept;
   }
 
   /** Rings stacked up the y axis around (x, z). `box` above 2 squares the corners off. */
@@ -136,6 +213,7 @@ class Sculptor {
     g.setAttribute('part', new BufferAttribute(new Float32Array(this.part), 4));
     g.setAttribute('tone', new BufferAttribute(Uint8Array.from(this.tone, (v) => Math.round(v * 255)), 3, true));
     g.setIndex(new BufferAttribute(new Uint16Array(this.index), 1));
+    if (this.detail === 0) g.userData.lighter = this.lighter.map((l) => Uint16Array.from(l));
     return g;
   }
 }
@@ -806,7 +884,7 @@ function speck(): BufferGeometry {
   return s.build();
 }
 
-/** The model for one level of detail, holding every piece it can show. */
+/** The model for one level of detail, holding every piece it can show. The nearest has simpler indexes in `userData.lighter`: see LIGHTER. */
 export function sculpt(detail: Detail): BufferGeometry {
   if (detail === 3) return speck();
   const s = new Sculptor(detail);

@@ -1,83 +1,38 @@
 /** Draws one HDB block, podium, market or car park from its plan. */
 import { contained, GROUND_STOREY, SHOP_STOREY, STOREY, type Plan } from './plan.ts';
-import { CONCRETE, DARK, fits, lerp, lettering, plain, recess, sidesOf, streetClear, upright, type Side } from './kit.ts';
+import { CONCRETE, DARK, LAMP, LEAF, fits, hanging, lerp, lettering, plain, recess, sidesOf, streetClear, upright, type Side } from './kit.ts';
 import { passages, streetsThrough, type Site } from '../buildings/generic.ts';
 import type { Street } from '../buildings/city.ts';
 import { shop } from '../shopfronts/kit.ts';
 import { hash, pick } from '../buildings/look.ts';
 import type { Paint, V3 } from '../buildings/mesh.ts';
-import { area, boundingBox, circle, rectangle, type Box, type P, type Ring } from '../buildings/shape.ts';
-import type { ACCENT } from '../../src/modules/buildings/facades.ts';
+import { area, boundingBox, circle, rectangle, type P, type Ring } from '../buildings/shape.ts';
+import { voidDeck } from './deck.ts';
+import { ODD } from './odd.ts';
+import { schemeOf } from './paint.ts';
+import { CEILING, cores, levels, type Work } from './work.ts';
 
 const CORRIDOR = 1.4;
 const ARCADE = 2.8;
-const CEILING = 3.4;
 const PARAPET = 1.05;
-
-type Accent = keyof typeof ACCENT;
-interface Scheme {
-  wall: string;
-  second: string;
-  accent: Accent;
-  /** Paint of the wide bays of windows, where it differs from the wall between them. */
-  bays?: string;
-}
-/** Estates are painted together, so neighbouring numbers on a street share a scheme. Guessed: no open data lists paint. */
-const SCHEMES: Scheme[] = [
-  { wall: '#dcd6c6', second: '#b8604a', accent: 'coral' },
-  { wall: '#dad9d2', second: '#5d8791', accent: 'turquoise' },
-  { wall: '#ddd0b4', second: '#b98546', accent: 'ochre' },
-  { wall: '#d6dad8', second: '#5a738f', accent: 'blue' },
-  { wall: '#ddd4c8', second: '#8d4a40', accent: 'oxblood' },
-  { wall: '#d9dccd', second: '#67876a', accent: 'green' },
-  { wall: '#d9d4d8', second: '#84759a', accent: 'mauve' },
-];
-
-/** Paint seen in photos, by street. Bras Basah Complex, July 2023: red bays between white walls on a podium of bare concrete. */
-const SEEN: Record<string, { homes: Scheme; podium: Scheme }> = {
-  'BAIN ST': {
-    homes: { wall: '#e4e3de', second: '#b3525a', accent: 'charcoal', bays: '#b3525a' },
-    podium: { wall: '#d2ccc0', second: '#c5beb1', accent: 'charcoal' },
-  },
-};
-
-/** Tile metres, worked out once for each block. */
-interface Work {
-  plan: Plan;
-  site: Site;
-  ring: Ring;
-  holes: Ring[];
-  sides: Side[];
-  box: Box;
-  /** Level it stands on: the ground, or the roof of a podium. */
-  base: number;
-  wall: Paint;
-  second: Paint;
-  bays?: string;
-  accent: Accent;
-  inside(x: number, z: number): boolean;
-}
-
-export function levels(plan: Plan, ground: number): { base: number; top: number } {
-  const base = plan.on ? levels(plan.on, ground).top : ground;
-  if (plan.kind === 'pavilion') return { base, top: base + 4.2 };
-  if (plan.kind !== 'homes') return { base, top: base + SHOP_STOREY * plan.storeys };
-  return { base, top: base + GROUND_STOREY + STOREY * Math.max(1, plan.storeys - 1 - plan.below) };
-}
+const ROOF_WALL = 0.9;
 
 export function drawPlan(plan: Plan, site: Site): void {
   const shift = (ring: Ring): Ring => ring.map(([x, z]) => [x + site.dx, z + site.dz]);
   const under = plan.on ?? plan;
   const ground = Math.min(...under.ring.map(([x, z]) => site.city.groundAt(x, z)));
-  const scheme = SEEN[plan.block.street ?? '']?.[plan.kind === 'homes' ? 'homes' : 'podium'] ?? pick(SCHEMES, hash(`${plan.block.street ?? plan.block.id}/${Math.floor(parseInt(plan.block.block, 10) / 12)}`));
+  const { scheme, design } = schemeOf(plan.block, plan.kind === 'homes' ? 'homes' : 'podium');
   const [ring, holes] = [shift(plan.ring), plan.holes.map(shift)];
   const work: Work = {
-    plan, site, ring, holes, sides: sidesOf(ring), box: boundingBox(ring), base: levels(plan, ground).base, accent: scheme.accent, bays: scheme.bays,
+    plan, site, ring, holes, sides: sidesOf(ring), box: boundingBox(ring), base: levels(plan, ground).base, accent: scheme.accent, scheme, design,
+    soft: { facade: 'plain', colour: scheme.soft, accent: scheme.accent, seed: plan.seed % 128 },
     wall: { facade: 'plain', colour: scheme.wall, accent: scheme.accent, seed: plan.seed % 128 },
     second: { facade: 'plain', colour: scheme.second, accent: 'white', seed: plan.seed % 128 },
     inside: (x, z) => contained(ring, holes, x, z),
   };
-  if (plan.kind === 'homes') homes(work);
+  const odd = ODD[`${plan.block.block}|${plan.block.street}`];
+  if (odd) odd(work);
+  else if (plan.kind === 'homes') homes(work);
   else if (plan.kind === 'pavilion') pavilion(work);
   else podium(work);
 }
@@ -85,8 +40,8 @@ export function drawPlan(plan: Plan, site: Site): void {
 // ---------------------------------------------------------------- homes
 
 function homes(work: Work): void {
-  const { plan, site, ring, holes, sides, base, wall } = work;
-  const { mesh } = site;
+  const { plan, site, ring, holes, sides, base, wall, design } = work;
+  const { mesh, details } = site;
   const { top } = levels(plan, base);
   const first = base + (GROUND_STOREY);
   const bottom = plan.on ? levels({ ...plan, on: undefined }, base).base : base;
@@ -96,53 +51,70 @@ function homes(work: Work): void {
   const roof = first + floors * STOREY;
 
   const around = walkways(work, roof);
+  const numbered = numberSides(work);
+  const pattern: Paint['facade'] = (plan.block.year ?? 1980) >= 1998 ? 'hdb-modern' : 'hdb-windows';
 
   // The homes. Corridors are really open: the wall with the doors stands back behind a parapet.
   sides.forEach((s, i) => {
     const [a, b] = [inner[i]!, inner[(i + 1) % inner.length]!];
-    const windows = s.length > 2.3 && !isGable(work, s);
-    const paint: Paint = { ...wall, facade: corridors.has(i) ? 'hdb-corridor' : windows ? 'hdb-windows' : 'plain' };
+    const windows = s.length > 2.3 && !isGable(work, s) && !numbered.has(i);
+    const facade: Paint['facade'] = corridors.has(i) ? 'hdb-corridor' : windows ? pattern : 'plain';
     // Painted bays take turns with plain wall, and a wall starts and ends plain.
-    const parts = work.bays && windows && s.length > 8 ? Math.round(s.length / 7.6) * 2 + 1 : 1;
-    for (let k = 0; k < parts; k++) {
-      const colour = k % 2 ? work.bays! : paint.colour;
-      around(lerp(a, b, k / parts), lerp(a, b, (k + 1) / parts), first, roof, (p, q, low, high) => {
+    const parts = work.scheme.bays && windows && s.length > 8 ? Math.round(s.length / 7.6) * 2 + 1 : 1;
+    for (let k = 0; k < parts; k++) for (const [from, to, shared] of coats(work, i, corridors.has(i), floors)) {
+      const coat = k % 2 ? { ...shared, colour: work.scheme.bays! } : shared;
+      around(lerp(a, b, k / parts), lerp(a, b, (k + 1) / parts), first + from * STOREY, first + to * STOREY, (p, q, low, high) => {
         const storeys = Math.round((high - low) / STOREY);
-        mesh.wall(p, q, low, high, storeys ? { ...paint, colour } : wall, { storeys: Math.max(1, storeys) });
+        mesh.wall(p, q, low, high, storeys ? { ...coat, facade } : coat, { storeys: Math.max(1, storeys) });
       });
     }
   });
-  for (const hole of holes) sidesOf(hole).forEach(({ a, b }) => mesh.wall(a, b, first, roof, { ...wall, facade: 'hdb-windows' }, { storeys: floors }));
+  // The paint under the windows or along the corridor of one floor.
+  const striped = design === 'floors' || design === 'turns';
+  const stripe = (f: number): Paint => (design === 'turns' && f % 2 ? work.soft : work.second);
+  if (striped) {
+    sides.forEach((s, i) => {
+      if (corridors.has(i) || numbered.has(i) || isGable(work, s) || s.length < 2.3) return;
+      const [a, b] = [0.12, s.length - 0.12].map((d): P => {
+        const [x, z] = lerp(s.a, s.b, d / s.length);
+        return [x + s.nx * 0.05, z + s.nz * 0.05];
+      }) as [P, P];
+      // As high as the pattern's sills allow.
+      for (let f = 0; f < floors; f++) around(a, b, first + f * STOREY + 0.05, first + f * STOREY + 0.62, (p, q, low, high) => mesh.wall(p, q, low, high, stripe(f)));
+    });
+  }
+  for (const hole of holes) sidesOf(hole).forEach(({ a, b }) => mesh.wall(a, b, first, roof, { ...wall, facade: pattern }, { storeys: floors }));
   for (let f = 0; f < floors; f++) {
     const y = first + f * STOREY;
     corridors.forEach((i) => {
       const [s, a, b] = [sides[i]!, inner[i]!, inner[(i + 1) % inner.length]!];
-      const band = f % 4 === 3 ? work.second : wall;
-      around(s.a, s.b, y - 0.18, y + PARAPET, (p, q, low, high) => parapet(work, p, q, low, high, band));
+      const band = striped ? stripe(f) : f % 4 === 3 ? work.second : wall;
+      around(s.a, s.b, y - 0.18, y + PARAPET, (p, q, low, high) => front(work, p, q, low, high, band));
       // The ends of a corridor, where the side beside it did not move.
       const n = sides.length;
-      if (!corridors.has((i + n - 1) % n)) parapet(work, a, s.a, y - 0.18, y + PARAPET, band);
-      if (!corridors.has((i + 1) % n)) parapet(work, s.b, b, y - 0.18, y + PARAPET, band);
-      // The ceiling of the corridor below.
+      if (!corridors.has((i + n - 1) % n)) front(work, a, s.a, y - 0.18, y + PARAPET, band);
+      if (!corridors.has((i + 1) % n)) front(work, s.b, b, y - 0.18, y + PARAPET, band);
+      // The ceiling of the corridor below. From further off it is a line too thin to see.
       const under: Ring = [s.a, s.b, b, a];
-      if (f > 0) mesh.quad(...(under.map(([x, z]): V3 => [x, y - 0.18, z]).reverse() as [V3, V3, V3, V3]), CONCRETE, [0, 0, 0.1, 0.1]);
+      if (f > 0) details.quad(...(under.map(([x, z]): V3 => [x, y - 0.18, z]).reverse() as [V3, V3, V3, V3]), CONCRETE, [0, 0, 0.1, 0.1]);
     });
   }
 
   // The beam around the ground floor, and its ceiling.
   for (const s of sides) around(s.a, s.b, base + CEILING, first, (p, q, low, high) => mesh.wall(p, q, low, high, work.second));
-  mesh.floor(ring, base + CEILING, plain('#d4d1c7'), holes, true);
+  details.floor(ring, base + CEILING, plain('#dcdfe8'), holes, true);
   for (const h of holes) mesh.walls(h, base + CEILING, first, wall);
 
   roofTop(work, roof);
-  gables(work, roof, first);
+  gables(work, roof, first, numbered);
+  if (mallBlock(plan)) fins(work, first, roof, around);
   if (plan.ground === 'open') voidDeck(work, bottom);
   else if (plan.ground === 'shops') shops(work);
   else groundHomes(work);
   if (plan.ground !== 'homes') nameBeam(work);
 
   sides.forEach((s, i) => {
-    if (!corridors.has(i) && s.length > 3.2 && !isGable(work, s)) windowLife(work, s, first, floors, (plan.seed + i * 977) % 99991);
+    if (!corridors.has(i) && s.length > 3.2 && !isGable(work, s) && !numbered.has(i)) windowLife(work, s, first, floors, (plan.seed + i * 977) % 99991);
   });
   corridorLife(work, corridors, inner, first, floors);
 }
@@ -210,6 +182,7 @@ function corridorSides({ plan, sides, box, ring }: Work): Set<number> {
   const perFloor = (plan.block.units ?? 80) / Math.max(1, plan.storeys - 1);
   const slab = box.along / box.across > 1.7 || area(ring) < box.along * box.across * 4 * 0.6;
   // From the 1990s, lifts serve a few homes each and corridors turned inwards.
+  if (mallBlock(plan)) return new Set();
   if (perFloor < 5.5 || !slab || ((plan.block.year ?? 1980) > 1992 && perFloor < 14)) return new Set();
   const [ux, uz] = [box.ux, box.uz];
   const full = area(ring) / (4 * box.along * box.across) > 0.62;
@@ -226,6 +199,11 @@ function corridorSides({ plan, sides, box, ring }: Work): Set<number> {
 /** The blank end walls of a slab. */
 const isGable = ({ box }: Work, s: Side): boolean => box.along / box.across > 1.5 && Math.abs(s.nx * box.ux + s.nz * box.uz) > 0.9 && s.length > 5;
 
+/** The low wall of a walkway upstairs. From the street, its floor hides the back and nobody sees the top. */
+const front = ({ site: { mesh } }: Work, a: P, b: P, bottom: number, top: number, paint: Paint): void => {
+  if (Math.hypot(b[0] - a[0], b[1] - a[1]) >= 0.05) upright(mesh, a, b, bottom, top, paint);
+};
+
 /** A low wall with a front, a top and a back. */
 function parapet({ site: { mesh } }: Work, a: P, b: P, bottom: number, top: number, paint: Paint): void {
   const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
@@ -239,9 +217,9 @@ function parapet({ site: { mesh } }: Work, a: P, b: P, bottom: number, top: numb
 
 function roofTop(work: Work, y: number): void {
   const { site: { mesh }, ring, holes, box, wall, second, plan } = work;
-  mesh.floor(ring, y, { facade: 'roof', colour: '#a9a79f', seed: wall.seed! }, holes);
-  for (const s of sidesOf(ring)) parapet(work, s.a, s.b, y - 0.1, y + 0.9, wall);
-  for (const h of holes) for (const s of sidesOf(h)) parapet(work, s.a, s.b, y - 0.1, y + 0.9, wall);
+  // The roof lies level with the top of the wall round it, which saves the back of that wall. No street is high enough to tell.
+  mesh.floor(ring, y + ROOF_WALL, { facade: 'roof', colour: '#a9a79f', seed: wall.seed! }, holes);
+  for (const s of [ring, ...holes].flatMap(sidesOf)) front(work, s.a, s.b, y, y + ROOF_WALL, wall);
   if (area(ring) < 120) return;
   // Lift motor rooms and water tanks stand over the lifts.
   for (const [x, z] of cores(work)) {
@@ -255,25 +233,90 @@ function roofTop(work: Work, y: number): void {
   }
 }
 
+/** The coats of paint on one side: from one floor to another, counted from the first above the ground. */
+function coats({ design, sides, box, ring, wall, soft }: Work, i: number, corridor: boolean, floors: number): [number, number, Paint][] {
+  const s = sides[i]!;
+  if (corridor || floors < 6) return [[0, floors, wall]];
+  if (design === 'set-back' || design === 'towers') {
+    // How far the side stands behind the furthest point of the block the same way.
+    const out = Math.max(...ring.map(([x, z]) => (x - s.a[0]) * s.nx + (z - s.a[1]) * s.nz));
+    if (design === 'towers') return [[0, floors, out < 2 && s.length < 9 ? soft : wall]];
+    return [[0, floors, out > 1.2 && out < box.along ? soft : wall]];
+  }
+  if (design === 'crown') return [[0, 2, soft], [2, floors - 3, wall], [floors - 3, floors, soft]];
+  if (design === 'bands') {
+    const out: [number, number, Paint][] = [];
+    for (let f = 0; f < floors; f += 6) {
+      out.push([f, Math.min(floors, f + 5), wall]);
+      if (f + 5 < floors) out.push([f + 5, f + 6, soft]);
+    }
+    return out;
+  }
+  return [[0, floors, wall]];
+}
+
+/** On blocks without blank end walls, up to two short sides that are painted for the number instead of having windows. */
+function numberSides(work: Work): Set<number> {
+  const { sides, ring } = work;
+  if (sides.some((s) => isGable(work, s) && s.length > 6)) return new Set();
+  const out: number[] = [];
+  const reach = (s: Side): number => Math.max(...ring.map(([x, z]) => (x - s.a[0]) * s.nx + (z - s.a[1]) * s.nz));
+  const fit = sides.map((s, i) => ({ s, i })).filter(({ s }) => s.length > 2.4 && s.length < 7.5 && reach(s) < 2.5).sort((p, q) => q.s.length - p.s.length);
+  for (const { s, i } of fit) if (out.length < 2 && !out.some((k) => sides[k]!.nx * s.nx + sides[k]!.nz * s.nz > 0.5)) out.push(i);
+  return new Set(out);
+}
+
 /** Colour and the block number on the end walls, as large as they are painted in life. */
-function gables(work: Work, top: number, first: number): void {
-  const { plan, sides, wall, site: { mesh } } = work;
+function gables(work: Work, top: number, first: number, numbered: Set<number>): void {
+  const { plan, sides, wall, second, site: { mesh } } = work;
+  const number = plan.block.block;
   const ends = sides.filter((s) => isGable(work, s) && s.length > 6).sort((a, b) => b.length - a.length).slice(0, 4);
-  const paint: Paint = { ...wall, accent: 'charcoal' };
   for (const s of ends) {
     const off = (t: number): P => {
       const p = lerp(s.a, s.b, t);
       return [p[0] + s.nx * 0.05, p[1] + s.nz * 0.05];
     };
-    mesh.wall(off(0.06), off(0.24), first, top, work.second);
-    const m = lerp(s.a, s.b, 0.62);
+    mesh.wall(off(0.06), off(0.24), first, top, second);
+    if (work.design !== 'ends') mesh.wall(off(0.27), off(0.31), first, top, work.soft);
+    const m = lerp(s.a, s.b, 0.64);
+    const paint: Paint = { ...wall, accent: 'charcoal' };
     const tall = Math.min(4.6, s.length * 0.42);
-    lettering(mesh, plan.block.block, m[0], m[1], s, top - 1.6 - tall, tall, paint, s.length * 0.66);
+    lettering(mesh, number, m[0], m[1], s, top - 1.6 - tall, tall, paint, s.length * 0.62);
+    // Again lower down, where people look for it from the street.
+    if (top - first > 24) lettering(mesh, number, m[0], m[1], s, first + STOREY * 2, tall * 0.7, paint, s.length * 0.5);
   }
-  if (ends.length) return;
+  for (const i of numbered) {
+    const s = sides[i]!;
+    const [a, b] = [lerp(s.a, s.b, 0.04), lerp(s.a, s.b, 0.96)].map(([x, z]): P => [x + s.nx * 0.05, z + s.nz * 0.05]) as [P, P];
+    mesh.wall(a, b, first + 0.3, top - 0.3, second);
+    const m = lerp(a, b, 0.5);
+    for (const y of [top - 7, first + STOREY * 2]) if (y > first) lettering(mesh, number, m[0], m[1], s, y, Math.min(3.6, s.length * 0.8), { ...second, accent: 'white' }, s.length * 0.86);
+  }
+  if (ends.length || numbered.size) return;
   for (const s of [...sides].sort((a, b) => b.length - a.length).slice(0, 2)) {
     const m = lerp(s.a, s.b, 0.5);
-    lettering(mesh, plan.block.block, m[0], m[1], s, top - 0.75, 1.5, paint, s.length);
+    lettering(mesh, number, m[0], m[1], s, top - 0.75, 1.5, { ...wall, accent: 'charcoal' }, s.length);
+  }
+}
+
+/** The four-storey shop blocks along Toa Payoh's town centre mall. */
+const mallBlock = ({ block }: Plan): boolean => block.street === 'TOA PAYOH CTRL' && block.storeys === 4;
+const FINS = ['#a75347', '#c08146', '#678a69', '#55759a'];
+
+/** Upright fins in four colours in front of the homes, as photos of the mall show. */
+function fins({ sides, site: { mesh } }: Work, first: number, top: number, around: Around): void {
+  let n = 0;
+  for (const s of sides) {
+    if (s.length < 7) continue;
+    const m = Math.round(s.length / 3.5);
+    for (let k = 0; k <= m; k++) {
+      const t = Math.min(1 - 0.15 / s.length, Math.max(0.15 / s.length, k / m));
+      const [x, z] = lerp(s.a, s.b, t);
+      const colour = plain(FINS[n++ % FINS.length]!);
+      around(lerp(s.a, s.b, Math.max(0, t - 0.01)), lerp(s.a, s.b, Math.min(1, t + 0.01)), first, top + 0.9, (_, __, low, high) => {
+        if (high - low > STOREY) mesh.box(x + s.nx * 0.3, z + s.nz * 0.3, s.nx, s.nz, 0.6, 0.14, low, high, colour, colour, true);
+      });
+    }
   }
 }
 
@@ -287,6 +330,8 @@ function nameBeam({ plan, sides, second, site, base }: Work): void {
   }
 }
 
+/** From this floor of homes up, 25 m or more, washing and air-conditioners are simpler. */
+const HIGH = 8;
 const CLOTHES = ['#c9574a', '#4a78a8', '#d8d2c2', '#d9b04a', '#5b8f6a', '#8a6ba0', '#d98a9a', '#3d4a5c'];
 
 /** Washing on poles and air-conditioners. There are hundreds, so each is only the faces that can be seen. */
@@ -302,26 +347,44 @@ function windowLife({ plan, site: { details }, wall }: Work, s: Side, first: num
     for (let k = 0; k < bays; k++) {
       const h = hash(`${seed}/${f}/${k}`);
       const p = lerp(s.a, s.b, (k + 0.74) / bays);
-      if (h % 11 === 0) {
+      if (h % (f < 12 ? 13 : 26) === 0) {
         const up = y + 1;
         details.quad(at(p, -0.03, 0, up), at(p, -0.03, 2.3, up), at(p, 0.03, 2.3, up + 0.05), at(p, 0.03, 0, up + 0.05), bamboo, flat);
         details.quad(at(p, -0.03, 2.3, up), at(p, -0.03, 0, up), at(p, 0.03, 0, up + 0.05), at(p, 0.03, 2.3, up + 0.05), bamboo, flat);
-        for (let i = 0; i < 4; i++) {
+        // High up, two sheets look the same as four shirts.
+        const [n, wide] = f < HIGH ? [4, 0.42] : [2, 0.9];
+        for (let i = 0; i < n; i++) {
           const colour = plain(pick(CLOTHES, h >>> (4 + i * 3)));
-          const [o, drop] = [0.35 + i * 0.49, 0.5 + ((h >>> (6 + i * 2)) % 5) * 0.12];
-          details.quad(at(p, 0, o, up - drop), at(p, 0, o + 0.42, up - drop), at(p, 0, o + 0.42, up), at(p, 0, o, up), colour, flat);
-          details.quad(at(p, 0, o + 0.42, up - drop), at(p, 0, o, up - drop), at(p, 0, o, up), at(p, 0, o + 0.42, up), colour, flat);
+          const [o, drop] = [0.35 + (i * 1.96) / n, 0.5 + ((h >>> (6 + i * 2)) % 5) * 0.12];
+          details.quad(at(p, 0, o, up - drop), at(p, 0, o + wide, up - drop), at(p, 0, o + wide, up), at(p, 0, o, up), colour, flat);
+          details.quad(at(p, 0, o + wide, up - drop), at(p, 0, o, up - drop), at(p, 0, o, up), at(p, 0, o + wide, up), colour, flat);
         }
-      } else if (ledges ? k % 2 === 0 : h % 4 === 1) {
+      } else if (ledges ? k % 2 === 0 : h % 5 === 1) {
         // Newer blocks have a ledge for the unit, older ones a bracket on the wall.
         const [w, d, low, tall]: [number, number, number, number] = ledges ? [1.1, 0.85, 0, 0.75] : [0.42, 0.42, 0.12, 0.58];
         const unit: Paint = ledges ? { ...wall, facade: 'metal', colour: '#a9acab' } : { facade: 'metal', colour: '#c9c7be' };
         const [b, t] = [y + low, y + low + tall];
+        if (f >= HIGH) {
+          // One leaning face stands for the front and the underside. It darkens downwards, as the underside is in the shade.
+          const under: Paint = { ...unit, colour: ledges ? '#5f605e' : '#716f69' };
+          const [i, , c, e] = [
+            details.vertex(at(p, -w, d * 0.8, b), [0, 0], under),
+            details.vertex(at(p, w, d * 0.8, b), [w * 0.7, 0], under),
+            details.vertex(at(p, w, d, t), [w * 0.7, 0.3], unit),
+            details.vertex(at(p, -w, d, t), [0, 0.3], unit),
+          ];
+          details.triangle(i, i + 1, c);
+          details.triangle(i, c, e);
+          continue;
+        }
         details.quad(at(p, -w, d, b), at(p, w, d, b), at(p, w, d, t), at(p, -w, d, t), unit, [0, 0, w * 0.7, 0.3]);
-        details.quad(at(p, w, d, b), at(p, w, 0, b), at(p, w, 0, t), at(p, w, d, t), unit, flat);
-        details.quad(at(p, -w, 0, b), at(p, -w, d, b), at(p, -w, d, t), at(p, -w, 0, t), unit, flat);
+        // From about 22 m up the sides are hard to make out.
+        if (f < 7) {
+          details.quad(at(p, w, d, b), at(p, w, 0, b), at(p, w, 0, t), at(p, w, d, t), unit, flat);
+          details.quad(at(p, -w, 0, b), at(p, -w, d, b), at(p, -w, d, t), at(p, -w, 0, t), unit, flat);
+        }
         details.quad(at(p, -w, 0, b), at(p, w, 0, b), at(p, w, d, b), at(p, -w, d, b), CONCRETE, flat);
-        details.quad(at(p, -w, d, t), at(p, w, d, t), at(p, w, 0, t), at(p, -w, 0, t), unit, flat);
+        // Nobody on a bike sees the top.
       }
     }
   }
@@ -333,166 +396,27 @@ function corridorLife({ plan, sides, site: { details } }: Work, corridors: Set<n
     const s = sides[i]!;
     const [a, b] = [inner[i]!, inner[(i + 1) % inner.length]!];
     const n = Math.floor(s.length / 3.5);
-    for (let f = 0; f < Math.min(floors, 9); f++) {
+    for (let f = 0; f < Math.min(floors, 8); f++) {
       for (let k = 0; k < n; k++) {
         const h = hash(`${plan.seed}/${i}/${f}/${k}`);
         if (h % 5 > 1) continue;
         const [x, z] = lerp(s.a, s.b, (k + 0.5) / n);
         const y = first + f * STOREY + PARAPET;
         // Pots stand on the parapet or just inside it, and lean over.
-        details.box(x - s.nx * 0.3, z - s.nz * 0.3, s.nz, -s.nx, 0.7 + (h % 7) * 0.12, 0.34, y - 0.2, y + 0.25 + ((h >>> 5) % 5) * 0.09, { facade: 'planting', colour: '#4f7a3c', accent: 'planting' });
+        const [half, top] = [0.35 + (h % 7) * 0.06, y + 0.25 + ((h >>> 5) % 5) * 0.09];
+        const [l, r]: [P, P] = [[x - s.nz * half - s.nx * 0.13, z + s.nx * half - s.nz * 0.13], [x + s.nz * half - s.nx * 0.13, z - s.nx * half - s.nz * 0.13]];
+        const back = ([px, pz]: P): P => [px - s.nx * 0.34, pz - s.nz * 0.34];
+        // Only what shows from the street: the front and the ends, above the parapet.
+        for (const [p, q] of [[l, r], [r, back(r)], [back(l), l]] as const) details.wall(p, q, y - 0.02, top, LEAF);
       }
       // A light by the lift on each floor.
       const [x, z] = lerp(a, b, 0.5);
-      details.box(x + s.nx * 0.1, z + s.nz * 0.1, s.nz, -s.nx, 1.2, 0.12, first + (f + 1) * STOREY - 0.34, first + (f + 1) * STOREY - 0.24, plain('#dedbd1'));
+      hanging(details, x + s.nx * 0.1, z + s.nz * 0.1, s.nz, -s.nx, 1.2, 0.12, first + (f + 1) * STOREY - 0.34, first + (f + 1) * STOREY - 0.24, LAMP);
     }
   }
 }
 
 // ---------------------------------------------------------------- the ground floor
-
-/** Where the lifts are: one core in a short block, more in a long one. Never outside the walls. */
-const coresOf = new WeakMap<Work, P[]>();
-function cores(work: Work): P[] {
-  const known = coresOf.get(work);
-  if (known) return known;
-  const { ring, box, inside } = work;
-  const long = box.along * 2;
-  const n = area(ring) < 1300 && long < 62 ? 1 : Math.min(4, Math.max(2, Math.round(long / 45)));
-  const [along, across] = [Math.min(4, box.along * 0.6), Math.min(2.4, box.across * 0.45)];
-  const spots: P[] = [];
-  for (let i = -20; i <= 20; i++) {
-    for (let j = -8; j <= 8; j++) {
-      const [u, v] = [(i / 20) * box.along, (j / 8) * box.across];
-      const [x, z] = [box.cx + box.ux * u - box.uz * v, box.cz + box.uz * u + box.ux * v];
-      if (inside(x, z) && fits(inside, x, z, box.ux, box.uz, along + 0.4, across + 0.4)) spots.push([x, z]);
-    }
-  }
-  const out: P[] = [];
-  for (let k = 0; k < n && spots.length; k++) {
-    const u = ((k + 0.5) / n) * 2 - 1;
-    const want: P = [box.cx + box.ux * u * box.along, box.cz + box.uz * u * box.along];
-    const best = spots.reduce((p, q) => (Math.hypot(q[0] - want[0], q[1] - want[1]) < Math.hypot(p[0] - want[0], p[1] - want[1]) ? q : p));
-    if (!out.some((o) => Math.hypot(o[0] - best[0], o[1] - best[1]) < 14)) out.push(best);
-  }
-  coresOf.set(work, out);
-  return out;
-}
-
-const PILLAR = { along: 0.3, across: 0.9 };
-
-/** The open ground floor: pillars, lifts, a room or two, and tables to sit at. All of it can be ridden through. */
-function voidDeck(work: Work, bottom: number): void {
-  const { plan, site, box, base, wall, second, accent, inside } = work;
-  const { mesh, details } = site;
-  const { ux, uz } = box;
-  const at = (u: number, v: number): P => [box.cx + ux * u - uz * v, box.cz + uz * u + ux * v];
-  const level = plan.on ? base : bottom;
-  // Off the edge of a podium the pillars go on down to the ground.
-  const onPodium = (x: number, z: number): boolean => !plan.on || contained(plan.on.ring, plan.on.holes, x - site.dx, z - site.dz);
-  const foot = (x: number, z: number): number => (onPodium(x, z) ? level : site.city.groundAt(x - site.dx, z - site.dz));
-  const clear = (x: number, z: number, room: number): boolean => (plan.on !== undefined && onPodium(x, z)) || streetClear(site, x, z, room);
-  const taken: { x: number; z: number; along: number; across: number }[] = [];
-  const free = (x: number, z: number, room: number): boolean => !taken.some((t) => {
-    const [dx, dz] = [x - t.x, z - t.z];
-    return Math.abs(dx * ux + dz * uz) < t.along + room && Math.abs(-dx * uz + dz * ux) < t.across + room;
-  });
-
-  const lifts = cores(work);
-  const core = { along: Math.min(4, box.along * 0.6), across: Math.min(2.4, box.across * 0.45) };
-  for (const [x, z] of lifts) {
-    const walls = rectangle(x, z, ux, uz, core.along, core.across);
-    const from = foot(x, z);
-    sidesOf(walls).forEach((s) => {
-      const wide = s.length > core.across * 2 + 0.1;
-      mesh.wall(s.a, s.b, from, level + CEILING, { ...wall, facade: wide ? 'lift-lobby' : 'plain', accent });
-      if (!wide) lettering(details, plan.block.block, ...lerp(s.a, s.b, 0.5), s, level + 1.7, 0.9, { ...wall, accent }, s.length * 0.8);
-    });
-    taken.push({ x, z, ...core });
-    // Letterboxes stand beside the lifts.
-    const [lx, lz] = [x + ux * (core.along + 1.9), z + uz * (core.along + 1.9)];
-    if (fits(inside, lx, lz, ux, uz, 1.4, 0.4) && clear(lx, lz, 1.2) && onPodium(lx, lz)) {
-      const steel = plain('#a7aaa9');
-      mesh.box(lx, lz, ux, uz, 2.4, 0.4, level + 0.35, level + 1.55, { ...steel, facade: 'letterboxes', accent: 'aluminium' }, steel, true);
-      mesh.box(lx, lz, ux, uz, 2.2, 0.25, level, level + 0.35, DARK);
-      taken.push({ x: lx, z: lz, along: 1.2, across: 0.3 });
-    }
-  }
-
-  // A residents' room or a childcare centre fills part of the deck where HDB's data lists one.
-  if (plan.block.uses?.includes('miscellaneous') && box.along > 14) {
-    const half = Math.min(8, box.along * 0.26);
-    const deep = Math.max(2.2, box.across - 1.6);
-    const end = plan.seed % 2 ? 1 : -1;
-    search: for (const k of [1, 0.75, 0.55]) {
-      for (let u = box.along - half * k - 1; u > 0; u -= 1.5) {
-        const [x, z] = at(u * end, 0);
-        const [along, across] = [half * k, deep * k];
-        const room = rectangle(x, z, ux, uz, along, across);
-        if (!fits((p, q) => inside(p, q) && onPodium(p, q), x, z, ux, uz, along, across) || !free(x, z, along + 1.8) || !room.every(([p, q]) => clear(p, q, 0.8)) || !clear(x, z, 3)) continue;
-        for (const s of sidesOf(room)) {
-          mesh.wall(s.a, s.b, level, level + 1, second);
-          mesh.wall(s.a, s.b, level + 1, level + CEILING, { ...wall, facade: s.length > 5 ? 'ribbon' : 'plain' }, { storeys: 1 });
-        }
-        taken.push({ x, z, along, across });
-        break search;
-      }
-    }
-  }
-
-  // Pillars in rows, blade-shaped, as wide as the walls they hold up.
-  const rows = Math.max(2, Math.round((box.across * 2) / 6) + 1);
-  const bays = Math.max(1, Math.round((box.along * 2) / 6.6));
-  for (let i = 0; i <= bays; i++) {
-    for (let j = 0; j < rows; j++) {
-      const u = (i / bays - 0.5) * 2 * (box.along - 0.5);
-      const v = (j / (rows - 1) - 0.5) * 2 * (box.across - 0.9);
-      const [x, z] = at(u, v);
-      if (!fits(inside, x, z, ux, uz, 0.25, 0.55) || !free(x, z, 0.8) || !clear(x, z, 0.9)) continue;
-      const post = rectangle(x, z, ux, uz, PILLAR.along / 2, PILLAR.across / 2);
-      const from = foot(x, z);
-      mesh.walls(post, from, level + CEILING, wall);
-      details.walls(rectangle(x, z, ux, uz, PILLAR.along / 2 + 0.03, PILLAR.across / 2 + 0.03), from, from + 1.2, second);
-    }
-  }
-  if (!plan.on) mesh.floor(work.ring, level + 0.03, { facade: 'roof', colour: '#bdb9ae', seed: wall.seed! }, work.holes);
-
-  // Tables with a chessboard, and benches between the pillars.
-  let tables = 0;
-  for (let k = 0; k < 40 && tables < Math.min(5, box.along / 7); k++) {
-    const h = hash(`${plan.seed}/table${k}`);
-    const [x, z] = at((((h % 997) / 997) * 2 - 1) * (box.along - 3), ((((h >>> 10) % 97) / 97) * 2 - 1) * Math.max(0, box.across - 2.4));
-    if (!fits((p, q) => inside(p, q) && onPodium(p, q), x, z, ux, uz, 1.2, 1.2) || !free(x, z, 1.8) || !clear(x, z, 2)) continue;
-    if (tables % 3 === 2) bench(site, x, z, ux, uz, level);
-    else table(site, x, z, level, h);
-    taken.push({ x, z, along: 1.2, across: 1.2 });
-    tables++;
-  }
-  for (let i = 0; i < bays; i += 2) {
-    const [x, z] = at(((i + 0.5) / bays - 0.5) * 2 * (box.along - 0.5), 0);
-    if (inside(x, z)) details.box(x, z, ux, uz, 1.3, 0.16, level + CEILING - 0.1, level + CEILING - 0.02, plain('#dedbd1'), plain('#dedbd1'), true);
-  }
-}
-
-function table({ mesh, details }: Site, x: number, z: number, y: number, h: number): void {
-  const terrazzo = plain('#a9a498');
-  mesh.prism(circle(x, z, 0.16, 5), y, y + 0.68, CONCRETE);
-  mesh.prism(circle(x, z, 0.5, 8), y + 0.68, y + 0.76, terrazzo, terrazzo, true);
-  for (let i = 0; i < 4; i++) {
-    const a = (i / 4) * Math.PI * 2 + (h % 10) / 7;
-    mesh.prism(circle(x + Math.cos(a) * 0.92, z + Math.sin(a) * 0.92, 0.19, 6), y, y + 0.46, terrazzo);
-  }
-  for (let i = 0; i < 16; i++) {
-    if ((i + Math.floor(i / 4)) % 2) continue;
-    const [p, q] = [x - 0.24 + (i % 4) * 0.12, z - 0.24 + Math.floor(i / 4) * 0.12];
-    details.floor([[p, q], [p, q + 0.12], [p + 0.12, q + 0.12], [p + 0.12, q]], y + 0.765, DARK);
-  }
-}
-
-function bench({ mesh }: Site, x: number, z: number, ux: number, uz: number, y: number): void {
-  for (const u of [-0.6, 0.6]) mesh.box(x + ux * u, z + uz * u, ux, uz, 0.14, 0.4, y, y + 0.4, CONCRETE);
-  mesh.box(x, z, ux, uz, 1.7, 0.45, y + 0.4, y + 0.48, plain('#8a6a4c'), plain('#8a6a4c'), true);
-}
 
 /** Before void decks, people lived on the ground floor too. */
 function groundHomes(work: Work): void {
@@ -512,8 +436,10 @@ function shops(work: Work): void {
   const inner = recess(sides, front, ARCADE);
   const top = base + CEILING;
   const paint: Paint = { ...wall, facade: 'shopfront', accent: pick(['green', 'blue', 'charcoal', 'timber', 'turquoise'] as const, plan.seed >>> 7) };
+  // Along the mall, tiled canopies already stand in front of the shops.
+  const canopy = mallBlock(plan);
   const cafe = [...front].sort((a, b) => sides[b]!.length - sides[a]!.length)[plan.seed % Math.min(2, front.size || 1)];
-  mesh.floor(work.ring, base + 0.03, { facade: 'roof', colour: '#b5aa9a', seed: wall.seed! }, holes);
+  details.floor(work.ring, base + 0.03, { facade: 'roof', colour: '#b5aa9a', seed: wall.seed! }, holes);
   const around = lined(work, inner, holes, base, top, wall);
   sides.forEach((s, i) => {
     const [a, b] = [inner[i]!, inner[(i + 1) % inner.length]!];
@@ -525,8 +451,12 @@ function shops(work: Work): void {
       const p = lerp(s.a, s.b, Math.min(1 - 0.3 / s.length, Math.max(0.3 / s.length, k / n)));
       const [x, z]: P = [p[0] - s.nx * 0.3, p[1] - s.nz * 0.3];
       if (!streetClear(site, x, z, 0.8)) continue;
-      mesh.walls(rectangle(x, z, s.nz, -s.nx, 0.25, 0.25), base, top, wall);
+      // The side towards the shops is seen only from under the arcade.
+      for (const side of sidesOf(rectangle(x, z, s.nz, -s.nx, 0.25, 0.25))) (side.nx * s.nx + side.nz * s.nz < -0.5 ? details : mesh).wall(side.a, side.b, base, top, wall);
       details.walls(rectangle(x, z, s.nz, -s.nx, 0.28, 0.28), base, base + 1.2, second);
+      if (k === n) continue;
+      const [lx, lz] = lerp(s.a, s.b, (k + 0.5) / n);
+      hanging(details, lx - s.nx * 1.5, lz - s.nz * 1.5, s.nz, -s.nx, 1.3, 0.16, top - 0.1, top - 0.02, LAMP);
     }
     // Real shops stand just in front of the pattern, which is what shows from far away.
     const m = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 5.6));
@@ -536,10 +466,10 @@ function shops(work: Work): void {
       const room = lerp(p, q, 0.5);
       if (![0.05, 0.3, 0.5, 0.7, 0.95].every((t) => streetClear(site, ...lerp(p, q, t), 0.6))) return;
       shop(site, {
-        key: `${plan.seed}/${i}/${from}`, a: p, b: q, floor: base + 0.03, head: top - 0.75, quarter: 'heartland', wall: wall.colour,
+        key: `${plan.seed}/${i}/${from}`, a: p, b: q, floor: base + 0.03, head: top - 0.75, quarter: 'heartland', wall: wall.colour, flush: canopy,
         street: { a: lerp(s.a, s.b, from / m), b: lerp(s.a, s.b, to / m) }, ...(named ? { shop: named } : {}),
       });
-      if (named) coffeeShop(work, s, ...room, hash(`${plan.seed}/${i}/cafe`));
+      if (named && !canopy) coffeeShop(work, s, ...room, hash(`${plan.seed}/${i}/cafe`));
     };
     if (cafeUnits) unit(0, cafeUnits, 'coffee-shop');
     for (let k = cafeUnits; k < m; k++) unit(k, k + 1);
@@ -555,7 +485,7 @@ function board({ details }: Site, x: number, z: number, s: Side, y: number, half
 
 /** Round tables and plastic stools set out from the walkway, under an awning. */
 function coffeeShop({ site, base, inside }: Work, s: Side, x: number, z: number, h: number): void {
-  const { mesh, details } = site;
+  const { details, blockers } = site;
   const stools = ['#b5483a', '#2f6f8f', '#d3a13a', '#4f8a5b'];
   for (const side of [-1.4, 1.4]) {
     const [cx, cz] = [x + s.nx * (ARCADE + 1.7) + s.nz * side, z + s.nz * (ARCADE + 1.7) - s.nx * side];
@@ -563,20 +493,25 @@ function coffeeShop({ site, base, inside }: Work, s: Side, x: number, z: number,
     const y = site.city.groundAt(cx - site.dx, cz - site.dz);
     if (Math.abs(y - base) > 0.6) continue;
     const marble = plain('#d6d3ca');
-    mesh.prism(circle(cx, cz, 0.07, 5), y, y + 0.7, DARK);
-    mesh.prism(circle(cx, cz, 0.52, 9), y + 0.7, y + 0.75, marble, marble, true);
+    details.walls(circle(cx, cz, 0.07, 5), y, y + 0.7, DARK);
+    details.prism(circle(cx, cz, 0.52, 9), y + 0.7, y + 0.75, marble, marble, true);
+    blockers.circles.push([cx, cz, 0.07, y - 0.3, y + 0.75]);
     for (let i = 0; i < 4; i++) {
       const a = i * 1.57 + (h % 7);
-      mesh.prism(circle(cx + Math.cos(a) * 0.9, cz + Math.sin(a) * 0.9, 0.17, 6), y, y + 0.45, plain(pick(stools, h + (side > 0 ? 1 : 0))));
+      const [px, pz]: P = [cx + Math.cos(a) * 0.9, cz + Math.sin(a) * 0.9];
+      details.prism(circle(px, pz, 0.17, 6), y, y + 0.45, plain(pick(stools, h + (side > 0 ? 1 : 0))));
+      blockers.circles.push([px, pz, 0.17, y - 0.3, y + 0.45]);
     }
     details.prism(circle(cx + 0.15, cz + 0.1, 0.045, 5), y + 0.75, y + 0.87, plain('#dcd5c4'));
   }
   const p = (side: number, out: number, y: number): V3 => [x + s.nx * (ARCADE + out) + s.nz * side, y, z + s.nz * (ARCADE + out) - s.nx * side];
+  // Below the shop's board, which runs along the beam.
+  const [high, low] = [base + CEILING - 0.78, base + 2.3];
   for (let i = 0; i < 6; i++) {
     const [l, r] = [-2.6 + i * 0.867, -2.6 + (i + 1) * 0.867];
     const cloth = plain(i % 2 ? '#dcd8cc' : '#a8483c');
-    details.quad(p(l, 2.6, base + 2.6), p(r, 2.6, base + 2.6), p(r, 0.02, base + 3.3), p(l, 0.02, base + 3.3), cloth, [0, 0, 0.1, 0.1]);
-    details.quad(p(r, 2.6, base + 2.59), p(l, 2.6, base + 2.59), p(l, 0.02, base + 3.29), p(r, 0.02, base + 3.29), cloth, [0, 0, 0.1, 0.1]);
+    details.quad(p(l, 2.6, low), p(r, 2.6, low), p(r, 0.02, high), p(l, 0.02, high), cloth, [0, 0, 0.1, 0.1]);
+    details.quad(p(r, 2.6, low - 0.01), p(l, 2.6, low - 0.01), p(l, 0.02, high - 0.01), p(r, 0.02, high - 0.01), cloth, [0, 0, 0.1, 0.1]);
   }
 }
 
@@ -598,7 +533,7 @@ function podium(work: Work): void {
   else shops(work);
   const around = walkways(work, top);
   for (const s of sides) around(s.a, s.b, base + CEILING, first, (p, q, low, high) => mesh.wall(p, q, low, high, second));
-  mesh.floor(ring, base + CEILING, plain('#cfcbc0'), holes, true);
+  site.details.floor(ring, base + CEILING, plain('#cfcbc0'), holes, true);
   const words = plan.block.uses?.includes('market_hawker') ? 'MARKET AND FOOD CENTRE' : `BLK ${plan.block.block}${plan.block.street ? ` ${plan.block.street}` : ''}`;
   for (const s of [...sides].sort((a, b) => b.length - a.length).slice(0, 4)) {
     if (s.length > 9) lettering(site.details, words, ...lerp(s.a, s.b, 0.5), s, base + CEILING + 0.06, 0.48, { ...second, accent: 'white' }, s.length - 1);
@@ -619,11 +554,11 @@ function podium(work: Work): void {
       if (!chosen.has(i)) return;
       for (let f = 1; f < plan.storeys; f++) {
         const y = base + f * SHOP_STOREY;
-        around(s.a, s.b, y - 0.3, y + 1.1, (p, q, low, high) => parapet(work, p, q, low, high, f % 2 ? wall : second));
+        around(s.a, s.b, y - 0.3, y + 1.1, (p, q, low, high) => front(work, p, q, low, high, f % 2 ? wall : second));
         if (f > 1) mesh.quad(...([s.a, s.b, b, a].map(([x, z]): V3 => [x, y - 0.3, z]).reverse() as [V3, V3, V3, V3]), CONCRETE, [0, 0, 0.1, 0.1]);
         const n = sides.length;
-        if (!chosen.has((i + n - 1) % n)) parapet(work, a, s.a, y - 0.3, y + 1.1, wall);
-        if (!chosen.has((i + 1) % n)) parapet(work, s.b, b, y - 0.3, y + 1.1, wall);
+        if (!chosen.has((i + n - 1) % n)) front(work, a, s.a, y - 0.3, y + 1.1, wall);
+        if (!chosen.has((i + 1) % n)) front(work, s.b, b, y - 0.3, y + 1.1, wall);
       }
       // Fins carry the floors, and break up the long walkways.
       const m = Math.round(s.length / 7.2);
@@ -678,7 +613,7 @@ function stalls(work: Work): void {
         if (s.length > 3.5) board(site, ...lerp(s.a, s.b, 0.5), s, base + 2.5, long / 2 - 0.1, pick(BOARDS, h), h % 32);
       }
       mesh.floor(rectangle(x, z, ux, uz, long / 2, 1.5), base + 2.5, CONCRETE);
-      details.box(x - uz * 3.2, z + ux * 3.2, ux, uz, 1.3, 0.16, base + CEILING - 0.1, base + CEILING - 0.02, plain('#dedbd1'), plain('#dedbd1'), true);
+      details.box(x - uz * 3.2, z + ux * 3.2, ux, uz, 1.3, 0.16, base + CEILING - 0.1, base + CEILING - 0.02, LAMP, LAMP, true);
     }
   }
   for (const s of work.sides) {

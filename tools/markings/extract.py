@@ -13,7 +13,7 @@ import shutil
 import sys
 from collections import defaultdict
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 import numpy as np
 import pyogrio
@@ -40,7 +40,7 @@ def read(layer, bounds):
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         part = path.with_suffix(".part")
-        with urlopen(f"{cfg.LTA_FOLDER}/{layer}_{MONTH}.zip") as reply, open(part, "wb") as out:
+        with urlopen(Request(f"{cfg.LTA_FOLDER}/{layer}_{MONTH}.zip", headers={"User-Agent": "map-build"})) as reply, open(part, "wb") as out:
             shutil.copyfileobj(reply, out)
         part.rename(path)
     name, columns = LAYERS[layer]

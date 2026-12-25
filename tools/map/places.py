@@ -20,7 +20,7 @@ import config as cfg
 from geo import project
 
 FOLDER = Path(__file__).parent / "places"
-KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "solid", "why"}
+KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "solid", "level", "why"}
 
 
 def requests():
@@ -130,6 +130,11 @@ def crossed(net, along, area):
 def solid_shapes():
     """Things that stand on a path, such as stairs up to a bridge. The path stops there."""
     return [shapely.make_valid(shapely.Polygon(spot(r["solid"]))) for r in requests() if "solid" in r]
+
+
+def ponds():
+    """Water that lies higher than the sea: (area, height)."""
+    return [(region(r), r["level"]) for r in requests() if "level" in r]
 
 
 def repaint(net):

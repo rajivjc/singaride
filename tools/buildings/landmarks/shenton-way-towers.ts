@@ -2,7 +2,7 @@
 import type { Site } from '../generic.ts';
 import type { Paint, V3 } from '../mesh.ts';
 import { inset, type P, type Ring } from '../shape.ts';
-import { ROOF, around, belt, belts, fins, hull, lobby, lowest, roof, rounded, screen, sides, spot, tower } from './downtown-kit.ts';
+import { ROOF, around, belt, belts, blade, fins, hull, lobby, lowest, roof, rounded, screen, sides, spot, tower } from './downtown-kit.ts';
 import type { Landmark } from './index.ts';
 import { LEAVES, STEEL, paint } from './kit.ts';
 
@@ -225,10 +225,36 @@ function frasers(site: Site): void {
   for (const y of [70, 150]) mesh.prism(inset(ring, -0.7), ground + y, ground + y + 1.6, LEAVES, LEAVES, true);
 }
 
+/**
+ * The low building in front of Frasers Tower: broad granite pillars at the pavement, then
+ * silver fins side by side over dark louvres, with rounded corners and plants along the top.
+ */
+function oasis(site: Site): void {
+  const { mesh, details, city } = site;
+  const ring = rounded(city.outline('115_113', '45e4e0e4', 1), 4, 5);
+  const granite = paint('#a39d95');
+  const silver = paint('#b3b8bb');
+  const foot = lobby(site, ring, { height: 5.8, back: 2.8, stone: '#8f867a', gap: 8.5, radius: 0.55, square: true, column: granite, doors: 1 });
+  const [band, top] = [foot + 3.4, foot + 9.4];
+  mesh.walls(ring, foot, band, paint('#5b6064', 'metal'));
+  mesh.walls(inset(ring, 0.5), band, top, paint('#7f9a9c', 'curtain', 'charcoal', 144));
+  mesh.floor(ring, band, ROOF);
+  mesh.floor(inset(ring, 0.5), top, ROOF);
+  belt(mesh, ring, foot - 0.2, 0.35, 0.3, silver);
+  for (const [i, { at: [x, z], side: { t, n } }] of around(ring, 0.75).entries()) {
+    // The fins hang to slightly different lengths, and every third runs on up past the glass.
+    blade(details, x, z, t, n, foot - 0.15 - (i % 4) * 0.12, band + 0.5 + ((i * 3) % 5) * 0.16, 0.55, 0.2, silver);
+    if (i % 3 === 0) blade(mesh, x, z, t, n, band, top + 0.7 + (i % 2) * 0.5, 0.35, 0.16, silver);
+  }
+  mesh.prism(inset(ring, 0.15), band, band + 0.7, LEAVES);
+  mesh.prism(inset(ring, 1), top, top + 1.2, LEAVES);
+}
+
 const HIDE = (name: string): { hide: true; why: string } => ({ hide: true, why: `${name} is modelled by hand` });
 export default {
   models: [
     { name: 'Capital Tower', tile: '115_112', build: capital },
+    { name: 'The Oasis', tile: '115_113', build: oasis },
     { name: 'Frasers Tower', tile: '115_113', build: frasers },
     { name: 'One Shenton Tower 1', tile: '116_113', build: shenton(1, 214, 133, '#a39478', '#bdae90') },
     { name: 'One Shenton Tower 2', tile: '116_113', build: shenton(0, 178, 134, '#7f97a6', '#b9c0bf') },
@@ -242,7 +268,7 @@ export default {
   ],
   corrections: {
     e8090893: HIDE('Capital Tower'),
-    '45e4e0e4': { look: { kind: 'block', wall: 'curtain', street: 'mall', colour: '#8ea9b2', roof: 'flat', green: true }, why: 'The Oasis, the low glass pavilions beside Frasers Tower' },
+    '45e4e0e4': HIDE('The Oasis, the low building in front of Frasers Tower,'),
     '4609f18a': HIDE('Frasers Tower'),
     '0b3ef459': { ignoreParts: true, height: 29, look: { kind: 'block', wall: 'granite', street: 'lobby', colour: '#b7b4aa', roof: 'flat' }, why: 'The stone podium of V on Shenton. Its two blocks of flats are modelled by hand' },
     '54939de3': { hide: true, why: 'Mapped twice: it is also a building of its own' },

@@ -1,5 +1,6 @@
 import { afterEach, expect, test, vi } from 'vitest';
-import { parseTileId } from '../src/world/grid.ts';
+import { parseTileId, tileOrigin } from '../src/world/grid.ts';
+import { lookFrom } from '../src/world/look.ts';
 import { Refused } from '../src/core/download.ts';
 import { Streamer, distanceToTile } from '../src/world/streamer.ts';
 
@@ -74,6 +75,26 @@ test('fetches what the first view looks at once the closest surroundings are the
   expect(s.firstViewReady).toBe(true);
   // It still has to be within reach.
   expect(order).not.toContain('110_110');
+});
+
+test('fetches what someone who opens a link sees before what is behind them', async () => {
+  const { s, order, settle } = await setup();
+  s.lookFirst([lookFrom({ x: 10, z: 10, heading: 0 }, 1)]);
+  await settle(10, 10);
+  const behind = order.findIndex((id) => {
+    const { tx, ty } = parseTileId(id);
+    return tileOrigin(tx, ty).z > 200;
+  });
+  const ahead = order.findLastIndex((id) => {
+    const { tx, ty } = parseTileId(id);
+    return tx === parseTileId(order[0]!).tx && tileOrigin(tx, ty).z < 0;
+  });
+  expect(ahead).toBeGreaterThan(3);
+  expect(behind).toBeGreaterThan(ahead);
+  expect(s.firstViewReady).toBe(true);
+  expect(s.firstView.all).toBeLessThan(order.length);
+  s.lookFirst([]);
+  expect(s.firstView.all).toBeLessThan(ahead);
 });
 
 test('unloads behind the rider, with slack so edges do not flicker', async () => {

@@ -4,10 +4,10 @@ import type { Role } from './looks.ts';
 export type Mix = Partial<Record<Role, number>>;
 
 /**
- * Part of the city with its own crowd. `busy` is people for each metre of footpath, and `shops` is
+ * Part of the city with its own crowd. `eaters` sit at tables and queue at stalls, where they are not the usual visitors. `busy` is people for each metre of footpath, and `shops` is
  * groups standing outside the buildings, for each metre along one side.
  */
-interface Place { at: [lat: number, lon: number]; radius: number; busy: number; mix: Mix; shops?: number }
+interface Place { at: [lat: number, lon: number]; radius: number; busy: number; mix: Mix; shops?: number; eaters?: Mix }
 
 const OFFICE: Mix = { office: 72, resident: 14, tourist: 6, elder: 3, student: 5 };
 const RIVER: Mix = { evening: 42, office: 22, tourist: 24, resident: 10, elder: 2 };
@@ -16,6 +16,7 @@ const WATERFRONT: Mix = { tourist: 34, resident: 26, jogger: 22, evening: 10, el
 const PARK: Mix = { jogger: 34, resident: 38, elder: 16, tourist: 8, student: 4 };
 const OLD_TOWN: Mix = { resident: 36, tourist: 30, elder: 22, evening: 6, student: 6 };
 const SHOPPERS: Mix = { tourist: 38, resident: 30, evening: 14, student: 12, elder: 6 };
+const HEARTLAND: Mix = { resident: 54, elder: 22, student: 14, child: 5, office: 5 };
 const CITY: Mix = { resident: 46, office: 16, elder: 12, student: 14, tourist: 12 };
 
 /** The first one that covers a spot wins, so small places come before large ones. Five in the afternoon. */
@@ -39,6 +40,7 @@ const PLACES: readonly Place[] = [
   { at: [1.2893, 103.8632], radius: 270, busy: 0.055, mix: WATERFRONT }, // Flyer
   { at: [1.291, 103.8515], radius: 300, busy: 0.055, mix: { tourist: 30, office: 22, resident: 28, student: 14, elder: 6 } }, // Civic District
   { at: [1.29, 103.872], radius: 900, busy: 0.02, mix: PARK }, // Marina East and Tanjong Rhu
+  { at: [1.335, 103.851], radius: 1300, busy: 0.05, mix: HEARTLAND, eaters: { resident: 48, elder: 28, student: 14, child: 10 } }, // Toa Payoh
 ];
 const ELSEWHERE = { busy: 0.04, mix: CITY };
 
@@ -47,9 +49,9 @@ const placed = PLACES.map((p) => {
   return { ...p, ...svy21ToWorld(e, n) };
 });
 
-export function placeAt(x: number, z: number): { busy: number; mix: Mix; shops: number } {
-  const { busy, mix, shops = 0 }: Pick<Place, 'busy' | 'mix' | 'shops'> = placed.find((p) => Math.hypot(p.x - x, p.z - z) < p.radius) ?? ELSEWHERE;
-  return { busy, mix, shops };
+export function placeAt(x: number, z: number): { busy: number; mix: Mix; shops: number; eaters?: Mix } {
+  const { busy, mix, shops = 0, eaters }: Pick<Place, 'busy' | 'mix' | 'shops' | 'eaters'> = placed.find((p) => Math.hypot(p.x - x, p.z - z) < p.radius) ?? ELSEWHERE;
+  return { busy, mix, shops, ...(eaters && { eaters }) };
 }
 
 /**

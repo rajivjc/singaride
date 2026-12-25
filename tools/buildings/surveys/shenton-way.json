@@ -1,0 +1,944 @@
+{
+ "street": "Shenton Way",
+ "notes": [
+  "Photos of July 2023. The site at number 8 was cleared then. The honeycomb building on the corner of Maxwell Road has its own model.",
+  "Rain trees and young conifers line the road on both sides."
+ ],
+ "buildings": {
+  "01cd1d26": {
+   "name": "Shenton House, lower floors",
+   "address": "3 Shenton Way",
+   "front": "A long blind box of white ribbed metal on an open ground floor of food stalls and shops, with an open car park deck on its roof.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880797769",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259417",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893545",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259273",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259257",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259193"
+   ],
+   "height": 13,
+   "design": [
+    {
+     "faces": [
+      "Shenton Way",
+      "north-west"
+     ],
+     "wall": "#d9d9d6",
+     "trim": "#bdbdb9",
+     "glass": "#4b4744",
+     "finish": "metal",
+     "bay": 5.5,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "shops",
+       "wall": "#8a7a68"
+      },
+      {
+       "height": 6.2,
+       "kind": "blank",
+       "over": 1.2
+      },
+      {
+       "height": 1.2,
+       "kind": "openings",
+       "window": {
+        "wide": 5.2,
+        "high": 0.8,
+        "sill": 0.2
+       },
+       "wall": "#b9b9b4"
+      },
+      {
+       "height": 1,
+       "kind": "blank"
+      }
+     ]
+    },
+    {
+     "wall": "#a4806c",
+     "trim": "#8f6d5a",
+     "glass": "#4b4744",
+     "finish": "brick",
+     "bay": 5.5,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "openings",
+       "window": {
+        "wide": 3,
+        "high": 2.6,
+        "sill": 0.2
+       }
+      },
+      {
+       "height": 8.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "ignoreParts": true
+  },
+  "c2cf90db": {
+   "name": "Shenton House, tower",
+   "address": "3 Shenton Way",
+   "front": "White concrete grid with one deep square window in each opening, over a flared collar of curved ribs.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893801",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259417",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893545"
+   ],
+   "design": [
+    {
+     "wall": "#d3d3cf",
+     "trim": "#dcdcd9",
+     "glass": "#4a5358",
+     "finish": "concrete",
+     "bay": 1.8,
+     "floors": [
+      {
+       "height": 13,
+       "kind": "blank"
+      },
+      {
+       "height": 3.5,
+       "kind": "openings",
+       "window": {
+        "wide": 1.5,
+        "high": 2.9,
+        "sill": 0.3
+       },
+       "wall": "#a9a8a2"
+      },
+      {
+       "height": 2.5,
+       "kind": "blank",
+       "over": 1.2
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 25,
+       "window": {
+        "wide": 1.25,
+        "high": 2,
+        "sill": 0.8
+       },
+       "deep": 0.5
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "f0b80456": {
+   "name": "SGX Centre, lower floors",
+   "address": "2 Shenton Way",
+   "front": "A long box of pale grey stone strips with a few panels of green glass hangs over a bright metal canopy. The tall halls below are glass behind stone pillars, with low hedges and steps.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893545",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880764345",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259257",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259193",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880782793",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880782665"
+   ],
+   "height": 18,
+   "design": [
+    {
+     "faces": [
+      "Shenton Way",
+      "south-east",
+      "south-west",
+      "north-east"
+     ],
+     "wall": "#a3a6a5",
+     "trim": "#8b8f91",
+     "glass": "#5d8a84",
+     "finish": "stone",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 7.7,
+       "kind": "lobby",
+       "wall": "#4a4643",
+       "trim": "#a09b95"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "wall": "#7d8386",
+       "over": 1.4,
+       "finish": "metal"
+      },
+      {
+       "height": 3.6,
+       "kind": "blank"
+      },
+      {
+       "height": 1.5,
+       "kind": "holes",
+       "window": {
+        "wide": 4.6,
+        "high": 1.1,
+        "sill": 0.2
+       },
+       "mix": [
+        "#5d8a84",
+        "#a3a6a5",
+        "#a3a6a5"
+       ]
+      },
+      {
+       "height": 4,
+       "kind": "blank"
+      }
+     ]
+    },
+    {
+     "wall": "#a3a6a5",
+     "trim": "#8b8f91",
+     "glass": "#40484c",
+     "finish": "stone",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 6.5,
+       "kind": "holes",
+       "window": {
+        "wide": 3.6,
+        "high": 2.6,
+        "sill": 1.2
+       }
+      },
+      {
+       "height": 3.8,
+       "kind": "strip",
+       "times": 3,
+       "window": {
+        "high": 1.4,
+        "sill": 1.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "2616d02b": {
+   "name": "SGX Centre, south tower",
+   "address": "4 Shenton Way",
+   "front": "Pale metal grid with blue-green glass, curved towards the road and crossed by thin upright fins.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259417",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893545",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259257"
+   ],
+   "design": [
+    {
+     "wall": "#b3b9be",
+     "trim": "#c4c9cd",
+     "glass": "#3f7281",
+     "finish": "metal",
+     "bay": 1.9,
+     "ribs": {
+      "wide": 0.35,
+      "out": 0.35,
+      "colour": "#c4c9cd"
+     },
+     "floors": [
+      {
+       "height": 18,
+       "kind": "blank"
+      },
+      {
+       "height": 4,
+       "kind": "glass",
+       "times": 42,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#3f7281",
+        "#4b8191",
+        "#366472"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "19f693e9": {
+   "name": "SGX Centre, north tower",
+   "address": "2 Shenton Way",
+   "front": "Pale metal grid with blue-green glass, curved towards the road and crossed by thin upright fins.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880782793",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880782665"
+   ],
+   "design": [
+    {
+     "wall": "#b3b9be",
+     "trim": "#c4c9cd",
+     "glass": "#3f7281",
+     "finish": "metal",
+     "bay": 1.9,
+     "ribs": {
+      "wide": 0.35,
+      "out": 0.35,
+      "colour": "#c4c9cd"
+     },
+     "floors": [
+      {
+       "height": 18,
+       "kind": "blank"
+      },
+      {
+       "height": 4,
+       "kind": "glass",
+       "times": 42,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#3f7281",
+        "#4b8191",
+        "#366472"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "e1a777c4": {
+   "name": "OUE Downtown, Shenton Way front",
+   "address": "6 Shenton Way",
+   "front": "Long glass wall between broad dark metal pillars. Pale upright panels above, two storeys of shops and gyms below, lit halls at street level behind hedges.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880893801",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259689",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880829689",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881259417"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#3f4144",
+     "trim": "#55585c",
+     "glass": "#5e7078",
+     "finish": "metal",
+     "bay": 9,
+     "ribs": {
+      "wide": 1.1,
+      "out": 0.7,
+      "colour": "#3a3b3e"
+     },
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "wall": "#4a4038"
+      },
+      {
+       "height": 5,
+       "kind": "glass",
+       "times": 2,
+       "panes": [
+        6,
+        2
+       ],
+       "mix": [
+        "#5e7078",
+        "#6b7d85"
+       ]
+      },
+      {
+       "height": 4,
+       "kind": "blank",
+       "bay": 1.5,
+       "mix": [
+        "#a9adb0",
+        "#b3b7b9"
+       ]
+      }
+     ]
+    }
+   ],
+   "podium": 19,
+   "sides": "same"
+  },
+  "c9138b36": {
+   "name": "Eon Shenton, lower floors",
+   "address": "70 Shenton Way",
+   "front": "White panels cut into triangles, some grey and some black glass, over a dark glass ground floor between walls of brushed steel. The ends are blind walls of silver ribs.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875481",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887790473"
+   ],
+   "height": 22,
+   "design": [
+    {
+     "faces": [
+      "Shenton Way",
+      "south-east"
+     ],
+     "wall": "#d5d8da",
+     "trim": "#c3c7c9",
+     "glass": "#d5d8da",
+     "finish": "metal",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "wall": "#8b8b89",
+       "trim": "#77797a"
+      },
+      {
+       "height": 2.8,
+       "kind": "blank",
+       "times": 6,
+       "slant": true,
+       "mix": [
+        "#d5d8da",
+        "#d5d8da",
+        "#c9cdd0",
+        "#dcdfe0",
+        "#dcdfe0",
+        "#23282d",
+        "#a4a9ad"
+       ]
+      }
+     ]
+    },
+    {
+     "faces": [
+      "north-west"
+     ],
+     "wall": "#d5d8da",
+     "trim": "#c3c7c9",
+     "glass": "#d5d8da",
+     "finish": "metal",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "deep": 1.6,
+       "wall": "#8b8b89",
+       "trim": "#77797a"
+      },
+      {
+       "height": 2.8,
+       "kind": "blank",
+       "times": 6,
+       "slant": true,
+       "mix": [
+        "#d5d8da",
+        "#d5d8da",
+        "#c9cdd0",
+        "#dcdfe0",
+        "#dcdfe0",
+        "#23282d",
+        "#a4a9ad"
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#a9adb0",
+     "trim": "#bfc3c5",
+     "glass": "#a9adb0",
+     "finish": "metal",
+     "bay": 1.1,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "deep": 1.6,
+       "wall": "#5d5a56",
+       "trim": "#9a9b9b",
+       "bay": 5
+      },
+      {
+       "height": 2.8,
+       "kind": "blank",
+       "times": 6
+      }
+     ]
+    }
+   ],
+   "podium": 22
+  },
+  "a05b1764": {
+   "name": "Eon Shenton, tower",
+   "address": "70 Shenton Way",
+   "front": "White concrete frames and balconies, floor over floor, with an open garden floor and glass corners.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875785",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875833",
+    "2023-04 https://api.kartaview.org/2.0/photo/1879406761"
+   ],
+   "design": [
+    {
+     "wall": "#cfd2d3",
+     "trim": "#dcdedf",
+     "glass": "#4c5f68",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 22,
+       "kind": "blank"
+      },
+      {
+       "height": 5,
+       "kind": "openings",
+       "window": {
+        "wide": 3.4,
+        "high": 4,
+        "sill": 0.4
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "balconies",
+       "times": 26
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "ec4d657f": {
+   "name": "76 Shenton, lower floors",
+   "address": "76 Shenton Way",
+   "front": "Curved walls of bright green glass, with grey slats that swing up over the entrance and planted trees on the roof.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887821497",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875833"
+   ],
+   "height": 18.5,
+   "design": [
+    {
+     "wall": "#7d8a87",
+     "trim": "#93a3a0",
+     "glass": "#2f9c86",
+     "finish": "metal",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#4b5a56",
+       "trim": "#9da3a4",
+       "bay": 7,
+       "deep": 3
+      },
+      {
+       "height": 3.6,
+       "kind": "louvres",
+       "window": {
+        "high": 2.8,
+        "sill": 0.4
+       },
+       "wall": "#7c8184",
+       "mix": [
+        "#7c8184",
+        "#8b9093"
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 3,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#2f9c86",
+        "#3aaa93",
+        "#288b77"
+       ]
+      }
+     ]
+    }
+   ],
+   "podium": 18.5,
+   "sides": "same"
+  },
+  "ea76f815": {
+   "name": "76 Shenton, tower",
+   "address": "76 Shenton Way",
+   "front": "White piers and balconies with green glass between them.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875833"
+   ],
+   "design": [
+    {
+     "wall": "#cdd2d2",
+     "trim": "#dde0e0",
+     "glass": "#3b7f76",
+     "bay": 3.6,
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.6,
+      "colour": "#d8dbdb"
+     },
+     "floors": [
+      {
+       "height": 18.5,
+       "kind": "blank"
+      },
+      {
+       "height": 3.3,
+       "kind": "balconies",
+       "times": 36
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "55d731ab": {
+   "name": "MAS Building, lower floors",
+   "address": "10 Shenton Way",
+   "front": "Salmon-pink tiles and granite. A curved upper floor hangs out over a hall with round red columns and a wall of brown and orange shapes, behind big rain trees.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-04 https://api.kartaview.org/2.0/photo/1879406761",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875545",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875433",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875449",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875161",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875097"
+   ],
+   "height": 15,
+   "design": [
+    {
+     "wall": "#c08c7c",
+     "trim": "#c09082",
+     "glass": "#3a2a28",
+     "finish": "tiles",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 6.4,
+       "kind": "columns",
+       "wall": "#5b2f28",
+       "trim": "#8c4636",
+       "bay": 8,
+       "deep": 4
+      },
+      {
+       "height": 5.6,
+       "kind": "louvres",
+       "window": {
+        "high": 3.4,
+        "sill": 1
+       },
+       "over": 1.5,
+       "mix": [
+        "#8f584c",
+        "#9a6154"
+       ],
+       "trim": "#a06a5c"
+      },
+      {
+       "height": 3,
+       "kind": "blank",
+       "wall": "#b98f80"
+      }
+     ]
+    }
+   ],
+   "podium": 15,
+   "sides": "same"
+  },
+  "a2e0049c": {
+   "name": "MAS Building, tower",
+   "address": "10 Shenton Way",
+   "front": "Salmon-pink tower with blind corners and tall dark slots of windows between thin upright ribs. The slots end under a broad band at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875161",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875097",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875065",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881260121"
+   ],
+   "design": [
+    {
+     "wall": "#c08c7c",
+     "trim": "#b57b6b",
+     "glass": "#33211f",
+     "finish": "tiles",
+     "bay": 2.2,
+     "ends": [
+      7,
+      7
+     ],
+     "ribs": {
+      "wide": 0.9,
+      "out": 0.5,
+      "colour": "#c79484"
+     },
+     "floors": [
+      {
+       "height": 15,
+       "kind": "blank"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 23,
+       "window": {
+        "wide": 1.1,
+        "high": 3.2,
+        "sill": 0.15
+       }
+      },
+      {
+       "height": 6,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "1d63eadd": {
+   "name": "Low round pavilion",
+   "front": "Low round building: grey-brown metal in broad steps round the top, over a band of windows in white frames behind a clipped hedge.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887874921",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875065",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887874985",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881260121"
+   ],
+   "height": 8,
+   "design": [
+    {
+     "wall": "#7f736b",
+     "trim": "#c4c4c0",
+     "glass": "#59646a",
+     "finish": "metal",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "strip",
+       "window": {
+        "high": 3.2,
+        "sill": 0.6
+       },
+       "panes": [
+        1,
+        3
+       ]
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "over": 0.3
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "over": 0.3,
+       "wall": "#8a7e75"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "over": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "kind": "block"
+   }
+  },
+  "e10e3605": {
+   "name": "Hock Teck See Temple",
+   "front": "Low Chinese temple with an orange clay tile roof, orange walls painted with scenes, and a flag line across the forecourt.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887875481"
+   ],
+   "height": 4.6,
+   "design": [
+    {
+     "wall": "#c56a43",
+     "trim": "#9d4a35",
+     "glass": "#4a2d26",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "openings",
+       "window": {
+        "wide": 1.6,
+        "high": 2.6,
+        "sill": 0
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "f1ed9f25": {
+   "name": "Small outline beside the temple",
+   "front": "Nothing like a building stands there: a lane in front of the hoarding.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887809961"
+   ],
+   "hide": true
+  }
+ }
+}

@@ -8,6 +8,7 @@
  *   public/screens/map/find.json       streets, stations and buildings to search for
  *   public/screens/map/index.json      which tiles there are, and what the overview covers
  */
+import { existsSync } from 'node:fs';
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { TILE_SIZE, parseTileId, tileId } from '../../src/world/grid.ts';
@@ -20,13 +21,15 @@ import { encodePng } from './png.ts';
 const ROOT = join(import.meta.dirname, '../..');
 const GROUND = join(ROOT, 'public/tiles/ground');
 const BUILDINGS = join(ROOT, 'data/map/buildings');
+/** `{ "tiles": [...] }`: the ones on the island that are mostly land. Written by tools/map. */
+const LAND = join(ROOT, 'tools/map/land.json');
 const OUT = join(ROOT, 'public/screens/map');
 
 /** Pixels per metre while drawing. Halved at the end, which smooths the edges. */
 const FINE = 4;
 const SIDE = TILE_SIZE * FINE;
 const OUT_SIDE = SIDE / 2;
-const MAX_OVERVIEW = 2048;
+const MAX_OVERVIEW = 4096;
 
 type Colour = [number, number, number];
 const SEA: Colour = [139, 196, 201];
@@ -43,6 +46,9 @@ const COLOURS: Record<string, Colour> = {
   none: [208, 204, 194],
 };
 const BUILDING: Colour = [205, 190, 168];
+/** Land between finished areas, in the overview only. Striped, so that it doesn't look like a place to ride. */
+const UNBUILT: Colour = [226, 224, 216];
+const STRIPE: Colour = [214, 212, 203];
 const PALETTE: Colour[] = [...SURFACES.map((s) => COLOURS[s.name] ?? COLOURS.land!), BUILDING];
 const BUILDING_ID = SURFACES.length;
 
@@ -195,6 +201,14 @@ while ((Math.max(across, down) * SIDE) / block > MAX_OVERVIEW) block *= 2;
 const cell = SIDE / block;
 const overview = new Uint8Array(across * cell * down * cell * 3);
 for (let i = 0; i < overview.length; i++) overview[i] = SEA[i % 3]!;
+const land = existsSync(LAND) ? (JSON.parse(await readFile(LAND, 'utf8')) as { tiles: string[] }).tiles : [];
+for (const { tx, ty } of land.map(parseTileId)) {
+  if (tx < minX || tx > maxX || ty < minY || ty > maxY) continue;
+  const [left, top] = [(tx - minX) * cell, (maxY - ty) * cell];
+  for (let y = top; y < top + cell; y++) {
+    for (let x = left; x < left + cell; x++) overview.set((x + y) % (cell / 2) < cell / 6 ? STRIPE : UNBUILT, (y * across * cell + x) * 3);
+  }
+}
 
 let bytes = 0;
 for (const id of ids) {

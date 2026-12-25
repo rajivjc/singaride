@@ -2,6 +2,7 @@ import { keyOf } from '../../core/keys.ts';
 import type { AppModule } from '../../core/module.ts';
 import { element, icon } from '../screens/element.ts';
 import { extras } from '../screens/extras.ts';
+import { letPushesThrough } from '../ride/thumb.ts';
 import { additions } from '../ride/window.ts';
 import type { District } from '../stories/list.ts';
 import { StampNote } from './note.ts';
@@ -37,6 +38,7 @@ export default {
       book.toggle(page);
     });
     app.slot('top').append(note.element);
+    letPushesThrough(note.element, app.renderer.domElement);
     app.events.on('spawn', () => note.clear());
     const thump = createThump(app.sound);
 

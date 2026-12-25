@@ -245,18 +245,59 @@ function layInTile(road: RoadTile, shape: Point[], level: number, out: Laid[]): 
     else sloped = true;
   }
   // On flat ground the shape stays whole, which saves most of the triangles.
-  if (!sloped && level === GROUND && flat > size * 0.999) {
+  // The little that hangs over the edge lies hidden under the kerb.
+  if (!sloped && level === GROUND && flat > size * 0.95) {
     out.push({ tile: road, corners: shape.map(([x, z]) => [x, LAND, z]) });
     return;
   }
+  const parts: { part: Point[]; triangle: Triangle }[] = [];
   for (const { part, triangle } of pieces) {
     const [x, z] = middle(part);
     const here = heightOn(triangle.p, x, z);
     const all = pieces.filter((o) => covers(o.triangle.p, x, z)).map((o) => heightOn(o.triangle.p, x, z));
     const wanted = choose(all, level);
     if (wanted === null || Math.abs(here - wanted) > 1e-3) continue;
+    parts.push({ part, triangle });
+  }
+  for (const { part, triangle } of joined(parts)) {
     out.push({ tile: road, corners: part.map(([px, pz]) => [px, heightOn(triangle.p, px, pz), pz]) });
   }
 }
+
+/** Puts neighbouring parts on one plane back together, wherever the result is still convex. */
+function joined(parts: { part: Point[]; triangle: Triangle }[]): { part: Point[]; triangle: Triangle }[] {
+  const out = [...parts];
+  for (let i = 0; i < out.length; i++) {
+    for (let j = i + 1; j < out.length; j++) {
+      const a = out[i]!;
+      const b = out[j]!;
+      const both = hull([...a.part, ...b.part], a.part);
+      if (Math.abs(sizeOf(both) - sizeOf(a.part) - sizeOf(b.part)) > 1e-3) continue;
+      if (both.some(([x, z]) => Math.abs(heightOn(a.triangle.p, x, z) - heightOn(b.triangle.p, x, z)) > 0.004)) continue;
+      out[i] = { part: both, triangle: a.triangle };
+      out.splice(j, 1);
+      j = i; // What didn't fit before may fit the larger part.
+    }
+  }
+  return out;
+}
+
+/** The outline around points, going round the same way as `like`. */
+function hull(points: Point[], like: Point[]): Point[] {
+  const sorted = [...points].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const half = (list: Point[]): Point[] => {
+    const out: Point[] = [];
+    for (const p of list) {
+      while (out.length > 1 && turn(out.at(-2)!, out.at(-1)!, p) < 1e-5) out.pop();
+      out.push(p);
+    }
+    return out.slice(0, -1);
+  };
+  const round = [...half(sorted), ...half(sorted.reverse())];
+  const way = (shape: Point[]) => shape.reduce((sum, p, k) => sum + turn([0, 0], p, shape[(k + 1) % shape.length]!), 0);
+  return way(round) * way(like) < 0 ? round.reverse() : round;
+}
+
+const turn = (a: Point, b: Point, c: Point): number => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
 
 export { parseTileId };

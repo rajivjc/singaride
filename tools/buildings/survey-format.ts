@@ -108,8 +108,8 @@ export interface Floor extends Omit<Paints, 'ribs'> {
   deep?: number;
   /** Round tops. */
   arch?: boolean;
-  /** A slab over the windows, against sun and rain, or under them. For balconies, the edge of their floor. On a shophouse with shutters, one at the sill colours the row of tiles over the five-foot way. */
-  ledge?: { out: number; high?: number; colour?: string; at?: 'top' | 'sill' };
+  /** A slab over the windows, against sun and rain, or under them. For balconies, the edge of their floor. On a shophouse with shutters, one at the sill colours the row of tiles over the five-foot way, and `out: 0` leaves that row out. */
+  ledge?: { out: number; high?: number; colour?: string; at?: 'top' | 'sill'; /** One slab along the whole row, which is also cheaper to draw than one for each window. */ whole?: boolean };
   /** Wooden shutters or panels beside each window. */
   shutters?: string;
   /** How far this floor and all above it stand out over the one below. */
@@ -118,8 +118,10 @@ export interface Floor extends Omit<Paints, 'ribs'> {
   back?: 'lobby' | 'wall';
   /** Behind balconies: panels of this colour, such as folding shutters, that hide most of the glass. */
   panels?: string;
-  /** Colours for single windows or panels, dealt out by chance, as on chequered fronts. */
+  /** Colours for single windows or panels, dealt out by chance, as on chequered fronts. On a `blank` floor each bay is a panel. */
   mix?: string[];
+  /** On a `blank` floor with `mix`: cuts every panel from corner to corner into two colours. */
+  slant?: boolean;
   /** A canopy over the pavement: how far out. */
   canopy?: number;
   /** A name board, with an invented name: how high the letters are. */

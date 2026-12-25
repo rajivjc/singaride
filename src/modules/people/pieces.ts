@@ -48,15 +48,15 @@ export type Paint = keyof typeof PAINT;
 export const JOINT = { trunk: 0, head: 1, arm: 2, still: 3, frontWheel: 4, rearWheel: 5, crank: 6 } as const;
 export type JointName = keyof typeof JOINT;
 
-export const LEGS = { walk: 0, jog: 1, sit: 2, cycle: 3 } as const;
+export const LEGS = { walk: 0, jog: 1, sit: 2, cycle: 3, swim: 4 } as const;
 export type Legs = keyof typeof LEGS;
 
-export const ARMS = { swing: 0, jog: 1, phone: 2, umbrella: 3, photo: 4, handlebar: 5, table: 6, wave: 7, strap: 8, talk: 9, pocket: 10, hip: 11, clasp: 12, fold: 13 } as const;
+export const ARMS = { swing: 0, jog: 1, phone: 2, umbrella: 3, photo: 4, handlebar: 5, table: 6, wave: 7, strap: 8, talk: 9, pocket: 10, hip: 11, clasp: 12, fold: 13, crawl: 14, eat: 15 } as const;
 export type Arms = keyof typeof ARMS;
 
-/** From 4 up, each is a picture on the chest: see prints.ts. */
+/** From print0 to print7, each is a picture on the chest: see prints.ts. An apron covers the front, in the accent colour. */
 export const PATTERNS = {
-  plain: 0, stripes: 1, batik: 2, checks: 3, print0: 4, print1: 5, print2: 6, print3: 7, print4: 8, print5: 9, print6: 10, print7: 11,
+  plain: 0, stripes: 1, batik: 2, checks: 3, print0: 4, print1: 5, print2: 6, print3: 7, print4: 8, print5: 9, print6: 10, print7: 11, apron: 12,
 } as const;
 export type Pattern = keyof typeof PATTERNS;
 

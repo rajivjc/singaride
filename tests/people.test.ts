@@ -1,16 +1,18 @@
 import { Vector3 } from 'three';
 import { expect, test } from 'vitest';
 import type { Blocker, Rider, World } from '../src/core/module.ts';
-import { sculpt, type Detail } from '../src/modules/people/body.ts';
+import { LIGHTER, sculpt, type Detail } from '../src/modules/people/body.ts';
 import { People } from '../src/modules/people/crowd.ts';
 import { dress, type Role } from '../src/modules/people/looks.ts';
 import { PathNetwork, isOn } from '../src/modules/people/paths.ts';
 import { PIECES, type Piece } from '../src/modules/people/pieces.ts';
 import { PHOTO_SPOTS, SQUARES, STROLLS } from '../src/modules/people/places.ts';
 import { randomFrom } from '../src/modules/people/random.ts';
+import type { SportRow } from '../src/modules/people/sport.ts';
 import { SURFACES } from '../src/world/surfaces.ts';
 import { svy21ToWorld, tileOrigin, wgs84ToSvy21, worldToTile } from '../src/world/grid.ts';
 import type { Tile } from '../src/world/tilefile.ts';
+import { shareOut } from '../src/modules/people/wardrobe.ts';
 
 const at = { layer: 'ground', tx: 117, ty: 116 };
 const line = (id: string, points: number[], more = {}) => ({ id, kind: 'footpath', class: 'footway', width: 3, level: 0, points, ...more });
@@ -315,4 +317,151 @@ test('people walk on the pavement beside a path that is mapped on the road', () 
   const walking = people.list.filter((p) => p.path && !p.with);
   expect(walking.length).toBeGreaterThan(3);
   for (const p of walking) expect(Math.abs(p.z - o.z - 100)).toBeGreaterThan(1);
+});
+
+const o = tileOrigin(at.tx, at.ty);
+const doing = (sport: SportRow): Tile => ({ ...at, layer: 'sports', data: { sport: [sport] } } as unknown as Tile);
+const oval = Array.from({ length: 120 }, (_, i) => {
+  const a = (i / 120) * Math.PI * 2;
+  return [120 + 50 * Math.cos(a), 3, 120 - 80 * Math.sin(a)];
+}).flat();
+
+test('runners go round the track the right way, keep to their lane and step aside', () => {
+  const people = new People(flat());
+  people.addTile(doing({ kind: 'run', count: 4, points: oval }));
+  const where = (p: { x: number; z: number }): number => Math.atan2((o.z + 120 - p.z) / 80, (p.x - o.x - 120) / 50);
+  const away = rider(o.x + 120, o.z + 120);
+  people.update(0.5, away, 0);
+  expect(people.list).toHaveLength(4);
+  const before = people.list.map(where);
+  for (let i = 0; i < 300; i++) people.update(1 / 30, away, 0);
+  people.list.forEach((p, i) => {
+    const turned = (where(p) - before[i]! + Math.PI * 4) % (Math.PI * 2);
+    expect(turned).toBeGreaterThan(0.15);
+    expect(turned).toBeLessThan(2);
+    expect(Math.abs(Math.hypot((p.x - o.x - 120) / 50, (p.z - o.z - 120) / 80) - 1)).toBeLessThan(0.05);
+  });
+  // A bike coming the other way along the same lane.
+  const [p] = people.list;
+  const heading = Math.atan2(Math.sin(p!.yaw), Math.cos(p!.yaw));
+  const bike = rider(p!.x - Math.sin(p!.yaw) * 14, p!.z - Math.cos(p!.yaw) * 14, Math.PI - heading, 4);
+  let least = Infinity;
+  for (let i = 0; i < 90; i++) {
+    bike.position.x += Math.sin(bike.heading) * 4 / 30;
+    bike.position.z -= Math.cos(bike.heading) * 4 / 30;
+    people.update(1 / 30, bike, 0);
+    least = Math.min(least, Math.hypot(p!.x - bike.position.x, p!.z - bike.position.z));
+  }
+  expect(least).toBeGreaterThan(0.5);
+});
+
+test('swimmers stay in their lane, turn at the walls and never jump', () => {
+  const people = new People(flat());
+  people.addTile(doing({ kind: 'swim', count: 2, points: [100, 2.95, 100, 100, 2.95, 149] }));
+  const away = rider(o.x + 120, o.z + 120);
+  people.update(0.5, away, 0);
+  let [low, high] = [Infinity, -Infinity];
+  for (let i = 0; i < 4000; i++) {
+    const before = people.list.map(({ x, z, yaw }) => ({ x, z, yaw }));
+    people.update(1 / 30, away, 0);
+    people.list.forEach((p, k) => {
+      expect(Math.hypot(p.x - before[k]!.x, p.z - before[k]!.z)).toBeLessThan(0.12);
+      expect(Math.cos(p.yaw - before[k]!.yaw)).toBeGreaterThan(0.95);
+      expect(Math.abs(p.x - o.x - 100)).toBeLessThan(0.6);
+      [low, high] = [Math.min(low, p.z - o.z), Math.max(high, p.z - o.z)];
+    });
+  }
+  expect(low).toBeCloseTo(100, 0);
+  expect(high).toBeCloseTo(149, 0);
+});
+
+test('a football game keeps moving, stays on the pitch and ends when the rider leaves', () => {
+  const people = new People(flat());
+  people.addTile(doing({ kind: 'football', count: 12, points: [90, 3, 170, 154, 3, 170, 154, 3, 70, 90, 3, 70] }));
+  const away = rider(o.x + 60, o.z + 120);
+  people.update(0.5, away, 0);
+  expect(new Set(people.list.map((p) => p.look.top)).size).toBe(2);
+  let travelled = 0;
+  let stuck = 0;
+  let longest = 0;
+  let [near, far] = [Infinity, -Infinity];
+  for (let i = 0; i < 30 * 480; i++) {
+    const [b] = [...people.balls()];
+    const { x, z } = b!;
+    people.update(1 / 30, away, 0);
+    const d = Math.hypot(b!.x - x, b!.z - z);
+    travelled += d;
+    stuck = d < 0.005 ? stuck + 1 / 30 : 0;
+    longest = Math.max(longest, stuck);
+    [near, far] = [Math.min(near, b!.z - o.z), Math.max(far, b!.z - o.z)];
+    expect(b!.x - o.x).toBeGreaterThanOrEqual(90);
+    expect(b!.x - o.x).toBeLessThanOrEqual(154);
+    expect(b!.z - o.z).toBeGreaterThanOrEqual(70);
+    expect(b!.z - o.z).toBeLessThanOrEqual(170);
+    for (const p of people.list) expect(p.speed).toBeLessThan(8);
+  }
+  expect(travelled).toBeGreaterThan(400);
+  expect(longest).toBeLessThan(8);
+  // Both goals see some of it.
+  expect(near).toBeLessThan(90);
+  expect(far).toBeGreaterThan(150);
+  people.update(0.5, rider(o.x - 500, o.z), 0);
+  expect(people.list.filter((p) => p.sport)).toHaveLength(0);
+  expect([...people.balls()]).toHaveLength(0);
+});
+
+test('hawker centres in Toa Payoh have local diners, and cooks in aprons', () => {
+  const { e, n } = wgs84ToSvy21(1.3345, 103.8515);
+  const { x, z } = svy21ToWorld(e, n);
+  const t = worldToTile(x, z);
+  const corner = tileOrigin(t.tx, t.ty);
+  const seats: number[] = [];
+  const standing: number[] = [];
+  for (let i = 0; i < 60; i++) seats.push(x - corner.x + (i % 10), 3.46, z - corner.z + Math.floor(i / 10), 0);
+  for (let i = 0; i < 40; i++) standing.push(x - corner.x + i * 0.7, 3, z - corner.z + 12, 0, i % 2);
+  const people = new People(flat());
+  people.addTile({ layer: 'buildings', ...t, data: { seats, standing } } as unknown as Tile);
+  people.update(0.5, rider(x, z), 0);
+  const seated = people.list.filter((p) => p.look.legs === 'sit');
+  expect(seated.length).toBeGreaterThan(15);
+  expect(seated.some((p) => p.look.right === 'eat')).toBe(true);
+  for (const p of people.list) expect(['resident', 'elder', 'student', 'child']).toContain(p.role);
+  // Everyone in the mix gets a seat, not just the first in the list.
+  expect(new Set(seated.map((p) => p.role)).size).toBeGreaterThan(2);
+  const cooks = people.list.filter((p) => p.post?.sells);
+  expect(cooks.length).toBeGreaterThan(5);
+  for (const p of people.list) expect(p.look.pattern === 'apron').toBe(!!p.post?.sells);
+});
+
+test('clothes are shared out over a few draws, each piece in one of them', () => {
+  const triangles = [900, 500, 400, 300, 30, 20, 0];
+  const masks = Array.from({ length: 40 }, (_, i) => 1 | (1 << (1 + (i % 3))) | (i % 7 === 0 ? 1 << 4 : 0) | (i % 9 === 0 ? 1 << 6 : 0));
+  const cost = (shares: number[]): number => shares.reduce((sum, pieces) => sum
+    + triangles.reduce((n, t, bit) => n + ((pieces >>> bit) & 1) * t, 0) * masks.filter((m) => m & pieces).length, 0);
+  const worn = cost(triangles.map((_, bit) => 1 << bit).filter((bit) => masks.some((m) => m & bit)));
+  for (const draws of [1, 2, 3, 5]) {
+    const shares = shareOut(masks, triangles, draws);
+    expect(shares.length).toBeLessThanOrEqual(draws);
+    // Nobody wears piece 5, and piece 6 has nothing to draw at this distance.
+    expect(shares.reduce((a, b) => a | b, 0)).toBe(0b11111);
+    expect(shares.reduce((a, b) => a + b, 0), 'no piece is drawn twice').toBe(0b11111);
+  }
+  expect(cost(shareOut(masks, triangles, 5))).toBeLessThan(worn * 1.05);
+  expect(cost(shareOut(masks, triangles, 1))).toBeGreaterThan(worn * 1.4);
+  expect(shareOut([], triangles, 3)).toEqual([]);
+  expect(shareOut([(1 << 31) >>> 0], Array.from({ length: 32 }, () => 10), 2)).toEqual([2 ** 31]);
+});
+
+test('simpler versions of the nearest model keep every piece and use its corners', () => {
+  const model = sculpt(0);
+  const part = model.getAttribute('part');
+  const pieces = (index: ArrayLike<number>): number => new Set(Array.from(index, (corner) => part.getW(corner))).size;
+  const versions = model.userData.lighter as Uint16Array[];
+  expect(versions).toHaveLength(LIGHTER.length);
+  let before = model.index!.count;
+  for (const index of versions) {
+    expect(index.length).toBeLessThan(before * 0.85);
+    expect(pieces(index)).toBe(pieces(model.index!.array));
+    before = index.length;
+  }
 });

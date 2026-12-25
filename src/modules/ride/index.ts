@@ -2,6 +2,7 @@ import { keyOf } from '../../core/keys.ts';
 import type { AppModule } from '../../core/module.ts';
 import { element, icon } from '../screens/element.ts';
 import { ride } from './progress.ts';
+import { letPushesThrough } from './thumb.ts';
 import { trip } from './trip.ts';
 import { ENOUGH, additions, createRideWindow, offered } from './window.ts';
 import { distance, inWords } from './words.ts';
@@ -29,6 +30,7 @@ export default {
     const { stop } = additions;
     stop.prepend(button);
     app.slot('top').append(stop);
+    letPushesThrough(stop, app.renderer.domElement);
     app.events.on('spawn', () => trip.jump());
 
     addEventListener('keydown', (e) => {

@@ -57,7 +57,7 @@ function columns(site: Site, tile: string, id: string, heights: number[]): void 
           const l = 1.2 + k * 3 + chance(k + i * 9, row) * 0.8;
           const [x, z] = spot(s, l + 1.2);
           const near = Math.min(...corners.map((c) => Math.hypot(c[0] - x, c[1] - z)));
-          if (chance(x + row, z) > 0.05 + 0.4 * Math.exp(-near / 7)) continue;
+          if (chance(x + row, z) > 0.05 + 0.6 * Math.exp(-near / 8)) continue;
           flat(l, Math.min(s.length - 1, l + 2 + chance(z, row) * 1.6), y, y + 0.75, 0.1, DASH);
         }
       }
@@ -101,7 +101,7 @@ function base(site: Site): void {
   const ground = lowest(site, ring);
   lobby(site, ring, { height: GLASS, back: 3.6, stone: '#cfc6b4', gap: 10, radius: 0.45, doors: 0 });
   doors(site, inset(tidy(ring, 0.8), 3.6), ground);
-  const silver = paint('#bcc4c6', 'metal');
+  const silver = paint('#cfd6d8', 'metal');
   const profile: P[] = [[0, GLASS], [0, 15], [0.35, 16.8], [1.2, 18.4], [2.4, 19.5], [4, BASE]];
   const rings = profile.map(([back]) => inset(ring, back));
   profile.slice(1).forEach(([, y1], k) => {

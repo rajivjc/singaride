@@ -43,6 +43,9 @@ export const PLACES: readonly Place[] = [
   place('Marina Bay Sands', 'Three towers with a park across the top, seen over the water', 1.28172, 103.85463, 108),
   place('Gardens by the Bay', 'Supertrees and two great glass houses', 1.28242, 103.86293, 95),
   place('Marina Barrage', 'Ride over the dam that turned the bay into a reservoir', 1.28129, 103.87239, 234, 15),
+  place('Toa Payoh Dragon Playground', 'An orange dragon to climb, among the flats', 1.33187, 103.85421, 45),
+  place('Toa Payoh Town Park', 'Willows, ponds and a tall lookout tower', 1.33040, 103.84835, 60),
+  place('Shuang Lin Monastery', 'Red roofs, courtyards and a pagoda in Toa Payoh', 1.32970, 103.85700, 30),
 ];
 
 /** The closest place within `reach` metres. */

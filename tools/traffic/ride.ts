@@ -82,6 +82,11 @@ for (const [name, [lat, lon]] of Object.entries(PLACES).filter(([k]) => chosen.i
   const { e, n } = wgs84ToSvy21(lat, lon);
   const start = svy21ToWorld(e, n);
   const random = randoms(7);
+  // Leave nothing behind from the place before.
+  for (const p of net.paths.values()) {
+    p.users.length = 0;
+    p.granted.clear();
+  }
   const traffic = new Traffic(net, 11);
   const rider = { position: { x: start.x, y: 3, z: start.z }, heading: 0, speed: 0 } as unknown as Rider;
   const world: Pick<World, 'groundAt' | 'blockersNear'> = {

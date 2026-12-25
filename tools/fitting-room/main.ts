@@ -1,22 +1,25 @@
 /**
  * People side by side, to judge clothes and poses without riding around to find
  * them. Run `npm run dev` and open /tools/fitting-room/. Options: ?role=office,
- * ?seed=2, ?detail=0 to 3, ?count=9, ?zoom=2, ?turn=180 (degrees), ?poses,
- * ?x= and ?y= to look at one spot.
+ * ?seed=2, ?detail=0 to 3, ?away=6 (metres), ?count=9, ?zoom=2, ?turn=180 (degrees), ?poses, ?apron,
+ * ?x= and ?y= to look at one spot. ?sport=track, football or swim shows a place for sport after
+ * ?after=20 seconds, from ?x=, ?y=, ?z= towards ?tx=, ?tz=.
  */
 import { DirectionalLight, HemisphereLight, Color, Mesh, MeshStandardMaterial, PerspectiveCamera, PlaneGeometry, Scene, WebGLRenderer } from 'three';
 import { SUN_COLOUR, SUN_DIRECTION, SUN_STRENGTH } from '../../src/look/sky.ts';
 import { PeopleView, type Figure } from '../../src/modules/people/draw.ts';
 import { dress, poseBits, withPiece, type Role } from '../../src/modules/people/looks.ts';
 import type { Arms, Legs, Piece } from '../../src/modules/people/pieces.ts';
+import { BallView } from '../../src/modules/people/ball.ts';
 import { randomFrom } from '../../src/modules/people/random.ts';
+import { play } from './sport.ts';
 
 const params = new URLSearchParams(location.search);
 const number = (name: string, otherwise: number): number => Number(params.get(name) ?? otherwise);
 const ROLES: Role[] = ['office', 'resident', 'elder', 'student', 'tourist', 'evening', 'jogger', 'child'];
 const POSES: [Legs, Arms, Arms, Piece?][] = [
   ['walk', 'swing', 'swing'], ['jog', 'jog', 'jog'], ['walk', 'swing', 'phone', 'phone'], ['walk', 'swing', 'umbrella', 'umbrella'], ['walk', 'photo', 'photo'],
-  ['walk', 'swing', 'wave'], ['walk', 'strap', 'swing', 'tote'], ['walk', 'talk', 'talk'], ['walk', 'pocket', 'pocket'], ['walk', 'swing', 'hip'], ['walk', 'clasp', 'clasp'], ['walk', 'fold', 'fold'], ['walk', 'swing', 'swing'], ['sit', 'table', 'table'], ['cycle', 'handlebar', 'handlebar', 'bicycle'],
+  ['walk', 'swing', 'wave'], ['walk', 'strap', 'swing', 'tote'], ['walk', 'talk', 'talk'], ['walk', 'pocket', 'pocket'], ['walk', 'swing', 'hip'], ['walk', 'clasp', 'clasp'], ['walk', 'fold', 'fold'], ['walk', 'swing', 'swing'], ['sit', 'table', 'table'], ['sit', 'table', 'eat'], ['sit', 'table', 'eat'], ['cycle', 'handlebar', 'handlebar', 'bicycle'],
 ];
 
 const renderer = new WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -58,15 +61,42 @@ const figures: Figure[] = Array.from({ length: count }, (_, i) => {
     headTilt: right === 'phone' ? -0.4 : 0, sunlit: 1,
   };
 });
+if (params.has('apron')) {
+  for (const f of figures) {
+    Object.assign(f.look, { pattern: 'apron', accent: 0x2b3a55 });
+    f.look.mask = withPiece(withPiece(f.look.mask, 'drape', false), 'cap', (f.look.mask >>> 16 & 3) === 0);
+    f.pose = poseBits('walk', 'swing', 'talk', 'apron');
+    f.stride = 0;
+  }
+}
 const view = new PeopleView(front);
 scene.add(view.group);
-view.show(figures, figures.map(() => [0, 20, 40, 90][number('detail', 0)]!));
+// `away` shows them as they are drawn that many metres from the rider.
+view.show(figures, figures.map(() => number('away', [0, 20, 40, 90][number('detail', 0)]!)));
 
 const camera = new PerspectiveCamera(24, innerWidth / innerHeight, 0.1, 300);
 const zoom = number('zoom', 1);
 camera.position.set(number('x', 0), number('y', 1.5), ((count * gap) / camera.aspect / 2 / Math.tan(Math.PI / 15) + 0.8) / zoom);
 camera.lookAt(number('x', 0), number('y', zoom > 1.6 ? 1.32 : 0.98), 0);
 sun.position.copy(front).multiplyScalar(25);
+const sport = params.get('sport');
+if (sport) {
+  const { people, x, z } = play(sport, number('after', 20));
+  const ball = new BallView();
+  ball.show(people.balls(), x, z, 0);
+  scene.add(ball.mesh);
+  camera.fov = 40;
+  camera.updateProjectionMatrix();
+  camera.position.set(x + number('x', 0), number('y', 1.6), z + number('z', 0));
+  camera.lookAt(x + number('tx', 0), number('ty', 0.8), z + number('tz', -10));
+  floor.position.set(x, 0, z);
+  floor.material.color.set(sport === 'swim' ? '#3f9fb5' : sport === 'football' ? '#5d7f3c' : '#a2513f');
+  sun.target.position.set(x + number('tx', 0), 0, z + number('tz', -10));
+  sun.position.add(sun.target.position);
+  const from = (p: Figure): number => Math.hypot(p.x - camera.position.x, p.z - camera.position.z);
+  const near = [...people.list].sort((a, b) => from(a) - from(b));
+  view.show(near, near.map(from));
+}
 renderer.render(scene, camera);
 console.log(`${renderer.info.render.calls} draws, ${renderer.info.render.triangles} triangles`);
 document.body.dataset.ready = 'yes';

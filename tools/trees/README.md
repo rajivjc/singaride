@@ -12,7 +12,7 @@ node tools/trees/check.ts     # look for trunks in anyone's way
 
 The tree tiles are not in the repo. `npm run dev` and `npm run build` make them, and make them again when the ground, a building or any other tile layer has changed. Trees then move to the new kerbs.
 
-For a new part of the island, first run the map pipeline, then `.venv/bin/python tools/trees/areas.py` with the same area options, then `npm run trees`.
+For a new part of the island, first run the map pipeline, then `.venv/bin/python tools/trees/areas.py` with the same area options, then `npm run trees`. A park that is a building site on today's map, but that we show as it was before, is named in `SHOWN_AS_BEFORE` there.
 
 ## Changing what grows where
 
@@ -26,7 +26,7 @@ Everything about taste is in [`plan.ts`](plan.ts): the mix of trees for each cla
 
 **Front gardens:** hedges, loose shrubs and small trees stand behind the footpath wherever land of homes is grass. `FRONTS` in `plan.ts` sets how often each comes. They keep clear of walls, railings and drives.
 
-**A hedge down the middle of a road:** `node tools/trees/middle.ts "Middle Road"` lists the strips between its two sides. Add the numbers of those that have a hedge in photos, such as `1,2,5`, and it writes `data/trees/placed/middle-road-middle.json`. Run it again when the kerbs change.
+**A hedge down the middle of a road:** `node tools/trees/middle.ts "Middle Road"` lists the strips between its two sides. Add the numbers of those that have a hedge in photos, such as `1,2,5`, and it writes `data/trees/placed/middle-road-middle.json`. For a deep bed, or for trees in the strip, add what grows there: `3=deepBed+rain/15` puts rain trees 15 m apart in a deep bed on strip 3. Run it again when the kerbs change.
 
 ## Keeping trees out of your way
 

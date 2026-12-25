@@ -95,7 +95,7 @@ export class Player {
 
   async load(folder: string): Promise<void> {
     const read = async (name: string): Promise<AudioBuffer> => {
-      return this.context.decodeAudioData(await downloads.file(`${folder}/${name}.mp3`, { priority: 'low' }));
+      return this.context.decodeAudioData(await downloads.file(`${folder}/${name}.mp3`, { priority: 'last' }));
     };
     const wanted = (Object.keys(files.loops) as LoopName[]).map(async (name) => {
       this.loops.set(name, await read(name));

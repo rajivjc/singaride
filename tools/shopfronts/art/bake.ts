@@ -15,7 +15,7 @@ import { readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
-  BOARD_GREY, GAP, ROOMS, SHEET, SIDE_NAMES, SLIM, SMALL, WIDE, backCell, furnitureCell, halfCell, houseCells, sideCell, slimCell, smallCell, uprightCell, wideCell,
+  BOARD_GREY, GAP, ROOMS, SHEET, SIDE_NAMES, SLIM, SMALL, UPRIGHTS, WIDE, backCell, furnitureCell, halfCell, houseCells, sideCell, slimCell, smallCell, uprightCell, wideCell,
 } from '../../../src/modules/shopfronts/atlas.ts';
 import { HOUSE_WORDS, LANGUAGE, NAMES, TRADES } from '../catalogue.ts';
 
@@ -43,7 +43,7 @@ function playwright(): Playwright {
 const data = {
   sheet: SHEET, gap: GAP, quality: 0.86, grey: BOARD_GREY, houses: { words: HOUSE_WORDS, areas: houseCells() }, languages: LANGUAGE,
   halves: [...NAMES, ...TRADES], places: [...NAMES, ...TRADES].map((_, i) => halfCell(i)),
-  trades: TRADES, uprights: TRADES.map((_, i) => uprightCell(i)),
+  trades: TRADES.slice(0, UPRIGHTS), uprights: TRADES.slice(0, UPRIGHTS).map((_, i) => uprightCell(i)),
   small: SMALL.map((name) => [name, smallCell(name)]),
   slim: SLIM.map((name) => [name, slimCell(name)]),
   wide: WIDE.map((name) => [name, wideCell(name)]),

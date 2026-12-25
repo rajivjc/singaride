@@ -22,5 +22,26 @@
     { "path": [[31404.8, 31668.7], [31394.5, 31662.7]], "width": 2.0 },
     { "path": [[31407.4, 31671.1], [31417.8, 31677.2]], "width": 2.0 },
     { "path": [[31422.1, 31646.5], [31433.3, 31653.0]], "width": 2.0 },
-    { "path": [[31419.5, 31645.0], [31408.9, 31639.7]], "width": 2.0 }], "why": "Four flights, two of which the map shows over the road" }
+    { "path": [[31419.5, 31645.0], [31408.9, 31639.7]], "width": 2.0 }], "why": "Four flights, two of which the map shows over the road" },
+  "28343_36018": { "skip": true, "why": "Two bridges that share a deck. The ground tiles draw the mapped bridge instead" },
+  "29351_34877": { "skip": true, "why": "The south end curls round, with no room for stairs. The ground tiles draw the mapped bridge instead" },
+  "29593_34849": { "skip": true, "why": "The stairs fan out at both ends. The ground tiles draw the mapped bridge instead" },
+  "29782_34635": { "skip": true, "why": "A second bridge joins it over the canal. The ground tiles draw the mapped bridge instead" },
+  "30494_34624": { "skip": true, "why": "It ends beside an open tunnel ramp. The ground tiles draw the mapped bridge instead" },
+  "30513_34558": { "skip": true, "why": "One end stands in the road. The ground tiles draw the mapped bridge instead" },
+  "30655_36172": { "skip": true, "why": "A long ramp that the survey joins to the deck. The ground tiles draw the mapped bridge instead" },
+  "30678_36078": { "skip": true, "why": "Beside the canal, not over a road. The ground tiles draw the mapped bridge instead" },
+  "30771_36806": { "skip": true, "why": "Only the middle is surveyed. The ground tiles draw the mapped bridge instead" },
+  "30951_34162": { "skip": true, "why": "The deck and a folded ramp are one survey. The ground tiles draw the mapped bridge instead" },
+  "31017_34773": { "skip": true, "why": "It ends in the verge between two roads. The ground tiles draw the mapped bridge instead" },
+  "31179_35579": { "skip": true, "why": "Long ramps at both ends. The ground tiles draw the mapped bridge instead" },
+  "31721_34269": { "skip": true, "why": "No room for stairs at the west end. The ground tiles draw the mapped bridge instead" },
+  "28623_34832": { "stairs": [
+    { "path": [[28603.67, 34827.47], [28599.27, 34839.29]], "width": 1.8 },
+    { "path": [[28605.11, 34823.32], [28609.5, 34811.51]], "width": 1.6 },
+    { "path": [[28629.71, 34834.77], [28634.96, 34836.72], [28635.76, 34834.56], [28629.95, 34832.4]], "width": 1.8 }], "why": "The east stairs turn back beside themselves" },
+  "30960_34717": { "stairs": [{ "path": [[30948.04, 34735.29], [30980.92, 34751.53]], "width": 6.6 }, { "path": [[30968.3, 34678.75], [30982.07, 34681.51]], "width": 2.8 }], "why": "A corner of the south landing is not stairs" },
+  "32116_35328": { "stairs": [
+    { "path": [[32095.97, 35331.46], [32095.2, 35325.9], [32092.03, 35326.35], [32093.47, 35336.75]], "width": 2.0 },
+    { "path": [[32135.99, 35325.93], [32135.18, 35320.1], [32138.85, 35319.6], [32140.29, 35330.0]], "width": 2.0 }], "why": "The stairs turn back beside themselves at both ends" }
 }

@@ -30,13 +30,68 @@ const read = async (layer: string, id: string): Promise<Tile> =>
 const idsOf = async (layer: string): Promise<string[]> =>
   (await readdir(join(ROOT, 'public/tiles', layer))).filter((f) => f.endsWith('.tile')).map((f) => f.slice(0, -5));
 
-/** Triangles by the 8 m square they touch. Each is nine numbers in world metres. */
+const square = (x: number, z: number): string => `${Math.floor(x / CELL)},${Math.floor(z / CELL)}`;
+
+interface Step {
+  line: { id: string; kind: string; name?: string; level: number };
+  a: V3;
+  b: V3;
+}
+// The rides come first. The whole island has too many triangles to keep, so only those beside a ride are.
+const ride: Step[] = [];
+const streets: [number, number][] = [];
+let ridden = 0;
+/** Triangles by the 8 m square they touch, for the squares that a ride passes. Each is nine numbers in world metres. */
 const cells = new Map<string, number[][]>();
-/** Plants, benches and other small things, which a bike may brush through. */
-const small = new Set<number[]>();
+for (const id of await idsOf('ground')) {
+  const tile = await read('ground', id);
+  const { tx, ty } = parseTileId(id);
+  const o = tileOrigin(tx, ty);
+  for (const line of (tile.data?.lines ?? []) as (Step['line'] & { points: number[] })[]) {
+    if (line.level < 0) continue;
+    const p = line.points;
+    for (let i = 0; i + 5 < p.length; i += 3) {
+      const [ax, ay, az, bx, by, bz] = [p[i]! + o.x, p[i + 1]! + CHEST, p[i + 2]! + o.z, p[i + 3]! + o.x, p[i + 4]! + CHEST, p[i + 5]! + o.z];
+      const length = Math.hypot(bx - ax, bz - az);
+      ridden += length;
+      if (line.level === 0 && line.kind === 'road') streets.push([ax, az]);
+      const steps = Math.max(1, Math.ceil(length / 2));
+      for (let k = 0; k < steps; k++) {
+        // Many paths end at a door, so what is by the end of a line does not count.
+        const along = (k / steps) * length;
+        if (i === 0 ? along < DOOR : false) continue;
+        if (i + 8 >= p.length && length - along < DOOR + 2) continue;
+        const point = (t: number): V3 => [ax + (bx - ax) * t, ay + (by - ay) * t, az + (bz - az) * t];
+        const [a, b] = [point(k / steps), point((k + 1) / steps)];
+        ride.push({ line, a, b });
+        for (const q of [a, b]) if (!cells.has(square(q[0], q[2]))) cells.set(square(q[0], q[2]), []);
+      }
+    }
+  }
+}
+
+/** What is drawn low enough to stop a bike, as lines on the ground, all of them and by square. */
+const outline: number[][] = [];
+const drawn = new Map<string, number[][]>();
+const put = (into: Map<string, number[][]>, line: number[]): void => {
+  const n = Math.ceil(Math.hypot(line[2]! - line[0]!, line[3]! - line[1]!) / CELL);
+  const keys = new Set<string>();
+  for (let i = 0; i <= n; i++) {
+    const t = n ? i / n : 0;
+    keys.add(square(line[0]! + (line[2]! - line[0]!) * t, line[1]! + (line[3]! - line[1]!) * t));
+  }
+  for (const key of keys) {
+    const list = into.get(key);
+    if (list) list.push(line);
+    else into.set(key, [line]);
+  }
+};
+
 /** Posts, by the squares they touch. */
 const circles = new Map<string, number[][]>();
 for (const layer of ['buildings', 'building-details', 'shopfronts', 'shop-goods']) {
+  // Plants, benches and other small things, which a bike may brush through.
+  const small = layer === 'building-details' || layer === 'shop-goods';
   for (const id of await idsOf(layer)) {
     const tile = await read(layer, id);
     const { tx, ty } = parseTileId(id);
@@ -50,16 +105,21 @@ for (const layer of ['buildings', 'building-details', 'shopfronts', 'shop-goods'
           const v = index[i + k]! * 3;
           t.push(p[v]! + o.x, p[v + 1]!, p[v + 2]! + o.z);
         }
-        if (layer === 'building-details' || layer === 'shop-goods') small.add(t);
+        if (!small) {
+          const corners = [0, 3, 6].map((k) => [t[k]!, t[k + 1]!, t[k + 2]!]) as [V3, V3, V3];
+          for (const height of CUTS) {
+            const cut = slice(corners, LAND + height)?.flat();
+            if (!cut) continue;
+            outline.push(cut);
+            put(drawn, cut);
+          }
+        }
         const [x0, x1] = [Math.min(t[0]!, t[3]!, t[6]!), Math.max(t[0]!, t[3]!, t[6]!)];
         const [z0, z1] = [Math.min(t[2]!, t[5]!, t[8]!), Math.max(t[2]!, t[5]!, t[8]!)];
         if (Math.min(t[1]!, t[4]!, t[7]!) > 40) continue;
         for (let x = Math.floor(x0 / CELL); x <= Math.floor(x1 / CELL); x++) {
           for (let z = Math.floor(z0 / CELL); z <= Math.floor(z1 / CELL); z++) {
-            const key = `${x},${z}`;
-            const list = cells.get(key);
-            if (list) list.push(t);
-            else cells.set(key, [t]);
+            cells.get(`${x},${z}`)?.push(t);
           }
         }
       }
@@ -97,63 +157,17 @@ function through(a: number[], b: number[], t: number[]): boolean {
   return v >= 0 && u + v <= 1 && w >= 0 && w <= 1;
 }
 
-const problems = new Map<string, { what: string; line: { id: string; kind: string; name?: string; level: number }; x: number; z: number }>();
-let ridden = 0;
-const streets: [number, number][] = [];
-for (const id of await idsOf('ground')) {
-  const tile = await read('ground', id);
-  const { tx, ty } = parseTileId(id);
-  const o = tileOrigin(tx, ty);
-  for (const line of (tile.data?.lines ?? []) as { id: string; kind: string; name?: string; level: number; points: number[] }[]) {
-    if (line.level < 0) continue;
-    const p = line.points;
-    for (let i = 0; i + 5 < p.length; i += 3) {
-      const [ax, ay, az, bx, by, bz] = [p[i]! + o.x, p[i + 1]! + CHEST, p[i + 2]! + o.z, p[i + 3]! + o.x, p[i + 4]! + CHEST, p[i + 5]! + o.z];
-      const length = Math.hypot(bx - ax, bz - az);
-      ridden += length;
-      if (line.level === 0 && line.kind === 'road') streets.push([ax, az]);
-      const steps = Math.max(1, Math.ceil(length / 2));
-      for (let k = 0; k < steps; k++) {
-        const point = (t: number): number[] => [ax + (bx - ax) * t, ay + (by - ay) * t, az + (bz - az) * t];
-        const [a, b] = [point(k / steps), point((k + 1) / steps)];
-        const near = new Set([a, b].flatMap((q) => cells.get(`${Math.floor(q[0]! / CELL)},${Math.floor(q[2]! / CELL)}`) ?? []));
-        // Many paths end at a door, so what is by the end of a line does not count.
-        const along = (k / steps) * length;
-        if (i === 0 ? along < DOOR : false) continue;
-        if (i + 8 >= p.length && length - along < DOOR + 2) continue;
-        const wall = [...near].some((t) => through(a, b, t));
-        const post = (circles.get(`${Math.floor(a[0]! / CELL)},${Math.floor(a[2]! / CELL)}`) ?? []).some(([x, z, r, low, high]) => Math.hypot(x! - a[0]!, z! - a[2]!) < r! + 0.3 && a[1]! > low! && a[1]! < high!);
-        if ((wall || post) && !problems.has(line.id)) problems.set(line.id, { what: wall ? 'wall' : 'landmark', line, x: a[0]!, z: a[2]! });
-      }
-    }
-  }
+const problems = new Map<string, { what: string; line: Step['line']; x: number; z: number }>();
+for (const { line, a, b } of ride) {
+  if (problems.has(line.id)) continue;
+  const near = new Set([a, b].flatMap((q) => cells.get(square(q[0], q[2])) ?? []));
+  const wall = [...near].some((t) => through(a, b, t));
+  const post = (circles.get(square(a[0], a[2])) ?? []).some(([x, z, r, low, high]) => Math.hypot(x! - a[0], z! - a[2]) < r! + 0.3 && a[1] > low! && a[1] < high!);
+  if (wall || post) problems.set(line.id, { what: wall ? 'wall' : 'landmark', line, x: a[0], z: a[2] });
 }
 
 // What stops the bike should be what is drawn, and the other way round.
-const drawn = new Map<string, number[][]>();
 const stops = new Map<string, number[][]>();
-const put = (into: Map<string, number[][]>, line: number[]): void => {
-  const n = Math.ceil(Math.hypot(line[2]! - line[0]!, line[3]! - line[1]!) / CELL);
-  const keys = new Set<string>();
-  for (let i = 0; i <= n; i++) {
-    const t = n ? i / n : 0;
-    const [x, z] = [line[0]! + (line[2]! - line[0]!) * t, line[1]! + (line[3]! - line[1]!) * t];
-    keys.add(`${Math.floor(x / CELL)},${Math.floor(z / CELL)}`);
-  }
-  for (const key of keys) {
-    const list = into.get(key);
-    if (list) list.push(line);
-    else into.set(key, [line]);
-  }
-};
-for (const t of new Set([...cells.values()].flat())) {
-  if (small.has(t)) continue;
-  const [a, b, c] = [0, 3, 6].map((k) => [t[k]!, t[k + 1]!, t[k + 2]!]) as [V3, V3, V3];
-  for (const height of CUTS) {
-    const cut = slice([a, b, c], LAND + height);
-    if (cut) put(drawn, cut.flat());
-  }
-}
 const edges: number[][] = [];
 for (const id of await idsOf('buildings')) {
   const { blockers: b, tx, ty } = await read('buildings', id);
@@ -251,7 +265,7 @@ const where = (x: number, z: number): string => {
 };
 for (const [what, { metres, places }] of [
   ['stops the bike with nothing drawn', unmatched(edges, drawn)],
-  ['is drawn but does not stop the bike', unmatched(new Set([...drawn.values()].flat()), stops)],
+  ['is drawn but does not stop the bike', unmatched(outline, stops)],
 ] as const) {
   const worst = [...places.values()].sort((a, b) => b[2] - a[2]).slice(0, listed);
   console.log(`${Math.round(metres)} m ${what}: ${worst.map(([x, z, m]) => `${where(x, z)} (${Math.round(m)} m)`).join(', ')}`);

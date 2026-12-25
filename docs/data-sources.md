@@ -27,6 +27,8 @@ HDB blocks come straight from [data.gov.sg](https://data.gov.sg/), accessed on 2
 | [HDB Property Information](https://data.gov.sg/datasets/d_17f5382f26140b1fdae0ba2ef6239d2f/view) | Storeys, year finished, homes and uses | Singapore Open Data Licence | Housing & Development Board, data.gov.sg |
 | [LTA DataMall](https://datamall.lta.gov.sg/content/datamall/en/static-data.html): Lane Marking, Arrow Marking, Word Marking, Road Crossing and Traffic Light, September 2026 | Paint on the roads | [Singapore Open Data Licence 1.0](https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html) | Contains information from Lane Marking, Arrow Marking, Word Marking, Road Crossing and Traffic Light accessed on 23 December 2026 from LTA DataMall, which is made available under the terms of the Singapore Open Data Licence version 1.0 |
 
+The characters on the name boards of Shuang Lin Monastery are outlines from [Noto Serif TC](https://fonts.google.com/noto/specimen/Noto+Serif+TC), under the [SIL Open Font License 1.1](https://openfontlicense.org/).
+
 Building heights are worked out by [`tools/heights`](../tools/heights/README.md), accessed on 24 December 2026.
 
 | Source | Used for | Licence | Credit |

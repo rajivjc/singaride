@@ -68,6 +68,8 @@ const readJson = async <T>(path: string): Promise<T | null> => {
 export type Correction = Partial<Pick<Feature, 'base' | 'height' | 'floors' | 'wallColour' | 'roofColour' | 'class' | 'roofShape' | 'polygons'>> & {
   /** Leave it out: it is not there, or a landmark model replaces it. */
   hide?: boolean;
+  /** Draw in the walls and corners that stand on a road, behind the kerb. For an outline that lies a few metres off. */
+  offRoad?: boolean;
   /** Use the outline, not the parts. */
   ignoreParts?: boolean;
   /** Also draw the outline, up to this many metres: for a podium that the map's parts leave out. */
@@ -207,10 +209,16 @@ export class City {
     settle(blocks.filter((b) => this.correction(b.feature)?.base === undefined), blocks);
     standAlone(blocks, (block) => { const said = this.correction(block.feature); return said?.look !== undefined || said?.height !== undefined; });
     for (const block of blocks) this.giveWay(block, blocks);
-    if (blocks.some((block) => block.look.kind === 'shophouse')) {
+    const off = blocks.filter((block) => (this.correction(block.feature) ?? this.correction(block.owner))?.offRoad);
+    if (off.length || blocks.some((block) => block.look.kind === 'shophouse')) {
       const rings: Ring[] = [];
       for (let x = tx - 1; x <= tx + 1; x++) for (let y = ty - 1; y <= ty + 1; y++) rings.push(...(await this.outlines(x, y)));
-      for (const block of blocks) if (block.look.kind === 'shophouse') block.ring = behindKerb(block.ring, (x, z) => this.isRoad(x, z), rings);
+      for (const block of off) block.ring = cornersIn(behindKerb(block.ring, (x, z) => this.isRoad(x, z), rings), (x, z) => this.isRoad(x, z));
+      const houses = blocks.filter((block) => block.look.kind === 'shophouse');
+      // A newer house in such a row moves with it.
+      const rows = [...houses, ...blocks.filter((block) => (block.look.kind === 'block' || block.look.kind === 'house') && block.area < 420 && block.feature.id === block.owner.id &&
+        houses.some((house) => block.ring.filter((p) => house.ring.some((q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 0.4)).length > 1))];
+      for (const block of rows) block.ring = behindKerb(block.ring, (x, z) => this.isRoad(x, z), rings);
     }
     for (const block of blocks) {
       const { feature, owner, look } = block;
@@ -506,6 +514,24 @@ export function behindKerb(ring: Ring, isRoad: (x: number, z: number) => boolean
     if (left > 0.6 && left < 1.001) return moved;
     sides.find((s) => s.back > CLEAR && s.long === long)!.back = 0;
   }
+}
+
+/** Moves each corner that still stands on the road inwards, halfway between its two walls, until it is behind the kerb. */
+export function cornersIn(ring: Ring, isRoad: (x: number, z: number) => boolean): Ring {
+  const n = ring.length;
+  const moved = ring.map(([x, z], i): P => {
+    if (!isRoad(x, z)) return [x, z];
+    const [a, b] = [ring[(i + n - 1) % n]!, ring[(i + 1) % n]!];
+    const [la, lb] = [Math.hypot(x - a[0], z - a[1]) || 1, Math.hypot(b[0] - x, b[1] - z) || 1];
+    // Inwards is to the right of the way the outline runs, and this is the mean of both walls.
+    const [ix, iz] = [(z - a[1]) / la + (b[1] - z) / lb, -((x - a[0]) / la + (b[0] - x) / lb)];
+    const long = Math.hypot(ix, iz);
+    if (long < 0.2) return [x, z];
+    for (let s = 0.25; s <= BACK + 2; s += 0.25) if (!isRoad(x + (ix / long) * s, z + (iz / long) * s)) return [x + (ix / long) * (s + CLEAR), z + (iz / long) * (s + CLEAR)];
+    return [x, z];
+  });
+  const left = signedArea(moved) / signedArea(ring);
+  return left > 0.8 && left < 1.001 ? moved : ring;
 }
 
 /** How far a corner of a building may draw back from a lane, in metres. */

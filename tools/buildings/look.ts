@@ -21,6 +21,8 @@ export interface Look {
   /** Directions (x east, z south) in which a shophouse has a plain wall, with no shops or windows, for a mural. */
   bare?: [number, number][];
   roof: 'flat' | 'gable' | 'hip' | 'pyramid' | 'dome' | 'round' | 'slope';
+  /** A roof runs along the longer side of a building. `across` turns it, so that the gable is on the long side. */
+  ridge?: 'across';
   roofColour: string;
   /** Planted terraces and roof gardens. */
   green: boolean;

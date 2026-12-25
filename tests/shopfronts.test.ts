@@ -31,7 +31,8 @@ test('names use the script of their language', () => {
   // Repaint the sheet after adding a name or a trade.
   expect(NAMES.length + TRADES.length).toBe(WIDTHS.length);
   expect(WIDTHS.length).toBeLessThanOrEqual(HALVES);
-  expect(TRADES.length).toBeLessThanOrEqual(UPRIGHTS);
+  // Those without an upright board belong to the housing estates, which have none.
+  for (const trade of TRADES.slice(UPRIGHTS)) expect(Object.keys(trade.in).filter((q) => q !== 'heartland'), trade.id).toEqual([]);
   const lines: Line[] = [
     ...[...NAMES, ...TRADES].map((s) => [LANGUAGE[s.family], s.big] as const),
     ...NAMES.flatMap((s) => (s.small ? [s.small] : [])), ...TRADES.flatMap((s) => [...s.small, ...(s.upright ? [[LANGUAGE[s.family], s.upright] as const] : [])]),

@@ -1,6 +1,6 @@
 import {
   DoubleSide, DynamicDrawUsage, Frustum, Group, InstancedBufferAttribute, InstancedMesh, MathUtils, MeshBasicMaterial,
-  PerspectiveCamera, Sphere, Vector3, type BufferGeometry, type Camera, type Material, type OrthographicCamera,
+  PerspectiveCamera, Sphere, Vector3, type BufferGeometry, type Material,
 } from 'three';
 import { castTogether, shadowOnly, type ShadowMap } from '../../look/cast.ts';
 import { SHADOWS } from '../../look/light.ts';
@@ -111,22 +111,22 @@ class Pool {
   private group: Group;
   private geometry: BufferGeometry;
   private material: Material;
-  /** No plant in this pool is nearer than this. */
-  private from: number;
   /** Never seen, and only casts shadows into this map. */
   private castOnly: ShadowMap | null;
+  /** Whether what is drawn casts shadows too. */
+  private casts: boolean;
   private sight: Sight;
   /** The plants in sight come first. This is how many there are. */
   private inSight = 0;
 
-  constructor(group: Group, geometry: BufferGeometry, material: Material, from: number, sight: Sight, castOnly: ShadowMap | null = null) {
+  constructor(group: Group, geometry: BufferGeometry, material: Material, sight: Sight, { castOnly = null, casts = false }: { castOnly?: ShadowMap | null; casts?: boolean } = {}) {
     if (!geometry.boundingSphere) geometry.computeBoundingSphere();
     this.sight = sight;
     this.group = group;
     this.geometry = geometry;
     this.material = material;
-    this.from = from;
     this.castOnly = castOnly;
+    this.casts = casts;
   }
 
   fill(all: { from: Plants; at: number }[], looking: boolean): void {
@@ -171,19 +171,11 @@ class Pool {
       shadowOnly(mesh, this.castOnly);
       return;
     }
-    mesh.castShadow = mesh.receiveShadow = true;
+    mesh.castShadow = this.casts;
+    mesh.receiveShadow = true;
     mesh.layers.set(NO_FAR_SHADOW);
-    // There may be a shadow map for each distance. Plants that start beyond a map are left
-    // out of it, or a small one would draw the whole forest. `strays` has the few that matter.
     let count = 0;
-    mesh.onBeforeShadow = (_renderer, _scene, _camera, shadowCamera: Camera) => {
-      count = mesh.count;
-      if (this.from >= (shadowCamera as OrthographicCamera).right) mesh.count = 0;
-    };
-    mesh.onAfterShadow = () => {
-      mesh.count = count;
-    };
-    // The shadow of a tree behind the rider can still fall into view, so only the picture leaves those out.
+    // Plants out of sight are at the end of the list, and only a camera that turned further needs them.
     mesh.onBeforeRender = (_renderer, _scene, camera) => {
       count = mesh.count;
       if (camera instanceof PerspectiveCamera && this.sight.covers(camera)) mesh.count = this.inSight;
@@ -229,8 +221,12 @@ export class Forest {
   private tiles = new Map<string, Map<KindId, Plants>>();
   private pools = new Map<KindId, Pool[]>();
   private casters = new Map<KindId, Pool>();
-  /** Plants that start beyond a map and still cast shadows into it. */
-  private strays = new Map<KindId, Record<'close' | 'middle', Pool>>();
+  /**
+   * What casts shadows into the two smaller maps, with two models each. Only plants that can
+   * reach the map are in these, or a small map would draw every tree for 190 m around. The
+   * middle map has a pixel every 7 cm, too few to show the leaves of the best model.
+   */
+  private casting = new Map<KindId, Record<'close' | 'middle', Pool[]>>();
   private sortedAt: { x: number; z: number } | null = null;
   private castAt: { x: number; z: number } | null = null;
   private sight = new Sight();
@@ -245,15 +241,14 @@ export class Forest {
     castTogether(this.group);
     const shade = new MeshBasicMaterial({ side: DoubleSide });
     for (const id of KIND_IDS) {
-      const starts = [0, ...ranges(id)];
       const shapes = models(id);
-      this.pools.set(id, shapes.map((g, detail) => new Pool(this.group, g, material, starts[detail]!, this.sight)));
-      if (!isShrub(id)) this.casters.set(id, new Pool(this.group, plainShape(id, shapes[2]!), shade, 0, this.sight, 'far'));
-      // What has a single model is too low to cast a shadow worth a draw.
-      if (shapes.length > 1) this.strays.set(id, {
-        close: new Pool(this.group, shapes[1]!, material, 0, this.sight, 'close'),
-        middle: new Pool(this.group, shapes[2]!, material, 0, this.sight, 'middle'),
-      });
+      // What has a single model is too low for a list of its own.
+      const single = shapes.length === 1;
+      this.pools.set(id, shapes.map((g) => new Pool(this.group, g, material, this.sight, { casts: single })));
+      if (!isShrub(id)) this.casters.set(id, new Pool(this.group, plainShape(id, shapes[2]!), shade, this.sight, { castOnly: 'far' }));
+      const cast = (castOnly: 'close' | 'middle', first: number): Pool[] =>
+        shapes.slice(first, first + 2).map((g) => new Pool(this.group, g, material, this.sight, { castOnly }));
+      if (!single) this.casting.set(id, { close: cast('close', 0), middle: cast('middle', 1) });
     }
   }
 
@@ -298,10 +293,13 @@ export class Forest {
         const m = from.matrices;
         return castsInto(map, id, m[at * 16 + 5]!, m[at * 16 + 12]! - x, m[at * 16 + 14]! - z);
       };
-      const strays = this.strays.get(id);
-      if (!strays) continue;
-      strays.close.fill(lists.slice(1).flat().filter(into('close')), false);
-      strays.middle.fill(lists.slice(2).flat().filter(into('middle')), false);
+      const casting = this.casting.get(id);
+      if (!casting) continue;
+      for (const [map, split] of [['close', 1], ['middle', 2]] as const) {
+        const [better, plainer] = casting[map];
+        better!.fill(lists.slice(0, split).flat().filter(into(map)), false);
+        plainer!.fill(lists.slice(split).flat().filter(into(map)), false);
+      }
     }
   }
 

@@ -42,7 +42,7 @@ Add it to `corrections.json` under the first eight characters of its id, with th
 
 To keep one side of a shophouse plain, for a mural, list the direction it faces (x east, z south): `"look": { "bare": [[0.61, 0.79]] }`.
 
-It can also set `height`, `hide`, or `ignoreParts` where the mapped parts are wrong.
+It can also set `height`, `hide`, or `ignoreParts` where the mapped parts are wrong, or `offRoad` where a corner stands on a road.
 
 ## Writing down a street
 

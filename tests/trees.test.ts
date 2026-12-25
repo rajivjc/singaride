@@ -1,4 +1,4 @@
-import { BoxGeometry, InstancedMesh, Layers, Matrix4, MeshBasicMaterial, OrthographicCamera, PerspectiveCamera, Vector3 } from 'three';
+import { BoxGeometry, InstancedMesh, Layers, Matrix4, MeshBasicMaterial, PerspectiveCamera, Vector3 } from 'three';
 import { expect, test } from 'vitest';
 import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, isShrub, overhang, ranges, type KindId } from '../src/modules/trees/catalogue.ts';
 import { SUN_DIRECTION } from '../src/look/sky.ts';
@@ -282,24 +282,21 @@ test('an arching tree is drawn with the usual model, wider and leaning the way i
   expect(at(1, 1, 0, 0).distanceTo(at(1, 0, 0, 0))).toBeCloseTo(ARCHING.rain!.wide);
 });
 
-test('a small shadow map leaves out plants that are all beyond it', () => {
+test('the small shadow maps have only the plants whose shadow reaches them', () => {
   const forest = new Forest(boxes, new MeshBasicMaterial());
-  const transform = new Float32Array([10, 3, 20, 0, 1, 200, 3, 20, 0, 1]);
+  const o = tileOrigin(118, 116);
+  // One tree beside the rider, and one 120 m away across the light.
+  const flat = Math.hypot(SUN_DIRECTION.x, SUN_DIRECTION.z);
+  const transform = new Float32Array([130, 0, 128, 0, 1, 128 - (SUN_DIRECTION.z / flat) * 120, 0, 128 + (SUN_DIRECTION.x / flat) * 120, 0, 1]);
   forest.add(tileId(118, 116), { layer: 'trees', tx: 118, ty: 116, instances: [{ model: 'rain-tree', transform }] });
-  forest.update(266, 20);
-  /** How many plants are drawn into a map that reaches this far, checking that the count is put back. */
-  const cast = (reach: number): number => seen(forest).reduce((sum, mesh) => {
-    const before = mesh.count;
-    const call = (hook: 'onBeforeShadow' | 'onAfterShadow'): void =>
-      (mesh[hook] as (...args: unknown[]) => void)(null, null, null, new OrthographicCamera(-reach, reach));
-    call('onBeforeShadow');
-    const during = mesh.count;
-    call('onAfterShadow');
-    expect(mesh.count).toBe(before);
-    return sum + during;
-  }, 0);
-  expect(cast(16)).toBe(1);
-  expect(cast(380)).toBe(2);
+  forest.update(o.x + 128, o.z + 128);
+  const cast = (map: 'close' | 'middle'): number => (forest.group.children as InstancedMesh[])
+    .filter((m) => m.visible && m.castShadow && m.layers.isEnabled(CAST_LAYERS[map])).reduce((sum, m) => sum + m.count, 0);
+  // Both are drawn. Only the near one is in the small maps, once in each.
+  expect(seen(forest).reduce((sum, m) => sum + m.count, 0)).toBe(2);
+  expect(seen(forest).some((m) => m.castShadow)).toBe(false);
+  expect(cast('close')).toBe(1);
+  expect(cast('middle')).toBe(1);
 });
 
 test('a tree towards the low sun casts into the close shadow map from far outside it', () => {

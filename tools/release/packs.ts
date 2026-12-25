@@ -32,7 +32,7 @@ const GROUPS: Record<string, Group> = {
   details: { layers: ['building-details', 'murals'], kB: 40 },
   roads: { layers: ['markings', 'street', 'traffic', 'gardens'], kB: 40 },
   // The ride waits for these.
-  ground: { layers: ['ground', 'transit', 'flyer-helix', 'dragon'], kB: 40 },
+  ground: { layers: ['ground', 'transit', 'flyer-helix', 'dragon', 'sports'], kB: 40 },
   buildings: { layers: ['buildings', 'trees', 'river', 'promenade'], kB: 100 },
   map: { layers: ['map'], kB: 60 },
 };

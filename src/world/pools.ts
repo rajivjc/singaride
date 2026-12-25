@@ -7,6 +7,7 @@ const APART = 60;
  * Makes a mesh of its own out of each piece of water that lies well away from the others. The graphics card says which
  * meshes are in sight, and the reflection is drawn as wide as those reach: see look/water.ts. A pond
  * behind the houses would otherwise count as in sight whenever the river in the same tile is.
+ * Water at another height is always a mesh of its own, because the reflection is drawn for one height.
  */
 export function splitPools(mesh: TileMesh): TileMesh[] {
   const { position, index, normal } = mesh;
@@ -27,7 +28,8 @@ export function splitPools(mesh: TileMesh): TileMesh[] {
     parent[find(index[i + 1]!)] = find(index[i]!);
     parent[find(index[i + 2]!)] = find(index[i]!);
   }
-  const near = (a: readonly number[], b: readonly number[]): boolean => a.some((i) => b.some((j) =>
+  const level = (shore: readonly number[]): number => position[shore[0]! * 3 + 1]!;
+  const near = (a: readonly number[], b: readonly number[]): boolean => Math.abs(level(a) - level(b)) < 0.1 && a.some((i) => b.some((j) =>
     Math.hypot(position[i * 3]! - position[j * 3]!, position[i * 3 + 2]! - position[j * 3 + 2]!) < APART));
   const shores = new Map<number, number[]>();
   for (const corner of new Set(index)) {

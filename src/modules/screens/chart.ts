@@ -80,6 +80,12 @@ export class Pictures {
     }
   }
 
+  /** Whether there is a picture of this point. There is one for everything that has been built. */
+  has(x: number, z: number): boolean {
+    const { tx, ty } = worldToTile(x, z);
+    return this.known.has(tileId(tx, ty));
+  }
+
   /** The picture that has this point, and where in it, from 0 to 1. Null if there is none. */
   async at(x: number, z: number): Promise<{ image: HTMLImageElement; u: number; v: number } | null> {
     const { tx, ty } = worldToTile(x, z);

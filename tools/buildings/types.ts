@@ -21,7 +21,7 @@ const kinds = {
     design: [{
       wall: '#ddd6c6', trim: '#c9c2b3', glass: '#6f8187', finish: 'paint', bay: 3.2,
       sections: [
-        { floors: [WALK(3.8), { height: 3.2, times: 3, kind: 'holes', window: { wide: 2.2, high: 1.4, sill: 0.9 }, panes: [4, 1], deep: 0.2, ledge: { out: 0.6, high: 0.1, at: 'top' } }] },
+        { floors: [WALK(3.8), { height: 3.2, times: 3, kind: 'holes', window: { wide: 2.2, high: 1.4, sill: 0.9 }, panes: [4, 1], deep: 0.2, ledge: { out: 0.6, high: 0.1, at: 'top', whole: true } }] },
         { wide: 2.6, out: 0.25, rise: 1.6, floors: [{ height: 3.8, kind: 'blank' }, { height: 3.2, times: 3, kind: 'louvres' }] },
       ],
     }],
@@ -41,7 +41,7 @@ const kinds = {
     height: 22,
     design: [{
       wall: '#cfc6b4', trim: '#b5ad9d', glass: '#3a474e', finish: 'tiles', bay: 1.5, ends: [1, 1],
-      floors: [{ height: 4.2, kind: 'columns' }, { height: 3.6, times: 5, kind: 'strip', window: { high: 1.6, sill: 1 }, deep: 0.6 }],
+      floors: [{ height: 4.2, kind: 'columns', bay: 4.5 }, { height: 3.6, times: 5, kind: 'strip', window: { high: 1.6, sill: 1 }, deep: 0.6 }],
     }],
     top: { parapet: { high: 1.1 } },
   },
@@ -50,7 +50,7 @@ const kinds = {
     height: 22,
     design: [{
       wall: '#c4bfb3', trim: '#d8d3c7', glass: '#46545b', finish: 'concrete', bay: 1.8, ribs: { wide: 0.25, out: 0.45 },
-      floors: [WALK(4.4), { height: 3.5, times: 5, kind: 'holes', window: { wide: 1.4, high: 1.8, sill: 0.8 }, deep: 0.25 }],
+      floors: [{ ...WALK(4.4), bay: 3.6 }, { height: 3.5, times: 5, kind: 'holes', window: { wide: 1.4, high: 1.8, sill: 0.8 }, deep: 0.25 }],
     }],
     top: { parapet: { high: 1.2 }, band: { high: 0.8, colour: '#b8b2a5' } },
   },
@@ -59,7 +59,7 @@ const kinds = {
     height: 18,
     design: [{
       wall: '#d5cfbf', trim: '#e0dbcf', glass: '#4b5a60', finish: 'paint', bay: 3, ribs: { wide: 0.2, out: 0.7 },
-      floors: [WALK(4), { height: 3.4, times: 4, kind: 'holes', window: { wide: 2.5, high: 1.8, sill: 0.8 }, panes: [2, 1], deep: 0.2, ledge: { out: 0.7, high: 0.12, at: 'top' } }],
+      floors: [WALK(4), { height: 3.4, times: 4, kind: 'holes', window: { wide: 2.5, high: 1.8, sill: 0.8 }, panes: [2, 1], deep: 0.2, ledge: { out: 0.7, high: 0.12, at: 'top', whole: true } }],
     }],
     top: { parapet: { high: 0.9 } },
   },
@@ -95,7 +95,7 @@ const kinds = {
     height: 26,
     design: [{
       wall: '#dcd7cc', trim: '#8a8781', glass: '#4f5f67', finish: 'paint', bay: 3.3, ends: [0.6, 0.6],
-      floors: [{ height: 4.6, kind: 'lobby', canopy: 2.4, sign: 0.7 }, { height: 3.1, times: 7, kind: 'holes', window: { wide: 1.5, high: 1.6, sill: 0.8 }, deep: 0.15, ledge: { out: 0.35, high: 0.08, at: 'sill' } }],
+      floors: [{ height: 4.6, kind: 'lobby', canopy: 2.4, sign: 0.7 }, { height: 3.1, times: 7, kind: 'holes', window: { wide: 1.5, high: 1.6, sill: 0.8 }, deep: 0.15, ledge: { out: 0.35, high: 0.08, at: 'sill', whole: true } }],
     }],
     top: { parapet: { high: 1.2 } },
   },
@@ -105,7 +105,7 @@ const kinds = {
     design: [{
       wall: '#e3e0d8', trim: '#a7a49d', glass: '#8aa3ab', finish: 'paint', bay: 4.2,
       sections: [
-        { floors: [{ height: 4.5, kind: 'lobby' }, { height: 3.3, times: 8, kind: 'balconies', window: { wide: 3.7, high: 2.5, sill: 0 }, panes: [3, 1], deep: 0.9, ledge: { out: 0.7, high: 0.16, at: 'sill' } }] },
+        { floors: [{ height: 4.5, kind: 'lobby' }, { height: 3.3, times: 8, kind: 'balconies', window: { wide: 3.7, high: 2.5, sill: 0 }, panes: [3, 1], deep: 0.9, ledge: { out: 0.7, high: 0.16, at: 'sill', whole: true } }] },
         { wide: 3.4, out: 0.4, rise: 1.4, bay: 3.4, floors: [{ height: 4.5, kind: 'blank' }, { height: 3.3, times: 8, kind: 'holes', window: { wide: 1.3, high: 1.7, sill: 0.7 }, deep: 0.12 }] },
       ],
     }],
@@ -116,7 +116,7 @@ const kinds = {
     height: 11,
     design: [{
       wall: '#ebe4d2', trim: '#f3eee1', glass: '#5b6b6d', finish: 'paint', bay: 3, ends: [0.8, 0.8],
-      floors: [shops(4), { height: 3.6, times: 2, kind: 'holes', window: { wide: 1.8, high: 1.5, sill: 0.9 }, panes: [4, 3], deep: 0.15, ledge: { out: 0.55, high: 0.12, at: 'top' } }],
+      floors: [shops(4), { height: 3.6, times: 2, kind: 'holes', window: { wide: 1.8, high: 1.5, sill: 0.9 }, panes: [4, 3], deep: 0.15, ledge: { out: 0.55, high: 0.12, at: 'top', whole: true } }],
     }],
     top: { parapet: { high: 1.4 }, cornice: { out: 0.35, high: 0.2 } },
   },

@@ -9,6 +9,11 @@ export const plain = (colour: string): Paint => ({ facade: 'plain', colour });
 export const lerp = (a: P, b: P, t: number): P => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 export const CONCRETE = plain('#b9b6ad');
 export const DARK = plain('#4b5054');
+export const STEEL = plain('#a7aaa9');
+/** Shines after dark. */
+export const LAMP: Paint = { facade: 'plain', colour: '#e4e1d6', accent: 'lamp' };
+export const LEAF: Paint = { facade: 'planting', colour: '#4f7a3c', accent: 'planting' };
+export const FLAT: [number, number, number, number] = [0, 0, 0.1, 0.1];
 
 export interface Side {
   a: P;
@@ -96,4 +101,14 @@ export function lettering(mesh: Mesh, words: string, x: number, z: number, s: { 
     mesh.quad(at(from, bottom), at(from + wide, bottom), at(from + wide, bottom + tall), at(from, bottom + tall), { ...paint, facade: 'glyphs' },
       [u, v, u + 1 / GLYPHS.across, v + 1 / GLYPHS.up]);
   });
+}
+
+/** A lamp or tray seen only from below: an underside and the two long sides. Half `along` and `across` as in a box. */
+export function hanging(mesh: Mesh, x: number, z: number, ux: number, uz: number, along: number, across: number, bottom: number, top: number, paint: Paint): void {
+  const at = (u: number, v: number, y: number): V3 => [x + (ux * u - uz * v) / 2, y, z + (uz * u + ux * v) / 2];
+  const flat: [number, number, number, number] = [0, 0, 0.1, 0.1];
+  const [a, c] = [along, across];
+  mesh.quad(at(-a, -c, bottom), at(a, -c, bottom), at(a, c, bottom), at(-a, c, bottom), paint, flat);
+  mesh.quad(at(a, -c, bottom), at(-a, -c, bottom), at(-a, -c, top), at(a, -c, top), paint, flat);
+  mesh.quad(at(-a, c, bottom), at(a, c, bottom), at(a, c, top), at(-a, c, top), paint, flat);
 }

@@ -1,7 +1,7 @@
 import {
   Color, MeshDepthMaterial, MeshStandardMaterial, RGBADepthPacking, ShaderMaterial, Vector3,
 } from 'three';
-import { BICYCLE, FIGURE, HEAD_DROP, PAINT, PIECES } from './pieces.ts';
+import { BICYCLE, FIGURE, HEAD_DROP, PAINT, PATTERNS, PIECES } from './pieces.ts';
 import { paintPrints } from './prints.ts';
 
 const f = (v: number): string => v.toFixed(4);
@@ -66,6 +66,7 @@ const PARS = /* glsl */ `
       float atKnee = acos(clamp((THIGH * THIGH + SHIN * SHIN - reach * reach) / (2.0 * THIGH * SHIN), -1.0, 1.0));
       return vec2(atan(-dz, -dy) + atHip, atKnee - 3.14159265);
     }
+    if (legs == 4u) return vec2(0.1 + 0.15 * sin(phase * 3.0 + (side > 0.0 ? 0.0 : 3.14159265)), -0.14 - 0.12 * sin(phase * 3.0 + 1.0));
     float a = phase + (side > 0.0 ? 0.0 : 3.14159265);
     float lift = max(0.0, cos(a + 0.45));
     if (legs == 1u) return vec2(0.16 + 0.66 * sin(a), -0.3 - 1.45 * lift * lift);
@@ -91,6 +92,16 @@ const PARS = /* glsl */ `
     if (kind == 11u) return vec4(-0.35, 0.72, 1.45, 1.25);
     if (kind == 12u) return vec4(0.16, 0.02, 0.72, 0.85);
     if (kind == 13u) return vec4(0.32 + 0.07 * side, 0.1, 1.72, 1.3);
+    if (kind == 15u) {
+      // From the table up to the mouth and back, with a rest between.
+      float bite = smoothstep(0.35, 0.9, sin(phase + side));
+      return mix(vec4(0.62, 0.1, 1.15, 0.45), vec4(0.76, 0.2, 2.02, 0.62), bite);
+    }
+    if (kind == 14u) {
+      // Overhead, down through the water, and back over it with a bent elbow.
+      float over = max(0.0, sin(a));
+      return vec4(-a, 0.12 + 0.3 * over, 0.15 + 1.1 * over, 0.0);
+    }
     // Everyone swings their arms in their own way, one a little more than the other.
     float swing = 0.24 + 0.2 * fract(own * 3.1 + side * 0.19);
     return vec4(0.02 + swing * sin(a) * stride, 0.015, 0.2 + 0.12 * fract(own * 9.1) + (0.12 + 0.2 * sin(a)) * stride, 0.3);
@@ -140,6 +151,8 @@ const PARS = /* glsl */ `
         roll(p, n, vec2(side * ${f(shoulderSide)}, ${f(shoulder)}), side * arm.y * free);
         p.x += side * (girth - 1.0) * 0.17;
       } else {
+        // A swimming top is tight, with no loose hem.
+        if (legs == 4u && int(part.z + 0.5) == ${PAINT.top}) p.xz *= 1.0 - 0.2 * (1.0 - smoothstep(0.92, 1.12, p.y));
         float slim = mix(1.0, girth, smoothstep(0.35, 0.8, p.y) * (1.0 - smoothstep(1.36, 1.46, p.y)));
         p.x *= mix(slim, 1.0, 0.25);
         p.z *= slim;
@@ -154,7 +167,8 @@ const PARS = /* glsl */ `
         float lift = 1.0 - smoothstep(${f(hip - 0.1)}, ${f(hip + 0.05)}, p.y);
         // Feet stay flatter than shins.
         float foot = 1.0 - smoothstep(0.05, 0.11, p.y);
-        pitch(p, n, vec2(0.08, 0.02), -(leg.x + leg.y) * (legs == 1u ? 0.35 : 0.6) * foot * (legs == 2u ? 0.0 : 1.0));
+        if (legs == 4u) pitch(p, n, vec2(0.08, 0.02), -1.1 * foot);
+        pitch(p, n, vec2(0.08, 0.02), -(leg.x + leg.y) * (legs == 1u ? 0.35 : 0.6) * foot * (legs == 2u || legs == 4u ? 0.0 : 1.0));
         pitch(p, n, vec2(${f(knee)}, 0.0), leg.y * bend);
         pitch(p, n, hipAt, leg.x * lift);
       }
@@ -174,6 +188,10 @@ const PARS = /* glsl */ `
         p.y += 0.05 * abs(cos(phase)) - 0.055;
       } else if (legs == 3u) {
         p.y += ${f(BICYCLE.hip - hip)};
+      } else if (legs == 4u) {
+        // Face down in the water, rolling a little with each stroke.
+        turn(p, n, vec2(0.0), 0.3 * sin(phase) * (joint == 1 ? 0.3 : 1.0));
+        pitch(p, n, hipAt, -1.46);
       }
     }
     p *= build.x;
@@ -366,7 +384,15 @@ const SURFACE = /* glsl */ `
       return colour * (1.0 + 0.24 * strands(p) * closeUp);
     }
     uint print = vWhat.w;
-    if (print >= 4u) {
+    if (print == ${PATTERNS.apron}u) {
+      // An apron: a bib with straps, wider below the waist.
+      float x = abs(p.x);
+      float wide = p.y > 1.02 ? 0.105 : 0.155;
+      bool bib = p.y > 0.6 && p.y < 1.27 && x < wide;
+      bool strap = p.y >= 1.27 && abs(x - 0.085) < 0.012;
+      bool belt = abs(p.y - 1.0) < 0.012;
+      if (vWhat.z != 2u && ((p.z < 0.0 && (bib || strap)) || belt)) colour = vAccent * (belt ? 0.8 : 1.0);
+    } else if (print >= 4u) {
       vec2 at = vec2(-p.x, 1.4 - p.y - 0.155) / 0.25;
       if (vWhat.z == 0u && p.z < 0.0 && abs(at.x) < 0.5 && abs(at.y) < 0.5) {
         uint n = print - 4u;
@@ -434,7 +460,7 @@ export function createPeopleMaterial(): MeshStandardMaterial {
         vShine = slot == 3 ? 0.5 : slot == 0 ? 0.62 : slot == 6 ? 0.45 : 0.9;
         vRest = position;
         vOwn = fract(build.x * 91.7 + build.y * 53.3) * 6.2831853;
-        vWhat = uvec4(uint(slot), uint(part.w + 0.5), uint(part.x + 0.5), slot == 1 ? (look.y >> 12u) & 15u : 0u);
+        vWhat = uvec4(uint(slot), uint(part.w + 0.5), uint(part.x + 0.5), slot == 1 || (slot == 2 && ((look.y >> 12u) & 15u) == ${PATTERNS.apron}u) ? (look.y >> 12u) & 15u : 0u);
         #include <color_vertex>`);
     shader.uniforms.prints = prints;
     shader.fragmentShader = shader.fragmentShader

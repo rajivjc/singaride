@@ -21,6 +21,8 @@ import config as cfg
 from geo import load, name_of
 
 STEP = 8.0  # longest piece of a bridge or tunnel, so that it can curve up and down
+TOWN_MARGIN = 600
+STEEPER = 1.5  # how much steeper paths and stairs may be in towns, to end on the road
 PATHS = {"footway", "path", "steps", "pedestrian", "bridleway", "cycleway", "track"}
 NETWORK = "network.npz"
 
@@ -178,6 +180,27 @@ def spread(n, a, b, cost, nodes, values, top):
     return np.maximum(0, top - distance[:n])
 
 
+def lowest(n, a, b, cost, nodes, values, top):
+    """Lowest value at each node when values rise by `cost` away from `nodes`."""
+    rows, cols = np.concatenate([a, np.full(len(nodes), n)]), np.concatenate([b, nodes])
+    weights = np.maximum(np.concatenate([cost, values]), 1e-6)
+    order = np.lexsort((weights, cols, rows))
+    rows, cols, weights = rows[order], cols[order], weights[order]
+    first = np.ones(len(rows), bool)
+    first[1:] = (rows[1:] != rows[:-1]) | (cols[1:] != cols[:-1])
+    graph = coo_matrix((weights[first], (rows[first], cols[first])), shape=(n + 1, n + 1)).tocsr()
+    return dijkstra(graph, directed=False, indices=n, limit=top)[:n]
+
+
+def in_towns(xy):
+    """Which points lie in or near an area where paths may not lift roads."""
+    inside = np.zeros(len(xy), bool)
+    for west, south, east, north in (cfg.AREAS[a] for a in cfg.TOWNS):
+        low, high = np.array([west, south]) * cfg.TILE - TOWN_MARGIN, np.array([east + 1, north + 1]) * cfg.TILE + TOWN_MARGIN
+        inside |= np.all((xy > low) & (xy < high), axis=1)
+    return inside
+
+
 def solve():
     p = build_pieces()
     xy, a, b, level = p["xy"], p["a"], p["b"], p["level"]
@@ -260,6 +283,49 @@ def solve():
                     np.concatenate([a[over[c]], b[over[c]]]), np.concatenate([need, need]), top,
                 ),
             )
+
+    # That lets the stairs of a footbridge lift the road they start from, when the
+    # map draws them too short. In towns, roads come first and stairs get steeper.
+    start = np.where(np.isfinite(wish), np.minimum(wish, room), 0)
+
+    def lift(y, who, cost, held=None):
+        """Lift what `who` picks, and leave the nodes in `held` where they are."""
+        who = who & open_air
+        settle = lambda new: new if held is None else np.where(held, y, new)
+        nodes = np.zeros(n, bool)
+        nodes[a[who]] = nodes[b[who]] = True
+        high = np.flatnonzero((y > 0) & nodes)
+        out = settle(np.maximum(y, spread(n, a[who], b[who], cost[who], high, y[high], top)))
+        for _ in range(2):
+            for lv in range(1, level.max() + 1):
+                c = (level[over] == lv) & who[over]
+                if not c.any():
+                    continue
+                need = out[a[under[c]]] * (1 - along[c]) + out[b[under[c]]] * along[c] + clear[c]
+                ends = np.concatenate([a[over[c]], b[over[c]]])
+                out = settle(np.maximum(out, spread(n, a[who], b[who], cost[who], ends, np.concatenate([need, need]), top)))
+        return out
+
+    on_road = np.zeros(n, bool)
+    on_road[a[~is_path & open_air]] = on_road[b[~is_path & open_air]] = True
+    who = is_path & open_air
+    steeper = STEEPER * cost
+
+    def capped(y, held):
+        """No path climbs from the nodes in `held` faster than the steepest allowed."""
+        fixed = np.flatnonzero(held)
+        return np.minimum(y, lowest(n, a[who], b[who], steeper[who], fixed, y[fixed], top))
+
+    roads = lift(np.where(on_road, start, 0), ~is_path, cost)
+    paths = capped(lift(np.where(on_road, roads, start), is_path, cost, on_road), on_road)
+    # Nor do stairs lift the footpath at their foot, if they can be steeper instead.
+    steps = np.array([bool(s) and s[1] == "steps" for s in info])[p["seg"]]
+    walks = np.zeros(n, bool)
+    walks[a[who & ~steps & (level == 0)]] = walks[b[who & ~steps & (level == 0)]] = True
+    walks |= on_road
+    low = capped(lift(np.where(on_road, roads, start), is_path, np.where(steps, steeper, cost), on_road), on_road)
+    paths = capped(np.where(walks, np.minimum(paths, low), paths), walks)
+    y = np.where(in_towns(xy), paths, y)
 
     # Tunnels are at full depth at the mouth, and the ramp down is outside it.
     down = np.flatnonzero(level < 0)

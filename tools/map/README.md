@@ -24,9 +24,20 @@ Add `--solve` after changing `network.py` or `config.py`, so that road heights a
 | 3a | `kerbs.py` | Measures each road out to LTA's kerb lines, and lays footpaths between their surveyed edges. |
 | 3b | `junctions.py` | Evens out steps where two sloping roads overlap. |
 | 3c | `verges.py` | Lays turf by the kerb and gardens where homes stand back from the street. |
-| 3 | `tiles.py` | Runs 3a to 3c, then cuts surfaces, bridges, tunnels and walls into tiles. |
+| 3d | `estates.py` | In HDB towns, lays lawns, void deck floors, covered walkways and cycling paths. |
+| 3 | `tiles.py` | Runs 3a to 3d, then cuts surfaces, bridges, tunnels and walls into tiles. |
 | 4 | `pack.ts` | Writes the app's tile files, the credits and the source features. |
 | Check | `check.ts` | Rides every road and path through the app's own ground and blocker lookups. |
+
+### HDB towns
+
+Areas listed in `TOWNS` in `config.py` get some rules that downtown does not, in `estates.py` and `network.py`:
+
+- Bare ground between blocks of flats is lawn, with concrete round and under each block. HDB's outlines come from `data/map/hdb` (see `tools/hdb`), so fetch those first.
+- Paths run on under blocks with an open ground floor. LTA's covered linkways get paving, and its cycling paths are added where the map has none.
+- Roads are given their heights before paths, so a footbridge with stairs that the map draws too short no longer lifts the road below it. The stairs get steeper instead, with a level landing where they turn.
+
+To add an area: name it in `config.py`, then run `build.py --area`, `tools/hdb/fetch.ts`, `build.py --area` again with `--solve`, `tools/markings/extract.py --area` and `tools/trees/areas.py --area`. Get LTA's lamps, stops, signs, walkways and station exits with `tools/street/fetch.py --tiles`, then plan the overhead bridges and station entrances with the steps in `tools/transit/README.md`, giving `plan.py` the same `--tiles`, and build the ground once more. Then build the layers on top, as after any change to the ground. `land.py` lists which tiles of the island are land.
 
 ## What it makes
 

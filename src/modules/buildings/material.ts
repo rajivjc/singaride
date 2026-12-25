@@ -9,7 +9,7 @@ const DEPTHS: Partial<Record<FacadeName, number>> = {
   shutters: 0.16, arches: 0.18, deco: 0.16, shopfront: 0.22, lobby: 0.3, mall: 0.25, carpark: 0.5,
   colonial: 0.35, arcade: 0.4, police: 0.22, church: 0.35, greenhouse: 0.06, slots: 0.4, strata: 0.4,
   sunshade: 0.35, terrace: 0.35, climbers: 0.35, honeycomb: 0.4, signs: 0,
-  'back-shutters': 0.2, 'back-casements': 0.2, breeze: 0.25, blades: 0.45, hanging: 0.3, mosaic: 0.25, posters: 0, 'more-posters': 0,
+  'back-shutters': 0.2, 'back-casements': 0.2, breeze: 0.25, blades: 0.45, hanging: 0.3, mosaic: 0.25, posters: 0, 'more-posters': 0, dishes: 0,
 };
 
 /**
@@ -22,7 +22,7 @@ const HOME: Evening = [0.4, 0.8, 0.44, 1];
 const STREET_LEVEL: Evening = [0.94, 0.86, 0.23, 3];
 const GRAND: Evening = [0.62, 0.9, 0.36, 1];
 const EVENINGS: Partial<Record<FacadeName, Evening>> = {
-  condo: HOME, hdb: HOME, 'hdb-windows': HOME, 'hdb-corridor': [0.85, 0.4, 0.3, 1], punched: HOME, terrace: HOME, breeze: HOME, mosaic: HOME, 'back-shutters': HOME, 'back-casements': HOME,
+  condo: HOME, hdb: HOME, 'hdb-windows': HOME, 'hdb-modern': HOME, 'hdb-corridor': [0.85, 0.4, 0.3, 1], punched: HOME, terrace: HOME, breeze: HOME, mosaic: HOME, 'back-shutters': HOME, 'back-casements': HOME,
   shutters: [0.4, 0.95, 0.36, 1], arches: [0.4, 0.95, 0.36, 1], deco: [0.4, 0.95, 0.36, 1],
   shopfront: STREET_LEVEL, lobby: STREET_LEVEL, mall: STREET_LEVEL, foyer: STREET_LEVEL, 'lift-lobby': [1, 0.3, 0.4, 1],
   carpark: [0.9, 0.3, 0.12, 2], colonial: GRAND, arcade: GRAND, police: GRAND, church: [1, 0.8, 0.22, 1],
@@ -32,7 +32,7 @@ const EVENINGS: Partial<Record<FacadeName, Evening>> = {
 /** How much nearer a surface on top of another is drawn, in steps of a 24-bit depth buffer. */
 const ON_TOP_STEPS = 6;
 
-const SOLID = new Set<FacadeName>(['plain', 'tiles', 'roof', 'brick', 'planting', 'metal', 'columns', 'signs', 'posters', 'more-posters', 'plaster']);
+const SOLID = new Set<FacadeName>(['plain', 'tiles', 'roof', 'brick', 'planting', 'metal', 'columns', 'signs', 'posters', 'more-posters', 'void-floor', 'mural', 'notices', 'dishes', 'plaster']);
 
 const VERTEX_DECLARE = `
 attribute vec3 color;
@@ -347,7 +347,7 @@ const FRAGMENT = `
     roomLight *= glassAmount * (0.4 + 0.6 * light);
   }
   // Poster cases are lit from behind.
-  if (kind == ${facadeId('posters')} || kind == ${facadeId('more-posters')}) roomLight = diffuseColor.rgb * 0.6;
+  if (kind == ${facadeId('posters')} || kind == ${facadeId('more-posters')} || kind == ${facadeId('dishes')}) roomLight = diffuseColor.rgb * 0.6;
   if (vKind.z > ${ACCENT.lamp - 0.5}) roomLight += paint * light * (vKind.z > ${ACCENT.floodlit - 0.5} ? 0.36 : 2.4);
 #endif
 

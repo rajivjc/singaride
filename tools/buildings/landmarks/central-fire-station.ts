@@ -17,6 +17,7 @@ const FOOT = paint('#8b8780');
 const RED = paint('#c01f1c');
 const DEEP_RED = paint('#96161a');
 const SHUTTER = paint('#d3d1c9');
+const LATTICE = paint('#c3a19b');
 const SLATS = paint('#b3b1a9');
 const GLASS = paint('#39444a', 'curtain', 'white', 5);
 const DARK = paint('#33393b');
@@ -132,8 +133,8 @@ function door(face: Face, near: Face, left: number, right: number, y: number, to
     const high = k === 0 || k === leaves - 1 ? 3.25 : 3.8;
     face.flat(a + 0.14, b - 0.14, y + 2.65, y + high, deep + 0.02, DARK);
     near.flat(a + 0.14, b - 0.14, y + 0.25, y + 1.25, deep + 0.02, DEEP_RED);
-    near.flat((a + b) / 2 - 0.03, (a + b) / 2 + 0.03, y + 1.5, y + high, deep + 0.05, RED);
-    for (let r = y + 2.95; r < y + high; r += 0.32) near.flat(a + 0.1, b - 0.1, r, r + 0.05, deep + 0.05, RED);
+    near.flat((a + b) / 2 - 0.05, (a + b) / 2 + 0.05, y + 1.5, y + high, deep + 0.05, RED);
+    for (let r = y + 3.05; r < y + high - 0.1; r += 0.4) near.flat(a + 0.1, b - 0.1, r, r + 0.09, deep + 0.05, RED);
     if (k) near.post(a - 0.04, a + 0.04, y, y + 3.9, deep, deep + 0.09, DEEP_RED);
   }
 }
@@ -161,13 +162,13 @@ function upper(face: Face, near: Face, left: number, right: number, y: number, l
       near.flat(a, b, low + 1.68, low + 1.76, deep + 0.05, SHUTTER);
       if (k) near.post(u0 + k * wide - 0.04, u0 + k * wide + 0.04, low + 1.07, head, deep, deep + 0.07, WHITE);
     }
-    face.glass(u0 + 0.06, u1 - 0.06, low + 2.38, head - 0.06, deep + 0.03, GLASS, [8, 1]);
+    face.glass(u0 + 0.06, u1 - 0.06, low + 2.38, head - 0.06, deep + 0.03, GLASS, [4, 1]);
     return;
   }
   face.flat(u0, u1, low, head, deep, WHITE);
   const lights = Math.max(2, Math.round((u1 - u0) / 0.95));
   const wide = (u1 - u0) / lights;
-  for (let k = 0; k < lights; k++) face.glass(u0 + k * wide + 0.09, u0 + (k + 1) * wide - 0.09, low + 1, head - 0.12, deep + 0.03, GLASS, [2, 4]);
+  for (let k = 0; k < lights; k++) face.glass(u0 + k * wide + 0.09, u0 + (k + 1) * wide - 0.09, low + 1, head - 0.12, deep + 0.03, GLASS, [1, 3]);
 }
 
 /** A street front from pier to pier. `y` is the ground. */
@@ -196,9 +197,14 @@ function front(site: Site, a: P, b: P, y: number, { bays, main = false, bare = f
   face.block(-0.02, l + 0.02, y + ledge - 0.1, y + ledge + 0.2, 0, out, WHITE);
   face.block(-0.1, l + 0.1, y + eaves - 0.15, y + eaves + 0.2, 0, 0.5, WHITE);
   if (main) {
-    // An iron balcony along the windows.
-    near.block(0, l, y + ledge + 1.05, y + ledge + 1.11, out - 0.1, out - 0.04, SHADE);
-    for (let u = 0.1; u < l; u += 0.16) near.flat(u - 0.015, u + 0.015, y + ledge + 0.2, y + ledge + 1.05, out - 0.06, SHADE);
+    // The balcony: pink lattice at the sides, white in the middle. Drawn as panels, because thin bars shimmer when one rides past.
+    const panel = bare ? SHADE : LATTICE;
+    near.block(0, l, y + ledge + 0.95, y + ledge + 1.1, out - 0.18, out - 0.02, WHITE, true);
+    near.flat(0, l, y + ledge + 0.2, y + ledge + 0.95, out - 0.08, panel);
+    for (let i = 0; i <= bays * 2; i++) {
+      const u = Math.max(0.09, Math.min(l - 0.09, (i * wide) / 2));
+      near.post(u - 0.09, u + 0.09, y + ledge + 0.2, y + ledge + 0.95, out - 0.16, out - 0.04, WHITE);
+    }
   }
   if (bare) return;
   for (let i = 0; i <= bays; i++) {

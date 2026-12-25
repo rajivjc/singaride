@@ -9,7 +9,8 @@ OVERTURE_RELEASE = "2026-12-16.0"
 OVERTURE_BUCKET = "overturemaps-us-west-2"
 # Land Transport Authority layers. The month is part of the name, and old months disappear.
 LTA_FOLDER = "https://datamall.lta.gov.sg/content/dam/datamall/datasets/Geospatial"
-LTA_LAYERS = {"kerb": "KerbLine_Sep2026", "footpath": "Footpath_Sep2026", "marking": "LaneMarking_Sep2026"}
+LTA_LAYERS = {"kerb": "KerbLine_Sep2026", "footpath": "Footpath_Sep2026", "marking": "LaneMarking_Sep2026",
+              "linkway": "CoveredLinkWay_Sep2026", "cycling": "CyclingPath_Oct2026"}
 LTA_ACCESSED = "23 December 2026"
 # Longitude and latitude: west, south, east, north. The grid ends within this.
 ISLAND = (103.59, 1.15, 104.10, 1.48)
@@ -21,7 +22,14 @@ GRID = (0, 0, 223, 199)
 # Areas that can be built by name, as inclusive tile ranges: west, south, east, north.
 AREAS = {
     "marina-bay-civic": (113, 111, 127, 123),
+    # Thomson Road, the Pan Island Expressway, Braddell Road and the Kallang River, and a little beyond.
+    "toa-payoh": (110, 133, 127, 143),
 }
+# The ones that are HDB towns, where estates.py lays the ground between blocks.
+TOWNS = {"toa-payoh"}
+
+# What a tile may hold before it is drawn with calmer outlines. The limit is in tools/speed/budget.json.
+MOST_TRIANGLES = 17_800
 
 # Heights above sea level. There is no open terrain model good enough to ride
 # on, so land is flat for now.

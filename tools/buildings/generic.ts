@@ -1,4 +1,5 @@
 /** Builds ordinary buildings: everything that is not modelled by hand. */
+import { surveyOf } from './surveys.ts';
 import { ACCENT, ACCENTS, facade, type FacadeName } from '../../src/modules/buildings/facades.ts';
 import { nearestOn, type Block, type City, type Street } from './city.ts';
 import { SHOPHOUSE, hash, pick, type Look } from './look.ts';
@@ -13,7 +14,6 @@ import { bed, hut, inTheRoad } from './huts.ts';
 import { pavilion } from './pavilions.ts';
 import { Face } from './relief.ts';
 import { facing } from './faces.ts';
-import { surveyOf } from './surveys.ts';
 import { rooftop } from './rooftops.ts';
 import { laundry, sills } from './details.ts';
 import { shopFront, shopRear, type Fronts } from './fronts.ts';
@@ -64,6 +64,10 @@ export interface Site extends ShopSite {
   copies: Map<string, number[]>;
   /** Places where people may sit, as x, y, z and yaw. y is the top of the seat, and the sitter faces local -z. */
   seats?: number[];
+  /** Lamps under ceilings that light the floor after dark, as x, y and z. */
+  glow?: number[];
+  /** Round places without blades of grass, as x, z and radius. */
+  bare?: number[];
   city: City;
   blockers: Blockers;
   /** Moves world points into the tile. */
@@ -86,6 +90,18 @@ export interface Edge {
 const wallPaint = (look: Look): Paint => ({ facade: look.wall, colour: look.colour, accent: look.accent, seed: look.seed });
 const lerp = (a: P, b: P, t: number): P => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 
+/**
+ * What hides a wall at one point of it: the buildings that stand against it, and those that overlap
+ * this one there and are lower, or the same and listed first, which hide its foot.
+ */
+function against(block: Block, city: City, x: number, z: number, nx: number, nz: number, open: (other: Block) => boolean): { beside: Block[]; foot: Block[] } {
+  const solid = (other: Block): boolean => other.look.kind !== 'canopy' && other.bottom <= block.bottom + 0.2 && !open(other) && !leftOut(other, city);
+  return {
+    beside: city.over(x + nx * 0.35, z + nz * 0.35, block).filter(solid),
+    foot: city.over(x - nx * 0.35, z - nz * 0.35, block).filter((o) => solid(o) && (o.top < block.top || (o.top === block.top && o.order < block.order))),
+  };
+}
+
 /** Works out which parts of each wall can be seen. */
 export function edgesOf(ring: Ring, block: Block, city: City): Edge[] {
   return ring.map((a, i) => {
@@ -97,21 +113,32 @@ export function edgesOf(ring: Ring, block: Block, city: City): Edge[] {
     let neighbour: Block | undefined;
     for (const t of [0.1, 0.3, 0.5, 0.7, 0.9]) {
       const [x, z] = lerp(a, b, t);
-      let here = -Infinity;
-      for (const other of city.over(x + nx * 0.35, z + nz * 0.35, block)) {
-        if (other.look.kind === 'canopy' || other.bottom > block.bottom + 0.2 || inPassage(other, city, x, z)) continue;
-        if (t === 0.5 && (!neighbour || other.top > neighbour.top)) neighbour = other;
-        here = Math.max(here, other.top - (other.look.kind === 'shophouse' ? 1 : 0));
-      }
-      // Something overlapping that is lower, or the same and listed first, hides the foot of this wall.
-      for (const other of city.over(x - nx * 0.35, z - nz * 0.35, block)) {
-        if (other.look.kind === 'canopy' || other.bottom > block.bottom + 0.2 || inPassage(other, city, x, z)) continue;
-        if (other.top < block.top || (other.top === block.top && other.order < block.order)) here = Math.max(here, other.top);
-      }
-      hidden = Math.min(hidden, here);
+      const { beside, foot } = against(block, city, x, z, nx, nz, (other) => inPassage(other, city, x, z));
+      if (t === 0.5) neighbour = beside.reduce<Block | undefined>((best, other) => (!best || other.top > best.top ? other : best), undefined);
+      hidden = Math.min(hidden, Math.max(-Infinity, ...beside.map((o) => o.top - (o.look.kind === 'shophouse' ? 1 : 0)), ...foot.map((o) => o.top)));
     }
     return { a, b, length, nx, nz, hidden, neighbour };
   });
+}
+
+/**
+ * The stretches of a hidden wall that nothing covers after all, in metres along it: the building
+ * beside it ends sooner, or a street runs through that one right along the wall.
+ */
+export function bareParts({ a, b, length, nx, nz, hidden }: Edge, block: Block, city: City): [number, number][] {
+  if (hidden < block.bottom + 0.5) return [];
+  const steps = Math.max(1, Math.round(length / 0.2));
+  const parts: [number, number][] = [];
+  for (let k = 0; k < steps; k++) {
+    const [x, z] = lerp(a, b, (k + 0.5) / steps);
+    const { beside, foot } = against(block, city, x, z, nx, nz, (other) => inPassage(other, city, x, z, -0.05));
+    if (beside.length || foot.length || inPassage(block, city, x, z, 0)) continue;
+    const [from, to] = [(k / steps) * length, ((k + 1) / steps) * length];
+    const last = parts.at(-1);
+    if (last && from - last[1] < 0.01) last[1] = to;
+    else parts.push([from, to]);
+  }
+  return parts.filter(([from, to]) => to - from > 0.3);
 }
 
 /** A hole in a wall: from and to along it (0 to 1), then its bottom and top. */
@@ -153,11 +180,11 @@ const crossesBelow = (block: Block, city: City): boolean => {
   return city.streetsNear(c[0], c[1], reach).some((s) => s.points.some(([x, y, z]) => y + 2 < block.bottom && contains(block.ring, x, z)));
 };
 
-/** Whether a rider going through a building can come by here. */
-export const inPassage = (block: Block, city: City, x: number, z: number): boolean => {
+/** Whether a rider going through a building can come by here, or within `near` metres of it. */
+export const inPassage = (block: Block, city: City, x: number, z: number, near = 0.4): boolean => {
   let all = passageOf.get(block);
   if (!all) passageOf.set(block, all = tunnels(streetsThrough(block, city)));
-  return all.some((tunnel) => into(tunnel, x, z)[0] < tunnel.r + 0.4);
+  return all.some((tunnel) => into(tunnel, x, z)[0] < tunnel.r + near);
 };
 const passageOf = new WeakMap<Block, Tunnel[]>();
 
@@ -380,10 +407,40 @@ const PLAIN = new Set<Look['kind']>(['block', 'tower', 'house', 'pavilion', 'hut
 
 type Drawer = (block: Block, site: Site) => boolean | 'open';
 
+/** The streets that run into a building, rather than up to its wall or past its corner. */
+const crossed = (block: Block, city: City): Street[] => streetsThrough(block, city).filter((s) => {
+  let inside = 0;
+  for (const [i, [x, , z]] of s.points.slice(1).entries()) {
+    const [px, , pz] = s.points[i]!;
+    const steps = Math.ceil(Math.hypot(x - px, z - pz) / 0.25);
+    for (let k = 0; k < steps; k++) if (contains(block.ring, ...lerp([px, pz], [x, z], (k + 0.5) / steps)) && (inside += 0.25) > 1) return true;
+  }
+  return false;
+});
+
+/** Whether an outline is one of the map's small mistakes that stand in the middle of a road, unless somebody looked it up. */
+const misplaced = (block: Block, city: City): boolean =>
+  block.feature.heightSource === 'guess' && city.correction(block.feature)?.height === undefined && block.look.kind !== 'shophouse' && block.area < 360 && inTheRoad(block, city);
+
+/** Whether a small building nobody knows anything about has a street running through it. */
+const onStreet = (block: Block, city: City): boolean => {
+  if (block.feature.heightSource !== 'guess' || block.feature.name || block.area >= 150) return false;
+  const through = crossed(block, city);
+  return through.some((s) => s.kind === 'road') || (block.area < 40 && through.length > 0);
+};
+
+/** Whether a building is left out, so that it hides nothing of the ones beside it. */
+const leftOut = (block: Block, city: City): boolean => {
+  let out = leftOutOf.get(block);
+  if (out === undefined) leftOutOf.set(block, out = misplaced(block, city) || (!city.correction(block.feature) && onStreet(block, city)));
+  return out;
+};
+const leftOutOf = new WeakMap<Block, boolean>();
+
 /** Builds one mapped building, unless one of `drawers` takes it, or `surveyed`, which keeps to the outline. */
 export function build(block: Block, site: Site, drawers: Drawer[] = [], surveyed: (block: Block, site: Site) => 'no' | 'solid' | 'open' = () => 'no', hasOpenPodium: (owner: { id: string }) => boolean = () => false): void {
-  // The outlines include a few small mistakes that stand in the middle of a road.
-  if (block.feature.heightSource === 'guess' && block.look.kind !== 'shophouse' && block.area < 360 && inTheRoad(block, site)) return;
+  // The outlines include a few small mistakes that stand in the middle of a road, unless somebody looked one up.
+  if (misplaced(block, site.city)) return;
   const from = site.mesh.triangles;
   let special: boolean | 'open' = false;
   for (const d of drawers) if ((special = d(block, site))) break;
@@ -400,7 +457,7 @@ export function build(block: Block, site: Site, drawers: Drawer[] = [], surveyed
   // People ride and walk behind the columns of a covered walk.
   // Every wall that shows stops the bike, the backs of the walks too, so nothing more is needed inside.
   if (seen === 'open') return blockModel(site.mesh.drawn(from), site);
-  const through = tunnels(streetsThrough(block, site.city));
+  const through = tunnels(block.look.kind === 'shophouse' ? crossed(block, site.city) : streetsThrough(block, site.city));
   const covered = under(block, site, hasOpenPodium);
   // A shophouse adds its own, because the five-foot way in front of it is open.
   if (block.look.kind === 'shophouse' && !through.length) return;
@@ -423,11 +480,7 @@ export function under(block: Block, site: Site, hasOpenPodium: (owner: { id: str
 
 /** False when the outline is a mistake and nothing was drawn. */
 function draw(block: Block, site: Site): boolean {
-  if (block.feature.heightSource === 'guess' && !block.feature.name) {
-    const through = streetsThrough(block, site.city);
-    if (block.area < 150 && through.some((s) => s.kind === 'road')) return false;
-    if (block.area < 40 && through.length) return false;
-  }
+  if (onStreet(block, site.city)) return false;
   // A slab lower than a rider with a path across it is paving, not a building.
   if (block.bottom <= block.ground + 0.1 && block.top - block.ground < 1.6 && streetsThrough(block, site.city).length) return false;
   if (block.look.kind !== 'canopy' && block.bottom <= block.ground + 0.1 && block.top - block.ground < 1.7) {
@@ -441,7 +494,7 @@ function draw(block: Block, site: Site): boolean {
     case 'shophouse':
       // A lane through it makes it a gatehouse, which has no five-foot way.
       // Its roof stays that of a shophouse, also over a whole row.
-      if (streetsThrough(block, site.city).length) solid({ ...block, feature: { ...block.feature, roofHeight: Math.min(block.feature.roofHeight ?? 2.5, 2.5) } }, site);
+      if (crossed(block, site.city).length) solid({ ...block, feature: { ...block.feature, roofHeight: Math.min(block.feature.roofHeight ?? 2.5, 2.5) } }, site);
       else shophouse(block, site);
       break;
     case 'hut': if (!hut(block, site)) solid(block, site); break;
@@ -492,6 +545,7 @@ export function solid(block: Block, site: Site): void {
       const a: P = [edge.a[0] + dx, edge.a[1] + dz];
       const b: P = [edge.b[0] + dx, edge.b[1] + dz];
       if (parapet && !hole) mesh.wall(b, a, top - parapet, top, plain);
+      for (const [from, to] of bareParts(edge, block, city)) mesh.wall(lerp(a, b, from / edge.length), lerp(a, b, to / edge.length), bottom, Math.min(edge.hidden, top), plain);
       if (edge.hidden >= top) continue;
       const gaps = openings(edge);
       for (const [y0, y1, paint] of bands) {
@@ -591,7 +645,7 @@ export function roofHeight(block: Block): number {
   const height = block.top - block.bottom;
   const box = boundingBox(block.ring);
   const natural = {
-    gable: box.across * 0.5, hip: box.across * 0.5, pyramid: Math.max(box.across * 0.6, 2), dome: Math.min(box.across, height * 0.6),
+    gable: look.ridge ? box.along * 0.25 : box.across * 0.5, hip: box.across * 0.5, pyramid: Math.max(box.across * 0.6, 2), dome: Math.min(box.across, height * 0.6),
     round: box.across * 0.5, slope: Math.min(3, box.across * 0.3),
   }[look.roof];
   // A piece that starts high up with a pointed roof is usually all roof.
@@ -610,7 +664,8 @@ export function roof(block: Block, site: Site, top: number, parapet: number): vo
   const cover: Paint = {
     facade: brightnessOfTiles(look.roofColour) ? 'tiles' : 'metal', colour: look.roofColour, seed: look.seed,
   };
-  const box = boundingBox(ring);
+  const found = boundingBox(ring);
+  const box = look.ridge ? { ...found, along: found.across, across: found.along, ux: -found.uz, uz: found.ux } : found;
   if (rise > 0.2 && !holes.length) {
     if (look.roof === 'pyramid') return mesh.pyramid(ring, top, [...withHeight(centroid(ring), block.top)] as V3, cover);
     if (look.roof === 'dome') {
@@ -970,16 +1025,6 @@ function overhang(mesh: Mesh, f: Face, eaves: number, tiles: Paint, trim: Paint)
 const shophouseFloors = (block: Block): number => Math.max(2, Math.min(5, block.feature.floors ?? Math.round((block.top - block.ground) / 5)));
 const shophouseEaves = (block: Block): number => block.ground + FIRST_FLOOR + UPPER_FLOOR * (shophouseFloors(block) - 1) + 0.3;
 
-/** How much of a wall shows at one end, in metres, before the building beside it covers it. */
-function bareEnd(city: City, block: Block, edge: Edge, atB: boolean): number {
-  const most = Math.min(6, edge.length);
-  for (let s = 0.1; s < most; s += 0.2) {
-    const [x, z] = lerp(edge.a, edge.b, atB ? 1 - s / edge.length : s / edge.length);
-    if (city.over(x + edge.nx * 0.35, z + edge.nz * 0.35, block).some((o) => o.look.kind !== 'canopy' && o.bottom <= block.bottom + 0.2)) return s - 0.1;
-  }
-  return most;
-}
-
 export function shophouse(block: Block, site: Site): void {
   const { mesh, city, dx, dz } = site;
   const { look, ground } = block;
@@ -1027,17 +1072,18 @@ export function shophouse(block: Block, site: Site): void {
       mesh.wall(a, b, from, eaves, rear ? { ...painted(edge), facade: back, accent: back === 'back-shutters' ? look.accent : 'white' } : painted(edge));
       if (rear) shopRear(site, edge, a, b, ground, floors - 1, UPPER_FLOOR, look.seed);
       if (edge.hidden === -Infinity) return;
-      // Where this house stands further out than the next one, the end of the wall between them shows.
+      // Where this house stands further out than the next one, part of the wall between them shows.
       const [first, last] = [front.has(edges[(i + edges.length - 1) % edges.length]!), front.has(edges[(i + 1) % edges.length]!)];
-      for (const [end, other, street] of [[a, b, first], [b, a, last]] as const) {
-        const bare = bareEnd(city, block, edge, end === b);
-        if (bare < 0.15) continue;
-        const at = (s: number): P => lerp(end, other, s / edge.length);
-        const side = (s0: number, s1: number, y0: number): void => void (end === a ? mesh.wall(at(s0), at(s1), y0, eaves, painted(edge)) : mesh.wall(at(s1), at(s0), y0, eaves, painted(edge)));
+      const at = (s: number): P => lerp(a, b, s / edge.length);
+      const show = (s0: number, s1: number, y0: number): void => void (s1 - s0 > 0.05 && mesh.wall(at(s0), at(s1), y0, Math.min(from, eaves), painted(edge)));
+      for (const [s0, s1] of bareParts(edge, block, city)) {
         // The walk behind the pillars stays open.
-        const walk = street && core === doors ? Math.min(bare, ARCADE) : 0;
-        if (walk) side(0, walk, ground + FIRST_FLOOR - 0.35);
-        if (bare > walk) side(walk, bare, ground);
+        const walk = core === doors ? ARCADE : 0;
+        const p = first ? Math.max(s0, Math.min(s1, walk)) : s0;
+        const q = last ? Math.min(s1, Math.max(p, edge.length - walk)) : s1;
+        show(s0, p, ground + FIRST_FLOOR - 0.35);
+        show(p, q, ground);
+        show(q, s1, ground + FIRST_FLOOR - 0.35);
       }
       return;
     }

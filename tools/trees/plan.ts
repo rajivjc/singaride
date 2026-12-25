@@ -26,6 +26,8 @@ export interface StreetPlan {
   edge?: 'hedge' | 'doubleHedge' | 'deepBed';
   /** Beds on one side of the street only: the compass direction from the road towards it. */
   bedsTowards?: number;
+  /** Narrowest carriageway that has trees, where a divided road has narrower ones than usual. */
+  minWidth?: number;
 }
 
 const BIG: Mix = { rain: 5, angsana: 3, mahogany: 2, yellowFlame: 2 };
@@ -47,7 +49,9 @@ export const STREET_CHANGES: Record<string, Partial<StreetPlan>> = {
   // On these, photos show crowns that reach over the road or meet above it. Those of
   // Nicoll Highway, River Valley Road and East Coast Parkway show big trees and open sky.
   'Connaught Drive': { trees: { rain: 1 }, arching: ['rain', 'angsana', 'yellowFlame'], spacing: 16 },
-  'Bras Basah Road': { arching: ['rain', 'angsana', 'yellowFlame'] },
+  'Bras Basah Road': { arching: ['rain', 'angsana', 'yellowFlame'], spacing: 12, beds: 0.75, edge: 'hedge' },
+  // Old trees close together, whose crowns nearly meet over six lanes, and beds along every kerb.
+  'Sheares Avenue': { trees: { rain: 1 }, narrow: { angsana: 1, seaApple: 1 }, arching: ['rain', 'angsana'], spacing: 11, beds: 0.92, shrubs: 0, edge: 'deepBed' },
   'Beach Road': { arching: ['rain', 'angsana', 'yellowFlame'], beds: 0.8, edge: 'hedge' },
   'Clemenceau Avenue': { arching: ['rain', 'angsana', 'yellowFlame'] },
   // Rain trees down the middle.
@@ -71,8 +75,19 @@ export const STREET_CHANGES: Record<string, Partial<StreetPlan>> = {
   'Parliament Place': { beds: 0.85, edge: 'hedge' },
   // Thick shrub beds against the road, too.
   'Orchard Road': { trees: { angsana: 1 }, arching: ['angsana', 'yellowFlame'], spacing: 11, beds: 0.85, shrubs: 0.85 },
-  // Photos show dense, upright, dark green trees on both sides and shrubs along every kerb.
-  'Bayfront Avenue': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 12, beds: 0.9, shrubs: 0.95 },
+  // Photos show dense, upright, dark green trees on both sides and beds with red leaves along every kerb.
+  'Bayfront Avenue': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 10, beds: 0.95, shrubs: 0, edge: 'deepBed' },
+  // A clipped hedge along both kerbs from end to end, under a close row of trees.
+  'Marina Boulevard': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 10, beds: 0.95, shrubs: 0, edge: 'hedge' },
+  'Fullerton Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 12, beds: 0.7, shrubs: 0, edge: 'hedge' },
+  'Collyer Quay': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 12, beds: 0.6, shrubs: 0, edge: 'hedge' },
+  // Plain green trees. The palms, beds and the bank by the plaza are in data/trees/placed.
+  'Neil Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 } },
+  'Tanjong Pagar Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 } },
+  // Old rain trees on both sides, whose crowns nearly meet over the lanes, above shrubs and grass.
+  'Tiong Bahru Road': { trees: { rain: 1 }, narrow: { angsana: 1, seaApple: 1 }, arching: ['rain', 'angsana'], spacing: 13, beds: 0.35, shrubs: 0.7 },
+  'Outram Road': { trees: { rain: 1 }, narrow: { angsana: 1, seaApple: 1 }, arching: ['rain', 'angsana'], spacing: 13, beds: 0.55, shrubs: 0.6, edge: 'hedge' },
+  'Kim Tian Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11, shrubs: 0.5, minWidth: 4 },
   // By the Flyer, big old trees over thick shrubs.
   'Raffles Avenue': { trees: { rain: 2, mahogany: 3 }, beds: 0.5, shrubs: 0.9 },
   "Saint Andrew's Road": { trees: { rain: 1 }, spacing: 16 },
@@ -112,6 +127,8 @@ export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   'Fort Canning Park': { spacing: 8, cover: 0.8, trees: { rain: 3, angsana: 3, mahogany: 3, seaApple: 2, frangipani: 1 } },
   // Photos show big, wide trees close around it on every side.
   "Saint Andrew's Cathedral": { spacing: 11, cover: 0.8, trees: { rain: 5, angsana: 3, yellowFlame: 1, seaApple: 1 }, lawnsToo: true },
+  // As it was before 2024: dark trees around the ponds and the tower, and young ones on open lawn.
+  'Toa Payoh Town Park': { spacing: 10, cover: 0.4, trees: { seaApple: 4, angsana: 3, trumpet: 2, yellowFlame: 2, frangipani: 1, rain: 1 }, lawnsToo: true },
   'East Coast Park': { trees: { coconut: 4, rain: 3, angsana: 2, seaApple: 1 } },
   'The Lawn@Marina Bay': null,
   'The Promontory@Marina Bay': null,

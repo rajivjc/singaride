@@ -69,7 +69,7 @@ export class Band {
   private load(next: NonNullable<Band['next']>): void {
     if (this.loading === next) return;
     this.loading = next;
-    downloads.file(`music/${next.step.file}.mp3`, { priority: 'low' })
+    downloads.file(`music/${next.step.file}.mp3`, { priority: 'last' })
       .then((bytes) => this.context.decodeAudioData(bytes))
       .then((buffer) => { next.buffer = buffer; })
       .catch((error: unknown) => {

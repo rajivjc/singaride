@@ -19,7 +19,7 @@ export type BoardStyle = 'lacquer' | 'painted' | 'lightbox' | 'timber' | 'enamel
 /** How the ground floor is closed off from the street. */
 export type Front = 'open' | 'timber' | 'glazed';
 /** What stands outside the door. */
-export type Goods = 'tables' | 'crates' | 'cloth' | 'flowers' | 'baskets' | 'books' | 'sacks' | 'bicycles' | 'plants';
+export type Goods = 'tables' | 'crates' | 'cloth' | 'flowers' | 'baskets' | 'books' | 'sacks' | 'bicycles' | 'plants' | 'groceries' | 'housewares' | 'rails';
 export type Quarter = 'chinatown' | 'kampong-glam' | 'little-india' | 'quays' | 'heartland' | 'city' | 'lanes' | 'mall';
 /** Old Chinese trades, everyday Chinese shops, Malay, Tamil and newer places. */
 export type Family = 'old' | 'daily' | 'melayu' | 'tamil' | 'new';
@@ -108,24 +108,24 @@ export const TRADES: readonly Trade[] = [
     ['antiques', '古玩', [['en', 'ANTIQUES & CURIOS']], 'gallery', 'timber', 'baskets', { chinatown: 3, lanes: 1 }],
   ]),
   ...trades('daily', [
-    ['coffee-shop', '咖啡店', [['en', 'COFFEE SHOP']], 'kopitiam', 'open', 'tables', { chinatown: 5, heartland: 6, quays: 2, city: 3, lanes: 2 }, { menu: 'menu-drinks' }],
-    ['chicken-rice', '鸡饭', [['en', 'CHICKEN RICE']], 'eatery', 'open', 'tables', { chinatown: 2, heartland: 3, city: 3, lanes: 1 }, { menu: 'menu-rice', meat: true }],
-    ['noodles', '面家', [['en', 'NOODLE HOUSE']], 'eatery', 'open', 'tables', { chinatown: 3, heartland: 3, city: 3, quays: 1, lanes: 4 }, { menu: 'menu-rice' }],
-    ['seafood', '海鲜', [['en', 'SEAFOOD']], 'eatery', 'open', 'tables', { quays: 6, heartland: 2, chinatown: 1 }, { menu: 'menu-rice', meat: true }],
-    ['cakes', '饼家', [['en', 'BAKERY']], 'bakery', 'glazed', 'plants', { chinatown: 2, heartland: 3 }, { menu: 'kueh' }],
-    ['desserts', '冰室', [['en', 'ICES & DESSERTS']], 'eatery', 'open', 'tables', { chinatown: 2, heartland: 2, quays: 1, lanes: 1 }, { menu: 'menu-dessert' }],
+    ['coffee-shop', '咖啡店', [['en', 'COFFEE SHOP']], 'kopitiam', 'open', 'tables', { chinatown: 5, heartland: 2, quays: 2, city: 3, lanes: 2 }, { menu: 'menu-drinks' }],
+    ['chicken-rice', '鸡饭', [['en', 'CHICKEN RICE']], 'eatery', 'open', 'tables', { chinatown: 2, heartland: 2, city: 3, lanes: 1 }, { menu: 'menu-rice', meat: true }],
+    ['noodles', '面家', [['en', 'NOODLE HOUSE']], 'eatery', 'open', 'tables', { chinatown: 3, heartland: 2, city: 3, quays: 1, lanes: 4 }, { menu: 'menu-rice' }],
+    ['seafood', '海鲜', [['en', 'SEAFOOD']], 'eatery', 'open', 'tables', { quays: 6, heartland: 1, chinatown: 1 }, { menu: 'menu-rice', meat: true }],
+    ['cakes', '饼家', [['en', 'BAKERY']], 'bakery', 'glazed', 'plants', { chinatown: 2, heartland: 5 }, { menu: 'kueh' }],
+    ['desserts', '冰室', [['en', 'ICES & DESSERTS']], 'eatery', 'open', 'tables', { chinatown: 2, heartland: 1, quays: 1, lanes: 1 }, { menu: 'menu-dessert' }],
     ['hardware', '五金', [['en', 'HARDWARE']], 'tools', 'open', 'crates', { chinatown: 1, heartland: 3, 'little-india': 1 }],
     ['tailor', '洋服', [['en', 'TAILOR']], 'cloth', 'glazed', 'cloth', { chinatown: 2, city: 1, heartland: 1, mall: 1, lanes: 1 }],
     ['bookshop', '书局', [['en', 'BOOKSHOP']], 'books', 'timber', 'books', { chinatown: 2, heartland: 1 }],
-    ['provisions', '杂货店', [['en', 'PROVISION SHOP']], 'provisions', 'open', 'crates', { chinatown: 1, heartland: 4 }, { menu: 'offers' }],
+    ['provisions', '杂货店', [['en', 'PROVISION SHOP']], 'provisions', 'open', 'groceries', { chinatown: 1, heartland: 6 }, { menu: 'offers' }],
     ['barber', '理发', [['en', 'BARBER']], 'salon', 'glazed', 'plants', { chinatown: 1, heartland: 3, lanes: 2 }, { menu: 'price-list' }],
     ['optician', '眼镜', [['en', 'OPTICAL']], 'jewels', 'glazed', 'plants', { heartland: 3, city: 2, mall: 3 }],
-    ['durian', '榴梿', [['en', 'DURIAN']], 'provisions', 'open', 'crates', { heartland: 2, chinatown: 1 }, { menu: 'offers' }],
+    ['durian', '榴梿', [['en', 'DURIAN']], 'provisions', 'open', 'crates', { heartland: 1, chinatown: 1 }, { menu: 'offers' }],
   ]),
   ...trades('melayu', [
-    ['kopi', 'KEDAI KOPI', [['en', 'COFFEE HOUSE']], 'kopitiam', 'open', 'tables', { 'kampong-glam': 4, heartland: 2 }, { menu: 'menu-drinks' }],
-    ['nasi-padang', 'NASI PADANG', [['en', 'RICE & CURRIES']], 'eatery', 'open', 'tables', { 'kampong-glam': 4, heartland: 2, city: 1 }, { menu: 'menu-padang', meat: true }],
-    ['nasi-lemak', 'NASI LEMAK', [['en', 'COCONUT RICE']], 'eatery', 'open', 'tables', { 'kampong-glam': 2, heartland: 2, city: 1 }, { menu: 'menu-padang', meat: true }],
+    ['kopi', 'KEDAI KOPI', [['en', 'COFFEE HOUSE']], 'kopitiam', 'open', 'tables', { 'kampong-glam': 4, heartland: 1 }, { menu: 'menu-drinks' }],
+    ['nasi-padang', 'NASI PADANG', [['en', 'RICE & CURRIES']], 'eatery', 'open', 'tables', { 'kampong-glam': 4, heartland: 1, city: 1 }, { menu: 'menu-padang', meat: true }],
+    ['nasi-lemak', 'NASI LEMAK', [['en', 'COCONUT RICE']], 'eatery', 'open', 'tables', { 'kampong-glam': 2, heartland: 1, city: 1 }, { menu: 'menu-padang', meat: true }],
     ['satay', 'SATE', [['en', 'CHARCOAL SATAY']], 'eatery', 'open', 'tables', { 'kampong-glam': 2, quays: 4 }, { menu: 'menu-padang', meat: true }],
     ['batik', 'BATIK', [['en', 'BATIK & FABRICS']], 'cloth', 'open', 'cloth', { 'kampong-glam': 8 }],
     ['sutera', 'KAIN SUTERA', [['en', 'SILKS & LACE']], 'cloth', 'glazed', 'cloth', { 'kampong-glam': 6 }],
@@ -149,13 +149,34 @@ export const TRADES: readonly Trade[] = [
     ['bar', 'Bar & Grill', [], 'bar', 'glazed', 'plants', { quays: 8, city: 2, lanes: 6 }, { menu: 'menu-cafe', meat: true }],
     ['cocktails', 'Cocktails', [], 'bar', 'open', 'tables', { quays: 7, chinatown: 1, lanes: 5 }, { menu: 'menu-cafe' }],
     ['minimart', 'Minimart', [['zh', '迷你市场'], ['ta', 'சிறு அங்காடி']], 'provisions', 'glazed', 'crates', { city: 4, heartland: 3, quays: 1, 'little-india': 2 }, { menu: 'offers' }],
-    ['clinic', 'Clinic', [['zh', '诊所'], ['ms', 'KLINIK'], ['ta', 'மருந்தகம்']], 'salon', 'glazed', 'plants', { city: 4, heartland: 3, lanes: 1 }, { menu: 'notice' }],
+    ['clinic', 'Clinic', [['zh', '诊所'], ['ms', 'KLINIK'], ['ta', 'மருந்தகம்']], 'salon', 'glazed', 'plants', { city: 4, heartland: 5, lanes: 1 }, { menu: 'notice' }],
     ['pharmacy', 'Pharmacy', [['zh', '药房'], ['ms', 'FARMASI']], 'provisions', 'glazed', 'plants', { city: 3, heartland: 1, mall: 2 }],
     ['printing', 'Print & Copy', [], 'tools', 'glazed', 'plants', { city: 4 }],
     ['books', 'Books', [], 'books', 'glazed', 'books', { city: 2, mall: 3, 'kampong-glam': 1, 'little-india': 1 }],
     ['gallery', 'Gallery', [], 'gallery', 'glazed', 'plants', { city: 2, mall: 2, 'kampong-glam': 2, chinatown: 1, quays: 1, lanes: 2 }],
     ['florist', 'Florist', [], 'flowers', 'open', 'flowers', { city: 2, heartland: 1, 'little-india': 1, lanes: 1 }],
     ['clothing', 'Clothing', [], 'cloth', 'glazed', 'plants', { city: 3, mall: 9, 'kampong-glam': 2, 'little-india': 1 }],
+  ]),
+  // Painted later than the others, without upright boards. First what the housing estates have.
+  ...trades('daily', [
+    ['hair-salon', '美发屋', [['en', 'HAIR SALON']], 'salon', 'glazed', 'plants', { heartland: 5 }, { menu: 'price-list' }],
+    ['household', '家庭用品', [['en', 'HOUSEHOLD GOODS']], 'provisions', 'open', 'housewares', { heartland: 4 }, { menu: 'offers' }],
+    ['fashions', '时装', [['en', 'FASHIONS']], 'cloth', 'open', 'rails', { heartland: 3 }, { menu: 'offers' }],
+    ['laundry', '洗衣店', [['en', 'LAUNDRY']], 'cloth', 'glazed', 'plants', { heartland: 2 }],
+    ['phones', '手机店', [['en', 'MOBILE PHONES']], 'jewels', 'glazed', 'plants', { heartland: 2 }, { menu: 'offers' }],
+    ['tcm', '中医诊所', [['en', 'TCM CLINIC']], 'medicine', 'glazed', 'plants', { heartland: 3 }, { menu: 'notice' }],
+    // Hawker stalls, for whoever asks for them by name.
+    ['laksa', '叻沙', [['en', 'LAKSA']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+    ['carrot-cake', '菜头粿', [['en', 'CARROT CAKE']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice' }],
+    ['char-kway-teow', '炒粿条', [['en', 'CHAR KWAY TEOW']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+    ['fishball-noodles', '鱼圆面', [['en', 'FISHBALL NOODLES']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+    ['mixed-rice', '经济饭', [['en', 'MIXED RICE']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+    ['rojak', '罗惹', [['en', 'ROJAK']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice' }],
+    ['popiah', '薄饼', [['en', 'POPIAH']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+    ['fish-soup', '鱼片汤', [['en', 'FISH SOUP']], 'eatery', 'open', 'tables', {}, { menu: 'menu-rice', meat: true }],
+  ]),
+  ...trades('new', [
+    ['dental', 'Dental', [['zh', '牙科'], ['ms', 'PERGIGIAN'], ['ta', 'பல் மருத்துவம்']], 'salon', 'glazed', 'plants', { heartland: 2 }, { menu: 'notice' }],
   ]),
 ];
 
@@ -184,9 +205,16 @@ export const LOOKS: Record<Family, readonly Look[]> = {
   ],
 };
 
+/** In the housing estates every board is a plastic box with tubes inside, whatever the shop. */
+export const ESTATE_LOOKS: readonly Look[] = [
+  ['lightbox', '#e8e4d6', 'red'], ['lightbox', '#e9e5d8', 'blue'], ['lightbox', '#ebe6d4', 'green'], ['lightbox', '#a53a32', 'white'],
+  ['lightbox', '#d8c054', 'red'], ['lightbox', '#dccc66', 'blue'], ['lightbox', '#345c82', 'white'], ['lightbox', '#34694c', 'white'],
+  ['lightbox', '#bf7340', 'white'], ['lightbox', '#3c7a80', 'white'], ['lightbox', '#e8e4d6', 'black'], ['lightbox', '#87506a', 'white'],
+];
+
 /** `look` picks the colours, from 0 to 1. */
-export function makeShop(name: Name, trade: Trade, look: number): Shop {
-  const looks = LOOKS[trade.family];
+export function makeShop(name: Name, trade: Trade, look: number, estate = false): Shop {
+  const looks = estate ? ESTATE_LOOKS : LOOKS[trade.family];
   const [style, board, ink] = looks[Math.min(looks.length - 1, Math.floor(look * looks.length))]!;
   return { ...trade, id: `${name.id}/${trade.id}`, name, trade, style, board, ink };
 }

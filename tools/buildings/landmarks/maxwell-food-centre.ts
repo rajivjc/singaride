@@ -73,11 +73,13 @@ function stall(site: Site, at: Place, side: number, n: number): void {
 function table({ mesh, details }: Site, [x, z]: [number, number], y: number, n: number): void {
   const stool = paint(STOOLS[n % 3]!);
   mesh.walls(circle(x, z, 0.09, 5), y, y + 0.72, STEEL);
-  details.turned(x, z, [[0.1, y + 0.7], [0.5, y + 0.72], [0.5, y + 0.76], [0, y + 0.76]], 10, paint(TABLES[(n * 5) % 7 % 3]!));
+  // No undersides on tables and stools: a rider's eyes are above them.
+  details.turned(x, z, [[0.5, y + 0.72], [0.5, y + 0.76], [0, y + 0.76]], 10, paint(TABLES[(n * 5) % 7 % 3]!));
   for (let i = 0; i < 4; i++) {
     const a = i * (Math.PI / 2) + 0.785;
     const [sx, sz] = [x + Math.cos(a) * 0.82, z + Math.sin(a) * 0.82];
-    details.turned(sx, sz, [[0.05, y], [0.05, y + 0.42], [0.17, y + 0.44], [0, y + 0.48]], 5, stool);
+    details.turned(sx, sz, [[0.05, y], [0.05, y + 0.44]], 5, stool);
+    details.turned(sx, sz, [[0.17, y + 0.44], [0, y + 0.48]], 5, stool);
   }
   if (n % 2) {
     // Someone's tray: a plate, a bowl and a cup.

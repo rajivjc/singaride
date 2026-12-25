@@ -10,6 +10,11 @@
   pointer-events: auto;
 }
 
+/* A push that starts here steers the bike: see thumb.ts. */
+.ride-stop > button {
+  touch-action: none;
+}
+
 .ride-stop[hidden] {
   display: none;
 }
@@ -28,7 +33,6 @@
   font: 700 1.05rem/1 var(--screens-font);
   white-space: nowrap;
   cursor: pointer;
-  touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
 

@@ -45,7 +45,7 @@ const OVERTURE = {
   licence: 'ODbL 1.0',
 };
 const LTA = {
-  text: `Contains information from Kerb Line, Footpath and Lane Marking accessed on ${accessed} from LTA DataMall, which is made available under the terms of the Singapore Open Data Licence version 1.0`,
+  text: `Contains information from Kerb Line, Footpath, Lane Marking, Covered Linkway and Cycling Path accessed on ${accessed} from LTA DataMall, which is made available under the terms of the Singapore Open Data Licence version 1.0`,
   url: 'https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html',
   licence: 'Singapore Open Data Licence 1.0',
 };

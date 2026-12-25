@@ -1,5 +1,5 @@
 import {
-  HalfFloatType, LinearFilter, LinearMipmapLinearFilter, Matrix4, MeshLambertMaterial, PerspectiveCamera, Plane,
+  Box3, HalfFloatType, LinearFilter, LinearMipmapLinearFilter, Matrix4, MeshLambertMaterial, PerspectiveCamera, Plane,
   ShaderChunk, Vector2, Vector3, Vector4, WebGLRenderTarget, type Material, type Mesh, type Object3D, type Scene, type Texture, type WebGLRenderer,
 } from 'three';
 import { GROUND, JOINED } from '../world/joinground.ts';
@@ -7,8 +7,8 @@ import { regionOf } from './region.ts';
 import { Visible } from './visible.ts';
 import { NO_FAR_SHADOW } from '../world/build.ts';
 
-/** Height of the sea and the Marina Reservoir in the ground tiles: WATER_Y in tools/map/config.py. */
-const WATER_LEVEL = 0.8;
+/** Height of the sea, the rivers and the Marina Reservoir in the ground tiles: WATER_Y in tools/map/config.py. */
+const SEA_LEVEL = 0.8;
 /** Quays and bridges further off than this are left out of reflections. */
 const NEAR_GROUND = 260;
 const TILE = 256;
@@ -163,16 +163,31 @@ export function createWater(waves: Texture): Water {
   const clip = new Vector4();
   const corner = new Vector4();
   const hidden: Object3D[] = [];
+  const box = new Box3();
+  let level = SEA_LEVEL;
+
+  /** How high the nearest water in sight lies. There is one mirrored picture, and garden ponds are higher than the sea. */
+  function levelOf(surfaces: Iterable<Object3D> | 'all', eye: Vector3): number {
+    if (surfaces === 'all') return level;
+    let [nearest, found] = [Infinity, level];
+    for (const { geometry, matrixWorld } of surfaces as Iterable<Mesh>) {
+      if (!geometry.boundingBox) geometry.computeBoundingBox();
+      box.copy(geometry.boundingBox!).applyMatrix4(matrixWorld);
+      const away = box.distanceToPoint(eye);
+      if (away < nearest) [nearest, found] = [away, box.max.y];
+    }
+    return found;
+  }
 
   function aim(camera: PerspectiveCamera): void {
     camera.updateMatrixWorld();
     eye.setFromMatrixPosition(camera.matrixWorld);
     turn.extractRotation(camera.matrixWorld);
     ahead.set(0, 0, -1).applyMatrix4(turn);
-    mirror.position.set(eye.x, 2 * WATER_LEVEL - eye.y, eye.z);
+    mirror.position.set(eye.x, 2 * level - eye.y, eye.z);
     mirror.up.set(0, 1, 0).applyMatrix4(turn);
     mirror.up.y *= -1;
-    mirror.lookAt(eye.x + ahead.x, 2 * WATER_LEVEL - eye.y - ahead.y, eye.z + ahead.z);
+    mirror.lookAt(eye.x + ahead.x, 2 * level - eye.y - ahead.y, eye.z + ahead.z);
     mirror.far = camera.far;
     mirror.updateMatrixWorld();
     mirror.projectionMatrix.copy(camera.projectionMatrix);
@@ -184,7 +199,7 @@ export function createWater(waves: Texture): Water {
 
     // Tilt the near plane to lie on the water, so nothing below it is drawn.
     // Method: Eric Lengyel, "Oblique View Frustum Depth Projection and Clipping".
-    surface.set(new Vector3(0, 1, 0), -WATER_LEVEL).applyMatrix4(mirror.matrixWorldInverse);
+    surface.set(new Vector3(0, 1, 0), -level).applyMatrix4(mirror.matrixWorldInverse);
     clip.set(surface.normal.x, surface.normal.y, surface.normal.z, surface.constant);
     const p = mirror.projectionMatrix.elements;
     corner.set((Math.sign(clip.x) + p[8]!) / p[0]!, (Math.sign(clip.y) + p[9]!) / p[5]!, -1, (1 + p[10]!) / p[14]!);
@@ -262,6 +277,7 @@ export function createWater(waves: Texture): Water {
       if (inSight === 'none') return;
       renderer.getDrawingBufferSize(size).multiplyScalar(this.scale).floor().max(new Vector2(1, 1));
       if (target.width !== size.x || target.height !== size.y) target.setSize(size.x, size.y);
+      level = levelOf(inSight, camera.position);
       aim(camera);
       if (!crop(inSight)) return;
       for (const o of scene.children) {

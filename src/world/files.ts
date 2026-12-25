@@ -17,6 +17,6 @@ export const filesOf = (folder: string): TileFiles => (import.meta.env.PROD && f
 /** The address of one tile's map picture, to call `free` on once it has been read. */
 export async function mapPicture(folder: string, id: string): Promise<{ url: string; free(): void }> {
   if (!import.meta.env.PROD) return { url: `${folder}/${id}.png`, free: () => {} };
-  const url = URL.createObjectURL(new Blob([await packs.file('map', id, { priority: 'low' })], { type: 'image/png' }));
+  const url = URL.createObjectURL(new Blob([await packs.file('map', id, { priority: 'last' })], { type: 'image/png' }));
   return { url, free: () => URL.revokeObjectURL(url) };
 }

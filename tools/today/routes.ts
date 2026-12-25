@@ -157,12 +157,21 @@ function openBetween(x: number, y: number, z: number, to: Node): boolean {
   return Math.abs(height - to.y) < 0.5;
 }
 
-/** The part of the net that hangs together with most of the city. */
-const joined = ((): Reach => {
-  for (let i = 0; ; i++) {
-    const r = reach(i);
-    if (r.cost.filter(Number.isFinite).length > nodes.length / 2) return r;
+/** The nodes that hang together with most of an area. Areas may be apart from each other. */
+const joined = ((): Set<number> => {
+  const all = new Set<number>();
+  const seen = new Set<number>();
+  for (let i = 0; i < nodes.length; i++) {
+    if (seen.has(i)) continue;
+    const part = [i];
+    seen.add(i);
+    for (const id of part) for (const { node } of nodes[id]!.to) if (!seen.has(node)) {
+      seen.add(node);
+      part.push(node);
+    }
+    if (part.length > nodes.length / 10) for (const id of part) all.add(id);
   }
+  return all;
 })();
 
 const spots = new Map(STORIES.map((s) => {
@@ -176,7 +185,7 @@ const spots = new Map(STORIES.map((s) => {
     for (let i = 0; i < node; i++) {
       const p = nodes[i]!;
       const metres = Math.hypot(p.x - spot.x, p.z - spot.z);
-      if (metres > reach || !(joined.cost[i]! < Infinity) || !openBetween(spot.x, spot.y, spot.z, p)) continue;
+      if (metres > reach || !joined.has(i) || !openBetween(spot.x, spot.y, spot.z, p)) continue;
       const line: Line = { id: 'open', kind: 'open', class: 'open', level: 0, width: 2, points: [] };
       spot.to.push({ node: i, metres, cost: metres * 1.6, line });
       p.to.push({ node, metres, cost: metres * 1.6, line });

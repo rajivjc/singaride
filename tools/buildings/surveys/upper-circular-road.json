@@ -1,0 +1,854 @@
+{
+  "street": "Upper Circular Road",
+  "notes": [
+    "Two lanes with parking bays on the south-west side, red brick pavements with grey stripes and kerbs painted black and white near New Bridge Road.",
+    "In front of The Riverwalk a planted bed with palms at the New Bridge Road end and a tall hedge at the South Bridge Road end."
+  ],
+  "buildings": {
+    "a035b995": {
+      "address": "New Bridge Road and Upper Circular Road",
+      "front": "A white corner block of four storeys with a rounded front: flat pilasters, a cornice in the middle, small green windows with white frames, and a red striped awning all round over shops with turquoise tiles.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/723/track-info",
+        "2023-07 https://kartaview.org/details/8334313/720/track-info",
+        "2023-07 https://kartaview.org/details/8334313/717/track-info"
+      ],
+      "height": 16.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e7e6",
+          "trim": "#f0f0ed",
+          "glass": "#5f9a86",
+          "bay": 4,
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.2,
+            "colour": "#ecedea",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 1.8
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.0,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.2,
+                "high": 0.15,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.4,
+          "colour": "#f0f0ed"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "9a7c960c": {
+      "address": "17 Upper Circular Road",
+      "front": "White offices of five storeys in two parts. The wide part has three strips of dark windows between two piers of grey stone and a recessed brown timber wall at the ground; the narrow part beside it has shorter strips and a white frame at the ground. Green plants hang over the roof edge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/720/track-info",
+        "2023-07 https://kartaview.org/details/8334313/717/track-info",
+        "2023-07 https://kartaview.org/details/8334313/715/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e4e6e8",
+          "trim": "#c9ccce",
+          "glass": "#5b646b",
+          "sections": [
+            {
+              "wide": "1/3",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.0,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.2,
+                    "high": 1.2,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "2/3",
+              "bay": 5.2,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 2.4,
+                  "wall": "#6a3a2c",
+                  "back": "wall",
+                  "trim": "#c9ccce"
+                },
+                {
+                  "height": 4.0,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.8,
+                    "high": 1.9,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    6,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "31f57611": {
+      "address": "Upper Circular Road",
+      "front": "An ornate white shophouse of four storeys with red-brown timber windows: three tall windows on the first floor, a balcony with a black rail above, and white plaster flowers under the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/715/track-info",
+        "2023-07 https://kartaview.org/details/8334313/717/track-info"
+      ],
+      "height": 16,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e9e9e6",
+          "trim": "#f1f1ee",
+          "glass": "#6b2f26",
+          "bay": 1.9,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "bay": 5.8,
+              "wall": "#3a3532"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7a3428"
+            },
+            {
+              "height": 3.9,
+              "kind": "balconies",
+              "window": {
+                "wide": 1.3,
+                "high": 2.6,
+                "sill": 0.1
+              },
+              "trim": "#2f3234",
+              "panes": [
+                2,
+                2
+              ],
+              "glass": "#7a3428",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.2
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.4,
+          "colour": "#f1f1ee"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0ccf0b7c": {
+      "address": "Upper Circular Road",
+      "front": "Behind blue netting in July 2023, so its front is a guess: a plain white shophouse of four storeys like its neighbours.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/715/track-info",
+        "2023-07 https://kartaview.org/details/8334313/717/track-info"
+      ],
+      "height": 16,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e3e2dc",
+          "trim": "#efeee9",
+          "glass": "#5c6866",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "bay": 5.8
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7d1d467c": {
+      "address": "Upper Circular Road",
+      "front": "Two white shop bays of three storeys from the 1930s or 1940s: wide windows of white slats with a slatted band above them, flat ledges, a stepped parapet with raised plaster, and shutters behind a covered way.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/715/track-info",
+        "2023-07 https://kartaview.org/details/8334313/713/track-info"
+      ],
+      "height": 14.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e7e6",
+          "trim": "#f0f0ee",
+          "glass": "#8f9a9a",
+          "bay": 6,
+          "ends": [
+            0.4,
+            0.4
+          ],
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.25,
+            "colour": "#ecedeb",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.8,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                12,
+                3
+              ],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.18,
+                "at": "top"
+              }
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.8,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                12,
+                3
+              ],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.18,
+                "at": "top"
+              }
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8fbfeb7b": {
+      "address": "Upper Circular Road",
+      "front": "A dark grey end house of three storeys. Wide windows of dark red timber sit in white frames on each upper storey, and the ground floor is open and cream inside. The side to the car park is plain dark grey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/713/track-info",
+        "2023-07 https://kartaview.org/details/8334313/715/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#5a5f67",
+          "trim": "#e6e6e2",
+          "glass": "#7a3a2c",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "columns",
+              "deep": 2.2,
+              "wall": "#d9c7a0"
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 5.2,
+                "high": 2.0,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "401e13b9": {
+      "address": "South Bridge Road and Upper Circular Road",
+      "front": "A modern corner block of six storeys in pale beige, with white tubes across the windows, a tall round column under a deep overhang at the corner of the car park, and a frame of white steel with glass on its roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/709/track-info",
+        "2023-07 https://kartaview.org/details/8334313/712/track-info",
+        "2023-07 https://kartaview.org/details/8334313/893/track-info"
+      ],
+      "height": 20,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#d5c9b6",
+          "trim": "#eceeee",
+          "glass": "#7d9096",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#c9bca8"
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.05,
+              "times": 4,
+              "kind": "louvres",
+              "wall": "#dfe2e2",
+              "glass": "#7d9096"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.6
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "091ea884": {
+      "name": "The Riverwalk, base",
+      "address": "20 Upper Circular Road",
+      "front": "A long cream block that bends along the road and hangs over the pavement: an office end towards New Bridge Road with a strip of blue windows and few small square ones, and a car park with long open decks towards South Bridge Road. Under it a yellowish ground floor with a drive-in, a cinema board and palms in front. The side to North Bridge Road is one plain high wall over a dark foot, with bands of dark windows at the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/723/track-info",
+        "2023-07 https://kartaview.org/details/8334313/720/track-info",
+        "2023-07 https://kartaview.org/details/8334313/717/track-info",
+        "2023-07 https://kartaview.org/details/8334313/715/track-info",
+        "2023-07 https://kartaview.org/details/8334313/713/track-info",
+        "2023-07 https://kartaview.org/details/8334313/712/track-info",
+        "2023-07 https://kartaview.org/details/8334313/709/track-info"
+      ],
+      "podium": 25,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "North Bridge Road",
+            "east"
+          ],
+          "wall": "#e9e2d0",
+          "trim": "#dcd4c0",
+          "glass": "#3b454c",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings",
+              "wall": "#a89f8c",
+              "window": {
+                "wide": 4.5,
+                "high": 2.4,
+                "sill": 0
+              }
+            },
+            {
+              "height": 10.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.3
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Upper Circular Road",
+            "south",
+            "south-west"
+          ],
+          "wall": "#e6dfd0",
+          "trim": "#ece7da",
+          "glass": "#33508a",
+          "sections": [
+            {
+              "wide": "1/2",
+              "bay": 5,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 3.2,
+                  "back": "wall",
+                  "wall": "#e0cfa6",
+                  "bay": 10
+                },
+                {
+                  "height": 6.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.8,
+                    "sill": 3.6
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ],
+                  "bay": 9
+                },
+                {
+                  "height": 3.4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.7,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 2,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.7,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "bay": 11,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "openings",
+                  "wall": "#dcc89a",
+                  "window": {
+                    "wide": 7,
+                    "high": 3.2,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 4.1,
+                  "times": 5,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 9.4,
+                    "high": 2.1,
+                    "sill": 1.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "New Bridge Road",
+            "north-west"
+          ],
+          "wall": "#e6dfd0",
+          "trim": "#ece7da",
+          "glass": "#33508a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "lobby",
+              "wall": "#dcc89a"
+            },
+            {
+              "height": 4.1,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.2
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e6dfd0",
+          "trim": "#ece7da",
+          "glass": "#5f7685",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 3
+            },
+            {
+              "height": 4.1,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "f6313779": {
+      "name": "The Riverwalk, tower",
+      "address": "20 Upper Circular Road",
+      "front": "A cream tower of flats of about 28 storeys over the base, with stacks of balconies and small windows, seen only from below.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/720/track-info",
+        "2023-07 https://kartaview.org/details/8334313/715/track-info",
+        "2023-07 https://kartaview.org/details/8334313/709/track-info",
+        "2023-07 https://kartaview.org/details/8334313/893/track-info"
+      ],
+      "height": 100,
+      "floors": 28,
+      "design": [
+        {
+          "wall": "#e3d9c4",
+          "trim": "#ece5d4",
+          "glass": "#6a7f86",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.1,
+              "times": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.25,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.15,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2513a422": {
+      "name": "The Riverwalk, canopy",
+      "address": "20 Upper Circular Road",
+      "front": "Part of the grey curved canopy over the drive-in, mapped as a building. Left out.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/717/track-info",
+        "2023-07 https://kartaview.org/details/8334313/715/track-info"
+      ],
+      "hide": true
+    }
+  }
+}

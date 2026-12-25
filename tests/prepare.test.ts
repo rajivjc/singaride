@@ -122,3 +122,9 @@ test('water well away from other water becomes a mesh of its own', () => {
   const whole = { material: 'water', position: position.slice(0, 18), index: new Uint16Array([0, 1, 2, 3, 4, 5]) };
   expect(splitPools(whole)).toEqual([whole]);
 });
+
+test('a pond and a lower canal close by do not share a mesh', () => {
+  const position = new Float32Array([0, 2.5, 0, 0, 2.5, 5, 5, 2.5, 0, 10, 0.8, 0, 10, 0.8, 5, 15, 0.8, 0]);
+  const parts = splitPools({ material: 'water', position, index: new Uint16Array([0, 1, 2, 3, 4, 5]) });
+  expect(parts.map((p) => p.position[1])).toEqual([2.5, expect.closeTo(0.8)]);
+});

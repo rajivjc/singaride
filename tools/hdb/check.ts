@@ -30,7 +30,7 @@ const [part, parts] = values.part.split('/').map(Number) as [number, number];
 const { plans } = await makePlans({ blocks: positionals[0] ? join(process.cwd(), positionals[0]) : join(ROOT, 'data/map/hdb') });
 const near = new Near(plans);
 setNeighbours((plan, x, z) => near.at(x, z).some((p) => p !== plan && p !== plan.on && contained(p.ring, p.holes, x, z)));
-const city = { groundAt: () => LAND, streetsNear: () => [], over: () => [] } as unknown as City;
+const city = { groundAt: () => LAND, pavingAt: () => LAND, streetsNear: () => [], over: () => [] } as unknown as City;
 
 /** The share of an open ground floor that a bike can get to. */
 function reach(plan: Plan, walls: Site['blockers']['walls'], dx: number, dz: number): number {

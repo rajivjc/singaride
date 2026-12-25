@@ -1,6 +1,7 @@
 /**
  * Checks that a rider can earn every stamp: a street or path that can be reached from where
- * the ride starts has to come well within the reach of each place.
+ * the ride starts, or from where the map sets the rider down in another area, has to come well
+ * within the reach of each place.
  *
  *     node tools/passport/check.ts
  *
@@ -14,8 +15,11 @@ import { readCity } from '../robot/city.ts';
 const CELL = 6;
 /** Metres to spare, because nobody rides exactly on the line. */
 const SPARE = 10;
-/** Where the ride starts, as in src/core/app.ts. */
-const START = { lat: 1.28805, lon: 103.85437 };
+/**
+ * Where the ride starts, as in src/core/app.ts, and a spot in each area that no street joins to
+ * the first one. Riders get there by picking a place on the map.
+ */
+const STARTS = [{ lat: 1.28805, lon: 103.85437 }, { lat: 1.3342, lon: 103.8512 }];
 
 const { lines } = await readCity(undefined, { pictures: false });
 const links = new Map<string, Set<string>>();
@@ -32,11 +36,12 @@ for (const { points: p } of lines) {
   }
 }
 const middle = (key: string): [number, number] => key.split(',').map((v) => Number(v) * CELL) as [number, number];
-const { e, n } = wgs84ToSvy21(START.lat, START.lon);
-const start = svy21ToWorld(e, n);
 const away = (key: string, x: number, z: number): number => Math.hypot(middle(key)[0] - x, middle(key)[1] - z);
-const first = [...links.keys()].reduce((a, b) => (away(b, start.x, start.z) < away(a, start.x, start.z) ? b : a));
-const reached = new Set([first]);
+const reached = new Set(STARTS.map(({ lat, lon }) => {
+  const { e, n } = wgs84ToSvy21(lat, lon);
+  const { x, z } = svy21ToWorld(e, n);
+  return [...links.keys()].reduce((a, b) => (away(b, x, z) < away(a, x, z) ? b : a));
+}));
 for (const key of reached) for (const next of links.get(key)!) reached.add(next);
 
 let wrong = 0;

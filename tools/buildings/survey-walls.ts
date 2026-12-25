@@ -4,7 +4,7 @@ import { Frame } from '../shopfronts/mesh.ts';
 import { houseName, lobby, nameBoard, nameLength, shopRow } from '../shopfronts/kit.ts';
 import { nearestOn, type Block, type City } from './city.ts';
 import { facing, looksOn } from './faces.ts';
-import { edgesOf, passages, roof, roofHeight, streetsThrough, under, type Edge, type Site } from './generic.ts';
+import { bareParts, edgesOf, passages, roof, roofHeight, streetsThrough, under, type Edge, type Site } from './generic.ts';
 import { hash } from './look.ts';
 import type { Paint } from './mesh.ts';
 import { Face } from './relief.ts';
@@ -23,13 +23,17 @@ const DEEP_FLOORS = 7;
 /** How many straight pieces make a round arch. */
 const ARC = 6;
 /** Below this storey, windows get frames and sides in the details, which are drawn near the rider only. */
-const FRAMED = 4;
+const FRAMED = 3;
+/** From this storey up, nobody sees the tops of sills and ledges, not even from a footbridge. */
+const OVERLOOKED = 2;
 /** Windows set back at least this far show the colour of their frames on all sides. */
 const NICHE = 0.5;
 /** A front shorter than this share of the longest one with the same design has its floors only, without sections. */
 const CORNER = 0.6;
 /** The least that two surfaces may be apart without flickering from afar. */
 const APART = 0.03;
+/** How far such a surface reaches past the edge of the one behind it. */
+const LAP = 0.12;
 
 const DARK: Paint = { facade: 'plain', colour: '#33383b' };
 const FINISH = { paint: 'plain', tiles: 'plain', stone: 'plain', concrete: 'plain', brick: 'brick', metal: 'metal' } as const;
@@ -240,6 +244,7 @@ function draw(block: Block, site: Site, entry: Pick<Building, 'design' | 'sides'
   for (const [i, edge] of edges.entries()) {
     const face = new Face(mesh, at(edge.a), at(edge.b));
     if (parapet) mesh.wall(at(edge.b), at(edge.a), eaves, top, wall);
+    for (const [from, to] of bareParts(edge, block, city)) face.flat(from, to, bottom, Math.min(edge.hidden, top), 0, { ...wall, facade: 'plain' });
     if (edge.hidden >= top) continue;
     const gaps = openings(edge);
     const whole = pieces.get(i);
@@ -574,7 +579,7 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
     sides(face, from, to, bottom, top, -back, wall);
     face.glass(from, to, bottom, top, back, behind, [panes[0] * n, panes[1] * run.length]);
     if (floor.mix && site) for (const f of run) for (let i = 0; i < n; i++) if (unlike(colour(f.index, i), most) > 24) face.glass(from + i * bay, from + (i + 1) * bay, f.low, f.up, back + APART, glass(colour(f.index, i)), panes);
-    if (site && floor.ledge) for (const f of run) ledge(face, f.index < FRAMED ? close : null, floor, from, to, f.low, f.up, trim);
+    if (site && floor.ledge) for (const f of run) ledge(face, f.index < FRAMED ? close : null, f, from, to, f.low, f.up, trim);
     if (!own.trim) return;
     // A frame between the bays and one at each floor.
     for (const f of run) face.flat(from, to, f.low, f.low + 0.16, back + APART * 2, trim);
@@ -607,7 +612,7 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
       if (near) near.mesh.panel(face.at(from, sill, 0), face.at(to, sill, 0), face.at(to, sill, -deep), face.at(from, sill, -deep), wall);
       if (floor.mix) for (let i = 0; i < n; i++) if (hash(`${Math.round(face.a[0] * 4)}/${f.index}/${i}`) % 3 === 0) face.flat(from + i * bay, from + (i + 1) * bay, sill, head, APART - deep, { facade: 'plain', colour: colour(f.index, i) });
       if (near && own.trim) for (let i = 1; i < n; i++) near.post(from + i * bay - 0.03, from + i * bay + 0.03, sill, head, -deep, 0.02 - deep / 2, trim);
-      if (floor.ledge) ledge(face, near, floor, from, to, sill, head, trim);
+      if (floor.ledge) ledge(face, near, f, from, to, sill, head, trim);
     }
     return;
   }
@@ -627,9 +632,11 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
 
   for (let i = 0; i <= n; i++) face.flat(i ? left(i - 1) + wide : 0, i < n ? left(i) : w, bottom, top, 0, wall);
   const [first, last] = [left(0), left(n - 1) + wide];
-  let below = bottom;
-  for (const f of run) { const [y0, y1] = span(f); face.flat(first, last, below, y0, APART, wall); below = y1; }
-  face.flat(first, last, below, top, APART, wall);
+  // These stand a little before the piers, so they reach over them, or a gap would show from the side and from below.
+  const [start, end] = [first - Math.min(first, LAP), last + Math.min(w - last, LAP)];
+  let below = bottom - LAP;
+  for (const f of run) { const [y0, y1] = span(f); face.flat(start, end, below, y0, APART, wall); below = y1; }
+  face.flat(start, end, below, top, APART, wall);
 
   // Round heads: the corners that the arch leaves are filled in.
   const arc = (i: number, head: number, k: number): P => {
@@ -656,13 +663,17 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
     const near = close && f.index < FRAMED;
     // The ceiling of a deep opening shows from below, however high up it is.
     if (deep >= NICHE) face.mesh.panel(face.at(first, high, -deep), face.at(last, high, -deep), face.at(last, high, APART), face.at(first, high, APART), side);
+    if (floor.ledge?.whole) {
+      if (balcony) terrace(face, close, floor, f.low, first - 0.1, last + 0.1, trim);
+      else ledge(face, near ? close : null, f, first - 0.15, last + 0.15, low, high, trim);
+    }
     for (let i = 0; i < n; i++) {
       const [u0, u1] = [left(i), left(i) + wide];
       const shade = floor.mix ? colour(f.index, i) : most;
       if (floor.mix && unlike(shade, most) > 24) face.glass(u0, u1, low, high, APART - deep, glass(shade), panes);
       if (near) {
         const p = (u: number, y: number, o: number) => face.at(u, y, o);
-        close.mesh.panel(p(u0, low, APART), p(u1, low, APART), p(u1, low, -deep), p(u0, low, -deep), side);
+        if (f.index < OVERLOOKED) close.mesh.panel(p(u0, low, APART), p(u1, low, APART), p(u1, low, -deep), p(u0, low, -deep), side);
         const spring = floor.arch ? high - wide / 2 : high;
         close.mesh.panel(p(u0, low, 0), p(u0, low, -deep), p(u0, spring, -deep), p(u0, spring, 0), side);
         close.mesh.panel(p(u1, low, -deep), p(u1, low, 0), p(u1, spring, 0), p(u1, spring, -deep), side);
@@ -673,7 +684,7 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
       }
       if (balcony) { balustrade(face, close, f, i, u0, u1, deep, trim); continue; }
       if (floor.shutters) for (const u of [u0 - wide * 0.42, u1 + 0.04]) face.flat(u, u + wide * 0.38, low, high, 0.07, { facade: 'plain', colour: floor.shutters });
-      if (floor.ledge) ledge(face, near ? close : null, floor, u0 - 0.15, u1 + 0.15, low, high, trim);
+      if (floor.ledge && !floor.ledge.whole) ledge(face, near ? close : null, f, u0 - 0.15, u1 + 0.15, low, high, trim);
       if (near && own.trim && floor.kind === 'holes') {
         // A frame round the opening.
         for (const [a, b, c, d] of [[u0 - 0.07, u0, low, high], [u1, u1 + 0.07, low, high], [u0 - 0.1, u1 + 0.1, low - 0.08, low], [u0 - 0.07, u1 + 0.07, high, high + 0.07]].slice(0, floor.arch ? 3 : 4) as [number, number, number, number][]) close.flat(a, b, c, floor.arch ? Math.min(d, high - wide / 2) : d, 0.065, trim);
@@ -682,10 +693,10 @@ function grid(piece: Piece, face: Face, run: Storey[], site?: Site): void {
   }
 }
 
-/** The four sides of a column or a wall, without its top and foot. */
-function upright(face: Face, u0: number, u1: number, y0: number, y1: number, d0: number, d1: number, p: Paint): void {
+/** The four sides of a column or a wall, without its top and foot. Its back is among the details. */
+function upright(face: Face, close: Face, u0: number, u1: number, y0: number, y1: number, d0: number, d1: number, p: Paint): void {
   face.post(u0, u1, y0, y1, d0, d1, p);
-  face.mesh.panel(face.at(u1, y0, d0), face.at(u0, y0, d0), face.at(u0, y1, d0), face.at(u1, y1, d0), p);
+  close.mesh.panel(face.at(u1, y0, d0), face.at(u0, y0, d0), face.at(u0, y1, d0), face.at(u1, y1, d0), p);
 }
 
 /** The four sides of an opening `d` deep. */
@@ -698,12 +709,12 @@ function sides(face: Face, u0: number, u1: number, y0: number, y1: number, d: nu
 }
 
 /** A shelf over or under a window. From the street only its front and its underside show; its ends are among the details. */
-function ledge(face: Face, close: Face | null, floor: Floor, u0: number, u1: number, sill: number, head: number, trim: Paint): void {
+function ledge(face: Face, close: Face | null, floor: Storey, u0: number, u1: number, sill: number, head: number, trim: Paint): void {
   const { out, high: thick = 0.12, colour, at: where = 'top' } = floor.ledge!;
   const y = where === 'top' ? head : sill - thick;
   const paint = colour ? { ...trim, colour } : trim;
   slab(face, close, u0, u1, y, y + thick, out, paint);
-  if (close) close.mesh.panel(face.at(u0, y + thick, out), face.at(u1, y + thick, out), face.at(u1, y + thick, 0), face.at(u0, y + thick, 0), paint);
+  if (close && floor.index < OVERLOOKED) close.mesh.panel(face.at(u0, y + thick, out), face.at(u1, y + thick, out), face.at(u1, y + thick, 0), face.at(u0, y + thick, 0), paint);
 }
 
 /** The front and the underside of something that sticks out, and its ends among the details. */
@@ -714,6 +725,14 @@ function slab(face: Face, close: Face | null, u0: number, u1: number, y0: number
   if (!close) return;
   close.mesh.panel(p(u0, y0, 0), p(u0, y0, out), p(u0, y1, out), p(u0, y1, 0), paint);
   close.mesh.panel(p(u1, y0, out), p(u1, y0, 0), p(u1, y1, 0), p(u1, y1, out), paint);
+}
+
+/** The floor of a balcony where it sticks out from the wall. The top shows from other balconies and from the air. */
+function terrace(face: Face, close: Face | null, floor: Storey, low: number, u0: number, u1: number, trim: Paint): void {
+  const { out, high = 0.18, colour } = floor.ledge!;
+  const paint = colour ? { ...trim, colour } : trim;
+  slab(face, close, u0, u1, low + 0.12 - high, low + 0.12, out, paint);
+  close?.mesh.panel(face.at(u0, low + 0.12, out), face.at(u1, low + 0.12, out), face.at(u1, low + 0.12, 0), face.at(u0, low + 0.12, 0), paint);
 }
 
 /** What stands in a balcony: its folding panels, the slab where it sticks out, and the railing. */
@@ -729,14 +748,13 @@ function balustrade(face: Face, close: Face | null, floor: Storey, i: number, u0
       face.flat(u + 0.03, u + (wide - 0.16) / leaves - 0.03, floor.low + 0.16, Math.min(floor.up - 0.2, floor.low + (floor.window?.high ?? (floor.up - floor.low) * 0.86) - 0.05), APART * 2 - inside, { facade: 'plain', colour: floor.panels });
     }
   }
-  if (out) {
-    const paint = floor.ledge?.colour ? { ...trim, colour: floor.ledge.colour } : trim;
-    slab(face, close, u0 - 0.1, u1 + 0.1, floor.low + 0.12 - (floor.ledge?.high ?? 0.18), floor.low + 0.12, out, paint);
-    face.mesh.panel(face.at(u0 - 0.1, floor.low + 0.12, out), face.at(u1 + 0.1, floor.low + 0.12, out), face.at(u1 + 0.1, floor.low + 0.12, 0), face.at(u0 - 0.1, floor.low + 0.12, 0), paint);
-  }
-  close?.block(u0, u1, floor.low + 1.02, floor.low + 1.09, out - 0.08, out - 0.02, trim, true);
-  const bars = Math.max(2, Math.round(wide / 0.34));
-  if (close && floor.index < 4) for (let k = 0; k <= bars; k++) { const u = u0 + ((u1 - u0) * k) / bars; close.flat(u - 0.012, u + 0.012, floor.low + 0.12, floor.low + 1.02, out - 0.05, trim); }
+  if (out && !floor.ledge?.whole) terrace(face, close, floor, floor.low, u0 - 0.1, u1 + 0.1, trim);
+  if (!close) return;
+  // High up, a rail is a line against the wall.
+  if (floor.index < FRAMED) close.block(u0, u1, floor.low + 1.02, floor.low + 1.09, out - 0.08, out - 0.02, trim, true);
+  else close.flat(u0, u1, floor.low + 1.02, floor.low + 1.09, out - 0.02, trim);
+  const bars = Math.max(2, Math.round(wide / 0.4));
+  if (floor.index < FRAMED - 1) for (let k = 0; k <= bars; k++) { const u = u0 + ((u1 - u0) * k) / bars; close.flat(u - 0.012, u + 0.012, floor.low + 0.12, floor.low + 1.02, out - 0.05, trim); }
 }
 
 /** One storey above the ground floor that is unlike its neighbours. */
@@ -759,10 +777,21 @@ function upper(piece: Piece, face: Face, floor: Storey, site?: Site, place?: Pla
 
   switch (floor.kind) {
     case 'blank':
+      if (floor.ledge) ledge(face, close, floor, 0.05, w - 0.05, sill, head, trim);
       if (!floor.mix) { face.flat(0, w, low, high, 0, wall); break; }
       face.flat(0, from, low, high, 0, wall);
       face.flat(to, w, low, high, 0, wall);
-      for (let i = 0; i < n; i++) face.flat(from + i * bay, from + (i + 1) * bay, low, high, 0, { ...wall, colour: colour(i) });
+      for (let i = 0; i < n; i++) {
+        const [u0, u1] = [from + i * bay, from + (i + 1) * bay];
+        if (!floor.slant) { face.flat(u0, u1, low, high, 0, { ...wall, colour: colour(i) }); continue; }
+        const { mesh } = face;
+        const half = (corners: [number, number][], k: number): void => {
+          const [a, b, c] = corners.map(([u, y]) => mesh.vertex(face.at(u, y), [u / 4, y / 4], { ...wall, colour: colour(k) }));
+          mesh.triangle(a!, b!, c!);
+        };
+        half([[u0, low], [u1, low], [u1, high]], i);
+        half([[u0, low], [u1, high], [u0, high]], i + 1000);
+      }
       break;
     case 'holes': {
       const wide = Math.min(floor.window?.wide ?? bay * 0.45, bay * 0.92);
@@ -814,13 +843,20 @@ function upper(piece: Piece, face: Face, floor: Storey, site?: Site, place?: Pla
     case 'louvres': {
       recess(from, to, sill, head, 0.35);
       face.flat(from, to, sill, head, -0.35, DARK);
-      const slats = Math.max(2, Math.min(close && floor.index < FRAMED ? 9 : 4, Math.round((head - sill) / 0.32)));
-      for (let k = 0; k < slats; k++) {
-        const y = sill + ((k + 0.25) / slats) * (head - sill);
-        const y1 = y + ((head - sill) / slats) * 0.55;
-        face.flat(from, to, y, y1, -0.05, trim);
-        if (close && !far) close.mesh.panel(face.at(from, y1, -0.05), face.at(to, y1, -0.05), face.at(to, y1, -0.25), face.at(from, y1, -0.25), trim);
-      }
+      const slats = (on: Face, most: number, out: number): number[] => {
+        const count = Math.max(2, Math.min(most, Math.round((head - sill) / 0.32)));
+        return Array.from({ length: count }, (_, k): number => {
+          const y = sill + ((k + 0.25) / count) * (head - sill);
+          const y1 = y + ((head - sill) / count) * 0.55;
+          on.flat(from, to, y, y1, out, trim);
+          return y1;
+        });
+      };
+      // From afar a few broad ones will do. Close by, finer ones stand in front of them.
+      slats(face, 3, close && !far ? -0.3 : -0.05);
+      if (!close || far) break;
+      close.flat(from, to, sill, head, -0.25, DARK);
+      for (const y of slats(close, floor.index < FRAMED ? 9 : 4, -0.05)) close.mesh.panel(face.at(from, y, -0.05), face.at(to, y, -0.05), face.at(to, y, -0.25), face.at(from, y, -0.25), trim);
       break;
     }
     case 'openings': {
@@ -861,11 +897,16 @@ function upper(piece: Piece, face: Face, floor: Storey, site?: Site, place?: Pla
   }
 }
 
+/** The invented name of a building, and how high its letters' board can be on a wall. */
+function named(site: Site, face: Face, floor: Floor, place: Place): { words: ReturnType<typeof houseName>; high: number } {
+  const words = houseName(site, place.key.split('/')[0]!, face.a, place.top - place.ground > 40);
+  return { words, high: Math.min(floor.sign!, (face.length * 0.8) / nameLength(words, 1)) };
+}
+
 /** An invented name over a door or high on a wall. */
 function name(site: Site, face: Face, floor: Floor, place: Place, y: number, out: number): void {
   const f = new Frame(site.shops, face.a, face.b);
-  const words = houseName(site, place.key.split('/')[0]!, face.a, place.top - place.ground > 40);
-  const high = Math.min(floor.sign!, (face.length * 0.8) / nameLength(words, 1));
+  const { words, high } = named(site, face, floor, place);
   if (high < 0.15) return;
   const board = floor.trim ?? floor.wall ?? '#d8d3c5';
   nameBoard(f, words, face.length / 2, y, high, out, { colour: board, ink: bright(board) ? 'black' : 'white', finish: 'metal' });
@@ -940,14 +981,18 @@ function groundFloor(site: Site, piece: Piece, face: Face, floor: Storey, place:
           const shut = inner.on(site.details);
           for (let y = low + 0.3; y < top; y += 0.3) shut.flat(u0, u1, y, y + 0.03, APART * 2, { facade: 'plain', colour: '#6f7476' });
         }
-      } else if (floor.kind === 'shops') shopRow(site, { ...bayOf, head: Math.min(top, low + 3.6), wall: wall.colour, ...(deep || floor.canopy ? { flush: true } : {}) });
-      else lobby(site, { ...bayOf, head: top, metal: own.trim ?? '#3f4446', named: false });
+      } else if (floor.kind === 'shops') {
+        // The building's own name takes the middle of the wall over the shops.
+        const title = floor.sign ? named(site, face, floor, place) : null;
+        const half = title && title.high >= 0.15 ? nameLength(title.words, title.high) / 2 + 0.2 : 0;
+        shopRow(site, { ...bayOf, head: Math.min(top, low + 3.6), wall: wall.colour, ...(deep || floor.canopy ? { flush: true } : {}) }, undefined, half ? [w / 2 - half - a, w / 2 + half - a] : undefined);
+      } else lobby(site, { ...bayOf, head: top, metal: own.trim ?? '#3f4446', named: false });
     }
     if (floor.kind === 'columns') {
       const thick = Math.min(0.7, bay * 0.16);
       for (let i = 0; i <= n; i++) {
         const u = Math.max(thick / 2, Math.min(w - thick / 2, from + i * bay));
-        upright(face, u - thick / 2, u + thick / 2, foot, roofOf, -thick, 0, trim);
+        upright(face, face.on(site.details), u - thick / 2, u + thick / 2, foot, roofOf, -thick, 0, trim);
       }
     }
     if (floor.kind === 'arcade') {
@@ -1080,7 +1125,7 @@ function barrier(face: Face, close: Face, edge: Omit<PlotEdge, 'line'>, y: numbe
   const paint: Paint = { facade: 'plain', colour: colour ?? '#d6d2c6' };
   const steel: Paint = { facade: 'plain', colour: edge.metal ?? ((kind === 'railing' || kind === 'slats') && colour ? colour : '#4a4f52') };
   const solid = (y0: number, y1: number, half: number, p: Paint, u0 = 0, u1 = l): void => {
-    upright(face, u0, u1, y0, y1, -half, half, p);
+    upright(face, face, u0, u1, y0, y1, -half, half, p);
     face.mesh.panel(face.at(u0, y1, half), face.at(u1, y1, half), face.at(u1, y1, -half), face.at(u0, y1, -half), p);
   };
   const rails = (y0: number, y1: number): void => {

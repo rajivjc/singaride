@@ -5,6 +5,7 @@ import {
 import type { AppContext, AppModule } from '../../core/module.ts';
 import { GRASS_COLOUR_GLSL } from '../../look/ground.ts';
 import { groundNoise } from '../../look/noise.ts';
+import { tileOrigin } from '../../world/grid.ts';
 
 /** Side of the square of blades that moves along with the rider, in metres. A power of two. */
 const FIELD = 32;
@@ -117,9 +118,20 @@ function createGrass(app: AppContext) {
     known.fill(0x7fffffff);
   };
   app.events.on('spawn', forget);
+  // Round floors that lie on the grass, such as playgrounds: x, z and radius in world metres.
+  const bare = new Map<string, number[]>();
   app.events.on('tile-loaded', (tile) => {
     if (tile.layer === 'ground') forget();
+    const spots = (tile.data as { bare?: number[] } | undefined)?.bare;
+    if (!spots?.length) return;
+    const o = tileOrigin(tile.tx, tile.ty);
+    bare.set(`${tile.tx}_${tile.ty}`, spots.map((v, i) => v + (i % 3 === 0 ? o.x : i % 3 === 1 ? o.z : 0)));
+    forget();
   });
+  const covered = (x: number, z: number): boolean => {
+    for (const spots of bare.values()) for (let i = 0; i < spots.length; i += 3) if ((spots[i]! - x) ** 2 + (spots[i + 1]! - z) ** 2 < spots[i + 2]! ** 2) return true;
+    return false;
+  };
 
   return (dt: number): void => {
     const { position, heading } = app.rider;
@@ -142,7 +154,7 @@ function createGrass(app: AppContext) {
           // Texel centres are at half metres.
           const hit = app.world.groundAt(x + 0.5, z + 0.5, position.y + 2);
           cells[i] = hit?.height ?? position.y;
-          cells[i + 1] = hit && !hit.deck && hit.surface.name === 'grass' ? 1 : 0;
+          cells[i + 1] = hit && !hit.deck && hit.surface.name === 'grass' && !covered(x + 0.5, z + 0.5) ? 1 : 0;
           changed = true;
         }
         if (cells[i + 1]) grassy = true;

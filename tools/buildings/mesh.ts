@@ -115,14 +115,16 @@ export class Mesh {
     this.quad(a, b, c, d, { facade: 'signs', colour }, [x, y, x + 1 / SIGNS.across, y + 1 / SIGNS.up]);
   }
 
-  /** A flat surface. `height` may instead give the level at each point. */
-  floor(outer: Ring, height: number | ((x: number, z: number) => number), paint: Paint, holes: Ring[] = [], down = false): void {
+  /** A flat surface. `height` may instead give the level at each point. The pattern runs along `along`. */
+  floor(outer: Ring, height: number | ((x: number, z: number) => number), paint: Paint, holes: Ring[] = [], down = false, along: P = [1, 0]): void {
     if (outer.length < 3) return;
     const { width, height: tall } = facade(paint.facade);
     const y = typeof height === 'number' ? () => height : height;
     const points = [outer, ...holes].flat();
     const first = this.position.length / 3;
-    for (const [x, z] of points) this.vertex([x, y(x, z), z], [x / width, -z / tall], paint);
+    const [ux, uz] = along;
+    const [ox, oz] = ux === 1 ? [0, 0] : outer[0]!;
+    for (const [x, z] of points) this.vertex([x, y(x, z), z], [((x - ox) * ux + (z - oz) * uz) / width, ((x - ox) * uz - (z - oz) * ux) / tall], paint);
     for (const [a, b, c] of triangulate(outer, holes)) {
       if (down) this.triangle(first + a, first + c, first + b);
       else this.triangle(first + a, first + b, first + c);
@@ -171,10 +173,14 @@ export class Mesh {
       this.vertex(p, [(i / (n - 1)) * repeat[0], (r / (rows.length - 1)) * repeat[1]], paint);
     }));
     const faces: [number, number, number][] = [];
+    // Where a row shrinks to a point, as at the tip of a cone, one of the two triangles has no area.
+    const same = (p: V3, q: V3): boolean => p[0] === q[0] && p[1] === q[1] && p[2] === q[2];
     for (let r = 0; r + 1 < rows.length; r++) {
+      const [low, high] = [rows[r]!, rows[r + 1]!];
       for (let i = 0; i + 1 < n; i++) {
         const a = r * n + i;
-        faces.push([a, a + 1, a + n + 1], [a, a + n + 1, a + n]);
+        if (!same(low[i]!, low[i + 1]!)) faces.push([a, a + 1, a + n + 1]);
+        if (!same(high[i]!, high[i + 1]!)) faces.push([a, a + n + 1, a + n]);
       }
     }
     for (const [a, b, c] of faces) this.triangle(first + a, first + b, first + c);

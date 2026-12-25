@@ -32,14 +32,14 @@ function glazing(f: Face, fine: Face, u0: number, u1: number, y0: number, y1: nu
   if (n % 3 === 1) {
     // Curtains, drawn to the sides.
     const w = (u1 - u0) * 0.22;
-    f.flat(u0, u0 + w, y0, y1, back + 0.012, CURTAIN);
-    f.flat(u1 - w, u1, y0, y1, back + 0.012, CURTAIN);
+    fine.flat(u0, u0 + w, y0, y1, back + 0.012, CURTAIN);
+    fine.flat(u1 - w, u1, y0, y1, back + 0.012, CURTAIN);
   }
-  if (n % 3 === 0) f.flat(u0 + 0.05, u1 - 0.05, y1 - (y1 - y0) * (0.25 + (n % 4) * 0.12), y1, back + 0.015, BLIND);
+  if (n % 3 === 0) fine.flat(u0 + 0.05, u1 - 0.05, y1 - (y1 - y0) * (0.25 + (n % 4) * 0.12), y1, back + 0.015, BLIND);
   const w = 0.05;
   for (let i = 0; i <= across; i++) {
     const u = u0 + w / 2 + ((u1 - u0 - w) * i) / across;
-    fine.post(u - w / 2, u + w / 2, y0, y1, back, back + 0.06, frame);
+    fine.flat(u - w / 2, u + w / 2, y0, y1, back + 0.06, frame);
   }
   for (let k = 0; k <= up; k++) {
     const y = y0 + w / 2 + ((y1 - y0 - w) * k) / up;
@@ -54,13 +54,18 @@ function doors(f: Face, fine: Face, u0: number, u1: number, y0: number, y1: numb
   f.flat(u0, u1, y0, head, back, frame);
   const m = (u0 + u1) / 2;
   for (const [a, b] of [[u0 + 0.06, m - 0.01], [m + 0.01, u1 - 0.06]] as const) {
-    f.block(a, b, y0 + 0.02, head - 0.06, back, back + 0.05, wood);
-    pane(f, a + 0.12, b - 0.12, y0 + 1, head - 0.2, back + 0.055);
+    f.flat(a, b, y0 + 0.02, head - 0.06, back + 0.05, wood);
+    pane(fine, a + 0.12, b - 0.12, y0 + 1, head - 0.2, back + 0.055);
     fine.flat(a + 0.12, b - 0.12, y0 + 0.2, y0 + 0.8, back + 0.055, frame);
   }
   for (const side of [-1, 1]) fine.block(m + side * 0.09 - 0.015, m + side * 0.09 + 0.015, y0 + 0.9, y0 + 1.25, back + 0.05, back + 0.1, BRASS);
   f.block(u0 - 0.15, u1 + 0.15, y0 - 0.3, y0 + 0.02, 0, 0.5, STONE);
 }
+
+/** Windows on walls further than this from every road and path are drawn flat, in metres. */
+const PASSED = 14;
+/** How far such glass stands before its wall. */
+const FLAT = 0.03;
 
 /** False when the building is not a simple free-standing one. */
 export function pavilion(block: Block, site: Site): boolean {
@@ -90,6 +95,16 @@ export function pavilion(block: Block, site: Site): boolean {
   };
   const front = edges.filter((e) => e.hidden === -Infinity && e.length > 2.6).sort((a, b) => away(a) - away(b))[0];
 
+  /** Whether anyone passes close enough to see how deep the windows are. */
+  const passed = (e: Edge): boolean => {
+    const [x, z] = [(e.a[0] + e.b[0]) / 2 + e.nx, (e.a[1] + e.b[1]) / 2 + e.nz];
+    const reach = PASSED + e.length / 2;
+    return e === front || city.streetsNear(x, z, reach + 4).some((s) => {
+      const q = nearestOn(s, x, z);
+      return s.level === 0 && q.distance < reach && (q.x - x) * e.nx + (q.z - z) * e.nz > 0;
+    });
+  };
+
   edges.forEach((edge, i) => {
     const f = new Face(mesh, ...(here([edge.a, edge.b]) as [P, P]));
     const from = Math.max(bottom, edge.hidden);
@@ -98,7 +113,7 @@ export function pavilion(block: Block, site: Site): boolean {
       f.flat(0, f.length, from, eaves, 0, wall);
       return;
     }
-    side(f, f.on(details), i, edge === front);
+    side(f, f.on(details), i, edge === front, passed(edge));
     if (edge !== front || f.length < 6.5) return;
     // Planters on both sides of the door, where nobody rides.
     for (const t of [-2.3, 2.3]) {
@@ -113,7 +128,7 @@ export function pavilion(block: Block, site: Site): boolean {
   return true;
 
   /** One wall with a window in every bay. On the front, the middle bay holds the door. */
-  function side(f: Face, fine: Face, i: number, entry: boolean): void {
+  function side(f: Face, fine: Face, i: number, entry: boolean, near: boolean): void {
     const l = f.length;
     const design = { bungalow: { bay: 3.2, wide: 2.2, low: 0.15, high: 2.7 }, cafe: { bay: 2.6, wide: 2.42, low: 0.12, high: 9 }, club: { bay: 3, wide: 1.5, low: 0.85, high: 2.35 }, store: { bay: 3.6, wide: 2, low: 0.95, high: 2.45 } }[style];
     // An odd number of bays on the front, so that the door has one of its own.
@@ -122,30 +137,49 @@ export function pavilion(block: Block, site: Site): boolean {
     const bay = l / bays;
     const high = Math.min(ground + design.high, eaves - 0.22);
     const wide = style === 'cafe' ? bay - 0.18 : Math.min(design.wide, bay - 0.7);
-    const deep = style === 'bungalow' ? 0.5 : 0.16;
+    const deep = !near ? -FLAT : style === 'bungalow' ? 0.5 : 0.16;
+    /** The wall under and over a row of windows is in one piece. */
+    let row: [from: number, to: number] | null = null;
+    const close = (): void => {
+      if (!row) return;
+      if (near) {
+        f.flat(...row, bottom, ground + design.low, 0, wall);
+        f.flat(...row, high, eaves, 0, wall);
+      } else f.flat(...row, bottom, eaves, 0, wall);
+      row = null;
+    };
     for (let k = 0; k < bays; k++) {
       const [from, to] = [k * bay, (k + 1) * bay];
       const n = (seed >>> (k % 9)) + k * 5 + i * 3;
       const isDoor = entry && k === (bays - 1) / 2;
       // Some bays of a café are slatted timber.
       if (style === 'cafe' && !isDoor && (n % 4 === 1 || !entry && n % 4 === 2)) {
+        close();
         f.flat(from, to, bottom, eaves, 0, DARK_TIMBER);
-        const slats = Math.max(4, Math.round(bay / 0.2));
-        for (let q = 0; q < slats; q++) fine.block(from + (bay * (q + 0.2)) / slats, from + (bay * (q + 0.75)) / slats, ground + 0.1, eaves, 0, 0.06, TIMBER);
+        const slats = Math.max(4, Math.round(bay / 0.24));
+        for (let q = 0; q < slats; q++) fine.post(from + (bay * (q + 0.2)) / slats, from + (bay * (q + 0.75)) / slats, ground + 0.1, eaves, 0, 0.06, TIMBER);
         continue;
       }
       const low = ground + (isDoor ? 0.08 : design.low);
       const w = isDoor && style !== 'bungalow' && style !== 'cafe' ? Math.min(1.7, bay - 0.5) : wide;
-      const arch = style === 'bungalow';
-      f.storey(bottom, eaves, { bays: 1, from, to, wide: w, low, high, deep, wall, glass: null, arch });
+      if (isDoor) {
+        close();
+        f.flat(from, to, bottom, low, 0, wall);
+        f.flat(from, to, high, eaves, 0, wall);
+      } else row = [row?.[0] ?? from, to];
+      if (near) opening(f, fine, from, to, Math.min(w, bay * 0.86), low, high, deep, style === 'bungalow');
       const [u0, u1] = [(from + to) / 2 - Math.min(w, bay * 0.86) / 2, (from + to) / 2 + Math.min(w, bay * 0.86) / 2];
       if (isDoor) doors(f, fine, u0, u1, low, high, -deep, wood, style === 'cafe' ? BLACK : WHITE);
       else window(f, fine, u0, u1, low, high, -deep, n);
     }
+    close();
     // A plinth, and a board under the eaves. The plinth stops at the door.
     const step = entry ? [[0, l / 2 - bay / 2], [l / 2 + bay / 2, l]] : [[0, l]];
-    for (const [a, b] of step) f.block(a!, b!, bottom, ground + 0.12, 0, 0.05, STONE);
-    if (!flat) f.block(0, l, eaves - 0.16, eaves, 0, 0.07, WHITE);
+    for (const [a, b] of step) {
+      f.flat(a!, b!, bottom, ground + 0.12, 0.05, STONE);
+      fine.mesh.panel(fine.at(a!, ground + 0.12, 0.05), fine.at(b!, ground + 0.12, 0.05), fine.at(b!, ground + 0.12, 0), fine.at(a!, ground + 0.12, 0), STONE);
+    }
+    if (!flat) shelf(f, 0, l, eaves - 0.16, eaves, 0.07, WHITE);
     if (entry && style !== 'cafe') for (const t of [-1, 1]) lamp(fine, l / 2 + t * (Math.min(wide, 2.2) / 2 + 0.28), ground + 2);
   }
   function window(f: Face, fine: Face, u0: number, u1: number, low: number, high: number, back: number, n: number): void {
@@ -153,20 +187,50 @@ export function pavilion(block: Block, site: Site): boolean {
     if (style === 'bungalow') return glazing(f, fine, u0, u1, low, high, back, wood, 4, 3, n);
     if (style === 'store') {
       glazing(f, fine, u0, u1, low, high, back, WHITE, 3, 2, n);
-      f.block(u0 - 0.2, u1 + 0.2, high, high + 0.2, 0, 0.05, STONE);
-      f.block(u0 - 0.1, u1 + 0.1, low - 0.12, low, 0, 0.1, STONE);
+      shelf(f, u0 - 0.2, u1 + 0.2, high, high + 0.2, 0.05, STONE);
+      shelf(fine, u0 - 0.1, u1 + 0.1, low - 0.12, low, 0.1, STONE);
       return;
     }
     glazing(f, fine, u0, u1, low, high, back, WHITE, 2, 1, n);
     // Shutters folded back against the wall, and a concrete hood that keeps the sun off.
     const leaf = Math.min(0.62, (u1 - u0) / 2);
     for (const a of [u0 - leaf - 0.03, u1 + 0.03]) {
-      f.block(a, a + leaf, low, high, 0, 0.05, shutter);
-      for (let y = low + 0.14; y < high - 0.16; y += 0.11) fine.flat(a + 0.08, a + leaf - 0.08, y, y + 0.05, 0.056, shade);
+      f.flat(a, a + leaf, low, high, 0.05, shutter);
+      if (back < 0) for (let y = low + 0.14; y < high - 0.16; y += 0.15) fine.flat(a + 0.08, a + leaf - 0.08, y, y + 0.07, 0.056, shade);
     }
-    f.block(u0 - 0.15, u1 + 0.15, high + 0.08, high + 0.16, 0, 0.55, WHITE);
-    f.block(u0 - 0.08, u1 + 0.08, low - 0.08, low, 0, 0.1, WHITE);
+    shelf(f, u0 - 0.15, u1 + 0.15, high + 0.08, high + 0.16, 0.55, WHITE);
+    const h = (u: number, y: number, o: number) => fine.at(u, y, o);
+    const [a, b, y0, y1] = [u0 - 0.15, u1 + 0.15, high + 0.08, high + 0.16];
+    fine.mesh.panel(h(a, y1, 0.55), h(b, y1, 0.55), h(b, y1, 0), h(a, y1, 0), WHITE);
+    fine.mesh.panel(h(a, y0, 0), h(a, y0, 0.55), h(a, y1, 0.55), h(a, y1, 0), WHITE);
+    fine.mesh.panel(h(b, y0, 0.55), h(b, y0, 0), h(b, y1, 0), h(b, y1, 0.55), WHITE);
+    shelf(fine, u0 - 0.08, u1 + 0.08, low - 0.08, low, 0.1, WHITE);
   }
+
+  /** The wall beside one door or window. The sides of the hole are among the details. */
+  function opening(f: Face, fine: Face, from: number, to: number, w: number, low: number, high: number, deep: number, arch: boolean): void {
+    const [u0, u1] = [(from + to) / 2 - w / 2, (from + to) / 2 + w / 2];
+    f.flat(from, u0, low, high, 0, wall);
+    f.flat(u1, to, low, high, 0, wall);
+    const spring = arch ? high - w / 2 : high;
+    const p = (u: number, y: number, inside: boolean) => fine.at(u, y, inside ? -deep : 0);
+    fine.mesh.panel(p(u0, low, false), p(u1, low, false), p(u1, low, true), p(u0, low, true), wall);
+    fine.mesh.panel(p(u0, low, false), p(u0, low, true), p(u0, spring, true), p(u0, spring, false), wall);
+    fine.mesh.panel(p(u1, low, true), p(u1, low, false), p(u1, spring, false), p(u1, spring, true), wall);
+    const n = arch ? 6 : 1;
+    const round = (k: number): P => (arch ? [(u0 + u1) / 2 - Math.cos((Math.PI * k) / n) * (w / 2), spring + Math.sin((Math.PI * k) / n) * (w / 2)] : [k ? u1 : u0, high]);
+    for (let k = 0; k < n; k++) {
+      const [[ua, ya], [ub, yb]] = [round(k), round(k + 1)];
+      if (arch) f.mesh.panel(f.at(ua, ya), f.at(ub, yb), f.at(ub, high), f.at(ua, high), wall);
+      fine.mesh.panel(p(ua, ya, true), p(ub, yb, true), p(ub, yb, false), p(ua, ya, false), wall);
+    }
+  }
+}
+
+/** Something thin that stands out from the wall: its front and its underside. */
+function shelf(f: Face, u0: number, u1: number, y0: number, y1: number, out: number, paint: Paint): void {
+  f.flat(u0, u1, y0, y1, out, paint);
+  f.mesh.panel(f.at(u0, y0, 0), f.at(u1, y0, 0), f.at(u1, y0, out), f.at(u0, y0, out), paint);
 }
 
 /** The same colour in shade. */

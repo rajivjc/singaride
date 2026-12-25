@@ -1,0 +1,3356 @@
+{
+  "street": "New Bridge Road",
+  "notes": [
+    "One way to the south-west, four to five lanes, with black and white kerbs and red brick pavements on the south-east side. Royal palms and flower beds behind the kerb between Kreta Ayer Road and Keong Saik Road, small street trees and red ixora hedges further on.",
+    "Between New Bridge Road and Eu Tong Sen Street lies a strip of lawn with trees, hedges and a green railing, and south of Upper Pickering Street an open concrete canal with a pale railing.",
+    "The walkway Garden Bridge near Pagoda Street has dark red columns, blue-green beams, a white railing with flowers and small pavilions with green tiles. It belongs to the bridges.",
+    "The two houses south-west of 9173db0b, one with a red tiled roof and one in green and yellow with a date board, are missing on the map."
+  ],
+  "buildings": {
+    "9173db0b": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White, three storeys, with black ledges, a wide window with a black iron balcony, a low long window above and a red awning. The first of two that share the awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1198/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1200/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dddddc",
+          "trim": "#2f3a40",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#b5283a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#dddddc",
+          "trim": "#dddddc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#dddddc"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f3a40"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e3289797": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White, three storeys, the second of the pair with black ledges, balconies and one long red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1198/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1196/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dddddc",
+          "trim": "#2f3a40",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#b5283a"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#dddddc",
+          "trim": "#dddddc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#dddddc"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f3a40"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5ad0495d": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White, three storeys, with black ledges, a balcony and a dark green awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1196/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dddddc",
+          "trim": "#2f3a40",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#1f5a45"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#2f3a40",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#dddddc",
+          "trim": "#dddddc",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#dddddc"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#2f3a40"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f1ec543d": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Mint green, three storeys, with a green balcony, white mouldings and a maroon awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1196/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1194/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#aedccb",
+          "trim": "#4a9d87",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#7d2230"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#4a9d87",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#4a9d87",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#aedccb",
+          "trim": "#aedccb",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#aedccb"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#4a9d87"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a942bde0": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Cream yellow, three storeys, with a tall window over a balcony and a dark blue awning. The first of a pair.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1196/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1194/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecdfb4",
+          "trim": "#d9c993",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#28406b"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#d9c993",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#d9c993",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#ecdfb4",
+          "trim": "#ecdfb4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#ecdfb4"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9c993"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4b1bef36": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Cream yellow, three storeys, the second of the pair, with a dark blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1196/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1194/track-info"
+      ],
+      "height": 13.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ecdfb4",
+          "trim": "#d9c993",
+          "glass": "#5b666b",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.2,
+              "wall": "#28406b"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.25,
+                "colour": "#d9c993",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#d9c993",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#ecdfb4",
+          "trim": "#ecdfb4",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#ecdfb4"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9c993"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7f22fe77": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Weathered old white plaster with a rounded bay on the first floor, red window frames, stone-like joints and a closed roller shutter below.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1194/track-info"
+      ],
+      "height": 13.2,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#cfcac0",
+          "trim": "#a93a36",
+          "glass": "#6a4a48",
+          "bay": 1.95,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shutters",
+              "trim": "#8f8c86",
+              "wall": "#a5a19a"
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#cfcac0",
+          "trim": "#cfcac0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fe8bb360": {
+      "address": "New Bridge Road, south-east side",
+      "front": "The cream corner house by Smith Street: two storeys, dark brown shutters, a dark green awning and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1162/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6ddd0",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#1f6b55"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5d3a32"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e6ddd0",
+          "trim": "#e6ddd0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c1720b13": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Cream, two storeys, with dark brown shutters, a dark green awning and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1162/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1159/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6ddd0",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#1f6b55"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5d3a32"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e6ddd0",
+          "trim": "#e6ddd0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "54492faf": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Cream, two storeys, with dark brown shutters and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1159/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1162/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6ddd0",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#1f6b55"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5d3a32"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e6ddd0",
+          "trim": "#e6ddd0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "60d40b38": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White, two storeys, with dark green shutters under small green boards with gold characters, grey roller shutters and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1159/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eceeec",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shutters"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#1f5b48"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#eceeec",
+          "trim": "#eceeec",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2c4ba5bb": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White, two storeys, with dark green shutters under small green boards with gold characters, grey roller shutters and a tiled roof. The twin of its neighbour.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1159/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#eceeec",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shutters"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#1f5b48"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#eceeec",
+          "trim": "#eceeec",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "47e1739c": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Orange, two storeys, with white shutters, an orange awning and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1159/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1157/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e8862f",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#e07a2a"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#efe6d8"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e8862f",
+          "trim": "#e8862f",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a1280bc5": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Grey-cream, two storeys, with red-brown shutters, a blue-green awning and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1157/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d9cdbd",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#2c7f78"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#6b2f2c"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#d9cdbd",
+          "trim": "#d9cdbd",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c631b5a0": {
+      "address": "New Bridge Road, south-east side",
+      "front": "The grey-cream corner house by Temple Street: two storeys, red-brown shutters, a dark red awning and a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1157/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1155/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d9cdbd",
+          "trim": "#d8d2c6",
+          "glass": "#4d3f3a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5b2228"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#6b2f2c"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#d9cdbd",
+          "trim": "#d9cdbd",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "939c6378": {
+      "name": "Lucky Chinatown",
+      "address": "211 New Bridge Road",
+      "front": "White, five storeys, with a hipped roof in red-brown tiles: windows between bright red upright panels on two storeys, low windows with grey slats at the top, and a brown stone ground floor with shops behind square pillars. The Chinese gate with green tiles in front is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/5021/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1152/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1155/track-info"
+      ],
+      "height": 23.7,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e9eaea",
+          "trim": "#f1f2f2",
+          "glass": "#5f7f86",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "shops",
+              "wall": "#9b7d6e"
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#a98c7d"
+            },
+            {
+              "height": 4.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.7,
+                "high": 3.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "shutters": "#d8342f"
+            },
+            {
+              "height": 3.0,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.5,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#a8513f"
+      }
+    },
+    "b62aff2c": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White with orange lines, three storeys, round-topped windows with white shutters, at the corner of the covered part of Pagoda Street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1148/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1146/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#f0efec",
+          "trim": "#ee8b2c",
+          "glass": "#4d4644",
+          "bay": 2.35,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5a2d22"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#e6eef2",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#ee8b2c",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e6eef2"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#f0efec",
+          "trim": "#f0efec",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "30664b62": {
+      "address": "New Bridge Road, south-east side",
+      "front": "White with orange lines, three storeys, round-topped windows with white shutters. The twin of its neighbour.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1148/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1146/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#f0efec",
+          "trim": "#ee8b2c",
+          "glass": "#4d4644",
+          "bay": 2.35,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5a2d22"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#e6eef2",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#ee8b2c",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e6eef2"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#f0efec",
+          "trim": "#f0efec",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3d7254fd": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Bright red, three storeys, with yellow shutters, round-topped on the first floor, and a red awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1146/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1148/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#c42f42",
+          "trim": "#a52637",
+          "glass": "#4d4644",
+          "bay": 2.35,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#c3263a"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#e3c62f",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#a52637",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e3c62f"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#c42f42",
+          "trim": "#c42f42",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "79a922f4": {
+      "address": "New Bridge Road, south-east side",
+      "front": "Cream, three storeys, with raspberry red shutters, round-topped on the first floor, and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1146/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ddd3bf",
+          "trim": "#cbbfa8",
+          "glass": "#4d4644",
+          "bay": 2.35,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#2c1c1c"
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.4,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#a82f4e",
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "colour": "#cbbfa8",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#a82f4e"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#ddd3bf",
+          "trim": "#ddd3bf",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "358664b2": {
+      "address": "New Bridge Road, south-east side",
+      "front": "The long corner block of 1941 by Mosque Street: three storeys in bands of cream and dark brown, long rows of small dark windows, a rounded corner and wide dark red awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/664/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1146/track-info",
+        "2023-07 https://kartaview.org/details/8334313/5009/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dccdb2",
+          "trim": "#6b4a40",
+          "glass": "#3f474a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "canopy": 2.4,
+              "wall": "#7a2a30"
+            },
+            {
+              "height": 2.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "wall": "#6b4a40"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            },
+            {
+              "height": 2.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "wall": "#6b4a40"
+            },
+            {
+              "height": 1.0,
+              "kind": "blank"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#dccdb2",
+          "trim": "#dccdb2",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6716c3da": {
+      "address": "New Bridge Road, by Mosque Street",
+      "front": "The white corner block by Mosque Street: four storeys, small windows with white shutters in pairs, round-topped ones in the middle, thin mouldings, and round arches with red awnings at the street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/5009/track-info",
+        "2023-07 https://kartaview.org/details/8339385/661/track-info",
+        "2023-04 https://kartaview.org/details/8338729/6852/track-info"
+      ],
+      "height": 16.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#eeeeec",
+          "trim": "#f6f6f4",
+          "glass": "#59605f",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 1.8,
+              "bay": 4.2
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#f4f4f1"
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#f4f4f1"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#f4f4f1"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.3,
+          "colour": "#f6f6f4"
+        },
+        "parapet": {
+          "high": 0.8,
+          "colour": "#eeeeec"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "597702c2": {
+      "address": "New Bridge Road, by Mosque Street",
+      "front": "The second half of the white block, with the same small white shutters in pairs, round arches and red awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/5009/track-info",
+        "2023-07 https://kartaview.org/details/8339385/661/track-info",
+        "2023-04 https://kartaview.org/details/8338729/6852/track-info"
+      ],
+      "height": 16.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#eeeeec",
+          "trim": "#f6f6f4",
+          "glass": "#59605f",
+          "bay": 2.1,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "back": "lobby",
+              "deep": 1.8,
+              "bay": 4.2
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#f4f4f1"
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "shutters": "#f4f4f1"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#f4f4f1"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.3,
+          "colour": "#f6f6f4"
+        },
+        "parapet": {
+          "high": 0.8,
+          "colour": "#eeeeec"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2d5e0858": {
+      "address": "New Bridge Road, by Hongkong Street",
+      "front": "White panels with a front of dark blue glass, five storeys, cut by white steps with narrow upright windows, over a closed white base with a dark green glass door.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/732/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5377/track-info"
+      ],
+      "height": 20,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e3e5e7",
+          "trim": "#eef0f1",
+          "glass": "#2f4f86",
+          "bay": 4.6,
+          "finish": "tiles",
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#eef0f1"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ed8e3f52": {
+      "address": "New Bridge Road, by Hongkong Street",
+      "front": "Dark blue-grey, five storeys, with long low dark windows in two bays and black shop fronts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/730/track-info",
+        "2023-07 https://kartaview.org/details/8334313/729/track-info"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#5d6972",
+          "trim": "#4b555d",
+          "glass": "#26323c",
+          "bay": 4.9,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#23262a"
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c078b6e1": {
+      "name": "Jayleen Clarke Quay Hotel",
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "Terracotta orange between cream pillars, four storeys, with two white windows of many panes on each and low slats under them.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/727/track-info"
+      ],
+      "height": 16.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#b9653f",
+          "trim": "#eee4cc",
+          "glass": "#7a8a8e",
+          "bay": 3.2,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.2,
+            "colour": "#eee4cc",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9cfba"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.8,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.3,
+                "colour": "#eee4cc",
+                "at": "sill"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#b9653f",
+          "trim": "#b9653f",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "1063a40c": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "Grey plaster, four storeys, with one tall field of small square dark panes from the first floor to the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/727/track-info"
+      ],
+      "height": 15.8,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a9a8a6",
+          "trim": "#c2c1be",
+          "glass": "#3f4a52",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8f8f8d"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                5,
+                3
+              ],
+              "ends": [
+                1.3,
+                1.3
+              ]
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#a9a8a6",
+          "trim": "#a9a8a6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "53d7bbc8": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "White, four storeys, with four upright openings in a deep white grid on each storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/727/track-info"
+      ],
+      "height": 15.8,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e9e9e6",
+          "trim": "#f3f3f1",
+          "glass": "#4f5a5c",
+          "bay": 1.35,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#5a3b30"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.5,
+                "sill": 0.6
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.35
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e9e9e6",
+          "trim": "#e9e9e6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.3
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "c2fb234c": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "Pale grey, four storeys, with one long framed window of many panes on each storey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/727/track-info",
+        "2023-07 https://kartaview.org/details/8334313/726/track-info"
+      ],
+      "height": 15.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#c4c2bd",
+          "trim": "#8b8078",
+          "glass": "#6f7d80",
+          "bay": 5.2,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#54443c"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#8b8078",
+                "at": "top"
+              }
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#c4c2bd",
+          "trim": "#c4c2bd",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "b33af9e0": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "White, four storeys, with dark framed windows in pairs, a dark slab over the second floor and a dark glass storey under a flat roof on top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/726/track-info",
+        "2023-07 https://kartaview.org/details/8334313/102/track-info"
+      ],
+      "height": 16.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e5e0",
+          "trim": "#3f4447",
+          "glass": "#41494c",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#5a2a26"
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.1,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.1,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.2,
+                "colour": "#3f4447",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.3,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.4
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "wall": "#4a5053"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#e6e5e0",
+          "trim": "#e6e5e0",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#3f4447"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2d2dc927": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "White with bright red lines and a red upright stripe, three storeys and a grey one on top, with two dark windows on each and a turquoise shop board.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/726/track-info",
+        "2023-07 https://kartaview.org/details/8334313/102/track-info"
+      ],
+      "height": 15.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#ebeae6",
+          "trim": "#c8283c",
+          "glass": "#39434a",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#2ba7a2"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "colour": "#c8283c",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.35,
+                "colour": "#c8283c",
+                "at": "top"
+              }
+            },
+            {
+              "height": 2.9,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "wall": "#6d747a"
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#ebeae6",
+          "trim": "#ebeae6",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.5
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "cf6b1643": {
+      "address": "New Bridge Road, by Carpenter Street",
+      "front": "Weathered white plaster with dark stains, three storeys and a row of dark windows under a worn roof edge with plants growing on it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/102/track-info",
+        "2023-07 https://kartaview.org/details/8334313/726/track-info"
+      ],
+      "height": 14.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#cfccc3",
+          "trim": "#b9b5aa",
+          "glass": "#454e50",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8b867c"
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 2.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ],
+          "faces": "New Bridge Road"
+        },
+        {
+          "wall": "#cfccc3",
+          "trim": "#cfccc3",
+          "glass": "#7f8a8e",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.2,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.7
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a3ff9b7c": {
+      "name": "Chinatown Point",
+      "address": "133 New Bridge Road",
+      "front": "A shopping centre in beige and pink-tan stone, about six storeys high, cut by tall gold-beige ribs that rise over the roof edge, with large pale panels, blue-green glass between the ribs in places, and shops behind pillars at the street. The round glass roof over the corner is not drawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/461/track-info",
+        "2023-07 https://kartaview.org/details/8334313/4998/track-info",
+        "2023-07 https://kartaview.org/details/8334313/455/track-info"
+      ],
+      "height": 28,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#dcc3ae",
+          "trim": "#c9b89c",
+          "glass": "#5f8a90",
+          "bay": 6.2,
+          "ribs": {
+            "wide": 0.9,
+            "out": 0.9,
+            "colour": "#b9a784",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "shops",
+              "bay": 6.2
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 2.6,
+                "sill": 0.5
+              },
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#b48f78"
+            },
+            {
+              "height": 4.0,
+              "times": 4,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.05,
+                "high": 0.1,
+                "colour": "#bfa389",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "podium": 28,
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.5,
+          "colour": "#b9a784"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "07acc9df": {
+      "name": "Chinatown Point, the tower",
+      "address": "133 New Bridge Road",
+      "front": "The office tower: white, with broad fields of blue glass in the middle of each side and small square windows at the edges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/883/track-info",
+        "2023-07 https://kartaview.org/details/8334313/5000/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1908/track-info"
+      ],
+      "height": 118,
+      "floors": 25,
+      "design": [
+        {
+          "wall": "#e2e5e8",
+          "trim": "#d3d8dc",
+          "glass": "#2f5fa8",
+          "bay": 3.6,
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.25,
+            "colour": "#e2e5e8",
+            "every": 3
+          },
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 26,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "21d4e4e4": {
+      "name": "Chinatown Point, the tower",
+      "front": "The map has the tower twice. The other one, 07acc9df, is drawn.",
+      "known": {
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/883/track-info"
+      ],
+      "hide": true
+    },
+    "14d797c3": {
+      "name": "One Upper Pickering",
+      "address": "1 Upper Pickering Street",
+      "front": "Dark layers like worn rock, about six open storeys, with thick plants hanging over the edge of each, behind a row of trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5118/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1931/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6441/track-info"
+      ],
+      "height": 26,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#6e665c",
+          "trim": "#5b544c",
+          "glass": "#2d3230",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 6.0,
+              "kind": "lobby"
+            },
+            {
+              "height": 4.0,
+              "times": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.0,
+                "sill": 1.3
+              },
+              "ledge": {
+                "out": 1.1,
+                "high": 0.9,
+                "colour": "#4b6a35",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7c25b6be": {
+      "name": "One Upper Pickering, the office block",
+      "address": "1 Upper Pickering Street",
+      "front": "A block of pale blue-green glass with thin upright lines, standing on tall columns over the green terraces.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339081/5118/track-info",
+        "2023-04 https://kartaview.org/details/8339081/5122/track-info"
+      ],
+      "height": 89,
+      "floors": 15,
+      "design": [
+        {
+          "wall": "#8fa9b0",
+          "trim": "#b4c4c8",
+          "glass": "#6f95a3",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 15,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "base": 33.6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

@@ -1,0 +1,4321 @@
+{
+  "street": "North Canal Road",
+  "notes": [
+    "West of South Bridge Road two one-way roads run side by side, with parked cars and planted bays with one tree each along the houses. Behind the kerb are red brick pavements. Black and white kerbs stand at the corners.",
+    "Between South Bridge Road and Circular Road the middle of the road is a long strip of grass and shrubs with big rain trees, and the houses on the north side stand behind a second row of trees and parked cars.",
+    "At the south-east corner with South Bridge Road an office in a silver metal grid stands on tall round columns over a round hall of green glass. It has its own model elsewhere or is still to be written.",
+    "Lorong Telok is one lane with parked cars on both sides, small trees in the pavement, and tables under awnings along the west side."
+  ],
+  "buildings": {
+    "7e7a8daa": {
+      "address": "Corner of North Canal Road and Lorong Telok",
+      "front": "An old cream corner house of two storeys. Its long side to Lorong Telok has small brown shuttered windows far apart under a deep tiled roof, and a long dark green awning over tables behind pots and hedges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1007/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1009/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1006/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ece8df",
+          "trim": "#5a3b2c",
+          "glass": "#4a3a30",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4038"
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.1,
+                "sill": 1.4
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#5a3b2c"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "673d6bd1": {
+      "address": "West side of Lorong Telok",
+      "front": "White and grey, two storeys, with two tall salmon pink shuttered doors between flat pilasters and a striped awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1011/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#c5c9ca",
+          "glass": "#dd9478",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#51403a"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.5,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "e773c2aa": {
+      "address": "West side of Lorong Telok",
+      "front": "White and grey, two storeys, with two tall orange-brown shuttered doors and a blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1011/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#c5c9ca",
+          "glass": "#c8703f",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#2c3f73"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.5,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "77aa535c": {
+      "address": "West side of Lorong Telok",
+      "front": "White, three storeys: two pairs of orange shutters, and above them an open terrace behind a white pierced balustrade under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info"
+      ],
+      "height": 12.2,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ebebe8",
+          "trim": "#dfe0de",
+          "glass": "#c97a35",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4d2d25"
+            },
+            {
+              "height": 3.9,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.1,
+              "kind": "balconies",
+              "deep": 1.6
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bbeb7e0b": {
+      "address": "West side of Lorong Telok",
+      "front": "White and plain, three storeys, with one low wide window in green frames on each upper storey, a row of pierced blocks above it, and brown parasols in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info"
+      ],
+      "height": 13.0,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e6e2",
+          "trim": "#4f8a7c",
+          "glass": "#5d7a76",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4d2d25"
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                7,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "dfabab24": {
+      "address": "West side of Lorong Telok",
+      "front": "Cream, three storeys, with three narrow windows in teal frames and a small green tiled roof under them.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e1d3",
+          "trim": "#2f7f78",
+          "glass": "#2f7f78",
+          "bay": 1.55,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4d2d25"
+            },
+            {
+              "height": 0.4,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d7d208b8": {
+      "address": "West side of Lorong Telok",
+      "front": "Brown, three storeys, with three cream shuttered windows with round tops on each upper storey and small green tiled roofs between.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1015/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#7b5947",
+          "trim": "#e4d9c0",
+          "glass": "#f1e6cc",
+          "bay": 1.55,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4d2d25"
+            },
+            {
+              "height": 0.4,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fa0a1b98": {
+      "address": "West side of Lorong Telok",
+      "front": "White, two storeys, with two tall wine-red shuttered doors.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1015/track-info"
+      ],
+      "height": 8.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebebea",
+          "trim": "#8d3a5a",
+          "glass": "#8d3a5a",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a492f2c8": {
+      "address": "West side of Lorong Telok",
+      "front": "White, two storeys, with two small windows in wine-red frames with open shutters, and brown timber doors below.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1015/track-info"
+      ],
+      "height": 8.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebebea",
+          "trim": "#8d3a5a",
+          "glass": "#8a93a0",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#7a4a2c",
+              "trim": "#ebebea",
+              "bay": 4.4
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.3,
+                "sill": 1.5
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "shutters": "#8d3a5a"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f19279bf": {
+      "address": "West side of Lorong Telok",
+      "front": "White, two storeys, with one long band of windows of small purple-grey panes under a white ledge and an ochre pier at the door.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1015/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1018/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ececea",
+          "trim": "#8f6a86",
+          "glass": "#8b8fa0",
+          "bay": 4.9,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#b9853e",
+              "trim": "#ececea",
+              "bay": 4.9
+            },
+            {
+              "height": 4.4,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 4.2,
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "panes": [
+                8,
+                3
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#ececea",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "83c73f92": {
+      "address": "West side of Lorong Telok",
+      "front": "White, four storeys, with one wide window of small panes on each upper storey, bands of plain wall between them and a scalloped green awning over potted plants.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1018/track-info",
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e4e5e2",
+          "trim": "#d8dad6",
+          "glass": "#76868a",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#355c4a"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "panes": [
+                7,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "370ee983": {
+      "address": "West side of Lorong Telok",
+      "front": "White, three storeys, with narrow windows with black shutters on each upper storey, a green tiled roof between them and a scalloped green awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1018/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e2e3e0",
+          "trim": "#3a3a3a",
+          "glass": "#3a3f42",
+          "bay": 1.6,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#355c4a"
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5f6f5a15": {
+      "address": "West side of Lorong Telok",
+      "front": "White, three storeys, with a white grid of small panes in one wide window on each upper storey and folding metal doors under a deep covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1020/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1018/track-info",
+        "2023-07 https://kartaview.org/details/8334313/906/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfddd6",
+          "trim": "#eceae4",
+          "glass": "#4a5357",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#6e6a64",
+              "trim": "#dfddd6",
+              "bay": 4.8
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                8,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.2,
+          "colour": "#8f8c86"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ae824e01": {
+      "address": "West side of Lorong Telok",
+      "front": "Half of a wide pale grey front of two storeys. One band of black windows with white bars runs across both halves in a thick brown-red frame, with a row of pierced white blocks above it. Below, a glass shop front under a white board.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1020/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dcdad3",
+          "trim": "#ecebe6",
+          "glass": "#2b3134",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#e6e6e4"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank"
+            },
+            {
+              "height": 2.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.3
+              },
+              "panes": [
+                7,
+                1
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#6d4540",
+                "at": "top"
+              }
+            },
+            {
+              "height": 1.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.2,
+          "colour": "#6d4540"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "37e78c20": {
+      "address": "West side of Lorong Telok",
+      "front": "Half of a wide pale grey front of two storeys. One band of black windows with white bars runs across both halves in a thick brown-red frame, with a row of pierced white blocks above it. Below, a green awning over a dark deck and lilac piers.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1020/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dcdad3",
+          "trim": "#ecebe6",
+          "glass": "#2b3134",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#c9a9c4"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank"
+            },
+            {
+              "height": 2.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.3
+              },
+              "panes": [
+                7,
+                1
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#6d4540",
+                "at": "top"
+              }
+            },
+            {
+              "height": 1.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.2,
+          "colour": "#6d4540"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "7340c7a3": {
+      "address": "West side of Lorong Telok",
+      "front": "White, two storeys, with three tall windows with dark grey shutters under a tiled roof, a strip of red tiles over the ground floor and a black awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1022/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebebe8",
+          "trim": "#4a4240",
+          "glass": "#4a4240",
+          "bay": 2.0,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#3a3836"
+            },
+            {
+              "height": 0.5,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.9,
+                "high": 0.35,
+                "colour": "#b5583a",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3231"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fbf73626": {
+      "address": "Corner of North Canal Road and Lorong Telok",
+      "front": "Ornate old houses of three storeys. The left one is white with gilded column heads, fluted pilasters and four round-topped windows with blue fanlights. The right one, which turns the corner, is pale grey with grey-green shutters and a small green tiled roof over the covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1009/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1007/track-info",
+        "2023-07 https://kartaview.org/details/8339385/364/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "faces": "Lorong Telok",
+          "wall": "#e2e3e0",
+          "sections": [
+            {
+              "wall": "#e9e8e4",
+              "trim": "#e6e4e0",
+              "glass": "#b5d3ec",
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops",
+                  "wall": "#e4e2dd"
+                },
+                {
+                  "height": 0.5,
+                  "kind": "blank",
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.3,
+                    "colour": "#2f6b52",
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 4.2,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                },
+                {
+                  "height": 4.0,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                }
+              ],
+              "bay": 1.9,
+              "wide": "1/2",
+              "ribs": {
+                "wide": 0.3,
+                "out": 0.18,
+                "colour": "#f1efe9",
+                "every": 1
+              }
+            },
+            {
+              "wall": "#ccd1d0",
+              "trim": "#e6e4e0",
+              "glass": "#dfeae9",
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops",
+                  "wall": "#d9d6d0"
+                },
+                {
+                  "height": 0.5,
+                  "kind": "blank",
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.3,
+                    "colour": "#2f6b52",
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 4.2,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                },
+                {
+                  "height": 4.0,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                }
+              ],
+              "bay": 1.9
+            }
+          ]
+        },
+        {
+          "wall": "#ccd1d0",
+          "trim": "#e6e4e0",
+          "glass": "#dfeae9",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#d9d6d0"
+            },
+            {
+              "height": 0.5,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ],
+          "bay": 1.9
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "db936799": {
+      "address": "North side of North Canal Road",
+      "front": "Pale grey, three storeys, with rows of round-topped windows with grey-green shutters, a small green tiled roof over the covered walk and a red tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/364/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ccd1d0",
+          "trim": "#e6e4e0",
+          "glass": "#dfeae9",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#d9d6d0"
+            },
+            {
+              "height": 0.5,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ],
+          "bay": 1.9
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0ada5ad7": {
+      "address": "East side of Lorong Telok",
+      "front": "Three ornate old houses of three storeys. From left to right: pink with blue-grey shutters, white with mint green round-topped shutters and a dark red board, and white with black shutters and black and white plaster ornaments.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1011/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "faces": "Lorong Telok",
+          "wall": "#e6e3df",
+          "sections": [
+            {
+              "wall": "#e8c9c6",
+              "trim": "#e6e4e0",
+              "glass": "#cdd9ea",
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops",
+                  "wall": "#ecdcd8"
+                },
+                {
+                  "height": 0.5,
+                  "kind": "blank",
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.3,
+                    "colour": "#2f6b52",
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 4.2,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                },
+                {
+                  "height": 4.0,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                }
+              ],
+              "bay": 1.9
+            },
+            {
+              "wall": "#e6e8e4",
+              "trim": "#6fae9a",
+              "glass": "#c5f2e2",
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops",
+                  "wall": "#d9d6d0"
+                },
+                {
+                  "height": 0.5,
+                  "kind": "blank",
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.3,
+                    "colour": "#2f6b52",
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 4.2,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                },
+                {
+                  "height": 4.0,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": true
+                }
+              ],
+              "bay": 1.9
+            },
+            {
+              "wall": "#ebebe9",
+              "trim": "#33363a",
+              "glass": "#33363a",
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops",
+                  "wall": "#d9d6d0"
+                },
+                {
+                  "height": 0.5,
+                  "kind": "blank",
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.3,
+                    "colour": "#2f6b52",
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 4.2,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": false
+                },
+                {
+                  "height": 4.0,
+                  "times": 1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "arch": false
+                }
+              ],
+              "bay": 1.9
+            }
+          ]
+        },
+        {
+          "wall": "#dedbd5",
+          "trim": "#dedbd5",
+          "glass": "#8a9698",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "120d7c28": {
+      "address": "East side of Lorong Telok",
+      "front": "Pink and ornate, three storeys, with pairs of round-topped windows with pale blue-grey shutters, white plaster flowers between them and a green tiled roof over the covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e9cbc8",
+          "trim": "#e6e4e0",
+          "glass": "#d6e4f0",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#ecdcd8"
+            },
+            {
+              "height": 0.5,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ],
+          "bay": 1.9
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "74b6e8bc": {
+      "address": "East side of Lorong Telok",
+      "front": "The pointed end of the pink houses: pink with round-topped shuttered windows to the street, and a plain pale wall to the parking place.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1013/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1015/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e9cbc8",
+          "trim": "#e6e4e0",
+          "glass": "#d6e4f0",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "shops",
+              "wall": "#ecdcd8"
+            },
+            {
+              "height": 0.5,
+              "kind": "blank",
+              "ledge": {
+                "out": 0.8,
+                "high": 0.3,
+                "colour": "#2f6b52",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            },
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            }
+          ],
+          "bay": 1.9
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "025d0232": {
+      "address": "North Canal Road at the lane behind New Bridge Road",
+      "front": "A tall white block. Its narrow end to the lane is a plain white slab. The front has a wide band of small dark panes in a rounded white frame on every storey, over an open ground floor with slanting white piers and dark lattice.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1555/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1557/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1555/track-info"
+      ],
+      "height": 33,
+      "floors": 9,
+      "design": [
+        {
+          "wall": "#e3e5e6",
+          "trim": "#33393d",
+          "glass": "#3e4a52",
+          "bay": 7,
+          "faces": [
+            "North Canal Road"
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns",
+              "deep": 2.5,
+              "back": "wall",
+              "wall": "#2f3437",
+              "trim": "#e3e5e6",
+              "bay": 7
+            },
+            {
+              "height": 3.5,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.1
+              },
+              "panes": [
+                8,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.4,
+                "colour": "#edeff0",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#e6e8e9",
+          "trim": "#e6e8e9",
+          "glass": "#3e4a52",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 33,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bd034df7": {
+      "address": "North Canal Road at the lane behind New Bridge Road",
+      "front": "The low white end of the tall block beside it, with a dark opening. Mostly hidden by a tree.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1555/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#e3e5e6",
+          "trim": "#33393d",
+          "glass": "#3e4a52",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "a4f17e5d": {
+      "address": "North side of North Canal Road",
+      "front": "A very narrow front of teal green glass, set back behind trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1557/track-info"
+      ],
+      "height": 17.5,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#5fa79c",
+          "trim": "#8fc0b6",
+          "glass": "#3d8a80",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#3f4a48",
+              "trim": "#5fa79c",
+              "bay": 4.4
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "652c9b53": {
+      "address": "North side of North Canal Road",
+      "front": "Off-white, five storeys, with six tall narrow windows between thin upright fins on each upper storey, plain bands between, and a tin awning on yellow posts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1557/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1559/track-info"
+      ],
+      "height": 18.0,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e3dfd2",
+          "trim": "#ece8dc",
+          "glass": "#59636a",
+          "bay": 0.95,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "ribs": {
+            "wide": 0.2,
+            "out": 0.5,
+            "colour": "#f4f0e6",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#8c8a86"
+            },
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 0.55,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "ef3b4d0f": {
+      "address": "North side of North Canal Road",
+      "front": "Blue-grey, three storeys and lower than the houses beside it, with one blue window under slats and a yellow board. Half hidden by a tree.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1557/track-info"
+      ],
+      "height": 12.4,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#8d97a5",
+          "trim": "#5f83b5",
+          "glass": "#3f4f66",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4c50"
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#a4adb8",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "71f48643": {
+      "address": "North side of North Canal Road",
+      "front": "Dark red, four storeys, with curved green-edged balconies and red window frames, worn, behind a tree.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1559/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#8c4640",
+          "trim": "#b8473f",
+          "glass": "#4c4a48",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#cfc9c2"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "balconies",
+              "deep": 1.2,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.35,
+                "colour": "#5f8a72"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "48794de9": {
+      "address": "North side of North Canal Road",
+      "front": "Bright yellow, four storeys, with two dark windows under a thick curved yellow ledge on each upper storey, and a dark blue awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1559/track-info"
+      ],
+      "height": 15.2,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e8c053",
+          "trim": "#6b5f3a",
+          "glass": "#4a565c",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#23365c"
+            },
+            {
+              "height": 3.65,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.35,
+                "colour": "#e8c053",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "064d7092": {
+      "address": "North side of North Canal Road",
+      "front": "Pale grey, five storeys, with upright fins, slanting ledges and narrow green-tinted windows between them.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1559/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1561/track-info"
+      ],
+      "height": 18.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#b9bcc0",
+          "trim": "#c9ccd0",
+          "glass": "#4d6660",
+          "bay": 1.3,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "ribs": {
+            "wide": 0.24,
+            "out": 0.6,
+            "colour": "#cdd0d3",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#8e6f62"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#c9ccd0",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f4368bf2": {
+      "address": "North side of North Canal Road",
+      "front": "Beige, five storeys, with pairs of brown-grey windows between thin upright fins, and a long black board over a white ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1561/track-info"
+      ],
+      "height": 18.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cbbba4",
+          "trim": "#b5a48c",
+          "glass": "#665b50",
+          "bay": 1.45,
+          "ends": [
+            0.1,
+            0.1
+          ],
+          "ribs": {
+            "wide": 0.24,
+            "out": 0.6,
+            "colour": "#d8cab4",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank",
+              "wall": "#d8d2cb"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank",
+              "wall": "#1f2022",
+              "sign": 0.5
+            },
+            {
+              "height": 3.55,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#d8cab4",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "31364879": {
+      "address": "North side of North Canal Road",
+      "front": "Pale pink, five storeys, with bands of white-framed windows between thin white upright fins and a closed pink ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1561/track-info"
+      ],
+      "height": 18.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#efcdb8",
+          "trim": "#eceae6",
+          "glass": "#7f8a90",
+          "bay": 1.45,
+          "ends": [
+            0.1,
+            0.1
+          ],
+          "ribs": {
+            "wide": 0.24,
+            "out": 0.6,
+            "colour": "#f0ede8",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.55,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "8ab60431": {
+      "name": "Champion Hotel City",
+      "address": "North side of North Canal Road",
+      "front": "Dark grey, five storeys, with thick upright fins, slanting ledges and blue-grey windows, over a metal board and a glass front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1561/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1563/track-info"
+      ],
+      "height": 18.6,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#6f7880",
+          "trim": "#7d868d",
+          "glass": "#5a6b80",
+          "bay": 1.4,
+          "ends": [
+            0.1,
+            0.1
+          ],
+          "ribs": {
+            "wide": 0.24,
+            "out": 0.6,
+            "colour": "#8b949b",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "lobby",
+              "wall": "#c4c8cb"
+            },
+            {
+              "height": 1.1,
+              "kind": "blank",
+              "wall": "#a9b4bb",
+              "sign": 0.5
+            },
+            {
+              "height": 3.55,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "colour": "#8b949b",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d657653c": {
+      "address": "35 North Canal Road",
+      "front": "Half of a clean off-white front of four storeys: pairs of windows of small black panes under white slats, under a dark ledge on every storey, over a dark covered entrance.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1563/track-info"
+      ],
+      "height": 15.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dcd8d1",
+          "trim": "#2f3335",
+          "glass": "#4a565b",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#33302e",
+              "trim": "#dcd8d1",
+              "bay": 4.4
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fdbb345a": {
+      "address": "35 North Canal Road",
+      "front": "Half of a clean off-white front of four storeys: pairs of windows of small black panes under white slats, under a dark ledge on every storey, over a wide white folding door.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1563/track-info"
+      ],
+      "height": 15.6,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dcd8d1",
+          "trim": "#2f3335",
+          "glass": "#4a565b",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#e6e4df"
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#d3cfc8",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.15,
+                "colour": "#3a3e40",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "110e6af8": {
+      "address": "North side of North Canal Road",
+      "front": "Mint green, four storeys, with a round-cornered balcony at the top, two dark windows a storey, a pale ground floor and an orange awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1563/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1565/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#7fd0b8",
+          "trim": "#e9ebe6",
+          "glass": "#3e4650",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#e2dcd0"
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.2,
+                "colour": "#93dac5",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "balconies",
+              "deep": 1.4,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "colour": "#8fd8c2"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d434a5cb": {
+      "address": "North side of North Canal Road",
+      "front": "White, four storeys, with one wide window of black panes under slats on each upper storey, black Chinese characters at the top and plants on the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1563/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1565/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e7e6",
+          "trim": "#40464a",
+          "glass": "#4c585e",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 2.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#dcdedd"
+            },
+            {
+              "height": 2.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#dcdedd"
+            },
+            {
+              "height": 2.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 1.1,
+              "kind": "louvres",
+              "wall": "#dcdedd"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "12457401": {
+      "address": "North side of North Canal Road",
+      "front": "Light grey, three storeys and a stepped top with raised characters. Two windows of small white panes a storey, over a dark covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1565/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1568/track-info"
+      ],
+      "height": 13.0,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b7bcc2",
+          "trim": "#c8ccd0",
+          "glass": "#6a747a",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#4a4d50",
+              "trim": "#b7bcc2",
+              "bay": 4.4
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.2,
+                "colour": "#c4c8cc",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "0664515e": {
+      "name": "Wing Joo Loong Ginseng Hong",
+      "address": "North side of North Canal Road",
+      "front": "Half of a front of dark grey-green stone slabs, four storeys: pairs of small windows with red-brown frames and green panes, gilded characters over the ground floor, and an open balcony at the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1565/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1568/track-info"
+      ],
+      "height": 16.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#6a6d68",
+          "trim": "#8c4f3f",
+          "glass": "#6fb5a6",
+          "bay": 2.4,
+          "finish": "stone",
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shops",
+              "wall": "#5e615c"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "sign": 0.6
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.3,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#a5a7a5"
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies",
+              "deep": 1.6
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "54b953b1": {
+      "name": "Wing Joo Loong Ginseng Hong",
+      "address": "North side of North Canal Road",
+      "front": "Half of a front of dark grey-green stone slabs, four storeys: pairs of small windows with red-brown frames and green panes, gilded characters over the ground floor, and an open balcony at the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1565/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1568/track-info"
+      ],
+      "height": 16.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#6a6d68",
+          "trim": "#8c4f3f",
+          "glass": "#6fb5a6",
+          "bay": 2.4,
+          "finish": "stone",
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shops",
+              "wall": "#5e615c"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "sign": 0.6
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.3,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#a5a7a5"
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies",
+              "deep": 1.6
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "3726d215": {
+      "name": "Poh Heng Building",
+      "address": "28 North Canal Road",
+      "front": "A modern office of six storeys in dark blue glass with a thin silver grid, over a dark blue stone base with big shop windows, pale stone piers and a long blue board.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1568/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1570/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1570/track-info"
+      ],
+      "height": 23.5,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#4a5a72",
+          "trim": "#8fa0b0",
+          "glass": "#2f4a6b",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#27365c"
+            },
+            {
+              "height": 0.9,
+              "kind": "blank",
+              "wall": "#27365c",
+              "sign": 0.5
+            },
+            {
+              "height": 3.6,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "31af30c5": {
+      "name": "Direct Asia Building",
+      "address": "Corner of North Canal Road and South Bridge Road",
+      "front": "A cream corner block of three storeys with rounded edges: square green-tinted windows with folded red shutters, thin ledges between the storeys, and square openings to a covered walk behind trees and hedges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1570/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1573/track-info",
+        "2023-07 https://kartaview.org/details/8339385/374/track-info",
+        "2023-07 https://kartaview.org/details/8339385/1570/track-info"
+      ],
+      "height": 14.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e9e1cd",
+          "trim": "#efe8d6",
+          "glass": "#4a7a72",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#8d8474",
+              "trim": "#e9e1cd",
+              "bay": 4.4
+            },
+            {
+              "height": 4.6,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.0,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "shutters": "#8f3a34",
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#f1ebdc",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.8
+        },
+        "cornice": {
+          "out": 0.35,
+          "high": 0.25,
+          "colour": "#f1ebdc"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "07997916": {
+      "address": "22 North Canal Road, corner of South Bridge Road",
+      "front": "A white old building of three high storeys under a wide low gable. The long side to North Canal Road is nearly plain, with a few black windows of small panes, four across and three rows high, and a flat stair tower at its right end. The front to South Bridge Road has a stepped top and an arched covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/1573/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1058/track-info",
+        "2023-07 https://kartaview.org/details/8339385/374/track-info",
+        "2023-07 https://kartaview.org/details/8339385/371/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1059/track-info"
+      ],
+      "height": 17.9,
+      "floors": 3,
+      "design": [
+        {
+          "faces": "North Canal Road",
+          "wall": "#eceeee",
+          "trim": "#25292b",
+          "glass": "#5b686d",
+          "sections": [
+            {
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 5.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.5,
+                    "high": 2.4,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.4,
+                    "high": 2.0,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    3,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 1.0,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 6,
+              "out": 0.3,
+              "wall": "#e6e8e8",
+              "floors": [
+                {
+                  "height": 5.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 9.3,
+                  "kind": "blank"
+                }
+              ],
+              "bay": 6
+            }
+          ]
+        },
+        {
+          "wall": "#eceeee",
+          "trim": "#25292b",
+          "glass": "#5b686d",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#dfe1e1",
+              "arch": true,
+              "trim": "#eceeee",
+              "bay": 4.4
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.0,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ]
+            },
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.0,
+                "sill": 1.2
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "ridge": "across",
+        "roofColour": "#b9bdbd"
+      }
+    },
+    "129049d5": {
+      "address": "North side of North Canal Road",
+      "front": "Dark blue-grey, two storeys, behind big trees, with a metal-framed glass ground floor. Its bare side to the lane is lilac.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1061/track-info",
+        "2023-07 https://kartaview.org/details/8339385/371/track-info",
+        "2023-07 https://kartaview.org/details/8334313/1059/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#59636d",
+          "trim": "#6d7780",
+          "glass": "#39434a",
+          "bay": 4.8,
+          "faces": [
+            "North Canal Road"
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#4b555e"
+            },
+            {
+              "height": 4.8,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#a294c8",
+          "trim": "#a294c8",
+          "glass": "#8a90a0",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 9,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "64a14bf8": {
+      "address": "North side of North Canal Road",
+      "front": "One of the old houses of two storeys hidden behind big trees. Little of it is seen: a pale upper wall with small dark windows under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/369/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#c9ccca",
+          "trim": "#5a4a40",
+          "glass": "#4a4a48",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4540"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "fe42b332": {
+      "address": "North side of North Canal Road",
+      "front": "One of the old houses of two storeys hidden behind big trees. Little of it is seen: a pale upper wall with small dark windows under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/369/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d8d6cf",
+          "trim": "#5a4a40",
+          "glass": "#4a4a48",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4540"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6517fd98": {
+      "address": "North side of North Canal Road",
+      "front": "One of the old houses of two storeys hidden behind big trees. Little of it is seen: a pale upper wall with small dark windows under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/371/track-info",
+        "2023-07 https://kartaview.org/details/8339385/369/track-info"
+      ],
+      "height": 8.8,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#cfd0cc",
+          "trim": "#5a4a40",
+          "glass": "#4a4a48",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#4a4540"
+            },
+            {
+              "height": 4.6,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "d2bfeefb": {
+      "address": "North side of North Canal Road",
+      "front": "White, four storeys, with one wide window of dark panes on each upper storey and a stepped top with the year 1931.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8339385/364/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6606/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e2e4e3",
+          "trim": "#d6d9d8",
+          "glass": "#4a575c",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#a8a39a"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "panes": [
+                6,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "f0fb719f": {
+      "name": "The Offshore",
+      "address": "North side of North Canal Road",
+      "front": "Half of a front of five storeys clad in a chequered pattern of tall gold metal panels and dark glass, over a dark glass ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6606/track-info",
+        "2023-07 https://kartaview.org/details/8339385/364/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info"
+      ],
+      "height": 18.4,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#c9ab66",
+          "trim": "#2f2c28",
+          "glass": "#2a2f33",
+          "bay": 1.15,
+          "ends": [
+            0.05,
+            0.05
+          ],
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "lobby",
+              "wall": "#24282b"
+            },
+            {
+              "height": 3.5,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 3.3,
+                "sill": 0.1
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "mix": [
+                "#c9ab66",
+                "#c9ab66",
+                "#bd9f5b",
+                "#2a2f33"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.2,
+          "colour": "#33302c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "365fd893": {
+      "name": "The Offshore",
+      "address": "North side of North Canal Road",
+      "front": "Half of a front of five storeys clad in a chequered pattern of tall gold metal panels and dark glass, over a dark glass ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6606/track-info",
+        "2023-07 https://kartaview.org/details/8339385/364/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info"
+      ],
+      "height": 18.4,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#c9ab66",
+          "trim": "#2f2c28",
+          "glass": "#2a2f33",
+          "bay": 1.15,
+          "ends": [
+            0.05,
+            0.05
+          ],
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "lobby",
+              "wall": "#24282b"
+            },
+            {
+              "height": 3.5,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 3.3,
+                "sill": 0.1
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "mix": [
+                "#c9ab66",
+                "#c9ab66",
+                "#bd9f5b",
+                "#2a2f33"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.2,
+          "colour": "#33302c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "03b168a4": {
+      "address": "North side of North Canal Road",
+      "front": "White, three storeys, with a dark window strip in a plain deep frame on each upper storey over a covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6606/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfe3ea",
+          "trim": "#e8ebef",
+          "glass": "#3c464c",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.2,
+              "back": "wall",
+              "wall": "#7a7a7c",
+              "trim": "#dfe3ea",
+              "bay": 5.2
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.8,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.2,
+                "colour": "#e8ebef",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "4d1e7cbc": {
+      "address": "North side of North Canal Road",
+      "front": "White, three storeys, with dark windows and a long bright green board over a lit shop.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6606/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfe3ea",
+          "trim": "#cfd4d8",
+          "glass": "#4a565c",
+          "bay": 5.0,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "shops",
+              "wall": "#d2d4da"
+            },
+            {
+              "height": 1.0,
+              "kind": "blank",
+              "wall": "#3f8f4c",
+              "sign": 0.5
+            },
+            {
+              "height": 4.1,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "5c50239b": {
+      "address": "North side of North Canal Road",
+      "front": "Pale pink, three storeys, with pink board and tall shuttered windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1069/track-info",
+        "2023-07 https://kartaview.org/details/8339385/357/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e2b8ac",
+          "trim": "#eee0d8",
+          "glass": "#a88a84",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2.0,
+              "wall": "#d9a79b"
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2d3aba55": {
+      "address": "North side of North Canal Road",
+      "front": "Bright red all over, three storeys, with three tall windows a storey and a red ground floor with a parasol in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1069/track-info",
+        "2023-07 https://kartaview.org/details/8339385/357/track-info"
+      ],
+      "height": 12.6,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#bb2f38",
+          "trim": "#a5252e",
+          "glass": "#4a3034",
+          "bay": 1.65,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#a5252e"
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.2,
+                "colour": "#c93a43",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.25,
+          "colour": "#a0553c"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "cf64cc21": {
+      "address": "North side of North Canal Road",
+      "front": "Half of a plain white building of three storeys with one wide dark barred window a storey under thin ledges, over grey roller shutters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1069/track-info",
+        "2023-07 https://kartaview.org/details/8339385/357/track-info",
+        "2023-07 https://kartaview.org/details/8339385/354/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d9dfe3",
+          "trim": "#4a565e",
+          "glass": "#56697a",
+          "bay": 5.1,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shutters",
+              "wall": "#c5cbd0"
+            },
+            {
+              "height": 4.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                5,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#e4e9ec",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "cc7f6ea6": {
+      "address": "North side of North Canal Road",
+      "front": "Half of a plain white building of three storeys with one wide white-framed window a storey under thin ledges, over grey roller shutters.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1069/track-info",
+        "2023-07 https://kartaview.org/details/8339385/357/track-info",
+        "2023-07 https://kartaview.org/details/8339385/354/track-info"
+      ],
+      "height": 12.8,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#d9dfe3",
+          "trim": "#eef1f2",
+          "glass": "#56697a",
+          "bay": 5.1,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shutters",
+              "wall": "#c5cbd0"
+            },
+            {
+              "height": 4.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                6,
+                3
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#e4e9ec",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "6fe442ee": {
+      "address": "South side of North Canal Road",
+      "front": "A closed technical building in silver metal: tiled grey walls below, plain silver bands above with rows of tiny windows, and slim round towers at the corners. A covered walk with a rounded brown roof runs along its foot behind palms and a lawn.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/1063/track-info",
+        "2023-07 https://kartaview.org/details/8339385/367/track-info",
+        "2023-07 https://kartaview.org/details/8339385/364/track-info",
+        "2023-07 https://kartaview.org/details/8339385/362/track-info",
+        "2023-07 https://kartaview.org/details/8339385/360/track-info"
+      ],
+      "height": 44,
+      "floors": 9,
+      "design": [
+        {
+          "wall": "#c6cbcf",
+          "trim": "#b4babf",
+          "glass": "#7d8a94",
+          "bay": 4.8,
+          "finish": "metal",
+          "ends": [
+            2.5,
+            2.5
+          ],
+          "floors": [
+            {
+              "height": 6,
+              "kind": "blank",
+              "wall": "#a9aeb2",
+              "finish": "tiles"
+            },
+            {
+              "height": 5,
+              "kind": "louvres",
+              "wall": "#b2b8bc"
+            },
+            {
+              "height": 3.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 0.7,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 2.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 0.7,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 2.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 0.7,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 2.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 0.7,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 2.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "kind": "strip",
+              "window": {
+                "high": 0.7,
+                "sill": 1.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 2.8,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.6,
+          "colour": "#d5d9dc"
+        }
+      },
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

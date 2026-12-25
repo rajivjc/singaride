@@ -37,6 +37,8 @@ export const KINDS = {
   trumpet: kind('trumpet-tree', 11, 4.4, 3.5, 0.25, [0.8, 1.2]),
   /** Plumeria. Small, with stubby branches and white flowers. */
   frangipani: kind('frangipani', 5, 2.9, 1.6, 0.18, [0.8, 1.2]),
+  /** Salix babylonica. Long thin branches hang to just above a rider's head. Planted beside ponds. */
+  willow: kind('willow', 9, 4.2, 2, 0.22, [0.75, 1.15]),
   /** Roystonea regia. Smooth pale trunk. */
   royalPalm: kind('royal-palm', 14, 3.5, 8, 0.3, [0.8, 1.15]),
   /** Cocos nucifera. Leaning trunk. */

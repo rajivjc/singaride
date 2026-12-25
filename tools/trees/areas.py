@@ -37,6 +37,8 @@ KINDS = {
         "driving_range", "flowerbed", "farmland",
     },
 }
+# Places shown as they were before a building site took over: their name on the map now, then what they were.
+SHOWN_AS_BEFORE = {"Toa Payoh Town Park (U/C)": ("park", "Toa Payoh Town Park")}
 KIND_OF = {cls: kind for kind, classes in KINDS.items() for cls in classes}
 
 
@@ -53,7 +55,7 @@ def main():
     for source in ("land_use", "land"):
         rows, shapes = load(source, ["id", "names", "class"])
         for row, shape in zip(rows, shapes):
-            kind = KIND_OF.get(row["class"])
+            kind, row["shown"] = SHOWN_AS_BEFORE.get(name_of(row), (KIND_OF.get(row["class"]), name_of(row)))
             if kind and shape.geom_type in ("Polygon", "MultiPolygon"):
                 found.append((row, kind, shapely.make_valid(shape)))
     # Large areas first within a kind, so that a named garden inside a park wins.
@@ -77,8 +79,8 @@ def main():
                 ]
                 if polygons:
                     area = {"id": row["id"], "kind": kind, "class": row["class"], "polygons": polygons}
-                    if name_of(row):
-                        area["name"] = name_of(row)
+                    if row["shown"]:
+                        area["name"] = row["shown"]
                     lines.append(json.dumps(area, ensure_ascii=False, separators=(",", ":")))
             path = OUT / f"{tx}_{ty}.json"
             if lines:

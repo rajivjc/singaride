@@ -5,6 +5,8 @@ import { loading } from '../../core/loading.ts';
 import { steadyView } from '../../core/steady.ts';
 import { resume } from '../../core/resume.ts';
 import type { TiledWorld } from '../../world/world.ts';
+import { lookFrom } from '../../world/look.ts';
+import { arriveAt } from './arrive.ts';
 import { createAtlas } from './atlas.ts';
 import { loadMapIndex } from './chart.ts';
 import { element, icon, keyCap, type IconName } from './element.ts';
@@ -36,10 +38,8 @@ const LONGEST_FIRST = 8;
 const QUIET = 0.6;
 const LONGEST_HANG = 30;
 const LONGEST_JUMP_WAIT = 5000;
-/** After a ride cut short everything is loaded again, which takes longer than a jump. */
-const LONGEST_RETURN = 20_000;
-/** This share of the tiles, and the towers far off are there too. */
-const ALL_AROUND = 0.97;
+/** Seconds. After a ride cut short everything is loaded again, which takes longer than a jump. */
+const LONGEST_RETURN = 20;
 
 /** Share of the tiles in reach that are in place. */
 function loaded(app: AppContext): number {
@@ -332,25 +332,13 @@ function showReturn(): TravelCover | null {
 }
 const returning = showReturn();
 
-/** Lifts the cover once the city around the rider is there. */
-function comeBack(app: AppContext, cover: TravelCover): void {
-  const release = app.holdControls();
-  let since = 0;
-  app.events.on('spawn', () => (since ||= performance.now()));
-  const timer = setInterval(() => {
-    if (!since) return;
-    if (loading.has('picture')) loading.reach('tiles', loaded(app) / ALL_AROUND);
-    if (loaded(app) < ALL_AROUND && performance.now() - since < LONGEST_RETURN) return;
-    clearInterval(timer);
-    release();
-    cover.hide();
-  }, 100);
-}
-
 type Update = (dt: number) => void;
 
 async function createScreens(app: AppContext): Promise<Update> {
-  if (returning) comeBack(app, returning);
+  if (returning) {
+    const { position: { x, z }, heading } = app.rider;
+    arriveAt(app, [lookFrom({ x, z, heading }, innerWidth / innerHeight)], LONGEST_RETURN, () => returning.hide());
+  }
   const { params } = app;
   const touch = matchMedia('(pointer: coarse)').matches;
   document.body.classList.toggle('screens-touch', touch);

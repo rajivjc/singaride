@@ -6,12 +6,13 @@ import shapely
 from shapely.geometry import Polygon, box
 
 import config as cfg
+import estates
 import junctions
 import kerbs
 import places
 import tiles
 import verges
-from network import spread, storey
+from network import lowest, spread, storey
 from tiles import Mesh, clip_line, clip_triangle, outline, triangulate
 
 
@@ -140,6 +141,19 @@ def test_flattened_ways_stop_at_things_that_stand_on_them(monkeypatch):
     assert sorted(shapely.length(out["line"])) == pytest.approx([10, 10, 16, 16])
 
 
+def test_calmer_outlines_leave_no_gaps_and_keep_the_tile_edge():
+    edge = box(0, 0, 256, 256)
+    ripple = [(x, 100 + 0.05 * (x % 2)) for x in range(-20, 277)]
+    road = Polygon([*ripple, (276, 80), (-20, 80)])
+    around = box(-20, -20, 276, 276)
+    ground = {"road": road, "grass": around.difference(road)}
+    out = tiles.calmer(ground, edge, 0.3)
+    assert shapely.get_num_coordinates(out["road"].intersection(edge)) < 20
+    assert out["road"].intersection(out["grass"]).area == pytest.approx(0, abs=1e-6)
+    assert shapely.union_all(list(out.values())).area == pytest.approx(around.area)
+    assert out["road"].intersection(box(0, 0, 0.01, 256)).area == pytest.approx(0.2, abs=0.01)
+
+
 def test_only_narrow_gaps_beside_buildings_are_paved():
     street, building = box(0, 0, 100, 10), box(0, 13, 100, 30)
     ground = {"road": street, "land": box(0, 10, 100, 60).difference(building)}
@@ -260,6 +274,59 @@ def test_the_foot_of_a_ramp_has_room_for_a_lane():
     assert net["reach"][1:].tolist() == [[1.6, 5.6, 1.6, 5.6]] * 2
 
 
+def test_ground_between_flats_is_lawn_with_concrete_round_each_block():
+    block = box(20, 20, 60, 32)
+    path = box(0, 40, 100, 42)
+    ground = {"footpath": path, "land": box(0, 0, 100, 100).difference(path)}
+    estates.lay_lawns(ground, block, tiles.repaint)
+    assert ground["land"].is_empty
+    assert ground["plaza"].area == pytest.approx(block.area, rel=0.01)
+    assert ground["footpath"].contains(shapely.Point(40, 33)), "concrete beside the block"
+    assert ground["grass"].contains(shapely.Point(40, 37)), "lawn beyond it"
+    assert sum(g.area for g in ground.values()) == pytest.approx(100 * 100, rel=0.001)
+
+
+def test_only_towns_get_lawns():
+    west, south, east, north = cfg.AREAS["marina-bay-civic"]
+    assert not any(estates.in_town((x, y)) for x in range(west, east + 1) for y in range(south, north + 1))
+
+
+def test_stairs_end_on_the_road_they_start_from():
+    # From a road at height 0: 4 m of stairs at a slope of 0.75, then a bridge.
+    y = lowest(3, np.array([0, 1]), np.array([1, 2]), np.array([3.0, 0.5]), np.array([0]), np.array([0.0]), 60.0)
+    assert y == pytest.approx([0, 3, 3.5], abs=1e-4)
+
+
+def test_stairs_get_a_level_landing_at_a_corner():
+    # Five pieces of stairs up to 4 m, then a bridge at a right angle.
+    at = np.array([[0, 0], [2, 0], [4, 0], [6, 0], [8, 0], [10, 0], [10, 8]], float)
+    y = np.array([0, 0.8, 1.6, 2.4, 3.2, 4, 4])
+    a, b = np.arange(6), np.arange(1, 7)
+    net = {
+        "surface": np.array(["footpath"] * 6), "flat": np.zeros(6, bool), "line": shapely.linestrings(np.stack([at[a], at[b]], axis=1)),
+        "pa": at[a], "pb": at[b], "ya": y[a], "yb": y[b], "na": a, "nb": b, "seg": np.array([0, 0, 0, 0, 0, 1]),
+    }
+    estates.landings(net)
+    assert net["yb"].tolist() == pytest.approx([1, 2, 3, 4, 4, 4])
+    assert net["ya"].tolist() == pytest.approx([0, 1, 2, 3, 4, 4])
+
+
+def test_a_path_drawn_along_stairs_is_cut_there_but_one_crossing_them_is_not():
+    a, b = np.array([[0, 0], [0, 0.2], [5, -10]], float), np.array([[10, 0], [30, 0.2], [5, 10]], float)
+    net = {
+        "surface": np.array(["footpath"] * 3), "flat": np.array([False, True, True]), "level": np.zeros(3, int),
+        "pa": a, "pb": b, "ya": np.zeros(3), "yb": np.array([5.0, 0, 0]), "line": shapely.linestrings(np.stack([a, b], axis=1)),
+    }
+    assert [i for i, _ in estates.under_stairs(net)] == [1]
+
+
+def test_a_pond_keeps_the_height_it_asks_for(monkeypatch):
+    corners = [[1.33, 103.848], [1.33, 103.849], [1.331, 103.849], [1.331, 103.848]]
+    monkeypatch.setattr(places, "requests", lambda: [{"area": corners, "from": ["grass"], "to": "water", "level": 2.5}, {"area": corners, "from": ["water"], "to": "grass"}])
+    (area, level), = places.ponds()
+    assert level == 2.5 and area.area == pytest.approx(111 * 111, rel=0.02)
+
+
 def test_homes_that_stand_back_have_turf_by_the_kerb_and_a_garden():
     def street(front):
         ground = {"road": box(0, 0, 60, 8), "footpath": box(0, 8, 60, 11), "land": box(0, 11, 60, 60)}
@@ -273,3 +340,10 @@ def test_homes_that_stand_back_have_turf_by_the_kerb_and_a_garden():
     assert ground["grass"].contains(box(5, 12, 55, 18)) and ground["grass"].intersection(box(9, 19, 51, 41)).area < 0.1
     # A front on the pavement has no turf before it.
     assert street(11.2)["grass"].intersection(box(11, 8, 49, 11)).area < 0.1
+
+
+def test_only_grass_laid_on_pavement_waits_for_the_paving():
+    area = box(0, 0, 1, 1)
+    assert tiles.is_turf((area, {"footpath", "plaza"}, "grass", "road", 2))
+    assert not tiles.is_turf((area, {"water"}, "grass", None, 0))
+    assert not tiles.is_turf((area, {"footpath"}, "plaza", None, 0))
