@@ -1,0 +1,238 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #14261f;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  /* Dragging down on a phone must not reload the page. */
+  overscroll-behavior: none;
+  background: #cfdfe3;
+}
+
+#view,
+#hud {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#view {
+  touch-action: none;
+}
+
+#hud {
+  pointer-events: none;
+}
+
+#hud > *,
+.slot > * {
+  pointer-events: auto;
+}
+
+/* See taps.ts. */
+.settling * {
+  pointer-events: none !important;
+}
+
+#hud > .slot {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: min(24rem, 45vw);
+  pointer-events: none;
+}
+
+.slot.top-left,
+.slot.top,
+.slot.top-right {
+  top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.slot.bottom-left,
+.slot.bottom,
+.slot.bottom-right {
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  flex-direction: column-reverse;
+}
+
+/* Above the credits link. */
+.slot.bottom-right {
+  margin-bottom: 1.5rem;
+}
+
+.slot.top-left,
+.slot.left,
+.slot.bottom-left {
+  left: max(0.75rem, env(safe-area-inset-left));
+  align-items: flex-start;
+}
+
+.slot.top-right,
+.slot.right,
+.slot.bottom-right {
+  right: max(0.75rem, env(safe-area-inset-right));
+  align-items: flex-end;
+}
+
+.slot.top,
+.slot.centre,
+.slot.bottom {
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: center;
+}
+
+.slot.left,
+.slot.right {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.slot.centre {
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* The colours of the start screen, which comes next. */
+#boot {
+  position: fixed;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #0b3528;
+  color: #fff;
+  text-align: center;
+}
+
+#boot p {
+  margin: 0;
+}
+
+#boot p:first-child {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.boot-road {
+  overflow: hidden;
+  width: min(18rem, 70vw);
+  height: 0.3rem;
+  border-radius: 1px;
+  background: #ffffff2e;
+}
+
+/* Only its transform changes, so it goes on while the page is too busy for anything else. */
+.boot-road i {
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: #ffc72c;
+  animation: boot-ride 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes boot-ride {
+  to {
+    transform: translateX(233%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-road i {
+    animation-duration: 6s;
+  }
+}
+
+#notice {
+  position: fixed;
+  inset: auto 0 12%;
+  width: fit-content;
+  max-width: min(32rem, 80vw);
+  margin: auto;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  background: #fffffff0;
+}
+
+#notice[hidden] {
+  display: none;
+}
+
+#notice button {
+  display: block;
+  margin: 0.75rem auto 0;
+  padding: 0.6rem 1.2rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: #00694b;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Nothing is left but the message. */
+.stopped :is(#hud, #view, #credits-open, #offline) {
+  display: none;
+}
+
+.stopped #notice {
+  inset: 0;
+  height: fit-content;
+  text-align: center;
+  line-height: 1.5;
+}
+
+#offline {
+  position: fixed;
+  z-index: 1;
+  inset: max(0.75rem, env(safe-area-inset-top)) 0 auto;
+  width: fit-content;
+  max-width: min(24rem, 45vw);
+  margin: auto;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: #12211ce6;
+  color: #fff;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+#offline[hidden] {
+  display: none;
+}
+
+#credits-open {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 0.5rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#credits {
+  max-width: 34rem;
+  border: 0;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.stats {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  background: #ffffffd9;
+  font: 12px/1.5 ui-monospace, monospace;
+}

@@ -1,0 +1,5594 @@
+{
+ "street": "Telok Ayer Street",
+ "notes": [
+  "The paving at the junction with Cross Street is red brick, with stone bollards and black and white kerbs.",
+  "Low hedges and trees line Cross Street on both sides.",
+  "Nagore Dargah, the Methodist church, Al-Abrar Mosque, Ying Fo Fui Kun and Thian Hock Keng have models in landmarks/.",
+  "Far East Square is one shopping place behind many old fronts: grey-blue pillars, copper drainpipes and a bed of low pale green shrubs along the kerb."
+ ],
+ "buildings": {
+  "afa61546": {
+   "name": "Manulife Tower",
+   "address": "51 Telok Ayer Street",
+   "front": "The lower floors of an office tower in pinkish stone squares, with a deep dark square window in every bay, and wide stretches of teal glass from bottom to top between them. The ground floor is dark, with lobbies and small shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877782505",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "height": 26,
+   "design": [
+    {
+     "sections": [
+      {
+       "wall": "#c4b8ae",
+       "trim": "#b9a598",
+       "glass": "#2f3538",
+       "finish": "stone",
+       "bay": 3.7,
+       "floors": [
+        {
+         "height": 6,
+         "kind": "holes",
+         "window": {
+          "wide": 4.2,
+          "high": 4.6,
+          "sill": 0.2
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.7,
+         "wall": "#5a504b",
+         "trim": "#3e3a38",
+         "glass": "#24282a"
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 2.5,
+          "high": 2.6,
+          "sill": 0.7
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.45
+        }
+       ]
+      },
+      {
+       "wall": "#4a7c8b",
+       "trim": "#77a3ae",
+       "glass": "#3f8193",
+       "finish": "stone",
+       "bay": 3,
+       "floors": [
+        {
+         "height": 6,
+         "kind": "holes",
+         "window": {
+          "wide": 2.6,
+          "high": 4.6,
+          "sill": 0.2
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.7,
+         "wall": "#5a504b",
+         "trim": "#3e3a38",
+         "glass": "#24282a"
+        },
+        {
+         "height": 4,
+         "kind": "glass",
+         "times": 5,
+         "panes": [
+          2,
+          2
+         ],
+         "mix": [
+          "#3f8193",
+          "#52939f",
+          "#34707f"
+         ]
+        }
+       ]
+      },
+      {
+       "wall": "#c4b8ae",
+       "trim": "#b9a598",
+       "glass": "#2f3538",
+       "finish": "stone",
+       "bay": 3.7,
+       "floors": [
+        {
+         "height": 6,
+         "kind": "holes",
+         "window": {
+          "wide": 4.2,
+          "high": 4.6,
+          "sill": 0.2
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.7,
+         "wall": "#5a504b",
+         "trim": "#3e3a38",
+         "glass": "#24282a"
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 2.5,
+          "high": 2.6,
+          "sill": 0.7
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.45
+        }
+       ]
+      }
+     ],
+     "wall": "#c4b8ae",
+     "trim": "#b9a598",
+     "glass": "#2f3538",
+     "finish": "stone"
+    }
+   ],
+   "sides": "same"
+  },
+  "233d6510": {
+   "name": "Manulife Tower, tower",
+   "address": "51 Telok Ayer Street",
+   "front": "The same stone and teal glass goes on up the tower.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877782505",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "design": [
+    {
+     "sections": [
+      {
+       "wall": "#c4b8ae",
+       "trim": "#b9a598",
+       "glass": "#2f3538",
+       "finish": "stone",
+       "bay": 3.7,
+       "floors": [
+        {
+         "height": 3.93,
+         "kind": "holes",
+         "times": 28,
+         "window": {
+          "wide": 2.5,
+          "high": 2.6,
+          "sill": 0.7
+         },
+         "deep": 0.4
+        }
+       ]
+      },
+      {
+       "wall": "#4a7c8b",
+       "trim": "#77a3ae",
+       "glass": "#3f8193",
+       "finish": "stone",
+       "bay": 3,
+       "floors": [
+        {
+         "height": 3.93,
+         "kind": "glass",
+         "times": 28,
+         "panes": [
+          2,
+          1
+         ],
+         "mix": [
+          "#3f8193",
+          "#52939f",
+          "#34707f"
+         ]
+        }
+       ]
+      },
+      {
+       "wall": "#c4b8ae",
+       "trim": "#b9a598",
+       "glass": "#2f3538",
+       "finish": "stone",
+       "bay": 3.7,
+       "floors": [
+        {
+         "height": 3.93,
+         "kind": "holes",
+         "times": 28,
+         "window": {
+          "wide": 2.5,
+          "high": 2.6,
+          "sill": 0.7
+         },
+         "deep": 0.4
+        }
+       ]
+      }
+     ],
+     "wall": "#c4b8ae",
+     "trim": "#b9a598",
+     "glass": "#2f3538",
+     "finish": "stone"
+    }
+   ],
+   "sides": "same"
+  },
+  "e6bdeff6": {
+   "name": "The Clan Hotel",
+   "address": "10 Cross Street",
+   "front": "A slim hotel tower wrapped in long copper-brown metal panels of mixed shades, with narrow joints between the floors. The entrance is a dark, tall, open corner behind slanting round columns, under a flat dark canopy.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "text",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877782505",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "height": 112,
+   "design": [
+    {
+     "wall": "#694439",
+     "trim": "#5d352d",
+     "glass": "#6d4a42",
+     "finish": "metal",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "wall": "#3a3431",
+       "trim": "#77736d",
+       "bay": 7
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 29,
+       "window": {
+        "wide": 1.9,
+        "high": 3.1,
+        "sill": 0.25
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "deep": 0.06,
+       "mix": [
+        "#7d4a3e",
+        "#93604f",
+        "#5b3a36",
+        "#85503f",
+        "#6a4c4b"
+       ]
+      }
+     ]
+    }
+   ],
+   "floors": 30,
+   "sides": "same"
+  },
+  "3e23e790": {
+   "name": "Telok Ayer MRT station, vent building",
+   "front": "A plain cream tiled block with a dark mesh opening high up, behind a row of trees on Cross Street.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "height": 10,
+   "design": [
+    {
+     "wall": "#d9d2bd",
+     "trim": "#c9c1aa",
+     "glass": "#4a4f52",
+     "finish": "tiles",
+     "sections": [
+      {
+       "wide": "1/2",
+       "bay": 5,
+       "floors": [
+        {
+         "height": 6,
+         "kind": "blank"
+        },
+        {
+         "height": 4,
+         "kind": "louvres",
+         "window": {
+          "high": 2.4,
+          "sill": 0.6
+         },
+         "bay": 5
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 10,
+         "kind": "blank"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "blank",
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   }
+  },
+  "21350c02": {
+   "name": "Corner of Cross Street",
+   "front": "Open red brick paving with bollards in the photos of July 2023. No building stands here.",
+   "known": {
+    "front": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877782505",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "hide": true
+  },
+  "14fd7543": {
+   "name": "Corner shophouse",
+   "front": "The last house of the row. Its whole end wall towards Cross Street is bare, white and weathered, with a stepped top. The front on Telok Ayer Street is dark grey.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877782505",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877772921"
+   ],
+   "height": 9.5,
+   "design": [
+    {
+     "wall": "#cfcec7",
+     "trim": "#5a5d60",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "shutters": "#3f4447"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "bare": [
+     [
+      0.5,
+      -0.86
+     ]
+    ]
+   }
+  },
+  "7c4bc400": {
+   "name": "The Clift",
+   "address": "21 McCallum Street",
+   "front": "The low part of a tower of flats, covered in narrow slats: upright and level ones, in patches of pale grey, brown and near black. Thick pale grey columns stand along the pavement, with cafes, a tall open driveway and the lobby behind them. Clipped hedges with small red flowers in front on Telok Ayer Street.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo",
+    "edge": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880838809",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880838953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753865"
+   ],
+   "design": [
+    {
+     "wall": "#b9b8b3",
+     "trim": "#a7acb1",
+     "finish": "metal",
+     "sections": [
+      {
+       "wide": "1/5",
+       "wall": "#26272b",
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "columns",
+         "wall": "#4b4642",
+         "trim": "#a7acb1",
+         "bay": 7,
+         "deep": 3.5
+        },
+        {
+         "height": 3.26,
+         "kind": "louvres",
+         "times": 3,
+         "window": {
+          "high": 3,
+          "sill": 0.13
+         },
+         "wall": "#b9b8b3",
+         "bay": 5
+        }
+       ]
+      },
+      {
+       "wide": "1/6",
+       "wall": "#8a7467",
+       "bay": 0.5,
+       "ribs": {
+        "wide": 0.2,
+        "out": 0.16,
+        "colour": "#8a7467"
+       },
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "columns",
+         "wall": "#4b4642",
+         "trim": "#a7acb1",
+         "bay": 7,
+         "deep": 3.5
+        },
+        {
+         "height": 9.8,
+         "kind": "blank",
+         "wall": "#33343a"
+        }
+       ]
+      },
+      {
+       "wide": "1/4",
+       "wall": "#b9b8b3",
+       "bay": 0.5,
+       "ribs": {
+        "wide": 0.2,
+        "out": 0.16,
+        "colour": "#b9b8b3"
+       },
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "columns",
+         "wall": "#4b4642",
+         "trim": "#a7acb1",
+         "bay": 7,
+         "deep": 3.5
+        },
+        {
+         "height": 9.8,
+         "kind": "blank",
+         "wall": "#33343a"
+        }
+       ]
+      },
+      {
+       "wide": "1/6",
+       "wall": "#26272b",
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "columns",
+         "wall": "#4b4642",
+         "trim": "#a7acb1",
+         "bay": 7,
+         "deep": 3.5
+        },
+        {
+         "height": 3.26,
+         "kind": "louvres",
+         "times": 3,
+         "window": {
+          "high": 3,
+          "sill": 0.13
+         },
+         "wall": "#2e2f33",
+         "bay": 5
+        }
+       ]
+      },
+      {
+       "wide": "1/8",
+       "wall": "#2e2f33",
+       "bay": 0.5,
+       "ribs": {
+        "wide": 0.2,
+        "out": 0.16,
+        "colour": "#2e2f33"
+       },
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "columns",
+         "wall": "#4b4642",
+         "trim": "#a7acb1",
+         "bay": 7,
+         "deep": 3.5
+        },
+        {
+         "height": 9.8,
+         "kind": "blank",
+         "wall": "#1f2024"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "podium": 15,
+   "edge": [
+    {
+     "kind": "hedge",
+     "line": [
+      [
+       1.279673,
+       103.847199
+      ],
+      [
+       1.279417,
+       103.847042
+      ]
+     ],
+     "high": 0.9,
+     "gates": [
+      {
+       "at": 14,
+       "wide": 9
+      }
+     ]
+    }
+   ]
+  },
+  "77862454": {
+   "name": "The Clift, tower",
+   "address": "21 McCallum Street",
+   "front": "Forty-three storeys of flats above the slatted low part.",
+   "known": {
+    "colours": "guess",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "text",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880838809"
+   ],
+   "design": [
+    {
+     "wall": "#a9aaa8",
+     "trim": "#8d8d8c",
+     "glass": "#4f5a60",
+     "finish": "metal",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 15,
+       "kind": "blank"
+      },
+      {
+       "height": 3.27,
+       "kind": "holes",
+       "times": 40,
+       "window": {
+        "wide": 2.7,
+        "high": 2.7,
+        "sill": 0.3
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "deep": 0.35,
+       "mix": [
+        "#4f5a60",
+        "#5e6a70",
+        "#424c52"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "e8df4a98": {
+   "name": "MND Building, Annexe B",
+   "address": "7 Maxwell Road",
+   "front": "White concrete offices on tall concrete columns. Every window sits deep inside a square concrete frame, row above row, and the ground below is open.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880839209",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880839257",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880836041"
+   ],
+   "design": [
+    {
+     "wall": "#d3d2cc",
+     "trim": "#c4c3bc",
+     "glass": "#5c686c",
+     "finish": "concrete",
+     "bay": 2.9,
+     "floors": [
+      {
+       "height": 7,
+       "kind": "columns",
+       "wall": "#8d8a82",
+       "trim": "#c4c3bc",
+       "bay": 8,
+       "deep": 5
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.3,
+        "high": 2.5,
+        "sill": 0.5
+       },
+       "deep": 1
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 0.6
+    }
+   }
+  },
+  "22f6d037": {
+   "name": "Shophouse",
+   "front": "White, with small pale green shutters. Its bare side wall faces the forecourt of the office tower.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753129",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753065"
+   ],
+   "design": [
+    {
+     "wall": "#d9d7cd",
+     "trim": "#c9c6ba",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#8fc0a6"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#8fc0a6"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "bare": [
+     [
+      0.42,
+      -0.9
+     ]
+    ]
+   },
+   "floors": 3
+  },
+  "ceb03d24": {
+   "name": "Shophouse",
+   "front": "All white with white shutters, over a dark awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753129"
+   ],
+   "design": [
+    {
+     "wall": "#d6d7d6",
+     "trim": "#c5c6c5",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#2a2a2c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#d9dad8",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#d9dad8"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "cdefa7c6": {
+   "name": "Shophouse",
+   "front": "Cream with tall green shutters and plaster ornaments under the windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753129"
+   ],
+   "design": [
+    {
+     "wall": "#d5cbb6",
+     "trim": "#c5baa3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#2f7359",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#2f7359"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "437c01f3": {
+   "name": "Shophouse",
+   "front": "White with white shutters.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753129"
+   ],
+   "design": [
+    {
+     "wall": "#dbdcda",
+     "trim": "#c9cac8",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#d8d9d6",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#d8d9d6"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "b6d8d07f": {
+   "name": "Shophouse",
+   "front": "White with grey shutters in round-headed windows on both upper floors.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#d8d8d6",
+     "trim": "#c4c4c4",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#6a6c74",
+       "arch": true,
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#6a6c74",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "ba559d4e": {
+   "name": "Shophouse",
+   "front": "White with purple-grey shutters in round-headed windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#dcd9d3",
+     "trim": "#c8c4bf",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#6d6678",
+       "arch": true,
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#6d6678",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "2c1d679e": {
+   "name": "Shophouse",
+   "front": "White with white and purple-grey shutters, and a red sign board.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#dcdad4",
+     "trim": "#cac7c1",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#8a8494",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#8a8494"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "040d7e3c": {
+   "name": "Shophouse",
+   "front": "White with bright blue frames, blue pillars and a blue arch in the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#dfe0e2",
+     "trim": "#3e5fc4",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#3e5fc4",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#3e5fc4"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "3e46666b": {
+   "name": "Shophouse",
+   "front": "Pale yellow with brown window frames and an orange shop front.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "design": [
+    {
+     "wall": "#dfcda2",
+     "trim": "#c9b68c",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#cbb9a0"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#94796a",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#94796a"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "f36185c3": {
+   "name": "Shophouse",
+   "front": "White with dark brown shutters and a wide black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "design": [
+    {
+     "wall": "#d9d5ce",
+     "trim": "#bdb8b0",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f1f21"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#54433f",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#54433f"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "b7d086e5": {
+   "name": "Shophouse",
+   "front": "White with sand-coloured shutters, round-headed on the top floor, and a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753513",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "design": [
+    {
+     "wall": "#dadedd",
+     "trim": "#c4b795",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f1f21"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#cbbd9d",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#cbbd9d",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "f1062f07": {
+   "name": "Shophouse",
+   "front": "One of two alike: pink bands and pillars, white shutters, a red tile row and a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753513"
+   ],
+   "design": [
+    {
+     "wall": "#dccfcc",
+     "trim": "#b0696e",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f1f21"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#dcdad6",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#9c3a3c",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#dcdad6"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "f0cc0405": {
+   "name": "Shophouse",
+   "front": "One of two alike: pink bands and pillars, white shutters, a red tile row and a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753513"
+   ],
+   "design": [
+    {
+     "wall": "#dccfcc",
+     "trim": "#b0696e",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f1f21"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#dcdad6",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#9c3a3c",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#dcdad6"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "0bf6302f": {
+   "name": "Shophouse",
+   "front": "White with purple-blue frames and shutters, over a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753513"
+   ],
+   "design": [
+    {
+     "wall": "#d7dbe6",
+     "trim": "#5c609a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#26262a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#868ab8",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#868ab8"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "5fb917d7": {
+   "name": "Shophouse",
+   "front": "Pale grey with lime green shutters and a pale blue awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497"
+   ],
+   "design": [
+    {
+     "wall": "#c9c9c2",
+     "trim": "#b4b4ae",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#7fa0b4"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#84a944",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#84a944"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "f010f59e": {
+   "name": "Shophouse",
+   "front": "White with dark shutters and a dark ground floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497"
+   ],
+   "design": [
+    {
+     "wall": "#dadcdc",
+     "trim": "#b9bbbb",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#54555a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#54555a"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "98751f0a": {
+   "name": "Shophouse",
+   "front": "Beige pink with brown wooden frames and a brown awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593"
+   ],
+   "design": [
+    {
+     "wall": "#cdb7a3",
+     "trim": "#b59f8c",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#6a5a50"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#6d5145",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#6d5145"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "162d759e": {
+   "name": "Shophouse",
+   "front": "Grey-blue with pale shutters, small round windows at the top and a dark awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753721",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593"
+   ],
+   "design": [
+    {
+     "wall": "#a9b1ba",
+     "trim": "#8f98a2",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#3b3d42"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#d3dade",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#d3dade"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "7b5d9471": {
+   "name": "White corner block on Boon Tat Street",
+   "front": "White 1930s corner building with rounded corners. Thin ledges run over small steel windows and deep open corner balconies, above green shop awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752937",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857"
+   ],
+   "height": 13,
+   "design": [
+    {
+     "wall": "#d3d4d3",
+     "trim": "#bfc1c2",
+     "glass": "#5f686b",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f6b58"
+      },
+      {
+       "height": 3.2,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.35,
+        "high": 1.35,
+        "sill": 1
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.16,
+        "colour": "#c9cac9",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   },
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 0.8
+    }
+   }
+  },
+  "5e0e5476": {
+   "name": "White corner block on Boon Tat Street",
+   "front": "White 1930s corner building with rounded corners. Thin ledges run over small steel windows and deep open corner balconies, above green shop awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752937",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857"
+   ],
+   "height": 13,
+   "design": [
+    {
+     "wall": "#d3d4d3",
+     "trim": "#bfc1c2",
+     "glass": "#5f686b",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f6b58"
+      },
+      {
+       "height": 3.2,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.35,
+        "high": 1.35,
+        "sill": 1
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.16,
+        "colour": "#c9cac9",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   },
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 0.8
+    }
+   }
+  },
+  "dfe6adb3": {
+   "name": "White corner block on Boon Tat Street",
+   "front": "White 1930s corner building with rounded corners. Thin ledges run over small steel windows and deep open corner balconies, above green shop awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752937",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857"
+   ],
+   "height": 13,
+   "design": [
+    {
+     "wall": "#d3d4d3",
+     "trim": "#bfc1c2",
+     "glass": "#5f686b",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f6b58"
+      },
+      {
+       "height": 3.2,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.35,
+        "high": 1.35,
+        "sill": 1
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.16,
+        "colour": "#c9cac9",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   },
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 0.8
+    }
+   }
+  },
+  "e98c884a": {
+   "name": "Shophouse",
+   "front": "Dark grey-blue front with pale grey shutters, half hidden behind a tree.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752937"
+   ],
+   "design": [
+    {
+     "wall": "#5c656c",
+     "trim": "#4a5258",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#2e3133"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#b9c0c2",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#b9c0c2"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "a351c0dc": {
+   "name": "Shophouse",
+   "front": "White with bright red frames, round-headed windows at the top, red pillars below.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752969",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752937"
+   ],
+   "design": [
+    {
+     "wall": "#dcd6cc",
+     "trim": "#b83a4a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#b9b5ae",
+       "wall": "#a03038"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#d6d3cf",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#d6d3cf",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "47251e93": {
+   "name": "Shophouse",
+   "front": "White with dark green shutters and red frames. The bare side wall towards the office tower is painted dark grey-blue.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753097",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752969"
+   ],
+   "design": [
+    {
+     "wall": "#d9dad5",
+     "trim": "#a8343c",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#26282a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#2f5e50",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#2f5e50"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "bare": [
+     [
+      -0.42,
+      0.9
+     ]
+    ]
+   },
+   "floors": 3
+  },
+  "3b195cec": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "7dec9281": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "b132d1b9": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "ca3adc34": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "980f53c5": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "1dc8dadc": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "4d10a3fa": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#9c3a48"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "bf99fee9": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#9c3a48"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "de748a5d": {
+   "name": "Shophouse",
+   "front": "Part of one long white row with flat pillars, tall grey-blue shutters, a green tile row and thick dark grey columns along the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d6d8d8",
+     "trim": "#c3c6ca",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#9c3a48"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#87919b",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#87919b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "580bad46": {
+   "name": "Shophouse",
+   "front": "Two storeys, white with royal blue bands and pale pink shutters, under a red awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380457",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380329"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#d9dce2",
+     "trim": "#2c4a92",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#c9465a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.96,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.55,
+       "shutters": "#dbc3b6"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "21f2f2aa": {
+   "name": "Shophouse",
+   "front": "Two storeys, white with royal blue bands and pale blue shutters, under a brown awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380457"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#d9dce2",
+     "trim": "#2c4a92",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#7b4a42"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.96,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.55,
+       "shutters": "#a9bcd0"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "35aee83e": {
+   "name": "Shophouse",
+   "front": "Two storeys in bright yellow, with a row of dark shutters and a blue awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380457"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#dcb32c",
+     "trim": "#b9921f",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#3a70b8"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.64,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.03,
+       "shutters": "#3b362d"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "6ee5fbad": {
+   "name": "Shophouse",
+   "front": "White with dark green frames and small green plaques over the windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380457"
+   ],
+   "design": [
+    {
+     "wall": "#dcdcd6",
+     "trim": "#24584c",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.85,
+       "shutters": "#2b6354",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.85,
+       "shutters": "#2b6354"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "e09f9e72": {
+   "name": "Shophouse",
+   "front": "White with near black shutters and gold plaques over the windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380457"
+   ],
+   "design": [
+    {
+     "wall": "#dcdcd6",
+     "trim": "#c0a24a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.0,
+       "shutters": "#2d3638",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.0,
+       "shutters": "#2d3638"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "9cfad1a7": {
+   "name": "Shophouse",
+   "front": "White with dark green shutters, gold plaques and a frieze of painted flowers.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#dcdcd6",
+     "trim": "#c0a24a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.0,
+       "shutters": "#254f46",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.0,
+       "shutters": "#254f46"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "b71c88e1": {
+   "name": "Shophouse",
+   "front": "White with a yellow frame, brown window frames and cream shutters, round-headed at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#ddd2b4",
+     "trim": "#d8b23a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#cdb48c",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#cdb48c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "c1245153": {
+   "name": "Shophouse",
+   "front": "Painted dark red all over, shutters too, with a bright red awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#7c2230",
+     "trim": "#6a1b28",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#c23a4c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#6d1d2a",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#6d1d2a",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "4fea0c71": {
+   "name": "Shophouse",
+   "front": "Cream with yellow frames and white shutters.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380633"
+   ],
+   "design": [
+    {
+     "wall": "#d9cdb4",
+     "trim": "#c9b23f",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#dad8d0",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#dad8d0"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "0a940fd0": {
+   "name": "Shophouse",
+   "front": "Cream with dark red shutters, a row of vents under the roof and a red awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729"
+   ],
+   "design": [
+    {
+     "wall": "#d8c8ac",
+     "trim": "#9a4a50",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#a94452"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#8c3f48",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#8c3f48"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "dd662fe4": {
+   "name": "Shophouse",
+   "front": "Cream with white shutters, half hidden behind a tree.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729"
+   ],
+   "design": [
+    {
+     "wall": "#ddd0b6",
+     "trim": "#c8bba2",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#d9dcd9",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#d9dcd9"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "60ed5be4": {
+   "name": "Shophouse",
+   "front": "Cream and pale pink with white shutters, round-headed at the top, over a brown awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729"
+   ],
+   "design": [
+    {
+     "wall": "#ddcfb2",
+     "trim": "#d3a48f",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#5d524c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#dcdcd8",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#dcdcd8",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "8a73417e": {
+   "name": "Shophouse",
+   "front": "Pale grey with narrow white shutters and a black awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729"
+   ],
+   "design": [
+    {
+     "wall": "#c5cad0",
+     "trim": "#aab0b6",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1e1f22"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.08,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.75,
+       "shutters": "#d6d9da"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.08,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.75,
+       "shutters": "#d6d9da"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "c6991213": {
+   "name": "Shophouse",
+   "front": "Corner house in dark blue-grey, its long side towards Boon Tat Street too, with grey-blue shutters and green awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752857",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887752729"
+   ],
+   "design": [
+    {
+     "wall": "#66758a",
+     "trim": "#56647a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#1f6656"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#8ea3b2"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#8ea3b2"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "f6c65968": {
+   "name": "Shophouse",
+   "front": "White with brown frames, round-headed at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#dcdcd8",
+     "trim": "#c8c6c0",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#c9c4bc",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#c9c4bc",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "31746fc2": {
+   "name": "Shophouse",
+   "front": "White with dark brown shutters, round-headed at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#dfdfda",
+     "trim": "#cac8c2",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#4b3b36",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#4b3b36",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "9053a458": {
+   "name": "Shophouse",
+   "front": "Pale beige with closed white shutters.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#cfc3b4",
+     "trim": "#bcae9d",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.67,
+       "shutters": "#dcdcd8",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.04,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.67,
+       "shutters": "#dcdcd8",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "d0ba732d": {
+   "name": "Shophouse",
+   "front": "White with white shutters, round-headed at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753289"
+   ],
+   "design": [
+    {
+     "wall": "#d9d8d0",
+     "trim": "#c6c4ba",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#dcdcd6",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 1.7,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#dcdcd6",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "9e8af5a7": {
+   "name": "Shophouse",
+   "front": "A plain beige block of four storeys, with long bands and wide steel windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "height": 13.5,
+   "design": [
+    {
+     "wall": "#c3ac99",
+     "trim": "#ad9786",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#8d8078"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.65
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.65
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.65
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   }
+  },
+  "bddf121e": {
+   "name": "Shophouse",
+   "front": "A plain cream block of four storeys, with small teal windows and thin ledges.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "height": 13.5,
+   "design": [
+    {
+     "wall": "#d3c6b4",
+     "trim": "#c2b4a2",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.87,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.4,
+       "shutters": "#3b7f86",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.87,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.4,
+       "shutters": "#3b7f86"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.87,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.4,
+       "shutters": "#3b7f86"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "plain",
+    "kind": "block",
+    "roof": "flat"
+   },
+   "floors": 4
+  },
+  "0e963356": {
+   "name": "Shophouse",
+   "front": "Pale grey, four storeys: green shutters and patterned railings below, an open balcony at the top, and an orange tile row.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753369"
+   ],
+   "height": 13.5,
+   "design": [
+    {
+     "wall": "#b9bcc0",
+     "trim": "#a5a8ac",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.25,
+       "shutters": "#2f6e60",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#b8593a",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.25,
+       "shutters": "#2f6e60"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.25,
+       "shutters": "#2f6e60"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "plain",
+    "kind": "block",
+    "roof": "flat"
+   },
+   "floors": 4
+  },
+  "825838ff": {
+   "name": "Shophouse",
+   "front": "Dark blue-grey, with a row of vents under the roof and a dark awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753513"
+   ],
+   "height": 8.6,
+   "design": [
+    {
+     "wall": "#5d6470",
+     "trim": "#4b515c",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#26272c"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.13,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.83,
+       "shutters": "#8b929a",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "66ad93af": {
+   "name": "Shophouse",
+   "front": "White, with brown vents under the roof, grey-blue windows and small plaques.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497"
+   ],
+   "height": 8.6,
+   "design": [
+    {
+     "wall": "#d9d6ce",
+     "trim": "#c3bfb6",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#7b8a93",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "6398384c": {
+   "name": "Shophouse",
+   "front": "Cream clinic front of three storeys, with wide steel windows and pillars that carry upright signs.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497"
+   ],
+   "design": [
+    {
+     "wall": "#d2c5ac",
+     "trim": "#bfb299",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.75
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 2.75
+      }
+     ]
+    }
+   ]
+  },
+  "e7435023": {
+   "name": "Shophouse",
+   "front": "White with brown shutters in round-headed windows between small columns, and a dark awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753497"
+   ],
+   "design": [
+    {
+     "wall": "#d5d2cb",
+     "trim": "#c1beb7",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#26282a"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#7b5f56",
+       "arch": true,
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#7b5f56",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "6beb2b31": {
+   "name": "Shophouse",
+   "front": "Pale grey with near black shutters in round-headed windows between small columns, and a striped awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593"
+   ],
+   "design": [
+    {
+     "wall": "#b9bdc2",
+     "trim": "#a7abb0",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#9a9a98"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.87,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.4,
+       "shutters": "#34383c",
+       "arch": true,
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.87,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.4,
+       "shutters": "#34383c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 3
+  },
+  "2701e6de": {
+   "name": "Shophouse",
+   "front": "White with a bright red awning, behind a tree.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753593"
+   ],
+   "design": [
+    {
+     "wall": "#d6d3cc",
+     "trim": "#c2bfb8",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#c02f33"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#c9c6be",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.5,
+       "shutters": "#c9c6be"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "0c335e5f": {
+   "name": "Shophouse",
+   "front": "Cream, with red window frames, small red plaster ornaments and a curved balcony at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753721"
+   ],
+   "design": [
+    {
+     "wall": "#d9cfba",
+     "trim": "#c2b69e",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.08,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.75,
+       "shutters": "#a94447",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.08,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.75,
+       "shutters": "#a94447"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "dd19d07a": {
+   "name": "Shophouse",
+   "front": "End house, dark red with a curved gable. One yellow window with blue panels, grey pillars, and a long red side with yellow windows along the lane.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725017"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.25,
+       "shutters": "#cf9430"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "800d48a0": {
+   "name": "Shophouse",
+   "front": "Dark red with yellow shutters over blue panels, and grey-blue pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725017"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8d99a3"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.0,
+       "shutters": "#cf9430"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "66303e7b": {
+   "name": "Shophouse",
+   "front": "Dark red with yellow shutters over blue panels, and grey-blue pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725017"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "wall": "#8d99a3"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.0,
+       "shutters": "#cf9430"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "e9036b71": {
+   "name": "Shophouse",
+   "front": "White, with one wide yellow window in a red frame under a row of vents, and a copper drainpipe.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725369"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#ccd0d6",
+     "trim": "#8f3038",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 3,
+        "high": 1.3,
+        "sill": 1.4
+       },
+       "bay": 3.5,
+       "panes": [
+        7,
+        2
+       ],
+       "glass": "#c9a65a"
+      }
+     ]
+    }
+   ]
+  },
+  "052cf70b": {
+   "name": "Fuk Tak Chi, former temple",
+   "address": "76 Telok Ayer Street",
+   "front": "A low temple front with white walls, dark wooden doors and red lanterns, under an orange tiled roof with curling ridges and green edge tiles. It is a small museum now.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725369"
+   ],
+   "height": 5.2,
+   "design": [
+    {
+     "wall": "#cfcdc6",
+     "trim": "#3a2f28",
+     "glass": "#26221f",
+     "bay": 2.8,
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "holes",
+       "window": {
+        "wide": 1.3,
+        "high": 2.8,
+        "sill": 0.5
+       },
+       "deep": 0.5
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "wall": "plain",
+    "roof": "hip",
+    "roofColour": "#b8603f"
+   },
+   "sides": "blank",
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.25,
+     "colour": "#2f7a6a"
+    }
+   }
+  },
+  "fcda3fad": {
+   "name": "Shophouse",
+   "front": "Grey with yellow windows and an orange shop front.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725289"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#a9b1b8",
+     "trim": "#96a0a8",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.0,
+       "shutters": "#cf9430"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "8ce5082b": {
+   "name": "Shophouse",
+   "front": "White and plain, with a strip of grey windows and a thick green pillar at each side.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725289"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#ced1d6",
+     "trim": "#1f7a55",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.7
+      }
+     ]
+    }
+   ]
+  },
+  "4a546e50": {
+   "name": "Shophouse",
+   "front": "White with red mouldings, yellow shutters with green panels, and more yellow windows above.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725289"
+   ],
+   "design": [
+    {
+     "wall": "#d6cfd2",
+     "trim": "#a83a50",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.33,
+       "shutters": "#d3a02e",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.82,
+        "high": 2.2,
+        "sill": 0.5
+       },
+       "bay": 1.33,
+       "shutters": "#d3a02e"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "8d3c2407": {
+   "name": "Shophouse",
+   "front": "White and pink, behind a tree.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725401",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725289"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#cfc6c4",
+     "trim": "#a8868a",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#cdc7c2",
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "a0945f3b": {
+   "name": "Shophouse",
+   "front": "White and ornate, with dark green frames in round-headed windows and blue lines round the arches of the walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725401"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#cdd0d8",
+     "trim": "#3f5f58",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.93,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.5,
+       "shutters": "#dcdcd6",
+       "arch": true,
+       "ledge": {
+        "out": 0.75,
+        "high": 0.22,
+        "colour": "#2f7a5f",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches"
+   },
+   "floors": 2
+  },
+  "e61e60f1": {
+   "name": "Shophouse",
+   "front": "White with yellow frames, behind a tree.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725401"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#cdd0d8",
+     "trim": "#aeb3bb",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.85,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 1.37,
+       "shutters": "#cf9430"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "98aac760": {
+   "name": "Shophouse",
+   "front": "Pale green with a wide grey-blue window.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725401"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#9fb3a0",
+     "trim": "#7d9282",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.15,
+        "high": 2.2,
+        "sill": 0.35
+       },
+       "bay": 2.75,
+       "shutters": "#6f8698"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 2
+  },
+  "c568bca6": {
+   "name": "Shophouse",
+   "front": "Pale grey, with a red window in small panes and a balcony rail at the top.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725593"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#c0c6cb",
+     "trim": "#a9b0b6",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 3.4,
+        "high": 1.6,
+        "sill": 1.2
+       },
+       "bay": 4.9,
+       "panes": [
+        5,
+        3
+       ],
+       "trim": "#8c3038"
+      }
+     ]
+    }
+   ]
+  },
+  "a41ea856": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "cf611921": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "0292f89f": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "c603cbea": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "5e393fad": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "feba3b06": {
+   "name": "Shophouse",
+   "front": "One of a row on the lane beside Far East Square: dark red with small yellow windows, grey pillars and grey awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "height": 7.8,
+   "design": [
+    {
+     "wall": "#7e2a34",
+     "trim": "#8d99a3",
+     "glass": "#4b5458",
+     "floors": [
+      {
+       "height": 3.9,
+       "kind": "shops",
+       "canopy": 1.5,
+       "trim": "#74797e"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "bay": 2.25,
+       "panes": [
+        2,
+        3
+       ],
+       "trim": "#cf9430"
+      }
+     ]
+    }
+   ]
+  },
+  "09d150b8": {
+   "name": "Office block with leaning fins",
+   "front": "A wide front of pale and dark glass panels in uneven columns, with thin dark blades that lean a little. Below runs a row of cafes under dark awnings, behind steps and thick planting.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725017",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880725241"
+   ],
+   "design": [
+    {
+     "wall": "#c6cacc",
+     "trim": "#4a5258",
+     "glass": "#6d7a80",
+     "finish": "metal",
+     "bay": 3.1,
+     "ribs": {
+      "wide": 0.14,
+      "out": 0.35,
+      "colour": "#4f585d"
+     },
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 2.2,
+       "trim": "#33363a",
+       "wall": "#4b4a48"
+      },
+      {
+       "height": 4.3,
+       "kind": "holes",
+       "times": 5,
+       "window": {
+        "wide": 1.5,
+        "high": 4,
+        "sill": 0.12
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "deep": 0.12,
+       "mix": [
+        "#6d7a80",
+        "#89959a",
+        "#5f6b70"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "bb2a01d8": {
+   "name": "137 Telok Ayer Street",
+   "address": "137 Telok Ayer Street",
+   "front": "Set back behind a paved forecourt: teal glass from top to bottom with thin white blades, between grey stone sides with short windows. A wide panel of pale teal glass runs over a dark open ground floor with sloping grey pillars.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753065",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753097"
+   ],
+   "design": [
+    {
+     "wall": "#9a9da0",
+     "trim": "#d3d7d9",
+     "glass": "#3f8f99",
+     "finish": "stone",
+     "floors": [
+      {
+       "height": 4.8,
+       "kind": "columns",
+       "wall": "#3a3d40",
+       "trim": "#8d9094"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass"
+      }
+     ],
+     "sections": [
+      {
+       "wide": "1/5",
+       "bay": 2.6,
+       "floors": [
+        {
+         "height": 4.8,
+         "kind": "columns",
+         "wall": "#3a3d40",
+         "trim": "#8d9094",
+         "bay": 5
+        },
+        {
+         "height": 3.8,
+         "kind": "holes",
+         "times": 9,
+         "window": {
+          "wide": 1.8,
+          "high": 1.7,
+          "sill": 1
+         },
+         "glass": "#3b4448"
+        }
+       ]
+      },
+      {
+       "wall": "#4a5054",
+       "bay": 1.5,
+       "ribs": {
+        "wide": 0.14,
+        "out": 0.45,
+        "colour": "#dde0e1",
+        "every": 2
+       },
+       "floors": [
+        {
+         "height": 4.8,
+         "kind": "columns",
+         "wall": "#3a3d40",
+         "trim": "#8d9094",
+         "bay": 5
+        },
+        {
+         "height": 3.6,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ],
+         "bay": 6,
+         "mix": [
+          "#a9d8d6",
+          "#b3dedb"
+         ]
+        },
+        {
+         "height": 3.8,
+         "kind": "glass",
+         "times": 8,
+         "panes": [
+          1,
+          2
+         ],
+         "mix": [
+          "#6fb6bd",
+          "#7fc3c8",
+          "#62a9b1"
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "1/5",
+       "bay": 2.6,
+       "floors": [
+        {
+         "height": 4.8,
+         "kind": "columns",
+         "wall": "#3a3d40",
+         "trim": "#8d9094",
+         "bay": 5
+        },
+        {
+         "height": 3.8,
+         "kind": "holes",
+         "times": 9,
+         "window": {
+          "wide": 1.8,
+          "high": 1.7,
+          "sill": 1
+         },
+         "glass": "#3b4448"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

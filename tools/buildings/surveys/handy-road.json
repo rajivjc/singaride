@@ -1,0 +1,689 @@
+{
+  "street": "Handy Road",
+  "notes": [
+    "Two lanes each way with double yellow lines, black and white kerbs and a raised black and white strip in the middle. Green street name signs.",
+    "Large rain trees lean over the road on both sides. In front of nos. 20 and 6 the trees stand in an oval bed of light green grass and low shrubs between the road and the drop-off.",
+    "In front of no. 38: a wide pavement, trees in paving of perforated grass blocks, and a green railing at the bend in the west.",
+    "In front of The Cathay: a bus stop with a flat dark roof, a green railing beside a ramp, black railings with crosses in them, and a paved square with trees at the corner of Orchard Road.",
+    "On the south side, west to east: the side of Plaza Singapura with its round car park ramp, The Atrium, the plain backs of MacDonald House and the shophouses at 14 to 38 Orchard Road, then a small park of round flowerbeds.",
+    "All photos are from July 2023, before the houses at 14 to 38 Orchard Road were restored (they reopened in September 2025). No part of the street is without photos, but tops of towers are often out of the picture."
+  ],
+  "buildings": {
+    "6b28e029": {
+      "name": "Suites @ Orchard",
+      "address": "38 Handy Road",
+      "front": "A ten-storey block of flats on a wedge-shaped plot. The ground floor is open and set back behind round brown-pink columns. Over it hangs a screen two storeys high of strong emerald green glass in an uneven grid of pale grey metal, with louvres at the west end and plants on top. The flats above stand further back: pale grey, with green-tinted glass and glass balconies.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "text",
+        "storeys": "text",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/727/track-info",
+        "2023-07 https://kartaview.org/details/8334233/733/track-info",
+        "2023-07 https://kartaview.org/details/8334233/735/track-info",
+        "2023-07 https://kartaview.org/details/8334233/737/track-info",
+        "2023-07 https://kartaview.org/details/8334233/740/track-info",
+        "2023-07 https://kartaview.org/details/8334233/742/track-info",
+        "2026-12 https://www.propertyguru.com.sg/listing/60208245"
+      ],
+      "height": 36,
+      "design": [
+        {
+          "faces": [
+            "Handy Road"
+          ],
+          "wall": "#cdd0ce",
+          "trim": "#c3c8c8",
+          "glass": "#7fa79b",
+          "finish": "metal",
+          "bay": 2.6,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "columns",
+              "trim": "#8f7468",
+              "wall": "#77797a",
+              "bay": 6,
+              "deep": 3.2
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "glass",
+              "glass": "#0f8a78",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#0f8a78",
+                "#1c9a86",
+                "#0c7567",
+                "#3aa694"
+              ]
+            },
+            {
+              "height": 3.36,
+              "times": 7,
+              "kind": "balconies",
+              "bay": 5,
+              "deep": 1.4,
+              "glass": "#86a79f"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#cdd0ce",
+          "trim": "#b3b8b9",
+          "glass": "#86a79f",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 9,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.6,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "f9b3454c": {
+      "name": "Haus on Handy",
+      "address": "28 Handy Road",
+      "front": "Two towers of flats over one podium, finished in 2023. At street level a blank wall of pink-beige upright panels. Above it a box covered in ribbed maroon metal stands out over the pavement. In the middle, over the driveway, the box becomes a cream screen woven like a basket, with a white slatted underside. Plants grow along its top. The tower above is grey and dark grey with white side walls, dark glass and small balconies.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "edge": "photo",
+        "height": "text",
+        "storeys": "text",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/742/track-info",
+        "2023-07 https://kartaview.org/details/8334233/744/track-info",
+        "2023-07 https://kartaview.org/details/8334233/746/track-info",
+        "2023-07 https://kartaview.org/details/8334233/749/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5309/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5305/track-info",
+        "2026-12 https://www.99.co/singapore/condos-apartments/haus-on-handy"
+      ],
+      "height": 43,
+      "design": [
+        {
+          "faces": "Handy Road",
+          "wall": "#8b8e91",
+          "trim": "#e4e2de",
+          "glass": "#3a4248",
+          "bay": 4,
+          "sections": [
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "blank",
+                  "wall": "#cdb9ad",
+                  "finish": "metal"
+                },
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#5f3a42",
+                  "finish": "metal",
+                  "over": 1.2
+                },
+                {
+                  "height": 3.45,
+                  "times": 10,
+                  "kind": "balconies",
+                  "deep": 1
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "openings",
+                  "wall": "#8d8378",
+                  "window": {
+                    "high": 3.9,
+                    "sill": 0
+                  },
+                  "bay": 13
+                },
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#d6cbbd",
+                  "over": 1.4,
+                  "trim": "#eceae5"
+                },
+                {
+                  "height": 3.45,
+                  "times": 10,
+                  "kind": "balconies",
+                  "deep": 1
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "blank",
+                  "wall": "#cdb9ad",
+                  "finish": "metal"
+                },
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#5f3a42",
+                  "finish": "metal",
+                  "over": 1.2
+                },
+                {
+                  "height": 3.45,
+                  "times": 10,
+                  "kind": "balconies",
+                  "deep": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#c4c5c4",
+          "trim": "#2d3033",
+          "glass": "#3a4248",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.45,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "1fdcab2d": {
+      "name": "Haus on Handy",
+      "address": "30 Handy Road",
+      "front": "The lower tower of the pair, nine storeys, seen from Adis Road: pale grey wall ends, a dark grey stair tower between them and small balconies with black railings.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "height": "text",
+        "storeys": "text",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5309/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5305/track-info"
+      ],
+      "height": 32.5,
+      "design": [
+        {
+          "wall": "#c4c5c4",
+          "trim": "#2d3033",
+          "glass": "#3a4248",
+          "bay": 4,
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 8,
+                  "kind": "balconies",
+                  "deep": 1.1
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "wall": "#4a4d51",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 8,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 8,
+                  "kind": "balconies",
+                  "deep": 1.1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "23399c89": {
+      "name": "Haus on Handy",
+      "front": "Part of the same two towers, behind the front on Handy Road. It could not be told apart in the photos, so it follows the towers: pale grey with dark glass.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#c4c5c4",
+          "trim": "#2d3033",
+          "glass": "#3a4248",
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "9857e62c": {
+      "name": "Haus on Handy",
+      "front": "Part of the same two towers, behind the front on Handy Road. It could not be told apart in the photos, so it follows the towers: pale grey with dark glass.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#c4c5c4",
+          "trim": "#2d3033",
+          "glass": "#3a4248",
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "77387021": {
+      "name": "Nomu",
+      "address": "20 Handy Road",
+      "front": "A dark steel box of flats over shops. Glass shop fronts stand between black columns that lean slightly. Above, bands of dark grey perforated panels take turns with bands of clear windows, one storey each. There is a frame with plants on the roof, and at both ends a passage for cars under a grey louvred box.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "text",
+        "storeys": "text",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/751/track-info",
+        "2023-07 https://kartaview.org/details/8334233/754/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5311/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5309/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info"
+      ],
+      "height": 39.5,
+      "design": [
+        {
+          "faces": [
+            "Handy Road",
+            "Adis Road"
+          ],
+          "wall": "#3a3c40",
+          "trim": "#2b2d30",
+          "glass": "#56636b",
+          "finish": "metal",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "trim": "#26282b",
+              "canopy": 0
+            },
+            {
+              "height": 3.45,
+              "kind": "blank",
+              "wall": "#5d6167"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "deep": 0.35
+            },
+            {
+              "height": 3.45,
+              "kind": "blank",
+              "wall": "#5d6167"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "deep": 0.35
+            },
+            {
+              "height": 3.45,
+              "kind": "blank",
+              "wall": "#5d6167"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "deep": 0.35
+            },
+            {
+              "height": 3.45,
+              "kind": "blank",
+              "wall": "#5d6167"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "deep": 0.35
+            },
+            {
+              "height": 3.45,
+              "kind": "blank",
+              "wall": "#5d6167"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.5
+              },
+              "deep": 0.35
+            }
+          ],
+          "ribs": {
+            "wide": 0.45,
+            "out": 0.25,
+            "colour": "#2b2d30"
+          }
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#3a3c40"
+        }
+      }
+    },
+    "c72d6842": {
+      "name": "Nomu",
+      "front": "A small one-storey gatehouse on Adis Road covered in rust-red metal panels, beside a gate of the same colour.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5309/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5307/track-info"
+      ],
+      "height": 3.5,
+      "wallColour": "#8a4a35",
+      "roofColour": "#6e4a3c"
+    },
+    "3c998e40": {
+      "name": "The Luxe",
+      "address": "6 Handy Road",
+      "front": "The front is one large flat sheet of pale blue-green glass, about four storeys high, printed with a dark pattern of leaves and branches in a fine grid. It hangs over a dark ground floor of shops. The flats behind and above have upright strips of blue-green glass and grey balconies. The side wall is raw concrete with streaks and climbing plants.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/754/track-info",
+        "2023-07 https://kartaview.org/details/8334233/757/track-info",
+        "2023-07 https://kartaview.org/details/8334233/760/track-info"
+      ],
+      "height": 29,
+      "design": [
+        {
+          "faces": "Handy Road",
+          "wall": "#7e8386",
+          "trim": "#8fa5a5",
+          "glass": "#a9c4c4",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#34373a",
+              "trim": "#26282b"
+            },
+            {
+              "height": 3.5,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#a9c4c4",
+                "#93b3b4",
+                "#5f7b7c",
+                "#b8d0cf",
+                "#a9c4c4"
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 3,
+              "kind": "balconies",
+              "trim": "#9aa0a3",
+              "glass": "#6f9a9b",
+              "bay": 4
+            }
+          ]
+        },
+        {
+          "faces": "Adis Road",
+          "wall": "#7e8386",
+          "trim": "#9aa0a3",
+          "glass": "#6f9a9b",
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.8,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "57105a2a": {
+      "name": "The Cathay",
+      "address": "2 Handy Road",
+      "front": "A curved drum of pale blue-grey glass with white pipes running across it stands on round white columns over a recessed ground floor. West of it is a wing of white panels over the car park entrance. The south-east corner keeps the 1939 cinema front in pale grey concrete: a row of half-round piers joined by two scalloped ledges, and an entrance tower with a pleated front, a tall fin and a deep canopy. The back on Adis Road has white panels above cream stone tiles with rows of tall slits. A slab of grey and white flats rises behind. Modelled by hand in landmarks/the-cathay.ts.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/757/track-info",
+        "2023-07 https://kartaview.org/details/8334233/760/track-info",
+        "2023-07 https://kartaview.org/details/8334233/763/track-info",
+        "2023-07 https://kartaview.org/details/8334233/766/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1022/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4571/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5313/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5315/track-info",
+        "2026-12 https://www.roots.gov.sg/places/places-landing/Places/national-monuments/former-cathay-building-now-the-cathay",
+        "2025-10 https://commons.wikimedia.org/wiki/File:The_Cathay,_October_2025.jpg",
+        "2009-09 https://commons.wikimedia.org/wiki/File:The_Cathay-day-2009-09-02.jpg"
+      ]
+    }
+  }
+}

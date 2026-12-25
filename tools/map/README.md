@@ -1,0 +1,48 @@
+# Map pipeline
+
+Turns open map data into tiles for any part of the island. Prata owns this folder.
+
+## Run it
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -r tools/map/requirements.txt
+npm ci
+.venv/bin/python tools/map/build.py --area marina-bay-civic
+node tools/map/check.ts
+```
+
+Instead of `--area` you can give `--bbox west,south,east,north` in degrees or `--tiles west,south,east,north` in tile numbers. Named areas are in `config.py`. The first run downloads about 240 MB into `.cache/map`. Tiles outside the area you build are left alone.
+
+Add `--solve` after changing `network.py` or `config.py`, so that road heights are worked out again.
+
+## Steps
+
+| Step | File | What it does |
+| --- | --- | --- |
+| 1 | `fetch.py` | Downloads Overture Maps and LTA's road survey for all of Singapore. The releases are pinned in `config.py`. |
+| 2 | `network.py` | Works out a height for every road and path on the island. |
+| 3a | `kerbs.py` | Measures each road out to LTA's kerb lines, and lays footpaths between their surveyed edges. |
+| 3b | `junctions.py` | Evens out steps where two sloping roads overlap. |
+| 3c | `verges.py` | Lays turf by the kerb and gardens where homes stand back from the street. |
+| 3 | `tiles.py` | Runs 3a to 3c, then cuts surfaces, bridges, tunnels and walls into tiles. |
+| 4 | `pack.ts` | Writes the app's tile files, the credits and the source features. |
+| Check | `check.ts` | Rides every road and path through the app's own ground and blocker lookups. |
+
+## What it makes
+
+- `public/tiles/ground/`: everything you ride on, plus walls at shorelines, bridges and ramps. What stops the bike at a building comes with the `buildings` layer.
+- `data/map/buildings/`, `trees/` and `street/`: source features for the agents who build those layers. Positions are local to the tile, in metres, as x, z pairs. A building's `polygons` each list an outer ring, then holes. `base` and `height` are above the ground, not above sea level.
+
+## What is estimated
+
+The source leaves these out, so treat them as stand-ins:
+
+- **Land height:** flat, 3 m above the sea. Fort Canning is not a hill yet.
+- **Road widths:** real where LTA has a kerb line, which covers 59% of road length here. Most of the rest is private roads, tunnels and expressways, where the width is set by road class.
+- **Road heights:** LTA's lines have none.
+- **Turf and gardens:** LTA surveys one line per pavement, at its back. Beside land that the map calls residential, all but the last 1.5 m before that line becomes turf, and so does the plot itself, apart from drives and a strip round each building. Where a front stands right on the pavement, nothing changes. Turf that photos show elsewhere is asked for in `places/verges.json`.
+- **Bridge heights:** as high as needed to clear what they cross. Benjamin Sheares Bridge is far lower than the real one.
+- **Tunnel depths:** set by type.
+- **Building heights:** `heightSource` says `measured` when the map gives a height, `floors` when it comes from a floor count, and `guess` when it comes from similar buildings nearby. "Measured" is the map's word, and has not been checked.
+
+Small paths and car parks that run inside a building are dropped unless the map marks them as passages.

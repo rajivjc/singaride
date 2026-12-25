@@ -1,0 +1,2707 @@
+{
+  "street": "Bencoolen Street",
+  "notes": [
+    "One way, towards Bras Basah Road, south of Middle Road. North of it the street has four or five lanes. Red bus lane and dashed red and yellow lines along the kerb.",
+    "South of Middle Road both pavements are very wide. Beds of clipped mixed shrubs about 0.7 m high, green and pale yellow, run along black and white kerbs, with thicker dark green shrubs behind them on the north-west side.",
+    "A red cycle path runs along the south-east pavement, with rows of red and green bicycle racks and small trees. Stone posts at the crossings.",
+    "Entrances of Bencoolen station: low glass halls under flat grey roofs, on a base of brown and grey stone, in front of Hotel Rendezvous and the Strand Hotel and on the opposite side.",
+    "Large old trees from the V Hotel to Middle Road and on both sides north of it. In front of NAFA Campus 3 and Burlington Square the pavement is raised behind green railings.",
+    "By Albert Street a covered footbridge with pink bougainvillea crosses the street between Sim Lim Square and OG Albert Complex. Further north two arches of the road pricing gantry.",
+    "The photos of July 2023 show building fences for the North-South Corridor in front of The Bencoolen and at Rochor Road. They are left out on purpose.",
+    "No photo: the back of Burlington Square (bcc4a611). The buildings at the corner of Middle Road are in the survey of that road."
+  ],
+  "buildings": {
+    "25520877": {
+      "name": "School of Computing and Information Systems 1, SMU",
+      "address": "80 Stamford Road",
+      "front": "Five storeys. An open ground floor behind round white columns, two storeys clad in curved bands of light brown timber-like panels, and above them two long glass storeys in green that stand out under a thin wide roof. A grey and white striped stone end wall on Stamford Road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1078/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4593/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3995/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3993/track-info"
+      ],
+      "height": 26,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Bras Basah Road",
+            "Stamford Road"
+          ],
+          "wall": "#d9d8d2",
+          "trim": "#e6e6e1",
+          "glass": "#3f8c86",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "wall": "#d5d1c6",
+              "deep": 3.4
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "strip",
+              "wall": "#c8a57c",
+              "finish": "stone",
+              "window": {
+                "high": 1.2,
+                "sill": 1.4
+              },
+              "glass": "#2f6664"
+            },
+            {
+              "height": 5.2,
+              "times": 2,
+              "kind": "glass",
+              "over": 0.8,
+              "glass": "#4d9d97",
+              "trim": "#c9d6d3",
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.6,
+          "high": 0.5,
+          "colour": "#b4b8b8"
+        }
+      }
+    },
+    "e4f47d42": {
+      "name": "Hotel Rendezvous",
+      "address": "9 Bras Basah Road",
+      "front": "A three-storey old-style base in pale blue with white panels, grooved piers and white brackets, tall windows with white upright bars and an open ground floor behind square piers. A plain white tower of about eleven storeys stands on it, with small square windows, each with a thin sill, and a cut-off corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3995/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3993/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4230/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4234/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1069/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4236/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5962/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5966/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=2220715238507694"
+      ],
+      "height": 48,
+      "floors": 14,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Bras Basah Road",
+            "Prinsep Street"
+          ],
+          "wall": "#e7e8e6",
+          "trim": "#f0f0ec",
+          "glass": "#4a7c93",
+          "bay": 4.2,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "columns",
+              "wall": "#8fb7c8",
+              "deep": 2.6,
+              "bay": 5
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "wall": "#8fb7c8",
+              "trim": "#eef0ee",
+              "window": {
+                "wide": 2.6,
+                "high": 2.9,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "deep": 0.3,
+              "bay": 5
+            },
+            {
+              "height": 3.0,
+              "kind": "blank",
+              "wall": "#a3c4d1",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.4,
+                "colour": "#f0f0ec",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.12,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.6,
+          "colour": "#eeeeea"
+        }
+      }
+    },
+    "8cc44e71": {
+      "name": "Strand Hotel",
+      "address": "25 Bencoolen Street",
+      "front": "A mauve-brown tower of about ten storeys with thin upright ribs and rows of small square windows in light frames. In front a box one storey high, clad in diamond-shaped grey-brown metal shingles with a row of square windows, stands out over a dark ground floor with a curved green glass canopy. The lower side wall is reddish-brown stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3987/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3984/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3982/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=2220715238507694"
+      ],
+      "height": 35,
+      "floors": 10,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#8b7479",
+          "trim": "#c9c2bd",
+          "glass": "#5f9391",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.25,
+            "colour": "#98848a"
+          },
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby",
+              "wall": "#5b5452",
+              "canopy": 3.5,
+              "sign": 0.6
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "wall": "#7d7774",
+              "finish": "metal",
+              "window": {
+                "wide": 1.5,
+                "high": 1.5,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "over": 1.5,
+              "bay": 4
+            },
+            {
+              "height": 3.2,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.3,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "69d261e2": {
+      "name": "Bencoolen House",
+      "address": "27 Bencoolen Street",
+      "front": "Old flats in cream paint, about twelve storeys. Wide strips of casement windows on the left and recessed balconies with iron railings on the right, between thin upright walls, some of them closed in by their owners. The ground floor is a clinic under a broad fascia of grey marble, with cars parked in front.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3984/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3982/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=1423409592652905"
+      ],
+      "height": 38,
+      "floors": 12,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#dcd6c6",
+          "trim": "#c9c3b4",
+          "glass": "#46525a",
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "wall": "#b3b5b3",
+                  "finish": "stone",
+                  "sign": 0.6
+                },
+                {
+                  "height": 3.1,
+                  "times": 11,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.5,
+                    "sill": 0.95
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "wall": "#b3b5b3",
+                  "finish": "stone"
+                },
+                {
+                  "height": 3.1,
+                  "times": 11,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.8,
+                    "high": 0.8,
+                    "sill": 1.4
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "wall": "#b3b5b3",
+                  "finish": "stone"
+                },
+                {
+                  "height": 3.1,
+                  "times": 11,
+                  "kind": "balconies",
+                  "trim": "#5b5f60"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "4802483c": {
+      "name": "Hotel Mi",
+      "address": "41 Bencoolen Street",
+      "front": "Dark brown-red walls and piers. A tall ground floor of restaurants behind glass, a brown band of planters with hanging green above it, then two storeys of dark blue glass that stand out, and hotel floors over them. The high side wall towards the Strand Hotel is plain brown. A thick bed of shrubs in front.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3982/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3980/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3977/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=1674891531083632",
+        "2026-10 https://www.mapillary.com/app/?pKey=1112371308354368"
+      ],
+      "height": 50,
+      "floors": 15,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#6d4f4a",
+          "trim": "#4c3b39",
+          "glass": "#2b3d52",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "shops",
+              "wall": "#6d4f4a",
+              "deep": 1.2
+            },
+            {
+              "height": 2.8,
+              "kind": "openings",
+              "wall": "#66483f",
+              "over": 0.6
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "glass",
+              "over": 0.8,
+              "panes": [
+                4,
+                2
+              ],
+              "trim": "#39404a"
+            },
+            {
+              "height": 3.0,
+              "times": 11,
+              "kind": "holes",
+              "wall": "#cfcdc8",
+              "window": {
+                "wide": 3.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "glass": "#3a4a58"
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "5e0f9cf3": {
+      "name": "Hotel Bencoolen",
+      "address": "47 Bencoolen Street",
+      "front": "A low base in cream and light brown panels with a dark green barrel awning on round cream columns, stone lions at the door and a timber pergola on its roof. The hotel stands back above it: rows of round cream balconies with pinkish bands on both sides of upright blue glass strips.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3977/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3975/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=1112371308354368"
+      ],
+      "height": 28,
+      "floors": 8,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#e6d9c6",
+          "trim": "#cfae98",
+          "glass": "#3f7f9c",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "wall": "#d9c8b0",
+              "canopy": 1.8,
+              "sign": 0.7
+            },
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "wall": "#d6c0a8",
+              "finish": "stone"
+            },
+            {
+              "height": 3.2,
+              "times": 6,
+              "kind": "balconies",
+              "trim": "#ead9c8"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "band": {
+          "high": 0.6,
+          "colour": "#cfae98"
+        }
+      },
+      "tower": {
+        "from": 8,
+        "back": {
+          "Bencoolen Street": 6
+        }
+      }
+    },
+    "734fdfc5": {
+      "name": "Masjid Bencoolen",
+      "address": "59 Bencoolen Street",
+      "front": "A mosque in the street front, about fourteen metres high, not a tower. Mint green plaster with white trim. A tall ground floor of arches and piers, two rows of square-framed windows with green lattice, and at the left a slightly higher bay with a pointed niche. A strip of gold lattice at the right end, a small gold onion dome on the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3977/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3975/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3969/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=4528763810721089",
+        "2018-12 https://www.mapillary.com/app/?pKey=2648476328783506"
+      ],
+      "height": 14,
+      "floors": 3,
+      "ignoreParts": true,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#8cc4ac",
+          "trim": "#f0f1ec",
+          "glass": "#3f7f72",
+          "bay": 4,
+          "sections": [
+            {
+              "wide": 6,
+              "out": 0.4,
+              "rise": 1.5,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "arcade",
+                  "deep": 1.6
+                },
+                {
+                  "height": 4.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.4,
+                    "high": 2.2,
+                    "sill": 0.9
+                  },
+                  "arch": true
+                },
+                {
+                  "height": 3.8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.4,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "arch": true
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "arcade",
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 2.7,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    5
+                  ],
+                  "arch": true,
+                  "deep": 0.2
+                },
+                {
+                  "height": 3.8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 2.7,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    5,
+                    5
+                  ],
+                  "arch": true,
+                  "deep": 0.2
+                }
+              ]
+            },
+            {
+              "wide": 1.4,
+              "wall": "#b99a4c",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 8,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.4,
+          "colour": "#f0f1ec"
+        }
+      }
+    },
+    "6e4f6622": {
+      "name": "Somerset Bencoolen",
+      "address": "51 Bencoolen Street",
+      "front": "At the street five storeys behind dark bronze metal lattice with blue glass behind, in wide bays between pale rough stone piers. Under them an open ground floor with steps and ramps, and a long white canopy over the pick-up bay. Serviced flats rise further back; how high was not visible.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3969/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=2389739158457513"
+      ],
+      "height": 54,
+      "floors": 17,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#c9c0b1",
+          "trim": "#3a3330",
+          "glass": "#2f4f86",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "wall": "#a9a297",
+              "canopy": 4,
+              "deep": 3
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "glass",
+              "over": 1.2,
+              "panes": [
+                4,
+                3
+              ],
+              "wall": "#3a3330",
+              "finish": "metal"
+            },
+            {
+              "height": 3.1,
+              "times": 12,
+              "kind": "holes",
+              "wall": "#c3a898",
+              "window": {
+                "wide": 2.2,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "e7c823f7": {
+      "address": "By number 61, Bencoolen Street",
+      "front": "An old front kept from before, two tall storeys in bright white: tall pilasters, a round-topped gable with stucco leaves and a fan window over the first bay, black louvred shutters upstairs and an open ground floor of square piers with showrooms behind.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3969/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3966/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=2389739158457513",
+        "2026-10 https://www.mapillary.com/app/?pKey=1698770525202594"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eeeeea",
+          "trim": "#f3f3ef",
+          "glass": "#39404a",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "wall": "#eeeeea"
+            },
+            {
+              "height": 5.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 2.8,
+                "sill": 0.7
+              },
+              "shutters": "#2b292b",
+              "arch": false
+            }
+          ]
+        }
+      ]
+    },
+    "eca3a261": {
+      "name": "SPACE",
+      "address": "Bencoolen Street, corner of Prinsep Link",
+      "front": "A dark glass showroom of three storeys: large clear panes in thin black frames from the pavement to the roof, with a thin black floor edge across. Big trees and thick shrubs stand in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3966/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3963/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3961/track-info",
+        "2026-10 https://www.mapillary.com/app/?pKey=1698770525202594"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Prinsep Link"
+          ],
+          "wall": "#26292c",
+          "trim": "#1f2224",
+          "glass": "#33474f",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby",
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.2,
+                "colour": "#1f2224",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "04669f82": {
+      "name": "Lazada One",
+      "address": "51 Bras Basah Road",
+      "front": "About eleven storeys behind a deep dark grey frame of floor slabs and upright fins, some of them rust red, with dark blue glass set back behind. The second and third storeys carry a closer row of grey and rust fins that stands out over a tall dark ground floor with cafes behind round pale columns.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3995/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3993/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3991/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4240/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4242/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4129/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4127/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4125/track-info",
+        "2026-02 https://www.mapillary.com/app/?pKey=760400940466653"
+      ],
+      "height": 56,
+      "floors": 11,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Bras Basah Road",
+            "Waterloo Street"
+          ],
+          "wall": "#4a5258",
+          "trim": "#565f64",
+          "glass": "#2c3d5c",
+          "finish": "metal",
+          "bay": 3,
+          "ribs": {
+            "wide": 0.18,
+            "out": 0.7,
+            "colour": "#5d676c",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 6.2,
+              "kind": "columns",
+              "wall": "#3a3d40",
+              "deep": 3.4
+            },
+            {
+              "height": 4.6,
+              "times": 2,
+              "kind": "glass",
+              "over": 1.2,
+              "glass": "#2b4a4c",
+              "trim": "#a4502f",
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 4.9,
+              "times": 8,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "mix": [
+                "#2c3d5c",
+                "#2c3d5c",
+                "#33465f",
+                "#7d4030"
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.25,
+                "colour": "#565f64",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "1e1c1a40": {
+      "name": "Lazada One, car park",
+      "address": "Bencoolen Street",
+      "front": "A light grey metal-clad car park of five storeys with long dark openings and round grey pipes at its corners, behind a sandstone terrace with a glass rail. In front stand two large drums of upright tubes in wavy bands of rust red, orange, pink and white.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3989/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3987/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3984/track-info",
+        "2026-02 https://www.mapillary.com/app/?pKey=780368764498828"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#b9bfc3",
+          "trim": "#a9b0b5",
+          "glass": "#2f3437",
+          "finish": "metal",
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "lobby",
+                  "wall": "#33363a"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "openings"
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#4b5055"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "76ed3ce2": {
+      "name": "Bayview Hotel (30 Bencoolen)",
+      "address": "30 Bencoolen Street",
+      "front": "Two blind storeys behind close brown metal slats that ripple, over a dark glass ground floor, with plants spilling over the roof edge. On top a dark blue-grey tower with square windows in thin frames that stand out at angles; its side wall is dark red-brown and mostly blind.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3984/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3982/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3980/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4123/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4119/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=3696850897093774"
+      ],
+      "height": 42,
+      "floors": 12,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#40454f",
+          "trim": "#6e737c",
+          "glass": "#4d6e9c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "lobby",
+              "wall": "#2b2a2b",
+              "glass": "#2a2d30"
+            },
+            {
+              "height": 4.3,
+              "times": 2,
+              "kind": "louvres",
+              "over": 0.8,
+              "wall": "#55433e",
+              "trim": "#7b625a"
+            },
+            {
+              "height": 3.1,
+              "times": 9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "mix": [
+                "#4d6e9c",
+                "#5f82ae",
+                "#2f3c50"
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-east"
+          ],
+          "wall": "#74443f",
+          "glass": "#3a4a5c",
+          "bay": 8,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.3,
+              "times": 2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.1,
+              "times": 9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.0,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.4,
+          "colour": "#40454f"
+        }
+      }
+    },
+    "eedc6cbc": {
+      "name": "NAFA Campus 2",
+      "address": "38 Bencoolen Street",
+      "front": "Bright white, seven storeys. Wide windows with many thin black bars, each beside a narrow recessed dark slot, in walls that slope back a little between broad piers. An open ground floor with tall glass behind square piers. At the right the top storeys curve back behind long rounded window strips under a glass roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3980/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3977/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3975/track-info",
+        "2018-03 https://www.mapillary.com/app/?pKey=504714844227091"
+      ],
+      "height": 27,
+      "floors": 7,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eceeec",
+          "trim": "#2c3032",
+          "glass": "#3f5063",
+          "bay": 7,
+          "sections": [
+            {
+              "wide": "3/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "columns",
+                  "deep": 2,
+                  "trim": "#e2e4e2"
+                },
+                {
+                  "height": 3.6,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 5.0,
+                    "high": 1.5,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    9,
+                    1
+                  ],
+                  "deep": 0.3
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "columns",
+                  "deep": 2,
+                  "trim": "#e2e4e2"
+                },
+                {
+                  "height": 3.6,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 5.0,
+                    "high": 1.5,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    9,
+                    1
+                  ],
+                  "deep": 0.3
+                },
+                {
+                  "height": 3.6,
+                  "times": 3,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    8,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "cc34f2bf": {
+      "name": "V Hotel",
+      "address": "70 Bencoolen Street",
+      "front": "Grey plaster with square piers. Shops behind an open colonnade, then a tall plain brown panel right across with a wavy golden wire sculpture, a row of small windows, a deep dark recess, and a grey tower above with a close even grid of upright windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3975/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3969/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=2648476328783506"
+      ],
+      "height": 48,
+      "floors": 14,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#94989c",
+          "trim": "#a6aaad",
+          "glass": "#3d5f94",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "wall": "#85888b",
+              "deep": 2.8
+            },
+            {
+              "height": 4.6,
+              "kind": "blank",
+              "wall": "#6f5552"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "panes": [
+                1,
+                1
+              ]
+            },
+            {
+              "height": 2.6,
+              "kind": "openings",
+              "wall": "#a6aaad",
+              "deep": 1.5
+            },
+            {
+              "height": 3.1,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "d20bcbc8": {
+      "name": "NAFA Campus 1, tower block",
+      "address": "80 Bencoolen Street",
+      "front": "A white frame with large black louvred squares over a glass entrance hall with a flat white canopy, and beside it a gap five storeys high under a white bridge, with one side wall in bright orange and fins in blue, green, red and yellow. Above, a white tower with window strips.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3969/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3966/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4115/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4113/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=1079608705776098"
+      ],
+      "height": 42,
+      "floors": 11,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Waterloo Street"
+          ],
+          "wall": "#eceeed",
+          "trim": "#dfe2e2",
+          "glass": "#2a2e33",
+          "sections": [
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 5.2,
+                  "kind": "lobby",
+                  "wall": "#e4632c",
+                  "glass": "#23323b"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "blank",
+                  "wall": "#e4632c"
+                },
+                {
+                  "height": 3.6,
+                  "times": 6,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    7,
+                    1
+                  ],
+                  "glass": "#3f5063"
+                }
+              ]
+            },
+            {
+              "wide": "2/3",
+              "floors": [
+                {
+                  "height": 5.2,
+                  "kind": "lobby",
+                  "canopy": 3,
+                  "glass": "#33403f"
+                },
+                {
+                  "height": 5.0,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.6,
+                    "high": 4.0,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    1,
+                    8
+                  ],
+                  "bay": 4.6,
+                  "glass": "#25272a"
+                },
+                {
+                  "height": 3.6,
+                  "times": 6,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    7,
+                    1
+                  ],
+                  "glass": "#3f5063"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "d482879f": {
+      "name": "NAFA Campus 1",
+      "address": "80 Bencoolen Street",
+      "front": "White, six storeys. Rows of wide windows with thin black upright bars, each in a shallow sunk panel between broad piers, over an open ground floor with black doors. A terrace of rough sandstone with a green glass rail stands in front of its left half, and bicycle racks in front of the rest.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3966/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3963/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3961/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=1079608705776098"
+      ],
+      "height": 23,
+      "floors": 6,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eceeec",
+          "trim": "#2c3032",
+          "glass": "#3a4c5e",
+          "bay": 7,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "deep": 2,
+              "trim": "#e2e4e2"
+            },
+            {
+              "height": 3.7,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 5.4,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                9,
+                1
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "9f200133": {
+      "name": "ibis Singapore on Bencoolen",
+      "address": "170 Bencoolen Street",
+      "front": "A long slab of about sixteen storeys in silver-grey metal panels, with square windows in thin silver boxes that stand out at a slight angle, set unevenly like a chequerboard. A red upright stripe on the white end wall. The base stands forward: dark glass in two storeys, leaning, with a thin frame, under two blind storeys of silver panels. A ramp with a white rail and big trees in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1462/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6684/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1459/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1457/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6683/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1454/track-info",
+        "2023-07 https://kartaview.org/details/8334265/708/track-info",
+        "2023-07 https://kartaview.org/details/8334265/710/track-info",
+        "2023-07 https://kartaview.org/details/8334265/711/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=866802397524874"
+      ],
+      "height": 57,
+      "floors": 16,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#c3c8cc",
+          "trim": "#d6dadd",
+          "glass": "#55708e",
+          "finish": "metal",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "lobby",
+              "wall": "#3b4145",
+              "glass": "#262b2f"
+            },
+            {
+              "height": 3.8,
+              "kind": "glass",
+              "wall": "#8a9196",
+              "glass": "#2c3338",
+              "trim": "#b9bec2",
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.1,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.8,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.1,
+                "at": "sill"
+              },
+              "mix": [
+                "#55708e",
+                "#6f8aa8",
+                "#3d4f66"
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e6e8e8",
+          "glass": "#2c3338",
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.8,
+                  "times": 2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": 1.4,
+              "out": 0.1,
+              "wall": "#c5402f",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.8,
+                  "times": 2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.8,
+                  "times": 2,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "1651243e": {
+      "name": "NAFA Campus 3",
+      "address": "151 Bencoolen Street",
+      "front": "White plaster, seven storeys. A plain rounded corner with small windows, then wide windows with dark frames in shallow sunk panels, and a recessed bay of blue glass four storeys high over the entrance. A raised ground floor behind a green railing with shrubs in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/6688/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1465/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6686/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1462/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6684/track-info"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eceeed",
+          "trim": "#dfe2e2",
+          "glass": "#34485a",
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.5,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 1.2,
+                    "sill": 1.0
+                  },
+                  "bay": 5
+                }
+              ]
+            },
+            {
+              "wide": "3/5",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "deep": 3
+                },
+                {
+                  "height": 3.5,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ],
+                  "bay": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": "Middle Road",
+          "wall": "#eceeed",
+          "glass": "#34485a",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30116,
+              103.85217
+            ],
+            [
+              1.30095,
+              103.85201
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#2f7a55"
+        }
+      ]
+    },
+    "4e0c4442": {
+      "name": "NAFA Campus 3, entrance",
+      "address": "151 Bencoolen Street",
+      "front": "The part over the entrance: a wide opening under a white beam, and dark blue glass from the beam to the roof in large square panes.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1462/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6684/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eceeed",
+          "trim": "#c9ced2",
+          "glass": "#2a3f57",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns",
+              "deep": 3.4
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30131,
+              103.85229
+            ],
+            [
+              1.30116,
+              103.85217
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#2f7a55"
+        }
+      ]
+    },
+    "2cc589cc": {
+      "name": "NAFA Campus 3, north end",
+      "address": "151 Bencoolen Street",
+      "front": "A large blind white wall with a dark grille high up, a few small windows and a tall open ground floor behind two broad piers.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1459/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1457/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6683/track-info"
+      ],
+      "height": 32.5,
+      "floors": 9,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#eceeed",
+          "trim": "#dfe2e2",
+          "glass": "#3a4348",
+          "bay": 9,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "deep": 3
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.0,
+              "kind": "louvres",
+              "trim": "#4a5054"
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30139,
+              103.85236
+            ],
+            [
+              1.30137,
+              103.85234
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#2f7a55"
+        }
+      ]
+    },
+    "a54fb189": {
+      "address": "169 and 171 Bencoolen Street",
+      "front": "Two narrow old walk-ups of six storeys side by side. The left one is grown grey-pink with a red frame of ledges and piers, the right one the same in teal. Each storey has a wide casement window over a panel of pierced blocks. Restaurants at the bottom under a sloping awning. The long side wall is bare grey cement.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/6683/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1454/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=217934576576795"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "trim": "#c9584f",
+          "glass": "#5c6a70",
+          "bay": 4,
+          "wall": "#a68f8c",
+          "sections": [
+            {
+              "wall": "#a68f8c",
+              "trim": "#cc544c",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "canopy": 2,
+                  "sign": 0.6
+                },
+                {
+                  "height": 3.25,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 1.4,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.25,
+                    "colour": "#cc544c",
+                    "at": "top"
+                  }
+                }
+              ]
+            },
+            {
+              "wall": "#4f8f86",
+              "trim": "#3f7d75",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "canopy": 2,
+                  "sign": 0.6
+                },
+                {
+                  "height": 3.25,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 1.4,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.25,
+                    "colour": "#5da196",
+                    "at": "top"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "wallColour": "#9b9a94"
+    },
+    "f33493f6": {
+      "name": "Summer View Hotel",
+      "address": "173 Bencoolen Street",
+      "front": "Seven storeys. White panels with pairs of blue-green windows in white frames, grouped in shallow bays with small pointed grey ledges under them, over a tall ground floor of dark glass under a broad grey-brown fascia. A sign stands out at the right corner. The long side walls are grey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1454/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1451/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=866802397524874"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "design": [
+        {
+          "faces": "Bencoolen Street",
+          "wall": "#e4e6e6",
+          "trim": "#f0f1f0",
+          "glass": "#3d7f95",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "lobby",
+              "wall": "#a39a90",
+              "glass": "#262a2c",
+              "canopy": 1.5,
+              "sign": 0.6
+            },
+            {
+              "height": 3.4,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.8,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.25,
+                "colour": "#b9b7b2",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "07df853c": {
+      "name": "Burlington Square, front",
+      "address": "175 Bencoolen Street",
+      "front": "A base of polished pinkish-tan stone: shops behind tall square piers on a raised walkway, then four storeys of narrow upright slots with white bars and green panels, and a round bay of green glass over the entrance at the left. White flats with square windows rise above it. In front a low pink wall with a green railing and planted beds.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1451/track-info",
+        "2022-08 https://kartaview.org/details/8315513/614/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1448/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3267/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1446/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1444/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=4098043320219126"
+      ],
+      "height": 36,
+      "floors": 10,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Prinsep Street"
+          ],
+          "wall": "#b08d7b",
+          "trim": "#e8e8e4",
+          "glass": "#3f7f75",
+          "finish": "stone",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 6.0,
+              "kind": "columns",
+              "deep": 2.8,
+              "bay": 6
+            },
+            {
+              "height": 3.1,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.3
+            },
+            {
+              "height": 3.2,
+              "times": 5,
+              "kind": "holes",
+              "wall": "#eceeec",
+              "finish": "paint",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.5,
+          "colour": "#dfe0dc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30195,
+              103.85276
+            ],
+            [
+              1.3017,
+              103.85256
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#c79c93"
+        }
+      ]
+    },
+    "7859efa2": {
+      "name": "Burlington Square, tower",
+      "address": "175 Bencoolen Street",
+      "front": "White flats of about nineteen storeys around a paved court: even rows of small square windows with green-blue glass and shallow balconies in the corners. At the foot the same tan stone with a tall curved wall of green glass and the name in red.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1442/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1440/track-info"
+      ],
+      "height": 67.5,
+      "floors": 19,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "north-east",
+            "Albert Street"
+          ],
+          "wall": "#e9ebe9",
+          "trim": "#dfe1df",
+          "glass": "#5b8a90",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 6.0,
+              "kind": "columns",
+              "wall": "#b08d7b",
+              "finish": "stone",
+              "deep": 2.8,
+              "bay": 6
+            },
+            {
+              "height": 3.1,
+              "times": 4,
+              "kind": "holes",
+              "wall": "#b08d7b",
+              "finish": "stone",
+              "window": {
+                "wide": 1.6,
+                "high": 3.0,
+                "sill": 0.05
+              },
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 3.2,
+              "times": 15,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "337e1c56": {
+      "name": "The Bencoolen, base",
+      "address": "180 Bencoolen Street",
+      "front": "Four levels of pinkish-brown stone. An arcade of shops behind square piers with black stone feet, two storeys of large square windows with dark green glass, three panes wide, and a car park level with crossed iron grilles under a lattice parapet. The end towards Albert Street curves inwards round a forecourt.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3267/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1446/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1444/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1442/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1440/track-info",
+        "2023-07 https://kartaview.org/details/8334265/407/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=754067655282291"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Albert Street",
+            "Waterloo Street",
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#a8806f",
+          "trim": "#8d685a",
+          "glass": "#1f4d4f",
+          "finish": "stone",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.6,
+                "high": 2.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.3
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 4.6,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "glass": "#2a2c2c",
+              "deep": 0.4
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#a8806f"
+        }
+      }
+    },
+    "97dea303": {
+      "name": "The Bencoolen, offices",
+      "address": "180 Bencoolen Street",
+      "front": "An office wing whose corner is a strip of teal glass between pinkish stone piers, with pale window bands along the side.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1451/track-info",
+        "2022-08 https://kartaview.org/details/8315513/614/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1448/track-info"
+      ],
+      "base": 17,
+      "height": 43,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#cfd2cd",
+          "trim": "#b98f7f",
+          "glass": "#3a8c93",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "wall": "#a8806f",
+              "finish": "stone"
+            },
+            {
+              "height": 3.5,
+              "times": 11,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "1547d60a": {
+      "name": "The Bencoolen, tower",
+      "address": "180 Bencoolen Street",
+      "front": "Cream flats of nineteen storeys set round a curve: pairs of upright green-blue windows in flat panels, with heavy cream mouldings across every fifth storey.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1442/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1440/track-info",
+        "2023-07 https://kartaview.org/details/8334265/407/track-info"
+      ],
+      "base": 17,
+      "height": 67.5,
+      "floors": 19,
+      "design": [
+        {
+          "wall": "#e3d8c3",
+          "trim": "#efe6d4",
+          "glass": "#4f8a90",
+          "bay": 3.6,
+          "faces": [
+            "north",
+            "east",
+            "south",
+            "west",
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank",
+              "wall": "#a8806f"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "ledge": {
+                "out": 0.6,
+                "high": 0.5,
+                "colour": "#efe6d4",
+                "at": "top"
+              },
+              "window": {
+                "wide": 2.4,
+                "high": 1.7,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "ledge": {
+                "out": 0.6,
+                "high": 0.5,
+                "colour": "#efe6d4",
+                "at": "top"
+              },
+              "window": {
+                "wide": 2.4,
+                "high": 1.7,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4897f29b": {
+      "name": "OG Albert Complex, base",
+      "address": "60 Albert Street",
+      "front": "A department store in off-white square tiles, three to four storeys, mostly blind, with a few small dark windows in pairs and a large rounded corner of green-blue glass at the Rochor end over an open ground floor. Thin steel frames slope over the roof edge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1438/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1433/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1430/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1428/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1426/track-info"
+      ],
+      "height": 16,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Albert Street",
+            "Rochor Road",
+            "Rochor Canal Road",
+            "Waterloo Street"
+          ],
+          "wall": "#d8d2c6",
+          "trim": "#bfb9ad",
+          "glass": "#5d8a90",
+          "finish": "tiles",
+          "bay": 9,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "deep": 2.6,
+              "wall": "#cfc9bd"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.3,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "glass": "#22282b"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "bf8d8c8e": {
+      "name": "OG Albert Complex, tower",
+      "address": "60 Albert Street",
+      "front": "A slab of seventeen storeys in dark blue mirror glass, in close upright strips, between two high blind end walls of off-white tiles. The lowest storeys towards Bencoolen Street are dark bands that step forward over a wide entrance.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1440/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1438/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1435/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1433/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1428/track-info"
+      ],
+      "base": 16,
+      "height": 60.5,
+      "floors": 17,
+      "design": [
+        {
+          "faces": [
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#d8d2c6",
+          "trim": "#2b3850",
+          "glass": "#24406f",
+          "finish": "tiles",
+          "sections": [
+            {
+              "wide": 5,
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 16,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "columns",
+                  "wall": "#2f2a2c",
+                  "deep": 3.4
+                },
+                {
+                  "height": 3.5,
+                  "times": 2,
+                  "kind": "strip",
+                  "wall": "#33292b",
+                  "finish": "metal",
+                  "window": {
+                    "high": 1.8,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.5,
+                  "times": 14,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "wall": "#2b3850",
+                  "finish": "metal"
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 16,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "51c8aaba": {
+      "name": "Sim Lim Square",
+      "address": "1 Rochor Canal Road",
+      "front": "A computer mall of six storeys. Bands of blue mirror glass in small square panes, a storey high each, with dark gaps between them, step out over a low ground floor with a shop awning, a car park entrance and posters. Raw concrete stair towers with fine upright grooves stand at the corners, higher than the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1440/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1438/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1435/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1433/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1430/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1428/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1426/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1424/track-info"
+      ],
+      "height": 24,
+      "floors": 6,
+      "design": [
+        {
+          "faces": [
+            "Bencoolen Street",
+            "Rochor Canal Road",
+            "Rochor Road"
+          ],
+          "wall": "#23282f",
+          "trim": "#4c6f9c",
+          "glass": "#24539a",
+          "finish": "metal",
+          "bay": 3,
+          "sections": [
+            {
+              "wide": 9,
+              "out": 0.8,
+              "rise": 4,
+              "wall": "#bdb5a7",
+              "finish": "concrete",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.7,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "shops",
+                  "canopy": 2.2,
+                  "wall": "#cfcbc1"
+                },
+                {
+                  "height": 3.7,
+                  "times": 5,
+                  "kind": "glass",
+                  "over": 0.5,
+                  "panes": [
+                    3,
+                    3
+                  ],
+                  "ledge": {
+                    "out": 0.3,
+                    "high": 0.7,
+                    "colour": "#1f2329",
+                    "at": "top"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Albert Street",
+            "Prinsep Street"
+          ],
+          "wall": "#cfc8b9",
+          "glass": "#24539a",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings"
+            },
+            {
+              "height": 3.7,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

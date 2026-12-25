@@ -1,0 +1,23 @@
+{
+  "view": {
+    "triangles": [1100000, 1350000],
+    "draws": [230, 290],
+    "redrawTriangles": [250000, 250000],
+    "redrawDraws": [190, 190]
+  },
+  "viewParts": {
+    "buildings": { "triangles": 400000, "draws": 50 },
+    "building-details": { "triangles": 115000, "draws": 5 },
+    "trees": { "triangles": 200000, "draws": 29 }
+  },
+  "picturesMB": [215, 225],
+  "tile": {
+    "buildings": { "kB": [125, 300], "triangles": [32000, 81000] },
+    "building-details": { "kB": [83, 145], "triangles": [45000, 70000] },
+    "ground": { "kB": [50, 106], "triangles": [10000, 18000] },
+    "markings": { "kB": [65, 122], "triangles": [14000, 22000] },
+    "street": { "kB": [13, 29], "triangles": [5000, 14000] },
+    "shopfronts": { "kB": [127, 242], "triangles": [31000, 66000] }
+  },
+  "landmark": { "walls": 23500, "details": 30000 }
+}

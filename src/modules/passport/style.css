@@ -1,0 +1,475 @@
+/* A new stamp, while riding */
+
+.passport-note {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(24rem, calc(100vw - 2rem));
+  padding: 0.35rem 1.2rem 0.35rem 0.45rem;
+  border: 0;
+  border-radius: 2.7rem;
+  background: var(--screens-paper);
+  box-shadow: 0 3px 14px #0004;
+  color: var(--screens-ink);
+  font: 500 0.95rem/1.25 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  animation: screens-appear 0.4s;
+  transition: opacity 0.6s;
+}
+
+.passport-note[hidden] {
+  display: none;
+}
+
+.passport-note.passport-leaving {
+  opacity: 0;
+}
+
+.passport-note:focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+.passport-note canvas,
+.passport-note .passport-badge {
+  flex: none;
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.passport-note canvas {
+  animation: passport-press 0.28s 0.08s cubic-bezier(0.3, 0, 0.6, 1) backwards;
+}
+
+@keyframes passport-press {
+  from {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.passport-note b,
+.passport-note small {
+  display: block;
+}
+
+.passport-note b {
+  font: 800 1.15rem/1.2 var(--screens-font);
+}
+
+.passport-note small {
+  color: var(--screens-soft);
+  font-size: 0.92rem;
+}
+
+/* One thing at a time. */
+.passport-note:not([hidden]) ~ .ride-stop,
+.ride-stop:has(~ .passport-note:not([hidden])),
+.screens-touch .screens-reminder:has(~ .passport-note:not([hidden])) {
+  display: none;
+}
+
+/* A low screen has no room for it under a story, so it waits until that is gone. */
+.screens-touch .passport-note.passport-waiting {
+  display: none;
+}
+
+/* Below the round buttons of a narrow window, as the reminder is. */
+@media (max-width: 70rem) {
+  body:not(.screens-touch) .passport-note {
+    margin-top: 3.5rem;
+  }
+
+  body:not(.screens-touch) .screens-reminder:not(.screens-leaving) ~ .passport-note {
+    margin-top: 0;
+  }
+}
+
+/* A finished page */
+
+.passport-badge {
+  display: block;
+  box-sizing: border-box;
+  border: 0.22rem solid #d9a020;
+  border-radius: 50%;
+  background: var(--stories-sheet, none) 0 0 / 400% 200% #f3ead6;
+  background-origin: border-box;
+  box-shadow: inset 0 0 0 1px #fff9, 0 1px 3px #0004;
+}
+
+.passport-badge.passport-bare {
+  border: 2px dashed #1d2b2659;
+  background: none;
+  box-shadow: none;
+}
+
+/* On a phone the way in is beside the ride's own button, and in the list by the big map. */
+.ride-stop > .screens-round {
+  background: var(--screens-paper);
+  box-shadow: 0 2px 10px #0004;
+  color: var(--screens-green);
+}
+
+body:not(.screens-touch) .ride-stop > .screens-round {
+  display: none;
+}
+
+.screens-atlas-extras > .screens-quiet {
+  width: 100%;
+}
+
+.screens-atlas-extras > .screens-quiet + .screens-quiet {
+  margin-top: 0.6rem;
+}
+
+/* The passport */
+
+.passport-window {
+  width: min(62rem, calc(100vw - 1.5rem));
+  height: min(46rem, calc(100dvh - 1.5rem));
+}
+
+.passport-window .screens-dialog-body {
+  display: grid;
+  flex: 1;
+  grid-template: 'summary summary' auto 'pages sheet' 1fr / 17.5rem 1fr;
+  min-height: 0;
+}
+
+.passport-summary {
+  grid-area: summary;
+  margin: -0.4rem 0 0;
+  padding: 0 1.4rem 0.8rem;
+  color: var(--screens-soft);
+  font-weight: 600;
+}
+
+.passport-pages {
+  position: relative;
+  display: flex;
+  grid-area: pages;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0 0.6rem 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.passport-pages button {
+  display: flex;
+  flex: none;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.5rem 0.7rem;
+  border: 0;
+  border-radius: 0.7rem;
+  background: none;
+  color: inherit;
+  font: 500 0.95rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.passport-pages button:hover {
+  background: #6f432014;
+}
+
+.passport-pages button[aria-current] {
+  background: #6f432024;
+}
+
+.passport-pages .passport-badge {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.passport-pages :is(b, small) {
+  display: block;
+}
+
+.passport-pages small {
+  color: var(--screens-soft);
+  font-size: 0.88rem;
+}
+
+.passport-window :is(.passport-pages button, .passport-stamp, .passport-stories, .passport-clear):focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 1px;
+}
+
+/* Paper with a faint pattern of its own, as passports have. */
+.passport-sheet {
+  display: flex;
+  grid-area: sheet;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0 1.2rem 1.2rem 0;
+  padding: 1.2rem 1.3rem 0.8rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 0.6rem;
+  background:
+    radial-gradient(circle at 50% 100%, #0000 48%, #6f43200d 49% 51%, #0000 52%) 0 0 / 2.4rem 1.2rem,
+    #fffdf6;
+  box-shadow: inset 0 0 0 1px #1d2b261f, inset 1.2rem 0 1.4rem -1.4rem #6f432059;
+}
+
+.passport-sheet > * {
+  flex: none;
+}
+
+.passport-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: center;
+}
+
+.passport-heading h3 {
+  font-size: 1.2rem;
+}
+
+.passport-heading p {
+  margin: 0;
+  color: var(--screens-soft);
+  font-weight: 600;
+}
+
+.passport-stamps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr));
+  gap: 0.7rem 0.4rem;
+}
+
+.passport-stamp {
+  display: grid;
+  gap: 0.15rem;
+  justify-items: center;
+  align-content: start;
+  padding: 0.35rem 0.2rem 0.4rem;
+  border: 0;
+  border-radius: 0.7rem;
+  background: none;
+  color: inherit;
+  font: 600 0.9rem/1.2 var(--screens-font);
+  text-align: center;
+  text-wrap: balance;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.passport-stamp canvas {
+  width: min(100%, 8rem);
+  aspect-ratio: 1;
+}
+
+.passport-stamp:hover {
+  background: #6f43200f;
+}
+
+.passport-stamp[aria-pressed='true'] {
+  background: #6f43201f;
+}
+
+/* The stamp itself says its name. */
+.passport-stamp:not(.passport-empty) span {
+  position: absolute;
+  clip-path: inset(50%);
+}
+
+.passport-empty {
+  color: var(--screens-soft);
+}
+
+.passport-empty canvas {
+  width: min(78%, 6.2rem);
+  margin: 0.4rem 0 0.2rem;
+  opacity: 0.3;
+}
+
+.passport-reader {
+  min-height: 3em;
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-left: 0.25rem solid var(--passport-ink, var(--screens-green));
+  background: #6f43200f;
+  text-wrap: pretty;
+}
+
+.passport-reader span {
+  color: var(--screens-soft);
+  font-weight: 600;
+}
+
+.passport-stories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 0.95rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.passport-stories:hover > span:last-child {
+  text-decoration: underline;
+}
+
+.passport-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.passport-tiles .stories-tile {
+  width: 1.7rem;
+}
+
+.passport-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.2rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  border-top: 1px solid #1d2b261f;
+  font-size: 0.95rem;
+}
+
+.passport-foot label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.passport-foot input {
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0;
+  accent-color: #1f6b4f;
+}
+
+.passport-clear {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--screens-soft);
+  font: 600 0.95rem/1 var(--screens-font);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.passport-clear[hidden] {
+  display: none;
+}
+
+.passport-clear.passport-sure {
+  color: #b3202f;
+}
+
+/* A phone: the pages in a row above, to swipe along. */
+@media (max-width: 48rem) {
+  .passport-window {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .passport-window .screens-dialog-body {
+    grid-template: 'summary' auto 'pages' auto 'sheet' 1fr / minmax(0, 1fr);
+  }
+
+  .passport-summary {
+    padding: 0 1rem 0.5rem 1.4rem;
+    font-size: 0.92rem;
+  }
+
+  .passport-pages {
+    flex-direction: row;
+    padding: 0 0.6rem 0.6rem;
+    overflow: auto hidden;
+    scrollbar-width: none;
+  }
+
+  .passport-pages button {
+    gap: 0.5rem;
+    max-width: 11rem;
+    padding: 0.4rem 0.7rem 0.4rem 0.4rem;
+    font-size: 0.88rem;
+  }
+
+  .passport-sheet {
+    margin: 0;
+    padding: 1rem 1rem max(0.6rem, env(safe-area-inset-bottom));
+    border-radius: 0;
+  }
+
+  .passport-stamps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* In sight while the stamps above it are pressed. */
+  .passport-reader {
+    position: sticky;
+    bottom: calc(-1 * max(0.6rem, env(safe-area-inset-bottom)));
+    z-index: 1;
+    background: #f4eee0;
+    box-shadow: 0 -0.4rem 0.8rem #fffdf6;
+  }
+
+  .passport-stamp {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-height: 30rem) {
+  .passport-window {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .passport-note :is(canvas, .passport-badge) {
+    width: 3.4rem;
+    height: 3.4rem;
+  }
+
+  .passport-stamps {
+    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  }
+}
+
+/* After sunset, as bright as the small map. */
+.screens-dark :is(.passport-note, .ride-stop > .screens-round) {
+  filter: brightness(0.82);
+}
+
+.screens-still .passport-note canvas {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .passport-note,
+  .passport-note canvas {
+    animation: none;
+    transition: none;
+  }
+}

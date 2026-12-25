@@ -1,0 +1,230 @@
+{
+  "street": "Victoria Street",
+  "notes": [
+    "From Stamford Road to Bras Basah Road six lanes in two halves, with a wide middle strip of grass, clipped bushes and flowering shrubs, and tall spreading trees on both sides. Red-brown brick pavement in front of SMU, a bus lane painted red.",
+    "CHIJMES has a white wall with posts, a black iron gate and a drive; the wall, the hall and the chapel are landmarks and not in this file, nor is the cathedral.",
+    "The SMU School of Business, which also stands on this street, is in queen-street.json; the green glass tower at Bras Basah Road is in bras-basah-road.json.",
+    "Low walls with railings and square posts in front of the cathedral, with a hedge behind.",
+    "July 2023: red and white plastic barriers on the middle strip near Stamford Road, left out."
+  ],
+  "buildings": {
+    "4af3ab5b": {
+      "name": "SMRT Headquarters",
+      "address": "251 North Bridge Road",
+      "front": "A long low office block of three storeys: pale grey-beige tiled bands with rows of dark square windows between them, an open ground floor behind square columns, and a low roof. A lawn, shrubs and big trees in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2502/track-info",
+        "2023-07 https://kartaview.org/details/8343753/507/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3460/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3462/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3464/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3466/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#cfc8ba",
+          "trim": "#ddd7ca",
+          "glass": "#3f484c",
+          "finish": "tiles",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 3
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.5,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "roofColour": "#b9663f"
+      },
+      "height": 13.3,
+      "floors": 3
+    },
+    "17c9fe70": {
+      "name": "SMRT Headquarters, part on North Bridge Road",
+      "address": "251 North Bridge Road",
+      "front": "Not seen from Victoria Street. Drawn like the other part, which has the same name on the map.",
+      "known": {},
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3464/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#cfc8ba",
+          "trim": "#ddd7ca",
+          "glass": "#3f484c",
+          "finish": "tiles",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 3
+            },
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.5,
+                "high": 1.7,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.3,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "roofColour": "#b9663f"
+      },
+      "height": 15,
+      "floors": 3
+    },
+    "cfe94e30": {
+      "name": "Roman Catholic Archdiocese of Singapore",
+      "address": "Victoria Street",
+      "front": "A white house of two storeys next to the cathedral with groups of tall white-framed windows, a round-arched door and a hipped orange tile roof with wide eaves. A white wall with square posts and a gate under a small gable along the pavement, tall slim pines behind it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3468/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3472/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3475/track-info"
+      ],
+      "height": 14.0,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#c9704a"
+      },
+      "design": [
+        {
+          "wall": "#e6e4dc",
+          "trim": "#f1f0ea",
+          "glass": "#5c686c",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.29555,
+              103.85132
+            ],
+            [
+              1.295439,
+              103.85123
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#e2e0d9",
+          "posts": {
+            "every": 5,
+            "wide": 0.5,
+            "high": 2.1
+          },
+          "gates": [
+            {
+              "at": 3,
+              "wide": 3,
+              "high": 2.4,
+              "leaf": "iron",
+              "colour": "#2d3032"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

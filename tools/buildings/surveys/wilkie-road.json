@@ -1,0 +1,2050 @@
+{
+  "street": "Wilkie Road",
+  "notes": [
+    "A two-lane street that climbs gently to the north-west. On both sides a kerb, a grass verge about two metres wide with street trees and a narrow concrete path along the garden walls. Double yellow lines and some parked cars. No shops except at the two ends.",
+    "A very large old tree stands in front of number 65. Slim trees wrapped in creepers stand in the verge near numbers 46 to 59, coconut palms in front of number 59 and number 68.",
+    "At the corner with Niven Road is a small triangle of paving in grey rings with two rain trees.",
+    "Mackenzie Road and the part of Wilkie Road north of about latitude 1.3033 lie outside the live area, so nothing is written down for them.",
+    "Photos cover the whole street in July 2023. Tops above about 40 degrees are cut off, so storeys of the taller flats are counted from further away and may be one out."
+  ],
+  "buildings": {
+    "632972f9": {
+      "front": "Four storeys of flats in white, with rounded corners, long dark window strips that follow the curve and a thin dark blue line along the roof edge. It stands on a high white retaining wall with a light blue iron gate and ramp.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5417/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5419/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "north-west",
+            "south-west"
+          ],
+          "wall": "#e4e4de",
+          "glass": "#3a4043",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 2.4,
+                "high": 1.6,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1
+              },
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1
+        },
+        "band": {
+          "high": 0.3,
+          "colour": "#34506e"
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "3dca9834": {
+      "name": "Guardhouse of Wilkie 87",
+      "front": "A small cream guardhouse with a flat canopy beside a dark brown slatted gate.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5419/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5421/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1
+    },
+    "ea1ab0cd": {
+      "name": "Wilkie Court",
+      "front": "Flats in warm cream: five storeys over an open ground floor with parking. Long rounded balcony slabs run along the front with close rows of narrow white-framed windows between them, and the side wall is a plain tan strip with small windows. A dark brown slatted gate, a planted wall and cream posts stand at the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5419/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5421/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5423/track-info"
+      ],
+      "height": 20,
+      "floors": 6,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "north-east"
+          ],
+          "wall": "#ebe3cc",
+          "glass": "#3f5f62",
+          "bay": 1.6,
+          "ends": [0.5, 0.5],
+          "floors": [
+            {
+              "height": 3,
+              "kind": "openings",
+              "window": {
+                "wide": 3.2,
+                "high": 2.8,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2,
+                "sill": 0.7
+              },
+              "panes": [2, 1],
+              "ledge": {
+                "out": 0.9,
+                "high": 0.45,
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "faces": [
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#b9a384",
+          "glass": "#3f5f62",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "openings",
+              "window": {
+                "wide": 3.2,
+                "high": 2.6,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [3, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [1.303302, 103.847021],
+            [1.303236, 103.847093],
+            [1.303165, 103.847161]
+          ],
+          "high": 1.7,
+          "colour": "#dcd3bd",
+          "gates": [
+            {
+              "at": 9.8,
+              "wide": 7,
+              "high": 1.8,
+              "colour": "#4a3b31",
+              "posts": "#dcd3bd"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ca134fe1": {
+      "address": "85 Wilkie Road",
+      "front": "A narrow white walk-up of five storeys with its short end to the street, a small dark window in each corner, air-conditioners under the side windows and pipes on the wall. The yard in front has a grey iron gate and grass.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5421/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5423/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info"
+      ],
+      "height": 17,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "north-east",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#e4e1d8",
+          "glass": "#3c4144",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [3, 1],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.12,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [1.303133, 103.847193],
+            [1.303062, 103.847266]
+          ],
+          "high": 1.7,
+          "colour": "#8a8d8f",
+          "gates": [
+            {
+              "at": 4.5,
+              "wide": 6,
+              "high": 1.7,
+              "colour": "#8a8d8f",
+              "posts": "#8a8d8f"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "19eed0cf": {
+      "name": "Abdullah Shooker Jewish Welfare Home",
+      "front": "An old two-storey villa in cream with white corner stones and a red-brown tiled hip roof on wide eaves. A square porch tower with a third row of dark windows stands forward to the street, over a big round arch with white stone rays. Upstairs along the side runs a row of round-headed windows. White posts with small pointed caps and an iron railing full of creepers stand at the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5423/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info"
+      ],
+      "height": 13.5,
+      "floors": 2,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "north-east",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#e5dac4",
+          "glass": "#3d3f3c",
+          "bay": 3.2,
+          "ends": [0.7, 0.7],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings",
+              "window": {
+                "wide": 1.4,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "arch": true,
+              "deep": 0.3
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [2, 3],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.15,
+                "high": 0.25,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.303046, 103.847283],
+            [1.302967, 103.847362]
+          ],
+          "high": 1.8,
+          "colour": "#dfdbcf",
+          "gates": [
+            {
+              "at": 6.2,
+              "wide": 3.5,
+              "high": 1.8,
+              "colour": "#55595a",
+              "posts": "#dfdbcf"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "hip",
+        "roofColour": "#7a4436"
+      }
+    },
+    "9f0f5b0e": {
+      "name": "Entrance of Estilo",
+      "front": "A low flat canopy and name wall in dark brown-grey tiles at the gate, with a clipped hedge in front and a grey slatted sliding gate beside it.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5429/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#4d4540"
+      }
+    },
+    "861ac199": {
+      "name": "Estilo",
+      "front": "Five storeys of flats in white and light grey. Square bays of different size stand out like open boxes with thick grey rims, some holding balconies with glass rails, some white-framed windows. The lowest storey is dark brown-grey. A hedge of tall leaves and frangipani trees screen the ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5429/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=932218710874562"
+      ],
+      "height": 18,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "north-west",
+            "south-west"
+          ],
+          "wall": "#dfe0de",
+          "glass": "#7d8a8c",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "wall": "#5c5550",
+              "window": {
+                "wide": 2.6,
+                "high": 2,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2,
+                "sill": 0.6
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "balconies"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2,
+                "sill": 0.6
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [1.302911, 103.847409],
+            [1.302829, 103.847485],
+            [1.302747, 103.847561]
+          ],
+          "high": 1.5,
+          "colour": "#5a6b3a",
+          "gates": [
+            {
+              "at": 7.4,
+              "wide": 6
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "afb09785": {
+      "address": "65 Wilkie Road",
+      "front": "About eight storeys of flats in white and dark grey under a dark roof that sticks out. Tall white screens of punched metal cover much of the front and fold open in front of deep balconies, between upright dark grey strips. A dark grey wall, patterned tiles at the gate and one bright green panel stand at the street, with a huge old tree beside them.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5429/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5431/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5433/track-info"
+      ],
+      "height": 27,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "north-west",
+            "south-east",
+            "south-west"
+          ],
+          "wall": "#dcdddb",
+          "glass": "#44525a",
+          "sections": [
+            {
+              "wide": "1/3",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby",
+                  "wall": "#4a4d51"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "louvres",
+                  "trim": "#cfd1cf"
+                },
+                {
+                  "height": 3.3,
+                  "times": 2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.3,
+                  "times": 2,
+                  "kind": "louvres",
+                  "trim": "#cfd1cf"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "balconies"
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "wall": "#4a4d51",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.3,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1,
+                    "high": 1.4,
+                    "sill": 1
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3,
+                    "high": 2.4,
+                    "sill": 0
+                  },
+                  "wall": "#4a4d51"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "louvres",
+                  "trim": "#cfd1cf"
+                },
+                {
+                  "height": 3.3,
+                  "times": 2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "louvres",
+                  "trim": "#cfd1cf"
+                },
+                {
+                  "height": 3.3,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.3,
+                  "times": 2,
+                  "kind": "louvres",
+                  "trim": "#cfd1cf"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.35,
+          "colour": "#3b3e41"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.302677, 103.847634],
+            [1.302591, 103.847714],
+            [1.302506, 103.847794]
+          ],
+          "high": 2.3,
+          "colour": "#45484a",
+          "gates": [
+            {
+              "at": 16.1,
+              "wide": 7,
+              "high": 2.2,
+              "colour": "#b9bbba"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "fb7cfb30": {
+      "name": "Wilkie Apartments",
+      "address": "59 Wilkie Road",
+      "front": "Flats from about the 1970s: seven storeys on columns over an open car park. Pale lilac walls hold rows of square dark windows in deep frames, and cream strips between them have balconies behind white grid railings. A cream wall with white grid panels, a yellow name board and a row of coconut palms stand at the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5435/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5437/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=831359884453234"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "north-west",
+            "south-east",
+            "south-west"
+          ],
+          "wall": "#d6d0dc",
+          "glass": "#3b3f44",
+          "bay": 3.4,
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 3.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.2,
+                    "high": 2.8,
+                    "sill": 0
+                  },
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.3,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [2, 1],
+                  "deep": 0.35
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "wall": "#e6dcc2",
+              "trim": "#e9e8e2",
+              "floors": [
+                {
+                  "height": 3.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.2,
+                    "high": 2.8,
+                    "sill": 0
+                  },
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 7,
+                  "kind": "balconies"
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 3.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.2,
+                    "high": 2.8,
+                    "sill": 0
+                  },
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.3,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [2, 1],
+                  "deep": 0.35
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.302436, 103.847859],
+            [1.302366, 103.847938],
+            [1.302306, 103.84803]
+          ],
+          "high": 1.7,
+          "colour": "#ddd3bc",
+          "gates": [
+            {
+              "at": 1.9,
+              "wide": 5,
+              "high": 1.7,
+              "colour": "#ddd3bc",
+              "posts": "#ddd3bc"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "bd2ef2a0": {
+      "name": "Wilkie 80",
+      "front": "The lower block of the flats at number 80: five storeys in white with dark grey window frames, green glass, thin upright walls between the balconies and a dark roof that sticks out.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info"
+      ],
+      "height": 17.5,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#dfe0dd",
+          "glass": "#4f807a",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.5,
+            "colour": "#dfe0dd",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 2.2,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [4, 1],
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.45,
+                "high": 0.2,
+                "colour": "#45484c",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 1.4,
+          "high": 0.35,
+          "colour": "#3d4043"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.303128, 103.847395],
+            [1.303001, 103.847517]
+          ],
+          "high": 1.9,
+          "colour": "#3d3f42"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "02d0ad1c": {
+      "name": "Wilkie 80",
+      "address": "80 Wilkie Road",
+      "front": "The taller block at number 80: about eight storeys with rows of green glass in dark grey frames, white upright walls between narrow balconies, white slatted panels here and there and a wide dark roof that sticks out. The car park under it is open. A fence of close dark uprights on a low white wall, with banana plants behind, runs along the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5429/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=271479918037648"
+      ],
+      "height": 26,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#dfe0dd",
+          "glass": "#4f807a",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.25,
+            "out": 0.5,
+            "colour": "#dfe0dd",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 2.2,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.1,
+                "sill": 0.6
+              },
+              "panes": [4, 1],
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.45,
+                "high": 0.2,
+                "colour": "#45484c",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 1.4,
+          "high": 0.35,
+          "colour": "#3d4043"
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "28262c4c": {
+      "name": "Pavilion of Wilkie 80",
+      "front": "A low building at the back of the plot, not seen from the street.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5425/track-info"
+      ],
+      "height": 4,
+      "floors": 1
+    },
+    "66f7e98c": {
+      "name": "Le Wilkie",
+      "address": "68 Wilkie Road",
+      "front": "Eight storeys of flats in white with grey mouldings between the second and third storeys and near the top. Black-framed windows and dark balconies with black iron rails alternate, with a wide strip of dark blue glass in the middle. A dense hedge on a low stone wall, dark posts with white globe lamps and black iron gates run along the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5427/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5429/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5431/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5433/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=506222093842511"
+      ],
+      "height": 27,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west"
+          ],
+          "wall": "#e3e4e1",
+          "glass": "#2b3036",
+          "sections": [
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.4,
+                    "sill": 1.1
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.5,
+                    "sill": 0.9
+                  },
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.5,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  },
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.5,
+                    "at": "top"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "glass": "#2a3a63",
+              "bay": 2,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.2,
+                  "times": 7,
+                  "kind": "glass",
+                  "panes": [2, 1]
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.4,
+                    "sill": 1.1
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.5,
+                    "sill": 0.9
+                  },
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.5,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "balconies"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.5,
+                    "sill": 0.9
+                  },
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.5,
+                    "at": "top"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#e3e4e1",
+          "glass": "#2b3036",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 1.1
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 0.35,
+                "high": 0.5,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "deep": 0.2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.1
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#9fa2a3"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [1.302853, 103.847674],
+            [1.302768, 103.847754],
+            [1.302683, 103.847833],
+            [1.302598, 103.847913]
+          ],
+          "high": 1.7,
+          "colour": "#5a6a3c",
+          "gates": [
+            {
+              "at": 34.1,
+              "wide": 6,
+              "high": 2.1,
+              "colour": "#26282a",
+              "posts": "#4a4d50"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "a50306d1": {
+      "name": "Clubhouse of Le Wilkie",
+      "front": "A small low building behind the flats, not seen from the street.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5433/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1
+    },
+    "1341a40f": {
+      "front": "A narrow block of about eight storeys. The street end is one flat sheet of blue-green glass in a fine grid, standing on columns over the drive. The long side wall is white with faint grey slanting bands and one upright row of small green windows. A white iron sliding gate stands at the street. The map had it 8 metres high.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5433/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5435/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=271479918037648"
+      ],
+      "height": 26,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west"
+          ],
+          "wall": "#dfe1e0",
+          "glass": "#2f6b80",
+          "bay": 1.6,
+          "ends": [0.3, 0.3],
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 4,
+                "high": 3.2,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.2,
+              "times": 7,
+              "kind": "glass",
+              "panes": [1, 2]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-west"
+          ],
+          "wall": "#dcdedd",
+          "glass": "#4a8a8c",
+          "bay": 8,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 0.7,
+                "high": 1,
+                "sill": 1.2
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.302577, 103.847925],
+            [1.302514, 103.847987]
+          ],
+          "high": 1.8,
+          "colour": "#dcdcd8",
+          "gates": [
+            {
+              "at": 4.9,
+              "wide": 6,
+              "high": 1.8,
+              "colour": "#dcdcd8",
+              "posts": "#dcdcd8"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "24ce40fa": {
+      "front": "A very narrow white block of about eight storeys next to the glass one, with a wide balcony on every floor: solid white slanting fronts, a white rail and green glass doors. The gate is black and grey panels. The map had it 8 metres high.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5433/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5435/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5437/track-info"
+      ],
+      "height": 26,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west"
+          ],
+          "wall": "#e2e2de",
+          "glass": "#3f7a72",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 4,
+                "high": 3.2,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.2,
+              "times": 7,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.30252, 103.847988],
+            [1.302492, 103.848022]
+          ],
+          "high": 1.9,
+          "colour": "#8f979d",
+          "gates": [
+            {
+              "at": 2.5,
+              "wide": 3,
+              "high": 1.9,
+              "colour": "#2f3235"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c0f10efc": {
+      "front": "A very narrow block of about eight storeys in dark blue-grey, plain on the street with a strip of metal windows along its side. A dark steel canopy, a grey gate house and a gate of brown upright slats stand at the street. The map had it 8 metres high.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5435/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5437/track-info"
+      ],
+      "height": 26,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west",
+            "south-east"
+          ],
+          "wall": "#69737f",
+          "glass": "#a5b2b6",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.4,
+                "high": 2.4,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [2, 3]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.302486, 103.848023],
+            [1.302435, 103.848098]
+          ],
+          "high": 2,
+          "colour": "#646b72",
+          "gates": [
+            {
+              "at": 4.0,
+              "wide": 3.4,
+              "high": 1.9,
+              "colour": "#7a6350",
+              "posts": "#646b72"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "23a0b128": {
+      "name": "Wilkie 48",
+      "address": "48 Wilkie Road",
+      "front": "About eight storeys of flats. The lower four are pinkish beige, the upper ones dark blue-grey, with bay windows of green glass between flat ledges and two wide upright strips of dark blue glass over the middle. It stands on a slope behind a dark grey wall with brown wooden slats, bushes, white globe lamps and a flight of steps.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5435/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5437/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5439/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5440/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=2845190205736407"
+      ],
+      "height": 28,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west",
+            "south",
+            "south-east"
+          ],
+          "wall": "#d5c2b4",
+          "glass": "#3f7078",
+          "sections": [
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2,
+                    "sill": 0.6
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 1.8,
+                    "sill": 0.8
+                  },
+                  "panes": [4, 1],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.3,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "holes",
+                  "wall": "#5f6772",
+                  "trim": "#4f565f",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 1.8,
+                    "sill": 0.8
+                  },
+                  "panes": [4, 1],
+                  "ledge": {
+                    "out": 0.4,
+                    "high": 0.25,
+                    "at": "top"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.3,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 1.9,
+                    "sill": 0.7
+                  },
+                  "panes": [3, 2],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.3,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "glass",
+                  "glass": "#1f5a8c",
+                  "trim": "#d5c2b4",
+                  "panes": [2, 2]
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2,
+                    "sill": 0.6
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 1.8,
+                    "sill": 0.8
+                  },
+                  "panes": [4, 1],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.3,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "holes",
+                  "wall": "#5f6772",
+                  "trim": "#4f565f",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 1.8,
+                    "sill": 0.8
+                  },
+                  "panes": [4, 1],
+                  "ledge": {
+                    "out": 0.4,
+                    "high": 0.25,
+                    "at": "top"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1
+        },
+        "cornice": {
+          "out": 0.6,
+          "high": 0.3,
+          "colour": "#4f565f"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.302423, 103.848093],
+            [1.302369, 103.848213],
+            [1.302317, 103.848341]
+          ],
+          "high": 2.1,
+          "colour": "#5b5f66",
+          "gates": [
+            {
+              "at": 24.0,
+              "wide": 2.4,
+              "high": 1.8,
+              "colour": "#4a3a30",
+              "posts": "#5b5f66"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ff943d2f": {
+      "name": "Letter box house of Wilkie 48",
+      "front": "A small dark grey gate house in the wall.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5437/track-info"
+      ],
+      "height": 3,
+      "floors": 1
+    },
+    "17e369aa": {
+      "name": "Hock Mansion",
+      "front": "Flats from about the 1970s: eight storeys in cream on columns over an open car park. The front has long narrow dark windows with thin slabs over them and a rounded bay at the corner whose windows curve round behind iron grilles; the end wall is plain with a few small windows. It stands on a ribbed cream retaining wall with a white five-bar railing and bougainvillea.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5439/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5440/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5441/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5443/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=1589132127944902"
+      ],
+      "height": 29,
+      "floors": 9,
+      "design": [
+        {
+          "faces": [
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#e4dcca",
+          "glass": "#33383b",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 3.2,
+                "high": 2.8,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.2,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.12,
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Wilkie Road",
+            "south-west",
+            "north-east"
+          ],
+          "wall": "#e4dcca",
+          "glass": "#33383b",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "window": {
+                "wide": 3.2,
+                "high": 2.8,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.2,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 0.6,
+                "sill": 1.7
+              },
+              "ledge": {
+                "out": 0.5,
+                "high": 0.12,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.3023, 103.848399],
+            [1.30226, 103.848501],
+            [1.302219, 103.848604]
+          ],
+          "high": 2.7,
+          "colour": "#e0d6bf"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "68da9925": {
+      "name": "Sophia Flats",
+      "address": "28 Wilkie Road",
+      "front": "An old corner building of three storeys in pale apricot with white plaster. Broad columns with white caps carry it over a five-foot way with red and dark patterned tiles. Above are groups of white windows in small panes, white panels with a cross pattern and round balconies at the rounded corner of Niven Road. The end towards Wilkie Terrace is plain cream.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5441/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5476/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5478/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=1235565263542513"
+      ],
+      "height": 13.5,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Wilkie Road",
+            "Niven Road",
+            "south",
+            "south-west",
+            "south-east"
+          ],
+          "wall": "#e9cda4",
+          "glass": "#6a8794",
+          "bay": 4,
+          "ends": [0.5, 0.5],
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.25,
+            "colour": "#e0b683",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.4,
+              "ledge": {
+                "out": 0.35,
+                "high": 0.4,
+                "colour": "#e0b683",
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 2,
+                "sill": 1.2
+              },
+              "panes": [6, 3],
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.2,
+                "high": 0.7,
+                "colour": "#eee8da",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.8,
+                "sill": 1.1
+              },
+              "panes": [6, 3],
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.2,
+                "high": 0.6,
+                "colour": "#eee8da",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-west",
+            "west"
+          ],
+          "wall": "#e6dfcb",
+          "glass": "#5b6669",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings",
+              "window": {
+                "wide": 1.1,
+                "high": 1.3,
+                "sill": 1.2
+              }
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.4,
+                "sill": 1.1
+              },
+              "ledge": {
+                "out": 0.4,
+                "high": 0.12,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#eee8da"
+        },
+        "cornice": {
+          "out": 0.6,
+          "high": 0.4,
+          "colour": "#eee8da"
+        }
+      }
+    }
+  }
+}

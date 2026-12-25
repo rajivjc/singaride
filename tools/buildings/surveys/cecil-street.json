@@ -1,0 +1,1763 @@
+{
+ "street": "Cecil Street",
+ "notes": [
+  "Tall palms, clipped hedges and lawns run along both pavements. Kerbs are black and white."
+ ],
+ "buildings": {
+  "eecfb9b8": {
+   "name": "Tong Eng Building",
+   "address": "101 Cecil Street",
+   "front": "The lower floors: a dark open ground floor, and above it pale stone cut by tall narrow slits. The corner is one bare slab of stone.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?search=Tong+Eng+Building+Singapore"
+   ],
+   "height": 19,
+   "design": [
+    {
+     "wall": "#cfd0cc",
+     "trim": "#d9dad6",
+     "glass": "#33393d",
+     "finish": "stone",
+     "bay": 2.7,
+     "ends": [
+      4,
+      4
+     ],
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "lobby",
+       "wall": "#4a4b4a"
+      },
+      {
+       "height": 11.4,
+       "kind": "holes",
+       "window": {
+        "wide": 0.95,
+        "high": 10.6,
+        "sill": 0.5
+       },
+       "panes": [
+        1,
+        4
+       ],
+       "deep": 0.6
+      },
+      {
+       "height": 3,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "de7e0ccf": {
+   "name": "Tong Eng Building, tower",
+   "address": "101 Cecil Street",
+   "front": "Twenty-six storeys in all: dark brown-grey bands of windows crossed by thin white upright ribs.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "text",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?search=Tong+Eng+Building+Singapore"
+   ],
+   "height": 95,
+   "design": [
+    {
+     "wall": "#645f5c",
+     "trim": "#d9dad6",
+     "glass": "#33393d",
+     "finish": "stone",
+     "bay": 3.4,
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.5,
+      "colour": "#d9dad6"
+     },
+     "floors": [
+      {
+       "height": 19,
+       "kind": "blank"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 21,
+       "window": {
+        "high": 1.7,
+        "sill": 1.1
+       },
+       "deep": 0.25
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "c9e9ecd6": {
+   "name": "The Quadrant",
+   "address": "19 Cecil Street",
+   "front": "A curved white bank of the 1920s on the corner. Paired flat columns frame a tall dark ground floor, with two rows of windows between raised bands above it, a heavy ledge, and an attic with smaller windows. A carved stone frame stands over the side door.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381881",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381913",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381801"
+   ],
+   "height": 20,
+   "design": [
+    {
+     "wall": "#d5d4cf",
+     "trim": "#c7c6c1",
+     "glass": "#39434a",
+     "bay": 3.5,
+     "floors": [
+      {
+       "height": 7,
+       "kind": "columns",
+       "wall": "#35383b",
+       "trim": "#d5d4cf",
+       "bay": 4.2,
+       "deep": 2.2
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.7,
+        "high": 2.1,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "deep": 0.3
+      },
+      {
+       "height": 5.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.5,
+        "high": 1.6,
+        "sill": 2.4
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "ledge": {
+        "out": 0.9,
+        "high": 0.4,
+        "colour": "#d5d4cf",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "look": {
+    "kind": "block",
+    "roof": "flat",
+    "wall": "plain"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.5,
+     "high": 0.4,
+     "colour": "#d5d4cf"
+    }
+   }
+  },
+  "f1a6290b": {
+   "name": "GSH Plaza",
+   "address": "20 Cecil Street",
+   "front": "The foot of the tower is a wall of warm beige stone that follows the bend of the road, cut by tall glass bays from the shops up to the third floor. The tower above is dark blue glass.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881191353",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381913",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381801"
+   ],
+   "design": [
+    {
+     "wall": "#b59a7e",
+     "trim": "#8d7a66",
+     "glass": "#3f5f73",
+     "finish": "stone",
+     "bay": 4.4,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "shops"
+      },
+      {
+       "height": 9.5,
+       "kind": "holes",
+       "window": {
+        "wide": 2.5,
+        "high": 8.8,
+        "sill": 0
+       },
+       "panes": [
+        1,
+        3
+       ],
+       "deep": 0.4
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 22,
+       "bay": 1.5,
+       "wall": "#2b4f80",
+       "trim": "#26466f",
+       "mix": [
+        "#2f5f9a",
+        "#284f86",
+        "#3a6ca6"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "c4d91cd5": {
+   "name": "Prudential Tower",
+   "address": "30 Cecil Street",
+   "front": "The low part is dressed in pale grey stone. Its front bends inwards, with bands of dark green glass over a tall lobby framed by mirror columns.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381577",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381609",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381881"
+   ],
+   "design": [
+    {
+     "wall": "#8f9496",
+     "trim": "#a5aaac",
+     "glass": "#2f5c5c",
+     "finish": "stone",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 7,
+       "kind": "lobby",
+       "canopy": 1.5
+      },
+      {
+       "height": 4.3,
+       "kind": "strip",
+       "times": 3,
+       "window": {
+        "high": 3.2,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "podium": 20
+  },
+  "a7a694bd": {
+   "name": "KPB Building",
+   "address": "60 Cecil Street",
+   "front": "Six floors of dark blue glass in a frame of pale grey stone. Silver ribs of metal run above an open walkway at the corner.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381401",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381305"
+   ],
+   "design": [
+    {
+     "wall": "#a9adad",
+     "trim": "#8f9599",
+     "glass": "#1f5f78",
+     "finish": "stone",
+     "bay": 1.7,
+     "ends": [
+      1.2,
+      1.2
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#4b4a48",
+       "trim": "#a9adad",
+       "bay": 6
+      },
+      {
+       "height": 2.6,
+       "kind": "louvres",
+       "window": {
+        "high": 2.2,
+        "sill": 0.2
+       },
+       "wall": "#b9bdbf"
+      },
+      {
+       "height": 3.8,
+       "kind": "glass",
+       "times": 5,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#1f5f78",
+        "#2a7189",
+        "#174c63"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "130ab4ca": {
+   "name": "TPI Building",
+   "address": "62 Cecil Street",
+   "front": "Dark brown glass between tall piers of pale grey stone. The entrance is up a few steps in a deep porch.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381369"
+   ],
+   "design": [
+    {
+     "wall": "#a5a19b",
+     "trim": "#7e776f",
+     "glass": "#4a3a35",
+     "finish": "stone",
+     "bay": 1.8,
+     "ends": [
+      1.3,
+      1.3
+     ],
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#4b4540",
+       "trim": "#a5a19b",
+       "bay": 5
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 6,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#4a3a35",
+        "#54423b",
+        "#41332f"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "a5df63c0": {
+   "name": "IOB Building",
+   "address": "64 Cecil Street",
+   "front": "A long front of copper-brown mirror glass with dark lines, over a band of beige stone and an open ground floor. A blue panel marks the corner at Cross Street.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381353",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786585",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381369"
+   ],
+   "design": [
+    {
+     "wall": "#a3978a",
+     "trim": "#4b362e",
+     "glass": "#6b4436",
+     "finish": "stone",
+     "bay": 2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#5a4a42",
+       "trim": "#a3978a",
+       "bay": 6
+      },
+      {
+       "height": 1.8,
+       "kind": "blank"
+      },
+      {
+       "height": 3.4,
+       "kind": "glass",
+       "times": 6,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#7a4c3a",
+        "#6b4436",
+        "#5a3a30",
+        "#85563f"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "a65f26b3": {
+   "name": "Lawn at Cross Street",
+   "front": "An empty lawn behind a green fence in the photos of July 2023. The temporary food centre that the map shows is gone.",
+   "known": {
+    "front": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381145",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786585"
+   ],
+   "hide": true
+  },
+  "7f423ca5": {
+   "name": "RHB Bank Building",
+   "address": "90 Cecil Street",
+   "front": "White concrete storeys that stand out over the pavement. Every storey is a row of short dark windows between deep leaning fins. The ground floor is dark stone, with one tall marble arch and wide windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380745",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381049",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380953"
+   ],
+   "height": 48,
+   "design": [
+    {
+     "wall": "#c9c5bc",
+     "trim": "#d3cfc6",
+     "glass": "#2f3336",
+     "finish": "concrete",
+     "bay": 1.7,
+     "ribs": {
+      "wide": 0.22,
+      "out": 0.55,
+      "colour": "#d3cfc6"
+     },
+     "floors": [
+      {
+       "height": 6.6,
+       "kind": "lobby",
+       "wall": "#38393b",
+       "trim": "#2a2b2d"
+      },
+      {
+       "height": 3.45,
+       "kind": "holes",
+       "times": 12,
+       "window": {
+        "wide": 1.35,
+        "high": 1.3,
+        "sill": 0.6
+       },
+       "deep": 0.5,
+       "over": 0.0
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "4c8f4910": {
+   "name": "The Globe",
+   "address": "100 Cecil Street",
+   "front": "Dark blue glass above a broad silver canopy that sweeps round the corner. The ground floor is beige stone with green glass, up a few steps behind a white rail.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751497",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380825"
+   ],
+   "height": 48,
+   "design": [
+    {
+     "wall": "#2f4a78",
+     "trim": "#9aa2a8",
+     "glass": "#234a86",
+     "finish": "metal",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "lobby",
+       "wall": "#a3917c",
+       "trim": "#8d9498"
+      },
+      {
+       "height": 2.6,
+       "kind": "blank",
+       "wall": "#a9aeb2",
+       "ledge": {
+        "out": 2,
+        "high": 0.5,
+        "colour": "#b5babd",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 11,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#234a86",
+        "#1d3f74",
+        "#2f5a98"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "bd7513a7": {
+   "name": "Cecil Court",
+   "address": "138 Cecil Street",
+   "front": "Black stone and dark glass. The first four storeys are one tall open porch behind black columns, with a dark glass wall and shops deep inside.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751449",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751273",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786345",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751497"
+   ],
+   "design": [
+    {
+     "wall": "#38363a",
+     "trim": "#2b2a2d",
+     "glass": "#3b434c",
+     "finish": "stone",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 8.5,
+       "kind": "columns",
+       "wall": "#2f2b2b",
+       "trim": "#2b2a2d",
+       "bay": 6.4,
+       "deep": 5
+      },
+      {
+       "height": 4.5,
+       "kind": "glass",
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 12,
+       "window": {
+        "wide": 2.5,
+        "high": 2.1,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "glass": "#596570"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "af9f18ff": {
+   "name": "Solitaire on Cecil",
+   "address": "148 Cecil Street",
+   "front": "Still behind a hoarding in July 2023. The front is pale green glass crossed by thin lines in tall diamonds. Drawn as finished. The diamonds are drawn by landmarks/solitaire-on-cecil.ts.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880752473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880755273",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751129",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786281"
+   ],
+   "height": 80,
+   "design": [
+    {
+     "wall": "#8fa39f",
+     "trim": "#7b8d8b",
+     "glass": "#7fa39c",
+     "finish": "metal",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 6,
+       "kind": "lobby"
+      },
+      {
+       "height": 4.1,
+       "kind": "glass",
+       "times": 18,
+       "panes": [
+        1,
+        1
+       ],
+       "mix": [
+        "#7fa39c",
+        "#8bada6",
+        "#749891"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "4bb462f9": {
+   "name": "Wing On Life Building",
+   "address": "150 Cecil Street",
+   "front": "Big boxes of small white tiles, cut only by narrow upright slits, hang over a dark porch with wide steps. The storeys above are white bands with dark windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786233",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751225",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751369"
+   ],
+   "design": [
+    {
+     "wall": "#c9c8c3",
+     "trim": "#b9b8b3",
+     "glass": "#2f3437",
+     "finish": "tiles",
+     "bay": 2.3,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "wall": "#33312f",
+       "trim": "#c0bfba",
+       "bay": 7,
+       "deep": 4
+      },
+      {
+       "height": 4.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 0.3,
+        "high": 2.4,
+        "sill": 1.2
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 11,
+       "window": {
+        "high": 1.6,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "5173ea4f": {
+   "name": "Far Eastern Bank Building",
+   "address": "156 Cecil Street",
+   "front": "Broad bands of white tiles with open car park floors between them, over a dark band and a lit glass hall behind the pavement.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786233"
+   ],
+   "design": [
+    {
+     "wall": "#c6c5bf",
+     "trim": "#b5b4ae",
+     "glass": "#3a4042",
+     "finish": "tiles",
+     "bay": 7,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby"
+      },
+      {
+       "height": 3.6,
+       "kind": "blank",
+       "wall": "#2c3033"
+      },
+      {
+       "height": 3.2,
+       "kind": "openings",
+       "times": 5,
+       "window": {
+        "wide": 6.4,
+        "high": 1.3,
+        "sill": 1.5
+       },
+       "deep": 1.2
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 9,
+       "window": {
+        "high": 1.7,
+        "sill": 1
+       },
+       "bay": 3
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "f1428577": {
+   "name": "Keck Seng Tower",
+   "address": "133 Cecil Street",
+   "front": "The low part in two halves: black-framed glass over a sloping dark glass canopy and a lit lobby, and beside it a blind box of small white tiles that hangs over a row of shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880752473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751369",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880755273",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751129",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786281"
+   ],
+   "design": [
+    {
+     "wall": "#c9c6bf",
+     "trim": "#4a4744",
+     "glass": "#4a4140",
+     "finish": "tiles",
+     "sections": [
+      {
+       "wide": "2/5",
+       "wall": "#3a3533",
+       "trim": "#b0a8a2",
+       "bay": 1.6,
+       "floors": [
+        {
+         "height": 5.2,
+         "kind": "lobby",
+         "canopy": 2.6,
+         "trim": "#3a3533"
+        },
+        {
+         "height": 1.6,
+         "kind": "blank"
+        },
+        {
+         "height": 3.6,
+         "kind": "glass",
+         "times": 3,
+         "panes": [
+          1,
+          2
+         ],
+         "mix": [
+          "#4a4140",
+          "#554a47",
+          "#3d3534"
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 6,
+         "kind": "shops",
+         "wall": "#4c4a48"
+        },
+        {
+         "height": 11.6,
+         "kind": "blank"
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 6,
+       "kind": "shops"
+      },
+      {
+       "height": 11.6,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "podium": 17.6,
+   "sides": "same"
+  },
+  "528bd64d": {
+   "name": "MYP Plaza",
+   "address": "135 Cecil Street",
+   "front": "A clear glass box four storeys high stands before the front, between silver ribbed walls. Behind and above it, bands of pale green glass.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786233",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751225"
+   ],
+   "design": [
+    {
+     "wall": "#a3abaf",
+     "trim": "#ccd3d5",
+     "glass": "#6fa39f",
+     "finish": "metal",
+     "sections": [
+      {
+       "wide": "1/7",
+       "ribs": {
+        "wide": 0.15,
+        "out": 0.15
+       },
+       "bay": 0.6,
+       "floors": [
+        {
+         "height": 5,
+         "kind": "blank"
+        },
+        {
+         "height": 3.6,
+         "kind": "blank",
+         "times": 10
+        }
+       ]
+      },
+      {
+       "bay": 1.7,
+       "floors": [
+        {
+         "height": 5,
+         "kind": "lobby"
+        },
+        {
+         "height": 4,
+         "kind": "glass",
+         "times": 2,
+         "panes": [
+          1,
+          2
+         ],
+         "mix": [
+          "#6fa39f",
+          "#83b3ae"
+         ]
+        },
+        {
+         "height": 3.1,
+         "kind": "strip",
+         "times": 9,
+         "window": {
+          "high": 2.3,
+          "sill": 0.5
+         },
+         "panes": [
+          2,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "1/9",
+       "ribs": {
+        "wide": 0.15,
+        "out": 0.15
+       },
+       "bay": 0.6,
+       "floors": [
+        {
+         "height": 5,
+         "kind": "blank"
+        },
+        {
+         "height": 3.6,
+         "kind": "blank",
+         "times": 10
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby"
+      },
+      {
+       "height": 4,
+       "kind": "glass",
+       "times": 9
+      }
+     ]
+    }
+   ],
+   "sides": "plain"
+  },
+  "6b440033": {
+   "name": "Cecil Building and its black neighbour",
+   "address": "137 Cecil Street",
+   "front": "Dark glass in a grid of fine pale lines, inside a broad grey frame that comes down round the dark shop fronts. The other half of the front is its neighbour at number 139: black glass behind boxes of thin black slats that stand out by different amounts, over dark shops.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786233",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751225",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751033",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750921"
+   ],
+   "design": [
+    {
+     "wall": "#9fa3a8",
+     "trim": "#c4c7ca",
+     "glass": "#2f3440",
+     "finish": "metal",
+     "bay": 2,
+     "ends": [
+      1.6,
+      1.6
+     ],
+     "sections": [
+      {
+       "wide": "1/2",
+       "floors": [
+        {
+         "height": 6.4,
+         "kind": "shops",
+         "wall": "#26272a",
+         "trim": "#9fa3a8"
+        },
+        {
+         "height": 1.6,
+         "kind": "blank"
+        },
+        {
+         "height": 3.5,
+         "kind": "glass",
+         "times": 11,
+         "panes": [
+          1,
+          2
+         ],
+         "mix": [
+          "#2f3440",
+          "#383d4a",
+          "#272b36"
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "1/2",
+       "wall": "#2f3236",
+       "trim": "#24272a",
+       "glass": "#3d454b",
+       "bay": 2.6,
+       "floors": [
+        {
+         "height": 5.4,
+         "kind": "shops",
+         "wall": "#26282b"
+        },
+        {
+         "height": 4,
+         "kind": "glass",
+         "panes": [
+          1,
+          2
+         ],
+         "glass": "#4a5257"
+        },
+        {
+         "height": 3.5,
+         "kind": "louvres",
+         "times": 11,
+         "window": {
+          "high": 2.6,
+          "sill": 0.4
+         },
+         "wall": "#33373c",
+         "mix": [
+          "#33373c",
+          "#4a5258"
+         ],
+         "trim": "#3b3f45"
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 6.4,
+       "kind": "shops",
+       "wall": "#26272a",
+       "trim": "#9fa3a8"
+      },
+      {
+       "height": 1.6,
+       "kind": "blank"
+      },
+      {
+       "height": 3.5,
+       "kind": "glass",
+       "times": 11,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#2f3440",
+        "#383d4a",
+        "#272b36"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "c60fc68c": {
+   "name": "The Octagon",
+   "address": "105 Cecil Street",
+   "front": "An eight-sided tower. Broad piers of pale beige concrete run up between tall walls of green glass panels with white frames, over a pinkish stone band and a glass ground floor behind steps.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751129",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751449",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786281",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751273",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786345"
+   ],
+   "design": [
+    {
+     "wall": "#b9b0a5",
+     "trim": "#c9cccb",
+     "glass": "#2f8f82",
+     "finish": "concrete",
+     "bay": 1.35,
+     "ends": [
+      1.6,
+      1.6
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "lobby",
+       "wall": "#7c6a62"
+      },
+      {
+       "height": 2,
+       "kind": "blank",
+       "wall": "#8c7870"
+      },
+      {
+       "height": 3.2,
+       "kind": "glass",
+       "times": 23,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#2f8f82",
+        "#5fb0a6",
+        "#24786e",
+        "#8fc0ba"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "e658c0ab": {
+   "name": "City House",
+   "address": "36 Robinson Road",
+   "front": "Pale grey stone in heavy shapes. A sloping glass canopy runs round the shops, a dark glass floor sits behind stone columns, and a great stone box with eight deep little windows leans out above. Then narrow bands of dark windows.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381049",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881381145",
+    "2023-07 https://api.kartaview.org/2.0/photo/1881380953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1877786585"
+   ],
+   "design": [
+    {
+     "wall": "#a9a69f",
+     "trim": "#97948d",
+     "glass": "#23292c",
+     "finish": "stone",
+     "bay": 1.9,
+     "ends": [
+      2.4,
+      2.4
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 2.4,
+       "wall": "#4b4a47"
+      },
+      {
+       "height": 4.2,
+       "kind": "glass",
+       "bay": 4.5,
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 6.4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.35,
+        "high": 1.9,
+        "sill": 2.9
+       },
+       "deep": 1.1,
+       "over": 1.2
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "times": 19,
+       "window": {
+        "high": 1.5,
+        "sill": 1.1
+       },
+       "deep": 0.35
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "767c4236": {
+   "name": "158 Cecil Street",
+   "address": "158 Cecil Street",
+   "front": "Dark grey stone piers with tall glass between them, floor after floor, and plants growing behind the glass. The ground floor is beige stone with posters, behind a deep bed of shrubs.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750921"
+   ],
+   "design": [
+    {
+     "wall": "#45484d",
+     "trim": "#4d5157",
+     "glass": "#6d8484",
+     "finish": "stone",
+     "bay": 6,
+     "ribs": {
+      "wide": 1.5,
+      "out": 0.7,
+      "colour": "#4d5157"
+     },
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "lobby",
+       "wall": "#a5967f"
+      },
+      {
+       "height": 3.5,
+       "kind": "glass",
+       "times": 13,
+       "panes": [
+        4,
+        1
+       ],
+       "mix": [
+        "#6d8484",
+        "#7c918c",
+        "#61777a"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "4be49b10": {
+   "name": "Tokio Marine Centre",
+   "address": "20 McCallum Street",
+   "front": "Huge leaning columns of pale grey concrete carry a dark tower. Between them is a tall open hall with plants, a strip of bright green glass and walls of dark brown stone set far back.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "text",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751033",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843625",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843977"
+   ],
+   "design": [
+    {
+     "wall": "#3f3b3b",
+     "trim": "#a9aaa8",
+     "glass": "#4d5c66",
+     "finish": "stone",
+     "bay": 7.4,
+     "ribs": {
+      "wide": 1.7,
+      "out": 1.6,
+      "colour": "#a9aaa8"
+     },
+     "floors": [
+      {
+       "height": 7.5,
+       "kind": "columns",
+       "wall": "#37393a",
+       "trim": "#a9aaa8",
+       "deep": 5
+      },
+      {
+       "height": 1.2,
+       "kind": "blank",
+       "wall": "#7fae3a"
+      },
+      {
+       "height": 9,
+       "kind": "blank",
+       "wall": "#4a4442"
+      },
+      {
+       "height": 4.6,
+       "kind": "glass",
+       "times": 22,
+       "panes": [
+        4,
+        1
+       ],
+       "mix": [
+        "#4d5c66",
+        "#566670",
+        "#46545e"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "e5d36eb1": {
+   "name": "Bangkok Bank Building, bank hall",
+   "address": "180 Cecil Street",
+   "front": "A low white bank hall. A deep white band stands out over tall dark green windows between white piers, with wide steps up to the door at the corner.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750841",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843625",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846985"
+   ],
+   "design": [
+    {
+     "wall": "#d7d8d8",
+     "trim": "#dcdddd",
+     "glass": "#3f7a73",
+     "finish": "paint",
+     "bay": 6.6,
+     "floors": [
+      {
+       "height": 6.6,
+       "kind": "holes",
+       "window": {
+        "wide": 5,
+        "high": 5.4,
+        "sill": 0.7
+       },
+       "panes": [
+        4,
+        2
+       ],
+       "deep": 0.7
+      },
+      {
+       "height": 5,
+       "kind": "blank",
+       "over": 1.6
+      }
+     ]
+    }
+   ],
+   "podium": 11.6,
+   "sides": "same"
+  },
+  "902ca4fd": {
+   "name": "Bangkok Bank Building, tower",
+   "address": "180 Cecil Street",
+   "front": "White walls with tall dark slots of windows between broad white ribs that run up without a break.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750841",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846985"
+   ],
+   "design": [
+    {
+     "faces": "east",
+     "wall": "#d7d8d8",
+     "trim": "#c9cbcc",
+     "glass": "#33393d",
+     "finish": "paint",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 11.6,
+       "kind": "blank"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 13,
+       "window": {
+        "wide": 1.0,
+        "high": 3.2,
+        "sill": 0.2
+       },
+       "panes": [
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#d7d8d8",
+     "trim": "#dcdddd",
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 11.6,
+       "kind": "blank"
+      },
+      {
+       "height": 3.5,
+       "kind": "blank",
+       "times": 13
+      }
+     ]
+    }
+   ],
+   "sides": "blank"
+  },
+  "854af379": {
+   "name": "GB Building, low part",
+   "address": "143 Cecil Street",
+   "front": "Long bands of pale grey metal panels alternate with strips of black glass and step in and out along the road. The ground floor is dark and set back.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750473",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750601",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750841",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880843977"
+   ],
+   "height": 15.5,
+   "design": [
+    {
+     "wall": "#b9bbbc",
+     "trim": "#a9acae",
+     "glass": "#23272b",
+     "finish": "metal",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "lobby",
+       "wall": "#3b3d3f",
+       "trim": "#55585a"
+      },
+      {
+       "height": 3.7,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 2.3,
+        "sill": 0.9
+       },
+       "over": 0.4
+      },
+      {
+       "height": 3.7,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "fe95f4ea": {
+   "name": "GB Building, tower",
+   "address": "143 Cecil Street",
+   "front": "Pale grey metal panels in big squares. Towards McCallum Street the wall is nearly blind, with one tall strip of slats. Higher up, strips of dark windows run between boxes that stand out.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750841",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846937",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846569",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880891161"
+   ],
+   "design": [
+    {
+     "faces": "McCallum Street",
+     "wall": "#a6a9ab",
+     "trim": "#989b9d",
+     "glass": "#2b3034",
+     "finish": "metal",
+     "bay": 9,
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "blank",
+       "times": 4
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 16,
+       "window": {
+        "wide": 1.6,
+        "high": 2.2,
+        "sill": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "wall": "#b0b3b4",
+     "trim": "#a0a3a5",
+     "glass": "#2b3034",
+     "finish": "metal",
+     "bay": 2,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 19,
+       "window": {
+        "high": 1.9,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "bc2833fd": {
+   "name": "Tung Ann Association Building",
+   "address": "141 Cecil Street",
+   "front": "Thirteen white storeys with a strip of brown-framed windows in each. Towards Cecil Street a band of grey stone runs over dark shops. Along McCallum Street eating places spill out under a row of dark red awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887750953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887751033",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846985",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846937",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846569"
+   ],
+   "design": [
+    {
+     "faces": "McCallum Street",
+     "wall": "#d6d8d8",
+     "trim": "#a6806c",
+     "glass": "#3a3a3b",
+     "finish": "paint",
+     "bay": 1.5,
+     "ends": [
+      2.4,
+      3.5
+     ],
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "canopy": 2.6,
+       "trim": "#7c2f31",
+       "bay": 5
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 12,
+       "window": {
+        "high": 1.5,
+        "sill": 1
+       },
+       "trim": "#55433c"
+      }
+     ]
+    },
+    {
+     "wall": "#d6d8d8",
+     "trim": "#a6806c",
+     "glass": "#3a3a3b",
+     "finish": "paint",
+     "bay": 1.4,
+     "ends": [
+      0.6,
+      4.5
+     ],
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "shops",
+       "wall": "#6d6a68",
+       "bay": 5
+      },
+      {
+       "height": 1.4,
+       "kind": "blank",
+       "wall": "#7f7c7a",
+       "over": 0.3
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 12,
+       "window": {
+        "high": 1.5,
+        "sill": 1
+       },
+       "trim": "#55433c"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  }
+ }
+}

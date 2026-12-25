@@ -1,0 +1,49 @@
+{
+  "name": "ride-around-singapore",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "predev": "node tools/fresh.ts",
+    "dev": "vite",
+    "prebuild": "node tools/fresh.ts",
+    "build": "tsc --noEmit && vite build && node tools/release/tiles.ts && node tools/release/packs.ts && node tools/release/map-data.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node tools/fresh.ts",
+    "test": "vitest run",
+    "speed": "node tools/speed/measure.ts",
+    "budget": "node tools/speed/budget.ts",
+    "buildings": "node tools/buildings/build.ts && node tools/buildings/check.ts",
+    "river": "node tools/river/build.ts",
+    "gardens": "node tools/gardens/build.ts",
+    "gardens:planting": "node tools/gardens/planting.ts",
+    "bike:model": "node tools/bike-model/build.ts",
+    "animals:model": "node tools/animals/build.ts",
+    "tiles:inspect": "node tools/inspect-tile.ts",
+    "tiles:demo": "node tools/make-demo-tiles.ts",
+    "street": "node tools/street/build.ts && node tools/street/check.ts",
+    "traffic": "node tools/fresh.ts && node tools/traffic/pack.ts && node tools/traffic/ride.ts",
+    "robot": "node tools/robot/run.ts",
+    "trees": "node tools/trees/build.ts",
+    "murals": "node tools/murals/build.ts",
+    "dragon": "node tools/dragon/build.ts",
+    "transit": "node tools/transit/build.ts"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "meshoptimizer": "^1.3.0",
+    "three-mesh-bvh": "^0.10.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

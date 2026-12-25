@@ -1,0 +1,101 @@
+{
+  "street": "Stamford Road",
+  "notes": [
+    "Only the Capitol Building so far. Four lanes one way to the north-west. On its side a bed of clipped green and dark red hedge with cone-shaped trees between the shops, and grey stone paving. Yellow barriers in July 2023 are left out."
+  ],
+  "buildings": {
+    "35801b54": {
+      "name": "Capitol Building",
+      "address": "17 Stamford Road",
+      "front": "A white building of three storeys with a fourth set back a little, from 1933. Wide pale panes between flat pilasters, dark glass with thin black boards at the ground, balustrades with crosses, heavy cornices with clipped plants on them. The corner is hollow, four full storeys with grooved stone at its ends, stone baskets of fruit on the cornice, a high parapet with a crest, and a rounded porch on square piers with a board over it. Cornices, porch, crest and trees are modelled by hand (landmarks/capitol-building.ts).",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3446/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3444/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3442/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3440/track-info",
+        "2023-07 https://kartaview.org/details/8334265/3082/track-info",
+        "2018-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:70m,1.2934,103.8517"
+      ],
+      "height": 18.3,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#ecebe7",
+          "trim": "#b9b3a4",
+          "glass": "#a9bcbd",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "lobby",
+              "wall": "#e2e1db",
+              "glass": "#2f3436",
+              "trim": "#3a3b3a",
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 4.5,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 2.7,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.35
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 2.4,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.35
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 2.9,
+                "high": 1.9,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.35
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    }
+  }
+}

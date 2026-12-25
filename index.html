@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Ride Around Singapore</title>
+    <meta name="description" content="Ride a bike around Marina Bay, Chinatown and Kampong Glam in your browser. Every street is where it really is." />
+    <!-- What a post that links here shows. The build fills in the full addresses: see tools/photo/site.ts. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ride Around Singapore" />
+    <meta property="og:title" content="Ride Around Singapore" />
+    <meta property="og:description" content="Ride a bike around Marina Bay, Chinatown and Kampong Glam in your browser. Every street is where it really is." />
+    <meta property="og:url" content="./" />
+    <meta property="og:image" content="./photo/card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A cyclist on the waterfront at dusk, looking over Marina Bay at Marina Bay Sands" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ride Around Singapore" />
+    <meta name="twitter:description" content="Ride a bike around Marina Bay, Chinatown and Kampong Glam in your browser. Every street is where it really is." />
+    <meta name="twitter:image" content="./photo/card.jpg" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -4.5 30 30'%3E%3Crect x='-3' y='-4.5' width='30' height='30' rx='6' fill='%2300694b'/%3E%3Cpath d='M6 12.5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm12 0a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM6 16.5l3.5-8H15l3 8M9.5 8.5l3 8 3-6.5M8 8.5h3M14 6h3' transform='translate(0 -2.75)' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <meta name="theme-color" content="#00694b" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hud"></div>
+    <!-- Up until the app has something to show, which takes a while on a slow phone. -->
+    <div id="boot">
+      <p>Ride Around Singapore</p>
+      <div class="boot-road"><i></i></div>
+      <p id="boot-words" role="status">Loading…</p>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <div id="offline" role="status" hidden>The connection was lost. The rest of the city will load when it is back.</div>
+    <noscript>This ride needs JavaScript, which is turned off here.</noscript>
+    <button id="credits-open" type="button">Credits</button>
+    <dialog id="credits">
+      <h2>Map data and credits</h2>
+      <p>Built by <a href="https://www.linkedin.com/in/rajivjacobcheriyan/" target="_blank" rel="noopener">Rajiv Cheriyan</a>.</p>
+      <ul></ul>
+      <p>The map data made for this ride is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License (ODbL) 1.0</a>. <a href="./map-data/" target="_blank">Download the map data</a>.</p>
+      <p>The code is open source under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a>, © 2026 Rajiv Cheriyan.</p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+    <script>
+      // While the app itself downloads, nothing else can say so.
+      setTimeout(function () {
+        var words = document.getElementById('boot-words');
+        if (words && words.textContent === 'Loading…') words.textContent = 'Still loading. The first time takes a while on some phones.';
+      }, 6000);
+      // Plain old JavaScript, for when the app itself can't be read or doesn't arrive.
+      addEventListener('error', function (e) {
+        var old = e.error instanceof SyntaxError;
+        // Only our own scripts matter. Ad blockers stop the visitor counter that Cloudflare adds.
+        var ours = e.target && e.target.tagName === 'SCRIPT' && e.target.src.indexOf(location.origin + '/') === 0;
+        if (window.app || !(old || ours)) return;
+        var boot = document.getElementById('boot');
+        if (boot) boot.remove();
+        var notice = document.getElementById('notice');
+        notice.hidden = false;
+        notice.textContent = old
+          ? 'This browser is too old for the ride. Please update it, or try another one.'
+          : 'The ride could not be downloaded. Check your connection, and load the page again.';
+      }, true);
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

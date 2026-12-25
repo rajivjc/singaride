@@ -1,0 +1,182 @@
+/**
+ * Finds walls that would flicker: two surfaces that face the same way, lie in the same
+ * place and have different paint. The graphics card can't tell which one is in front,
+ * so they swap from frame to frame as the bike moves.
+ *
+ *     node tools/buildings/flicker.ts                 # every tile
+ *     node tools/buildings/flicker.ts 118_116         # one tile, with a list
+ */
+import { readFile, readdir } from 'node:fs/promises';
+import { join } from 'node:path';
+import { gunzipSync } from 'node:zlib';
+import { COLOUR_STEP, ON_TOP, facadeId } from '../../src/modules/buildings/facades.ts';
+import { parseTileId, svy21ToWgs84, tileOrigin, worldToSvy21 } from '../../src/world/grid.ts';
+import { decodeTile } from '../../src/world/tilefile.ts';
+import { ROOT } from './city.ts';
+
+export type V = [number, number, number];
+export interface Triangle { p: [V, V, V]; n: V; area: number; paint: string; layer: string }
+export interface Flicker { at: V; area: number; layers: [string, string]; paints: [string, string]; n: V }
+
+/** Closer than this, two surfaces swap places at the distances one rides past them. */
+const CLOSE = 0.003;
+/** Square metres. Smaller overlaps can't be seen while riding. */
+const SMALLEST = 0.01;
+const CELL = 4;
+const LAYERS = ['buildings', 'building-details'];
+
+export const sub = (a: V, b: V): V => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+export const dot = (a: V, b: V): number => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+export const crossed = (a: V, b: V): V => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+
+/** What a surface looks like. Plain walls differ in colour only. */
+export function paintOf(colour: ArrayLike<number>, at: number): string {
+  const [r, g, b] = [colour[at]!, colour[at + 1]!, colour[at + 2]! % (COLOUR_STEP * ON_TOP)];
+  const parts = r < COLOUR_STEP * (PLAIN + 1) && r >= COLOUR_STEP * PLAIN ? [r, g % COLOUR_STEP, b % COLOUR_STEP] : [r, g, b];
+  return parts.map((c) => c.toFixed(2)).join();
+}
+
+export function triangles(mesh: { position: ArrayLike<number>; color?: ArrayLike<number>; index: ArrayLike<number> }, layer: string): Triangle[] {
+  const out: Triangle[] = [];
+  const at = (i: number): V => [mesh.position[i * 3]!, mesh.position[i * 3 + 1]!, mesh.position[i * 3 + 2]!];
+  for (let i = 0; i < mesh.index.length; i += 3) {
+    const p: [V, V, V] = [at(mesh.index[i]!), at(mesh.index[i + 1]!), at(mesh.index[i + 2]!)];
+    const n = crossed(sub(p[1], p[0]), sub(p[2], p[0]));
+    const l = Math.hypot(...n);
+    if (l < 0.01) continue;
+    const k = mesh.index[i]! * 3;
+    const paint = mesh.color ? paintOf(mesh.color, k) : '';
+    out.push({ p, n: [n[0] / l, n[1] / l, n[2] / l], area: l / 2, paint, layer });
+  }
+  return out;
+}
+
+/** The part of polygon `shape` inside triangle `by`, both seen along axis `axis`. */
+function clip(shape: V[], by: V[], u: number, v: number): V[] {
+  const turn = (by[1]![u]! - by[0]![u]!) * (by[2]![v]! - by[0]![v]!) - (by[1]![v]! - by[0]![v]!) * (by[2]![u]! - by[0]![u]!) > 0 ? 1 : -1;
+  for (let i = 0; i < 3 && shape.length; i++) {
+    const [a, b] = [by[i]!, by[(i + 1) % 3]!];
+    const side = (p: V): number => turn * ((b[u]! - a[u]!) * (p[v]! - a[v]!) - (b[v]! - a[v]!) * (p[u]! - a[u]!));
+    shape = shape.flatMap((p, k) => {
+      const q = shape[(k + 1) % shape.length]!;
+      const [s, t] = [side(p), side(q)];
+      const kept = s >= 0 ? [p] : [];
+      if (s >= 0 === t >= 0) return kept;
+      const f = s / (s - t);
+      return [...kept, [0, 1, 2].map((c) => p[c]! + (q[c]! - p[c]!) * f) as V];
+    });
+  }
+  return shape;
+}
+
+const PLAIN = facadeId('plain');
+const NONE: readonly number[] = [];
+
+export interface Pair { a: number; b: number; at: V; area: number; least: number; most: number; big: number }
+
+/**
+ * Pairs of triangles that face the same way and overlap, no further apart than `reach`.
+ * `least` and `most` say how far the smaller one stands in front of the bigger one.
+ * With `among`, only pairs with at least one of those triangles.
+ */
+export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: number) => boolean, among?: Set<number>): Pair[] {
+  const cells = new Map<number, number[]>();
+  const found: Pair[] = [];
+  const seen = new Set<number>();
+  const key = (x: number, y: number, z: number, way: number): number => ((x & 511) << 20) | ((y & 255) << 12) | ((z & 511) << 3) | way;
+  const [nx, ny, nz] = [0, 1, 2].map((c) => Float64Array.from(all, (t) => t.n[c]!)) as [Float64Array, Float64Array, Float64Array];
+  const place = (id: number, stays: boolean): void => {
+    const t = all[id]!;
+    const [p, q, r] = t.p;
+    const low = (c: 0 | 1 | 2): number => Math.floor((Math.min(p[c], q[c], r[c]) - reach) / CELL);
+    const high = (c: 0 | 1 | 2): number => Math.floor((Math.max(p[c], q[c], r[c]) + reach) / CELL);
+    const [x1, y1, z1] = [high(0), high(1), high(2)];
+    const level = dot(p, t.n);
+    const [tx, ty, tz] = t.n;
+    // Sorted by the way they face, as only surfaces that face the same way can meet.
+    const steep = Math.max(Math.abs(tx), Math.abs(ty), Math.abs(tz));
+    const ways = [tx, -tx, ty, -ty, tz, -tz].flatMap((v, w) => (v > steep - 0.2 && v > 0 ? [[v, w] as const] : [])).sort((a, b) => b[0] - a[0]).map(([, w]) => w);
+    for (let x = low(0); x <= x1; x++) for (let y = low(1); y <= y1; y++) for (let z = low(2); z <= z1; z++) {
+      if (Math.abs(((x + 0.5) * t.n[0] + (y + 0.5) * t.n[1] + (z + 0.5) * t.n[2]) * CELL - level) > CELL) continue;
+      for (const way of ways) for (const other of cells.get(key(x, y, z, way)) ?? NONE) {
+        if (nx[other]! * tx + ny[other]! * ty + nz[other]! * tz < 0.99 || !wanted(other, id)) continue;
+        const o = all[other]!;
+        const [big, small, bigId] = o.area > t.area ? [o, t, other] : [t, o, id];
+        const base = dot(big.p[0], big.n);
+        const [g, h, i] = [dot(small.p[0], big.n) - base, dot(small.p[1], big.n) - base, dot(small.p[2], big.n) - base];
+        if (Math.min(g, h, i) > reach || Math.max(g, h, i) < -reach) continue;
+        const pair = other * all.length + id;
+        if (seen.has(pair)) continue;
+        seen.add(pair);
+        const axis = [0, 1, 2].reduce((m, n) => (Math.abs(big.n[n]!) > Math.abs(big.n[m]!) ? n : m));
+        const [u, v] = [(axis + 1) % 3, (axis + 2) % 3] as [number, number];
+        const shape = clip([...small.p], big.p, u, v);
+        if (shape.length < 3) continue;
+        const area = Math.abs(shape.reduce((sum, c, n) => {
+          const d = shape[(n + 1) % shape.length]!;
+          return sum + c[u]! * d[v]! - d[u]! * c[v]!;
+        }, 0)) / 2 / Math.abs(big.n[axis]!);
+        if (area < SMALLEST) continue;
+        const gaps = shape.map((c) => dot(c, big.n) - base);
+        const [least, most] = [Math.min(...gaps), Math.max(...gaps)];
+        if (least > reach || most < -reach) continue;
+        const at = [0, 1, 2].map((c) => shape.reduce((sum, d) => sum + d[c]!, 0) / shape.length) as V;
+        found.push({ a: other, b: id, at, area, least, most, big: bigId });
+      }
+      if (!stays) continue;
+      const k = key(x, y, z, ways[0]!);
+      const cell = cells.get(k);
+      if (cell) cell.push(id);
+      else cells.set(k, [id]);
+    }
+  };
+  for (const id of among ?? all.keys()) place(id, true);
+  if (among) for (let id = 0; id < all.length; id++) if (!among.has(id)) place(id, false);
+  return found;
+}
+
+export function meeting(all: Triangle[]): Flicker[] {
+  return pairs(all, CLOSE, (a, b) => all[a]!.paint !== all[b]!.paint).flatMap(({ a, b, at, area, least, most, big }) => {
+    const share = most - least < CLOSE ? 1 : (Math.min(most, CLOSE) - Math.max(least, -CLOSE)) / (most - least);
+    if (area * share < SMALLEST) return [];
+    const [o, t] = [all[a]!, all[b]!];
+    return [{ at, area: area * share, layers: [o.layer, t.layer], paints: [o.paint, t.paint], n: all[big]!.n } satisfies Flicker];
+  });
+}
+
+export async function readTriangles(id: string, layers = LAYERS): Promise<Triangle[]> {
+  const all: Triangle[] = [];
+  for (const layer of layers) {
+    const file = await readFile(join(ROOT, 'public/tiles', layer, `${id}.tile`)).catch(() => null);
+    if (!file) continue;
+    const tile = decodeTile(new Uint8Array(gunzipSync(file)).buffer as ArrayBuffer);
+    (tile.meshes ?? []).forEach((m) => {
+      if (!m.shadowOnly && m.index) for (const t of triangles(m as never, `${layer}:${m.material}`)) all.push(t);
+    });
+  }
+  return all;
+}
+
+if (import.meta.main) {
+  const ids = process.argv.slice(2);
+  const one = ids.length > 0;
+  if (!one) ids.push(...(await readdir(join(ROOT, 'public/tiles/buildings'))).filter((f) => f.endsWith('.tile')).map((f) => f.slice(0, -5)));
+  let sum = 0;
+  const rows: { line: string; area: number }[] = [];
+  for (const id of ids) {
+    const found = meeting(await readTriangles(id));
+    const { tx, ty } = parseTileId(id);
+    const o = tileOrigin(tx, ty);
+    const area = found.reduce((s, f) => s + f.area, 0);
+    sum += area;
+    if (!one) rows.push({ line: `${id}  ${area.toFixed(1)} m² in ${found.length}`, area });
+    else for (const f of found) {
+      const s = worldToSvy21(f.at[0] + o.x, f.at[2] + o.z);
+      const w = svy21ToWgs84(s.e, s.n);
+      rows.push({ area: f.area, line: `${w.lat.toFixed(5)},${w.lon.toFixed(5)}  y ${f.at[1].toFixed(1)}  ${f.area.toFixed(2)} m²  ${f.layers.join(' / ')}  ${f.paints.join(' / ')}  facing ${f.n.map((c) => c.toFixed(2)).join()}` });
+    }
+  }
+  rows.sort((a, b) => b.area - a.area);
+  console.log(rows.slice(0, 40).map((r) => r.line).join('\n'));
+  console.log(`${sum.toFixed(1)} m² of wall would flicker, in ${ids.length} tiles.`);
+}

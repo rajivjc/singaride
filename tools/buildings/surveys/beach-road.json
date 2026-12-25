@@ -1,0 +1,5075 @@
+{
+ "street": "Beach Road",
+ "notes": [
+  "Two carriageways with a clipped hedge about 1 m high between them, in a black and white kerb. Hedges and beds behind the west kerb, green railings before the shops, and brick-red paving.",
+  "Large trees on both sides, very dense from Ophir Road to Jalan Sultan, where they meet over the road. Tall palms and a white wall about 1 m high in front of Raffles Hotel.",
+  "Bus stops with slanted glass roofs and black-and-yellow posts, long lamp arms, and an electronic traffic board in the hedge near Jalan Sultan.",
+  "Photos are mostly from July 2023, some from August 2022. They end at Golden Mile Tower.",
+  "A white hall with a stepped front in Art Deco style stands between the command block and South Beach Avenue. It is not on the map, so it is modelled in landmarks/south-beach-hall.ts.",
+  "The 57 m for the nine small houses at Jalan Sultan is a guess in the map, taken from a tall neighbour."
+ ],
+ "buildings": {
+  "ecb52b41": {
+   "front": "An office block of six storeys at the corner of Seah Street, not a part of the hotel. White concrete frames round nearly square dark windows, a sheet of blue-green glass at the corner, an open ground floor and a dark roof set back behind white posts.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1470/track-info",
+    "2023-07 https://kartaview.org/details/8343753/676/track-info",
+    "2023-07 https://kartaview.org/details/8343753/672/track-info",
+    "2023-07 https://kartaview.org/details/8342345/8524/track-info"
+   ],
+   "floors": 6,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#e2e2df",
+     "trim": "#cfd0cd",
+     "glass": "#33424a",
+     "finish": "concrete",
+     "sections": [
+      {
+       "bay": 3.4,
+       "floors": [
+        {
+         "height": 4.6,
+         "kind": "columns"
+        },
+        {
+         "height": 3.9,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 2.5,
+          "high": 1.9,
+          "sill": 0.9
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.5
+        }
+       ]
+      },
+      {
+       "wide": "1/3",
+       "bay": 2.2,
+       "floors": [
+        {
+         "height": 4.6,
+         "kind": "columns"
+        },
+        {
+         "height": 3.9,
+         "kind": "glass",
+         "times": 5,
+         "glass": "#3f9a90",
+         "panes": [
+          2,
+          2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "71108b12": {
+   "front": "An office block of six storeys at the corner of Seah Street, not a part of the hotel. White concrete frames round nearly square dark windows, a sheet of blue-green glass at the corner, an open ground floor and a dark roof set back behind white posts.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1470/track-info",
+    "2023-07 https://kartaview.org/details/8343753/676/track-info",
+    "2023-07 https://kartaview.org/details/8343753/672/track-info",
+    "2023-07 https://kartaview.org/details/8342345/8524/track-info"
+   ],
+   "floors": 6,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#e2e2df",
+     "trim": "#cfd0cd",
+     "glass": "#33424a",
+     "finish": "concrete",
+     "sections": [
+      {
+       "bay": 3.4,
+       "floors": [
+        {
+         "height": 4.6,
+         "kind": "columns"
+        },
+        {
+         "height": 3.9,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 2.5,
+          "high": 1.9,
+          "sill": 0.9
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "deep": 0.5
+        }
+       ]
+      },
+      {
+       "wide": "1/3",
+       "bay": 2.2,
+       "floors": [
+        {
+         "height": 4.6,
+         "kind": "columns"
+        },
+        {
+         "height": 3.9,
+         "kind": "glass",
+         "times": 5,
+         "glass": "#3f9a90",
+         "panes": [
+          2,
+          2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "3aa25d5d": {
+   "name": "Beach Centre",
+   "address": "15 Beach Road",
+   "front": "Dark blue-black glass from the second storey up with a rounded corner, under a band of grey metal at the roof. A long glass ground floor under a thin canopy. The end towards Purvis Street is closed with grey metal panels.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/672/track-info",
+    "2023-07 https://kartaview.org/details/8343753/670/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=4354512734817212",
+    "2019-01 https://www.mapillary.com/app/?pKey=222738336036419"
+   ],
+   "design": [
+    {
+     "wall": "#53575c",
+     "trim": "#26282b",
+     "glass": "#2a333a",
+     "finish": "metal",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "lobby",
+       "canopy": 1.6
+      },
+      {
+       "height": 5,
+       "kind": "glass",
+       "times": 6,
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "88a2f9dc": {
+   "address": "37 Beach Road",
+   "front": "Corner house at Purvis Street, one of an ornate row: three storeys in grey-white plaster with rich mouldings. Arched windows in pairs with dark green frames, wide round arches on the walkway, and an orange tiled roof with deep eaves.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/666/track-info",
+    "2023-07 https://kartaview.org/details/8343753/664/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2dfd8",
+     "trim": "#f1eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#2f6b5c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 12
+  },
+  "de851584": {
+   "front": "One of an ornate row: three storeys in grey-white plaster with rich mouldings. Arched windows in pairs with dark green frames, wide round arches on the walkway, and an orange tiled roof with deep eaves.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/666/track-info",
+    "2023-07 https://kartaview.org/details/8343753/664/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2dfd8",
+     "trim": "#f1eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#2f6b5c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 12
+  },
+  "f9983a23": {
+   "front": "One of an ornate row: three storeys in grey-white plaster with rich mouldings. Arched windows in pairs with dark green frames, wide round arches on the walkway, and an orange tiled roof with deep eaves.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/666/track-info",
+    "2023-07 https://kartaview.org/details/8343753/664/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2dfd8",
+     "trim": "#f1eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#2f6b5c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 12
+  },
+  "6681af7c": {
+   "front": "One of an ornate row: three storeys in grey-white plaster with rich mouldings. Arched windows in pairs with dark green frames, wide round arches on the walkway, and an orange tiled roof with deep eaves.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/666/track-info",
+    "2023-07 https://kartaview.org/details/8343753/664/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2dfd8",
+     "trim": "#f1eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#2f6b5c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 12
+  },
+  "3060ec43": {
+   "front": "One of an ornate row: three storeys in grey-white plaster with rich mouldings. Arched windows in pairs with dark green frames, wide round arches on the walkway, and an orange tiled roof with deep eaves.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/666/track-info",
+    "2023-07 https://kartaview.org/details/8343753/664/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info",
+    "2023-07 https://kartaview.org/details/8343753/365/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2dfd8",
+     "trim": "#f1eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#2f6b5c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 12
+  },
+  "18eaa6b8": {
+   "name": "Fu Yuen Building",
+   "front": "The upper floors are painted with a bright pattern in orange, yellow and pink between dark strip windows. A screen of upright brass-coloured slats with a black panel covers the second storey, over a dark shop front.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5090/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=505508810640329"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#e59a5c",
+     "trim": "#d9577a",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "ends": [
+      0.6,
+      0.6
+     ],
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "shops",
+       "canopy": 1.2,
+       "sign": 0.6,
+       "wall": "#4a4744"
+      },
+      {
+       "height": 4.3,
+       "kind": "louvres",
+       "trim": "#b0946a",
+       "wall": "#6a5a44"
+      },
+      {
+       "height": 4.0,
+       "kind": "strip",
+       "times": 4,
+       "window": {
+        "high": 1.8,
+        "sill": 1.0
+       },
+       "deep": 0.6,
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "2df9fe2c": {
+   "name": "Park View Hotel",
+   "front": "Beige-grey stone with single windows in blue-green frames, some with small iron balconies, and stone columns between them. A dark red-brown granite base with tall openings, a glass-roofed bus stop in front, and an upright yellow name board at the south end.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5090/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5092/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=505508810640329"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#a89a8d",
+     "trim": "#e0ddd6",
+     "glass": "#3f8f90",
+     "finish": "stone",
+     "bay": 3.0,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "wall": "#5b2a28",
+       "sign": 0.8
+      },
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "times": 5,
+       "window": {
+        "wide": 1.9,
+        "high": 2.0,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "ledge": {
+        "out": 0.15,
+        "high": 0.12,
+        "colour": "#e0ddd6",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "54ae5f11": {
+   "name": "ST Signature Midtown",
+   "address": "85 Beach Road",
+   "front": "A narrow white front of six storeys with square window niches in white frames, three to a floor, and an upright black board at the right. The name stands in metal letters over a blue awning.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5092/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=1211227132653875",
+    "2019-01 https://www.mapillary.com/app/?pKey=505508810640329"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#e3e3e1",
+     "trim": "#cfcfce",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 2.0,
+     "ends": [
+      0.4,
+      0.4
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 1.8,
+       "sign": 0.7,
+       "trim": "#2f7fae"
+      },
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "times": 5,
+       "window": {
+        "wide": 1.5,
+        "high": 2.4,
+        "sill": 0.7
+       },
+       "deep": 0.6,
+       "panes": [
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "1709775f": {
+   "name": "Chye Sing Building",
+   "front": "White walls with deep square window niches painted bright orange-yellow inside, close together in long rows, and a brown stripe up the front between the two halves. The house name stands in raised letters over the ground floor. Restaurants with blue and maroon awnings below.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5092/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5094/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=1211227132653875",
+    "2019-01 https://www.mapillary.com/app/?pKey=505508810640329"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#e2e0d9",
+     "trim": "#efb52c",
+     "glass": "#3a4247",
+     "finish": "paint",
+     "sections": [
+      {
+       "bay": 1.5,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops",
+         "canopy": 1.8,
+         "sign": 0.7
+        },
+        {
+         "height": 4.2,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 1.15,
+          "high": 2.4,
+          "sill": 0.7
+         },
+         "deep": 0.6,
+         "ledge": {
+          "out": 0.08,
+          "high": 0.35,
+          "colour": "#efb52c",
+          "at": "sill"
+         }
+        }
+       ]
+      },
+      {
+       "wide": 1.6,
+       "wall": "#8a5138",
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "blank"
+        },
+        {
+         "height": 4.2,
+         "kind": "blank",
+         "times": 5
+        }
+       ]
+      },
+      {
+       "bay": 1.5,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops",
+         "canopy": 1.8
+        },
+        {
+         "height": 4.2,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 1.15,
+          "high": 2.4,
+          "sill": 0.7
+         },
+         "deep": 0.6,
+         "ledge": {
+          "out": 0.08,
+          "high": 0.35,
+          "colour": "#efb52c",
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 26
+  },
+  "2f421efb": {
+   "name": "Beach Hotel",
+   "front": "Off-white walls at the corner of Liang Seah Street. Tall strips of blue glass over several floors, and small square windows in raised frames beside them. Black awnings over a restaurant on the ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5094/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5096/track-info",
+    "2022-08 https://kartaview.org/details/8316489/138/track-info",
+    "2022-08 https://kartaview.org/details/8316489/140/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=1398950723801196",
+    "2019-01 https://www.mapillary.com/app/?pKey=1211227132653875"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#dedbd5",
+     "trim": "#c9c6c0",
+     "glass": "#4d7288",
+     "finish": "paint",
+     "sections": [
+      {
+       "wide": "2/5",
+       "bay": 2.6,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops",
+         "canopy": 2.0,
+         "sign": 0.5,
+         "trim": "#2a2a2c"
+        },
+        {
+         "height": 4.2,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 1.3,
+          "high": 1.5,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "ledge": {
+          "out": 0.12,
+          "high": 0.12,
+          "at": "sill"
+         }
+        }
+       ]
+      },
+      {
+       "wide": "1/5",
+       "bay": 1.5,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops",
+         "canopy": 2.0,
+         "trim": "#2a2a2c"
+        },
+        {
+         "height": 4.2,
+         "kind": "glass",
+         "times": 5,
+         "panes": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "2/5",
+       "bay": 2.6,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "shops",
+         "canopy": 2.0,
+         "trim": "#2a2a2c"
+        },
+        {
+         "height": 4.2,
+         "kind": "holes",
+         "times": 5,
+         "window": {
+          "wide": 1.3,
+          "high": 1.5,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          1
+         ],
+         "ledge": {
+          "out": 0.12,
+          "high": 0.12,
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "height": 26
+  },
+  "503e858d": {
+   "front": "Broad bands in small off-white tiles with long dark window strips between them, round the corner at Liang Seah Street. The upper floors stand out a little over the ground floor, where restaurants lie a few steps above the pavement behind railings.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5096/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5097/track-info",
+    "2022-08 https://kartaview.org/details/8316489/138/track-info",
+    "2022-08 https://kartaview.org/details/8316489/140/track-info",
+    "2019-01 https://www.mapillary.com/app/?pKey=207453844557911",
+    "2019-01 https://www.mapillary.com/app/?pKey=1211227132653875",
+    "2019-01 https://www.mapillary.com/app/?pKey=1398950723801196"
+   ],
+   "floors": 6,
+   "design": [
+    {
+     "wall": "#dcd8d3",
+     "trim": "#c4bfb9",
+     "glass": "#2f3a40",
+     "finish": "tiles",
+     "ends": [
+      0.6,
+      0.6
+     ],
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "columns",
+       "sign": 0.6,
+       "wall": "#c9b8a8"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 5,
+       "window": {
+        "high": 1.4,
+        "sill": 1.2
+       },
+       "panes": [
+        6,
+        1
+       ],
+       "glass": "#3a5055",
+       "over": 1.0
+      }
+     ]
+    }
+   ],
+   "height": 22
+  },
+  "2cc623b8": {
+   "name": "NCO Club",
+   "front": "Two storeys in brown brick over a white base. The upper floor has a row of tall narrow windows in thick white frames, the ground floor low white-framed windows side by side. White eaves on brackets, a blue-green tiled roof, and a row of dark windows in a raised part along the ridge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2024-09 https://www.mapillary.com/app/?pKey=1762553587908737"
+   ],
+   "height": 11,
+   "floors": 2,
+   "roofColour": "#5f8f8d",
+   "design": [
+    {
+     "wall": "#8a5f49",
+     "trim": "#e8e6df",
+     "glass": "#2f3a40",
+     "finish": "brick",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 3.0,
+        "high": 1.4,
+        "sill": 1.2
+       },
+       "panes": [
+        4,
+        2
+       ],
+       "wall": "#dad7cd"
+      },
+      {
+       "height": 5.5,
+       "kind": "holes",
+       "window": {
+        "wide": 1.0,
+        "high": 3.4,
+        "sill": 1.0
+       },
+       "panes": [
+        1,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "7ad3894f": {
+   "name": "JW Marriott, Old Command Block",
+   "address": "30 Beach Road",
+   "front": "The old command block: a long house of two storeys in white plaster with an orange tiled hip roof. Paired dark windows upstairs, small white-framed ones below, and a flat glass canopy on thin posts over an arched door in the middle.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/686/track-info",
+    "2023-07 https://kartaview.org/details/8342345/7201/track-info",
+    "2023-07 https://kartaview.org/details/8343753/684/track-info",
+    "2023-07 https://kartaview.org/details/8342345/7339/track-info",
+    "2024-09 https://www.mapillary.com/app/?pKey=2085748215174667"
+   ],
+   "height": 11.5,
+   "floors": 2,
+   "roofColour": "#c06a3f",
+   "design": [
+    {
+     "wall": "#e6e5e0",
+     "trim": "#d5d4ce",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.4,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "window": {
+        "wide": 1.3,
+        "high": 1.8,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        3
+       ]
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.3,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "glass": "#2b2623",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "a908e1c7": {
+   "name": "South Beach Quarter",
+   "front": "One of the old barracks kept at South Beach: two storeys in white with an orange tiled roof. A porch in the middle with three round arches and an open window with a balustrade over them; small white shuttered windows on both sides.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/668/track-info",
+    "2023-07 https://kartaview.org/details/8343753/666/track-info"
+   ],
+   "sides": "same",
+   "height": 11.5,
+   "floors": 2,
+   "roofColour": "#c06a3f",
+   "design": [
+    {
+     "wall": "#ecebe8",
+     "trim": "#f4f3f1",
+     "glass": "#33302c",
+     "finish": "paint",
+     "sections": [
+      {
+       "bay": 3.6,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "holes",
+         "window": {
+          "wide": 1.2,
+          "high": 1.7,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          2
+         ]
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "window": {
+          "wide": 1.0,
+          "high": 1.4,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 9,
+       "out": 0.4,
+       "bay": 3,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "arcade"
+        },
+        {
+         "height": 4,
+         "kind": "openings",
+         "window": {
+          "wide": 1.8,
+          "high": 1.9,
+          "sill": 0.8
+         }
+        }
+       ]
+      },
+      {
+       "bay": 3.6,
+       "floors": [
+        {
+         "height": 4.4,
+         "kind": "holes",
+         "window": {
+          "wide": 1.2,
+          "high": 1.7,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          2
+         ]
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "window": {
+          "wide": 1.0,
+          "high": 1.4,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "4d4a45ba": {
+   "name": "Midtown House, Old Police Station",
+   "front": "The old police station: a long house of three storeys in orange plaster with paler orange ledges between the floors. Wide windows in brown frames, four panes each, and a tiled roof with deep eaves. Being restored behind scaffolding in July 2023.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5094/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5096/track-info",
+    "2023-07 https://kartaview.org/details/8342345/7171/track-info"
+   ],
+   "height": 16,
+   "floors": 3,
+   "sides": "same",
+   "roofColour": "#b5603f",
+   "design": [
+    {
+     "wall": "#e6ae88",
+     "trim": "#d99a72",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "holes",
+       "window": {
+        "wide": 2.6,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        4,
+        2
+       ]
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.8,
+        "high": 1.6,
+        "sill": 1.0
+       },
+       "panes": [
+        4,
+        2
+       ],
+       "glass": "#3a322c",
+       "ledge": {
+        "out": 0.5,
+        "high": 0.3,
+        "colour": "#e8a878",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "3fd7b13f": {
+   "name": "Guoco Midtown II",
+   "front": "The only photo found shows it wrapped in netting while it was being built: a broad podium on tall square columns at the corner of Rochor Road, with the two residential towers behind. The finished front is not known.",
+   "known": {
+    "storeys": "guess",
+    "height": "guess",
+    "colours": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Guoco+Midtown+Singapore"
+   ]
+  },
+  "f22ed3fc": {
+   "name": "PARKROYAL on Beach Road",
+   "front": "A long white block that curves towards the road. Each floor is a row of nearly square windows with blue-green glass, set in slanted white concrete frames, two to a bay. A plain white wall with the hotel's name along the roof edge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "roof": "photo",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Parkroyal+Beach+Road+Singapore"
+   ],
+   "top": {
+    "parapet": {
+     "high": 2.2,
+     "colour": "#dedfdc"
+    }
+   },
+   "design": [
+    {
+     "wall": "#dedfdc",
+     "trim": "#c9cac7",
+     "glass": "#2f3a40",
+     "finish": "concrete",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby",
+       "canopy": 2.5
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 6,
+       "window": {
+        "wide": 1.9,
+        "high": 1.6,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "deep": 0.45,
+       "glass": "#5f9a98"
+      }
+     ]
+    }
+   ]
+  },
+  "f3dcf000": {
+   "name": "The Concourse Office Tower",
+   "front": "Pale grey concrete and metal. The tower is a stack of eight-sided floors that step in and out in groups, with bands of dark windows between pale bands. Below, thick round columns, balconies with hanging plants, and broad steps up from the pavement.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=The+Concourse+Beach+Road+Singapore",
+    "2018-12 https://www.mapillary.com/app/?pKey=342364987315352"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#b9bdbf",
+     "trim": "#9aa0a3",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "floors": [
+      {
+       "height": 6,
+       "kind": "columns"
+      },
+      {
+       "height": 3.7,
+       "kind": "strip",
+       "times": 36,
+       "window": {
+        "high": 1.8,
+        "sill": 1.0
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.3,
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "e0008f3b": {
+   "name": "The Concourse",
+   "front": "Pale grey concrete and metal. The tower is a stack of eight-sided floors that step in and out in groups, with bands of dark windows between pale bands. Below, thick round columns, balconies with hanging plants, and broad steps up from the pavement.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=The+Concourse+Beach+Road+Singapore",
+    "2018-12 https://www.mapillary.com/app/?pKey=342364987315352"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#b9bdbf",
+     "trim": "#9aa0a3",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "floors": [
+      {
+       "height": 6,
+       "kind": "columns"
+      },
+      {
+       "height": 3.7,
+       "kind": "strip",
+       "times": 3,
+       "window": {
+        "high": 1.8,
+        "sill": 1.0
+       },
+       "ledge": {
+        "out": 0.6,
+        "high": 0.3,
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "1177d2b5": {
+   "name": "Golden Mile Tower",
+   "front": "Golden Mile Tower: a slim tower in brick red with pale window strips on the long side and a taller blank stair tower beside it, over a wide podium with a high closed block in cream for the old cinema.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Golden+Mile+Tower+Singapore"
+   ],
+   "sides": "blank",
+   "design": [
+    {
+     "wall": "#d6cba6",
+     "trim": "#b0573f",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 5,
+       "kind": "shops",
+       "sign": 0.6
+      },
+      {
+       "height": 5,
+       "kind": "blank",
+       "times": 2
+      }
+     ]
+    }
+   ]
+  },
+  "2835e6ca": {
+   "name": "Golden Mile Tower",
+   "front": "Golden Mile Tower: a slim tower in brick red with pale window strips on the long side and a taller blank stair tower beside it, over a wide podium with a high closed block in cream for the old cinema.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Golden+Mile+Tower+Singapore"
+   ],
+   "design": [
+    {
+     "wall": "#b0573f",
+     "trim": "#d8ccb4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "ends": [
+      1.5,
+      1.5
+     ],
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns"
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 22,
+       "window": {
+        "high": 1.7,
+        "sill": 0.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "9f0ce648": {
+   "name": "Golden Mile Tower",
+   "front": "Golden Mile Tower: a slim tower in brick red with pale window strips on the long side and a taller blank stair tower beside it, over a wide podium with a high closed block in cream for the old cinema.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Golden+Mile+Tower+Singapore"
+   ],
+   "design": [
+    {
+     "wall": "#b0573f",
+     "trim": "#d8ccb4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "ends": [
+      1.5,
+      1.5
+     ],
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns"
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 22,
+       "window": {
+        "high": 1.7,
+        "sill": 0.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "f2bda27a": {
+   "name": "Golden Mile Tower",
+   "front": "The blank brick-red stair tower of Golden Mile Tower.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-12 https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Golden+Mile+Tower+Singapore"
+   ],
+   "sides": "blank",
+   "design": [
+    {
+     "wall": "#b0573f",
+     "trim": "#b0573f",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 5,
+       "kind": "blank"
+      },
+      {
+       "height": 3.4,
+       "kind": "blank",
+       "times": 23
+      }
+     ]
+    }
+   ]
+  },
+  "0eaf8149": {
+   "address": "341 Beach Road",
+   "front": "A corner block of about five storeys in very pale green. Green-framed windows in bands between projecting ledges, the date 1954 high on the cut corner, and striped awnings over the shops. Which corner it stands on is a guess from its number, 341 Beach Road.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2010-10 https://commons.wikimedia.org/wiki/File:341_Beach_Road,_Singapore_-_20101016.JPG",
+    "2018-12 https://www.mapillary.com/app/?pKey=342364987315352",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info"
+   ],
+   "height": 18,
+   "floors": 5,
+   "design": [
+    {
+     "wall": "#dfe3b8",
+     "trim": "#c9cf9a",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 1.5
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.6,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        4,
+        1
+       ],
+       "trim": "#4f7a4a",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "8636619e": {
+   "front": "Sandy beige, with brown shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2022-08 https://kartaview.org/details/8315513/1312/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#d8bd8e",
+     "trim": "#e9dcc0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#6e4a31"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "timber"
+   },
+   "height": 9
+  },
+  "0ce458ef": {
+   "front": "Pale cream, with pale grey shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2022-08 https://kartaview.org/details/8315513/1312/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6dbbd",
+     "trim": "#efe8d6",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b9bcb8"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "aluminium"
+   },
+   "height": 9
+  },
+  "d7278d77": {
+   "front": "White, with narrow pale shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2022-08 https://kartaview.org/details/8315513/1312/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e3dc",
+     "trim": "#f0eee9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#c4c6c3"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "aluminium"
+   },
+   "height": 9
+  },
+  "2831a3c2": {
+   "front": "White, with brown shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e8e6e1",
+     "trim": "#f0eeea",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7a4a34"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "timber"
+   },
+   "height": 9
+  },
+  "545930e1": {
+   "front": "Dark violet, with grey shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/706/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#6d3568",
+     "trim": "#8d5a88",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#8f9296"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "mauve"
+   },
+   "height": 9
+  },
+  "94c0625b": {
+   "front": "Turquoise frame round a white wall with two tall windows. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/706/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#5cc7ae",
+     "trim": "#7ad6c0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#4b5a5a"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "charcoal"
+   },
+   "height": 9
+  },
+  "97cb4a10": {
+   "front": "White, with light grey louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/706/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e9e9e7",
+     "trim": "#f1f1ef",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b3b8bc"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "aluminium"
+   },
+   "height": 9
+  },
+  "bcd60f49": {
+   "front": "White, with light grey louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/706/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e9e9e7",
+     "trim": "#f1f1ef",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b3b8bc"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "aluminium"
+   },
+   "height": 9
+  },
+  "96f54daa": {
+   "front": "White, with louvred shutters in black frames, on the corner of Jalan Sultan. The end wall is plain white. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/514/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#ece9e3",
+     "trim": "#f2f0ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#2b2d2f"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "green"
+   },
+   "height": 9
+  },
+  "3f570bf9": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "47063301": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "5000bec0": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "85a172b8": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "b2c11e94": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "fd7a5f4a": {
+   "name": "Raffles Hotel",
+   "front": "White plaster with heavy square pillars. Round arches on the ground floor, and above them open verandas behind green-topped balustrades, one wide opening between every two pillars, with half-drawn blinds. Terracotta tiles on the walkway.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1514/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1507/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1503/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1493/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info"
+   ],
+   "design": [
+    {
+     "wall": "#efeeec",
+     "trim": "#f6f5f3",
+     "glass": "#4a4a44",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.0,
+       "kind": "arcade"
+      },
+      {
+       "height": 4.4,
+       "kind": "openings",
+       "times": 2,
+       "window": {
+        "wide": 2.75,
+        "high": 2.8,
+        "sill": 0.95
+       },
+       "ledge": {
+        "out": 0.25,
+        "high": 0.4,
+        "colour": "#5d8a73",
+        "at": "sill"
+       }
+      }
+     ],
+     "ribs": {
+      "wide": 0.75,
+      "out": 0.4,
+      "colour": "#f6f5f3"
+     }
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f6f5f3"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#f6f5f3"
+    }
+   }
+  },
+  "44f97fc8": {
+   "name": "NCO Club",
+   "front": "A low annexe of the NCO Club in brown brick over a white base, with a few white-framed windows.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/689/track-info",
+    "2023-07 https://kartaview.org/details/8343753/686/track-info"
+   ],
+   "height": 7,
+   "floors": 2,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#8f5a45",
+     "trim": "#e8e6df",
+     "glass": "#2f3a40",
+     "finish": "brick",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 2.2,
+       "kind": "blank",
+       "wall": "#dad7cd"
+      },
+      {
+       "height": 4.6,
+       "kind": "holes",
+       "window": {
+        "wide": 2.4,
+        "high": 1.5,
+        "sill": 1.0
+       },
+       "panes": [
+        4,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "9112d6ae": {
+   "name": "NCO Club",
+   "front": "A low annexe of the NCO Club in brown brick over a white base, with a few white-framed windows.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/689/track-info",
+    "2023-07 https://kartaview.org/details/8343753/686/track-info"
+   ],
+   "height": 7,
+   "floors": 2,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#8f5a45",
+     "trim": "#e8e6df",
+     "glass": "#2f3a40",
+     "finish": "brick",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 2.2,
+       "kind": "blank",
+       "wall": "#dad7cd"
+      },
+      {
+       "height": 4.6,
+       "kind": "holes",
+       "window": {
+        "wide": 2.4,
+        "high": 1.5,
+        "sill": 1.0
+       },
+       "panes": [
+        4,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "49dfe981": {
+   "name": "Guoco Midtown Square",
+   "front": "A glass hall of two storeys in dark frames, with a wide flat canopy over the pavement and walls covered in plants at the Rochor Road end.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5099/track-info",
+    "2023-07 https://kartaview.org/details/8342345/7166/track-info",
+    "2023-07 https://kartaview.org/details/8342345/7162/track-info"
+   ],
+   "floors": 2,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#5b6467",
+     "trim": "#3a4246",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "bay": 4,
+     "floors": [
+      {
+       "height": 5.5,
+       "kind": "lobby",
+       "canopy": 3
+      },
+      {
+       "height": 8,
+       "kind": "glass",
+       "times": 1,
+       "glass": "#5f8290",
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 14
+  },
+  "9d6c192a": {
+   "front": "The corner of Haji Lane: warm yellow with tall dark green windows under white arches, and green tiles along the bottom. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5134/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#dcb878",
+     "trim": "#e9dcc0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#2f4a3c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "green"
+   },
+   "height": 9
+  },
+  "164ccdce": {
+   "front": "Pale cream with bright blue shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5134/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e4dccb",
+     "trim": "#efeadd",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#3d6fa3"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "turquoise"
+   },
+   "height": 9
+  },
+  "de74d6f3": {
+   "front": "Pale yellow-cream with red-brown shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5134/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2cfa6",
+     "trim": "#efe6d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7d3f2c"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "timber"
+   },
+   "height": 9
+  },
+  "49d1cbe2": {
+   "front": "Pale grey-white with bright blue shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5134/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#dcdad4",
+     "trim": "#eeece6",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#2b5ca3"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "blue"
+   },
+   "height": 9
+  },
+  "d282d360": {
+   "front": "Cream with bright blue shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5134/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2d5c0",
+     "trim": "#eee6d8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#2b5ca3"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "blue"
+   },
+   "height": 9
+  },
+  "87bbe482": {
+   "front": "The violet-blue house on the corner of Arab Street, with white flat pillars and white louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5136/track-info",
+    "2022-08 https://kartaview.org/details/8315545/2850/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#5a62ae",
+     "trim": "#e9e8ee",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#e4e2dc"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "white"
+   },
+   "height": 9
+  },
+  "591270b1": {
+   "front": "The other corner of Arab Street: cream with brown louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2d8c6",
+     "trim": "#eee8dc",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7a4a30"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "timber"
+   },
+   "height": 9
+  },
+  "9315956b": {
+   "front": "White, with tall windows in black frames. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e8e6e0",
+     "trim": "#f0eee9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#26282a"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "green"
+   },
+   "height": 9
+  },
+  "68b8850d": {
+   "front": "White, with tall windows in black frames. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e8e6e0",
+     "trim": "#f0eee9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#26282a"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "green"
+   },
+   "height": 9
+  },
+  "ea5e8ecd": {
+   "front": "White, with pale green louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e6df",
+     "trim": "#f0efe9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7fa08c"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "mauve"
+   },
+   "height": 9
+  },
+  "f5c8a443": {
+   "front": "White, with pale green louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e6df",
+     "trim": "#f0efe9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7fa08c"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "mauve"
+   },
+   "height": 9
+  },
+  "2b69aa01": {
+   "front": "White, with pale green louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5138/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e6df",
+     "trim": "#f0efe9",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7fa08c"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "mauve"
+   },
+   "height": 9
+  },
+  "a60a3ad4": {
+   "front": "White, with tall dark windows and no shutters. The last house stands on the corner of Bussorah Street. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5142/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e9e7e2",
+     "trim": "#f1efeb",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#34383b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "charcoal"
+   },
+   "height": 9
+  },
+  "9bf73ba3": {
+   "front": "White, with tall dark windows and no shutters. The last house stands on the corner of Bussorah Street. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5140/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5142/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e9e7e2",
+     "trim": "#f1efeb",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#34383b"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "charcoal"
+   },
+   "height": 9
+  },
+  "0317c244": {
+   "front": "Five storeys on the corner of Bussorah Street, faced in red-brown brick, with wide dark windows in pairs. The ground floor was wrapped for building works.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5142/track-info",
+    "2025-03 https://kartaview.org/details/10668857/0/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#a5583f",
+     "trim": "#d8d4cc",
+     "glass": "#2f3a40",
+     "finish": "brick",
+     "bay": 4.2,
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "shops",
+       "wall": "#a5583f"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.6,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "b5aefdf5": {
+   "front": "Five storeys in very pale grey plaster with a dark window band on each floor between narrow piers, and shops with large name boards.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5142/track-info",
+    "2025-03 https://kartaview.org/details/10668857/0/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#d9dedd",
+     "trim": "#c2c8c8",
+     "glass": "#2f3a40",
+     "ribs": {
+      "wide": 0.4,
+      "out": 0.35
+     },
+     "bay": 4.6,
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns",
+       "sign": 0.6
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "times": 4,
+       "window": {
+        "high": 1.6,
+        "sill": 1.0
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "cc4c549f": {
+   "front": "Five storeys of white panels, with one wide and one narrower window on each floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5145/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e3e4e1",
+     "trim": "#cfd2d0",
+     "glass": "#2f3a40",
+     "bay": 3.6,
+     "finish": "tiles",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 4,
+       "window": {
+        "wide": 2.6,
+        "high": 1.6,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "ed2c133a": {
+   "front": "Five storeys with deep open balconies behind pale grey parapets, one above the other.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5145/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2943/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#cfcfca",
+     "trim": "#dddcd7",
+     "glass": "#2f3a40",
+     "bay": 6.2,
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns"
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "window": {
+        "high": 2.4,
+        "sill": 0.4
+       }
+      },
+      {
+       "height": 3.3,
+       "kind": "openings",
+       "times": 3,
+       "window": {
+        "wide": 5.4,
+        "high": 1.9,
+        "sill": 1.1
+       },
+       "deep": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  "5bb89001": {
+   "front": "Five storeys: long dark window bands in two halves on each floor, between grey ledges, with a broad white frame at each side.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5145/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2943/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#b9bab8",
+     "trim": "#e2e2df",
+     "glass": "#2f3a40",
+     "bay": 7,
+     "ends": [
+      0.5,
+      0.5
+     ],
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.3,
+      "colour": "#e2e2df"
+     },
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns",
+       "sign": 0.6
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "times": 4,
+       "window": {
+        "high": 1.9,
+        "sill": 0.9
+       },
+       "panes": [
+        5,
+        1
+       ],
+       "ledge": {
+        "out": 0.45,
+        "high": 0.25,
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "55dd6640": {
+   "front": "Five storeys faced in pale grey tiles, with a dark window band set back on each floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5145/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2943/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#d5d5d1",
+     "trim": "#c6c6c2",
+     "glass": "#2f3a40",
+     "ends": [
+      0.6,
+      1.2
+     ],
+     "finish": "tiles",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns",
+       "sign": 0.7
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "times": 4,
+       "window": {
+        "high": 1.8,
+        "sill": 1.0
+       },
+       "deep": 0.5,
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "d2d4304a": {
+   "name": "Sultan Gate Place",
+   "front": "Five storeys in pale pinkish white on the corner of Sultan Gate. Windows in dark pink frames, set in stepped openings, and grey stripes on the ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5147/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5148/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2948/track-info"
+   ],
+   "height": 17.5,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#e0dcd9",
+     "trim": "#a5566c",
+     "glass": "#2f3a40",
+     "bay": 4.4,
+     "ends": [
+      1,
+      1
+     ],
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "columns",
+       "sign": 0.6,
+       "wall": "#b9b2ad",
+       "trim": "#cfc9c4"
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "window": {
+        "high": 1.9,
+        "sill": 0.8
+       },
+       "panes": [
+        8,
+        2
+       ]
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 2.2,
+        "high": 1.6,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "7c5afce2": {
+   "front": "The rounded end of the arched row, at Sultan Gate: three storeys in cream with narrow windows and brown ledges.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5148/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2948/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5150/track-info",
+    "2022-08 https://kartaview.org/details/8316489/500/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#e6dfcd",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 3,
+       "window": {
+        "wide": 0.8,
+        "high": 1.9,
+        "sill": 0.8
+       },
+       "panes": [
+        2,
+        3
+       ]
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 1.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "df296308": {
+   "front": "Three houses of the arched row, three storeys in cream. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5148/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2948/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5150/track-info",
+    "2022-08 https://kartaview.org/details/8316489/500/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#e6dfcd",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5.6,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5.6,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 1.8666666666666665,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "a267ea16": {
+   "front": "A house of the arched row, three storeys in cream. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5148/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2948/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5150/track-info",
+    "2022-08 https://kartaview.org/details/8316489/500/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#e6dfcd",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "309b4424": {
+   "front": "A house of the arched row, three storeys in cream. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5148/track-info",
+    "2022-08 https://kartaview.org/details/8316489/2948/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5150/track-info",
+    "2022-08 https://kartaview.org/details/8316489/500/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#e6dfcd",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "4b222e27": {
+   "front": "A house of the arched row, three storeys in light tan. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/500/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5152/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#d3bfa0",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "2d98e4fd": {
+   "front": "A house of the arched row, three storeys in sky blue. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/500/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5152/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#79bcd0",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#34589a"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "bfa3ce01": {
+   "front": "A house of the arched row, three storeys in yellowish beige. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/500/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5152/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#d9c59a",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "3b96a6f3": {
+   "front": "A house of the arched row, three storeys in yellowish beige. One round arch across the whole first floor behind a low balustrade, small windows above a brown ledge.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/500/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5152/track-info",
+    "2022-08 https://kartaview.org/details/8316489/504/track-info"
+   ],
+   "floors": 3,
+   "height": 12.1,
+   "look": {
+    "roof": "flat",
+    "roofColour": "#a85a3c"
+   },
+   "top": {
+    "cornice": {
+     "out": 0.7,
+     "high": 0.3,
+     "colour": "#a85a3c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#d9c59a",
+     "trim": "#e9e2d0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.5,
+       "canopy": 1.6,
+       "trim": "#8c3a34"
+      },
+      {
+       "height": 4.1,
+       "kind": "holes",
+       "bay": 5,
+       "window": {
+        "wide": 3.5,
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "arch": true,
+       "panes": [
+        5,
+        3
+       ],
+       "ledge": {
+        "out": 0.25,
+        "high": 0.25,
+        "colour": "#e9e2d0",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 0.45,
+       "kind": "blank",
+       "wall": "#6b4a3d"
+      },
+      {
+       "height": 2.9,
+       "kind": "holes",
+       "bay": 2.5,
+       "window": {
+        "wide": 0.95,
+        "high": 1.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "245c18d2": {
+   "front": "The corner house: white, with dark red-brown window screens and a red name board. Its long side wall is white with small windows. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2022-08 https://kartaview.org/details/8315513/1312/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e8e5e0",
+     "trim": "#efedea",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#6b3a34"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "timber"
+   },
+   "height": 9
+  },
+  "2fa435fc": {
+   "front": "Light orange, with white louvred shutters. Two storeys, a tiled roof and square columns on the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2022-08 https://kartaview.org/details/8315513/1312/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e0a871",
+     "trim": "#ecd9bf",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#e6e2da"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "white"
+   },
+   "height": 9
+  },
+  "5c32a004": {
+   "name": "City Gate Shoppes",
+   "front": "A long, rounded shopping base under the flats: glass at the bottom, then waving bands in white, bright blue and grey louvres on every floor. The bands are drawn straight.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5158/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5160/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5163/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5165/track-info",
+    "2022-09 https://kartaview.org/details/8316681/2469/track-info"
+   ],
+   "height": 22.5,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#e4e6e8",
+     "trim": "#e9ebec",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "floors": [
+      {
+       "height": 5,
+       "kind": "lobby"
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.6,
+        "colour": "#e9ebec",
+        "at": "top"
+       }
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#e9ebec",
+       "over": 0.25
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "wall": "#2a5f9c"
+      },
+      {
+       "height": 2,
+       "kind": "louvres",
+       "wall": "#a3a9ae",
+       "trim": "#8f959b"
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#e9ebec",
+       "over": 0.25
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "wall": "#2a5f9c"
+      },
+      {
+       "height": 2,
+       "kind": "louvres",
+       "wall": "#a3a9ae",
+       "trim": "#8f959b"
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#e9ebec",
+       "over": 0.25
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "wall": "#2a5f9c"
+      },
+      {
+       "height": 2,
+       "kind": "louvres",
+       "wall": "#a3a9ae",
+       "trim": "#8f959b"
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#e9ebec",
+       "over": 0.25
+      },
+      {
+       "height": 0.8,
+       "kind": "blank",
+       "wall": "#2a5f9c"
+      },
+      {
+       "height": 2,
+       "kind": "louvres",
+       "wall": "#a3a9ae",
+       "trim": "#8f959b"
+      },
+      {
+       "height": 0.7,
+       "kind": "blank",
+       "wall": "#e9ebec"
+      }
+     ]
+    }
+   ]
+  },
+  "fbdbf6ab": {
+   "name": "City Gate Residences",
+   "front": "A tower of flats above the shops, white and pale grey with a balcony band on every floor and bluish glass.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5154/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5156/track-info",
+    "2022-08 https://kartaview.org/details/8316489/706/track-info",
+    "2023-07 https://kartaview.org/details/8344617/5158/track-info"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#dfe2e4",
+     "trim": "#eceeef",
+     "glass": "#4c7f8d",
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 22,
+       "kind": "blank"
+      },
+      {
+       "height": 3.3,
+       "kind": "strip",
+       "times": 26,
+       "window": {
+        "high": 1.9,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "5dfcd4d4": {
+   "name": "Kampong Glam Community Club",
+   "front": "Three tall storeys: mustard yellow at the bottom, a red band, and dark brown above. One part has rows of windows in yellow frames over turquoise louvres.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/4306/track-info",
+    "2023-07 https://kartaview.org/details/8344617/4307/track-info",
+    "2023-07 https://kartaview.org/details/8344617/4308/track-info"
+   ],
+   "height": 12.8,
+   "floors": 3,
+   "sides": "same",
+   "design": [
+    {
+     "faces": "south-east",
+     "wall": "#5a4b50",
+     "trim": "#cdb04a",
+     "glass": "#2f4a4c",
+     "finish": "concrete",
+     "sections": [
+      {
+       "wide": "1/5",
+       "floors": [
+        {
+         "height": 4.3,
+         "kind": "blank",
+         "wall": "#c9ab55"
+        },
+        {
+         "height": 1,
+         "kind": "blank",
+         "wall": "#c03a34"
+        },
+        {
+         "height": 7,
+         "kind": "blank",
+         "wall": "#5a4b50"
+        }
+       ]
+      },
+      {
+       "wide": "1/4",
+       "wall": "#c5c3bb",
+       "floors": [
+        {
+         "height": 4.3,
+         "kind": "louvres",
+         "wall": "#3f8f8a",
+         "trim": "#3f8f8a"
+        },
+        {
+         "height": 4,
+         "kind": "holes",
+         "times": 2,
+         "window": {
+          "wide": 3,
+          "high": 2.4,
+          "sill": 0.9
+         },
+         "panes": [
+          4,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 4.3,
+         "kind": "blank",
+         "wall": "#c9ab55"
+        },
+        {
+         "height": 1,
+         "kind": "blank",
+         "wall": "#c03a34"
+        },
+        {
+         "height": 7,
+         "kind": "blank",
+         "wall": "#5a4b50"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#5a4b50",
+     "trim": "#cdb04a",
+     "finish": "concrete",
+     "floors": [
+      {
+       "height": 4.3,
+       "kind": "blank",
+       "wall": "#c9ab55"
+      },
+      {
+       "height": 1,
+       "kind": "blank",
+       "wall": "#c03a34"
+      },
+      {
+       "height": 7,
+       "kind": "blank",
+       "wall": "#5a4b50"
+      }
+     ]
+    }
+   ]
+  },
+  "8da7cfa8": {
+   "name": "St John HQ",
+   "front": "Three storeys in light grey from the 1960s. Rows of narrow windows with white bars, a yellow ledge under the top floor, a yellow pierced screen beside the stairs, and a plain end wall with a yellow base.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/5165/track-info",
+    "2023-07 https://kartaview.org/details/8344489/9050/track-info",
+    "2022-09 https://kartaview.org/details/8316681/2469/track-info",
+    "2023-07 https://kartaview.org/details/8344617/4292/track-info"
+   ],
+   "height": 12.5,
+   "floors": 3,
+   "sides": "same",
+   "design": [
+    {
+     "faces": [
+      "north-west",
+      "north"
+     ],
+     "wall": "#c8cbce",
+     "trim": "#dfe1e2",
+     "glass": "#3a4146",
+     "finish": "paint",
+     "sections": [
+      {
+       "wide": 2.4,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "openings",
+         "times": 3,
+         "wall": "#dc9f2c",
+         "window": {
+          "wide": 0.4,
+          "high": 3.5,
+          "sill": 0.25
+         },
+         "bay": 0.6,
+         "deep": 0.2
+        }
+       ]
+      },
+      {
+       "wide": 6,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "blank",
+         "times": 3
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 4,
+         "kind": "strip",
+         "window": {
+          "high": 1.9,
+          "sill": 1.2
+         },
+         "panes": [
+          6,
+          1
+         ]
+        },
+        {
+         "height": 4,
+         "kind": "strip",
+         "window": {
+          "high": 1.9,
+          "sill": 1.2
+         },
+         "panes": [
+          6,
+          1
+         ],
+         "ledge": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#dc9f2c",
+          "at": "top"
+         }
+        },
+        {
+         "height": 4,
+         "kind": "strip",
+         "window": {
+          "high": 1.9,
+          "sill": 0.8
+         },
+         "panes": [
+          6,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 5,
+       "floors": [
+        {
+         "height": 4,
+         "kind": "blank",
+         "wall": "#e0a22c"
+        },
+        {
+         "height": 4,
+         "kind": "blank",
+         "times": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#c8cbce",
+     "trim": "#dfe1e2",
+     "glass": "#3a4146",
+     "finish": "paint",
+     "bay": 5,
+     "floors": [
+      {
+       "height": 4,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1,
+        "high": 1.4,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "cfbf32ef": {
+   "front": "Three storeys in white with a red roof edge, grey windows in threes, a yellow stripe between them and a yellow ledge over the ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/4292/track-info",
+    "2023-07 https://kartaview.org/details/8344489/9043/track-info",
+    "2023-07 https://kartaview.org/details/8344489/8492/track-info"
+   ],
+   "height": 11,
+   "floors": 3,
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.25,
+     "colour": "#b8443c"
+    }
+   },
+   "design": [
+    {
+     "wall": "#e8eaeb",
+     "trim": "#8c9296",
+     "glass": "#2f3a40",
+     "bay": 4.6,
+     "finish": "paint",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "blank",
+       "ledge": {
+        "out": 0.8,
+        "high": 0.25,
+        "colour": "#dc9f2c",
+        "at": "top"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.6,
+        "high": 1.3,
+        "sill": 1.0
+       },
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "61345e18": {
+   "name": "Golden Mile Tower",
+   "front": "The base of Golden Mile Tower: smooth walls in pale mauve-brown concrete with rounded edges, a few small arched windows and a large dark opening with blue glass.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/4304/track-info",
+    "2023-07 https://kartaview.org/details/8344617/4306/track-info",
+    "2023-07 https://kartaview.org/details/8344489/8492/track-info",
+    "2023-07 https://kartaview.org/details/8344617/4308/track-info"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#bfaea8",
+     "trim": "#a99a95",
+     "glass": "#3b566c",
+     "bay": 2.6,
+     "finish": "concrete",
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns"
+      },
+      {
+       "height": 3.4,
+       "kind": "blank"
+      },
+      {
+       "height": 3.4,
+       "kind": "holes",
+       "arch": true,
+       "window": {
+        "wide": 0.9,
+        "high": 1.9,
+        "sill": 0.7
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ]
+  },
+  "49ed841f": {
+   "name": "Golden Mile Tower",
+   "front": "The upper part of the base of Golden Mile Tower, in the same smooth pale mauve-brown concrete.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/4304/track-info",
+    "2023-07 https://kartaview.org/details/8344489/8492/track-info"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#bfaea8",
+     "trim": "#a99a95",
+     "glass": "#2f3a40",
+     "finish": "concrete",
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ]
+  },
+  "b49753c6": {
+   "name": "Golden Mile Tower",
+   "front": "The upper part of the base of Golden Mile Tower, in the same smooth pale mauve-brown concrete.",
+   "known": {
+    "colours": "photo",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8344617/4304/track-info",
+    "2023-07 https://kartaview.org/details/8344489/8492/track-info"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#bfaea8",
+     "trim": "#a99a95",
+     "glass": "#2f3a40",
+     "finish": "concrete",
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "blank"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

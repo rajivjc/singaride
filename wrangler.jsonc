@@ -1,0 +1,11 @@
+{
+  // Publishes dist/ on Cloudflare as plain files. See docs/publishing.md.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "ride-around-singapore",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    // A missing tile must be a 404, not index.html.
+    "not_found_handling": "none"
+  }
+}

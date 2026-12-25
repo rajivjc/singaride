@@ -1,0 +1,549 @@
+{
+  "street": "Coleman Street",
+  "notes": [
+    "Three to four lanes, one way at the east end, with wide paved corners in pale pink-grey stone. In front of Funan at North Bridge Road a long lawn with young trees.",
+    "Shops at Peninsula Plaza and Peninsula Shopping Centre reach right to the pavement, with many small signs. A narrow strip of trees at the hotel driveway.",
+    "East of North Bridge Road a green fence and a building site for the station next to the Padang in July 2023, with a covered walkway beside it; left out.",
+    "Funan is in hill-street.json, and so is Grand Park City Hall. The National Gallery and the fire station are landmarks.",
+    "The upper halves of the three towers are cut off in the street photos and come from Wikimedia photos."
+  ],
+  "buildings": {
+    "744b1780": {
+      "name": "Peninsula Shopping Centre and Peninsula Excelsior base",
+      "address": "3 Coleman Street",
+      "front": "A base of five storeys in grey-white panels: open upright fins with bays between them, a blind white band above with plants hanging over the roof edge, and a big blind white corner towards Hill Street. Shops at the ground. On Hill Street it stands behind a tall hedge with a railing.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2959/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2956/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2950/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6380/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6379/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6378/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Peninsula+Excelsior+Singapore"
+      ],
+      "height": 23,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#dcdcd7",
+          "trim": "#e8e8e3",
+          "glass": "#3d474d",
+          "bay": 8.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "shops",
+              "wall": "#a9a9a4",
+              "canopy": 1.5
+            },
+            {
+              "height": 4.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 6.6,
+                "high": 2.7,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                1
+              ],
+              "deep": 0.6
+            },
+            {
+              "height": 5.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#6d8f52"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [1.292121, 103.849554],
+            [
+              1.29228,
+              103.84964
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#4d8a3a"
+        }
+      ]
+    },
+    "24f8a342": {
+      "name": "Peninsula Excelsior Hotel, Excelsior tower",
+      "address": "5 Coleman Street",
+      "front": "A white tower of 22 storeys with a fine even grid: narrow dark windows between close upright piers, plain narrow ends.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2959/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2950/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5246/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Peninsula+Excelsior+Singapore"
+      ],
+      "height": 84,
+      "floors": 22,
+      "design": [
+        {
+          "wall": "#e3e3de",
+          "trim": "#eeeeea",
+          "glass": "#4b565d",
+          "bay": 2.4,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.4,
+            "colour": "#eeeeea",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.78,
+              "times": 21,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "d87c93b7": {
+      "name": "Peninsula Excelsior Hotel, Peninsula tower",
+      "address": "3 Coleman Street",
+      "front": "An older tower of 22 storeys in tan-white: long balcony bands with dark windows behind, stepped at the ends.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2959/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2950/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Peninsula+Excelsior+Singapore"
+      ],
+      "height": 84,
+      "floors": 22,
+      "design": [
+        {
+          "wall": "#d9d3c7",
+          "trim": "#e3ded3",
+          "glass": "#454b4e",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.78,
+              "times": 21,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "636a7a2d": {
+      "name": "Peninsula Plaza",
+      "address": "111 North Bridge Road",
+      "front": "A base of five storeys in pale concrete. Slim piers flare into wide round-cornered arches over a shaded walkway, and into tall bays with round lower corners. In each bay seven long fins join two by two over a pair of rounded frames, in front of brown bands and blue windows. A row of slits above. A bed of long striped leaves along the kerb of Coleman Street. Piers, fins and bed are modelled by hand (landmarks/peninsula-plaza.ts).",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2953/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2950/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2947/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2944/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Peninsula+Excelsior+Singapore",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2918,103.8512"
+      ],
+      "height": 18.8,
+      "floors": 5,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#d5d4cd",
+          "trim": "#e2e1da",
+          "glass": "#57504c",
+          "finish": "tiles",
+          "bay": 7.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "wall": "#4f4a47",
+              "glass": "#3b4144",
+              "trim": "#4f4a47"
+            },
+            {
+              "height": 1.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.0,
+              "times": 3,
+              "kind": "blank",
+              "wall": "#5e4c43",
+              "finish": "paint"
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 2.2,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "bay": 1.9
+            }
+          ],
+          "faces": [
+            "Coleman Street",
+            "North Bridge Road"
+          ]
+        },
+        {
+          "wall": "#d5d4cd",
+          "trim": "#e2e1da",
+          "glass": "#57504c",
+          "finish": "tiles",
+          "bay": 7.6,
+          "ribs": {
+            "wide": 1.2,
+            "out": 0.9,
+            "colour": "#d5d4cd",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "deep": 2.6,
+              "window": {
+                "wide": 6.4,
+                "high": 4.0,
+                "sill": 0
+              }
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "bay": 1.9
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "76ce83f8": {
+      "name": "Peninsula Plaza, back part of the base",
+      "address": "111 North Bridge Road",
+      "front": "The part of the pale concrete base under the tower.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2953/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2947/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#d5d4cd",
+          "trim": "#e2e1da",
+          "glass": "#57504c",
+          "finish": "tiles",
+          "bay": 7.6,
+          "ribs": {
+            "wide": 1.2,
+            "out": 0.9,
+            "colour": "#d5d4cd",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "deep": 2.6,
+              "window": {
+                "wide": 6.4,
+                "high": 4.0,
+                "sill": 0
+              }
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                6,
+                2
+              ]
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "bay": 1.9
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "b23e47c9": {
+      "name": "Peninsula Plaza, tower",
+      "address": "111 North Bridge Road",
+      "front": "A pale tower of 30 storeys with close upright piers and narrow dark windows between them.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2944/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2918,103.8512"
+      ],
+      "height": 111,
+      "floors": 30,
+      "design": [
+        {
+          "wall": "#d3d2cb",
+          "trim": "#e0dfd8",
+          "glass": "#4a5358",
+          "bay": 2.2,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.4,
+            "colour": "#e0dfd8",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.655,
+              "times": 29,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2e9d7a1a": {
+      "name": "The Adelphi",
+      "address": "1 Coleman Street",
+      "front": "Six storeys in grey-white panels: narrow upright strips of dark glass with single panels in coral red, and squares of green, red and blue at the corners. Below them a storey of dark glass under a wide pale ledge, and an open covered walk behind tall square grey columns, with a bank, a driveway and steps. Planters with pink flowers.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2944/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5827/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5825/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5823/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5821/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2918,103.8512"
+      ],
+      "height": 25,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#d6d7d4",
+          "trim": "#c3c5c3",
+          "glass": "#3a4349",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "deep": 4,
+              "trim": "#b5b8b7"
+            },
+            {
+              "height": 4.0,
+              "kind": "strip",
+              "window": {
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.6,
+                "at": "sill",
+                "colour": "#dcdcd8"
+              }
+            },
+            {
+              "height": 3.95,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 3.6,
+                "sill": 0.15
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#3a4349",
+                "#3a4349",
+                "#cfd2d0",
+                "#e08a7e"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    }
+  }
+}

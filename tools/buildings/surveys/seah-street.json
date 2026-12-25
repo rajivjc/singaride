@@ -1,0 +1,990 @@
+{
+ "street": "Seah Street",
+ "notes": [
+  "Brick-red paving and parking bays along the kerb, with palms, fire hydrants and potted plants in front of the restaurants.",
+  "The south-west side is Raffles Hotel and its arcade; they are in beach-road.json.",
+  "Houses in a row were matched to the map by counting plots along the street, so a house's look may belong to the plot next to it."
+ ],
+ "buildings": {
+  "466d301c": {
+   "name": "Jun Xin Building",
+   "front": "Silver-white metal panels with thin pink-red stripes, and a corner that is cut at an angle. The second storey is a ribbon of blue glass. A brown louvred band runs over the ground floor, where a café with a brown awning stands on raised steps in orange tiles with a steel railing.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1499/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1236935921889336"
+   ],
+   "design": [
+    {
+     "wall": "#cfd2d3",
+     "trim": "#b98f90",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "ends": [
+      0.8,
+      0.8
+     ],
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "shops",
+       "canopy": 1.4,
+       "sign": 0.5,
+       "trim": "#2c2c2e"
+      },
+      {
+       "height": 3.8,
+       "kind": "glass",
+       "glass": "#3f8fc0",
+       "window": {
+        "high": 2.4,
+        "sill": 0.7
+       },
+       "panes": [
+        2,
+        2
+       ]
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 7,
+       "window": {
+        "high": 1.5,
+        "sill": 1.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "144f232f": {
+   "front": "Six storeys. The side wall on the lane is painted in grey and light grey with small square windows. The street front has pale grey stone piers with dark brown louvres between them over its full height, and a restaurant with a dark green awning below.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=916697440995114",
+    "2026-03 https://www.mapillary.com/app/?pKey=4594453840778332"
+   ],
+   "sides": "plain",
+   "design": [
+    {
+     "wall": "#b9b6ae",
+     "trim": "#a39f96",
+     "glass": "#2f3a40",
+     "finish": "stone",
+     "bay": 3.2,
+     "ribs": {
+      "wide": 0.7,
+      "out": 0.35
+     },
+     "ends": [
+      0.6,
+      0.6
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 1.5,
+       "sign": 0.5,
+       "trim": "#2f4a3a"
+      },
+      {
+       "height": 3.6,
+       "kind": "louvres",
+       "times": 5,
+       "trim": "#4b3a30"
+      }
+     ]
+    }
+   ]
+  },
+  "84e6be97": {
+   "name": "MINT Museum of Toys",
+   "address": "26 Seah Street",
+   "front": "A narrow front. Green wavy glass covers the upper floors from edge to edge. A dark sign canopy on steel posts stands over the pavement in front of a glass shop front.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1496/track-info",
+    "2023-07 https://kartaview.org/details/8343753/311/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745",
+    "2010 https://commons.wikimedia.org/wiki/Category:MINT_Museum_of_Toys"
+   ],
+   "design": [
+    {
+     "wall": "#4fa08e",
+     "trim": "#8cc7b6",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "ends": [
+      0.4,
+      0.4
+     ],
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "lobby",
+       "canopy": 2.4,
+       "sign": 0.6,
+       "trim": "#4a3429"
+      },
+      {
+       "height": 3.6,
+       "kind": "louvres",
+       "times": 5,
+       "trim": "#6fb7a6"
+      }
+     ]
+    }
+   ]
+  },
+  "dc9d8ac0": {
+   "front": "Pale grey with thin grooves across. Square window boxes of different sizes stand out from the wall in no order. Shop front with a navy awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/311/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745"
+   ],
+   "design": [
+    {
+     "wall": "#a3a19c",
+     "trim": "#85837f",
+     "glass": "#2f3a40",
+     "finish": "concrete",
+     "bay": 2.9,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "canopy": 1.4,
+       "trim": "#27324a"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 5,
+       "window": {
+        "wide": 1.5,
+        "high": 1.4,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "colour": "#7d7b77",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "92960bc9": {
+   "front": "Dark grey. A slanting lattice stands in front of blue-grey glass, with plants hanging down on the left. The entrance is set back.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/311/track-info",
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745"
+   ],
+   "design": [
+    {
+     "wall": "#4b4f52",
+     "trim": "#5f6467",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "bay": 2.4,
+     "ribs": {
+      "wide": 0.18,
+      "out": 0.4
+     },
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "lobby",
+       "deep": 1.2
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 5,
+       "glass": "#55707f",
+       "panes": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e8647e38": {
+   "address": "29 Seah Street",
+   "front": "Four storeys in white. A large picture window on the second storey, and a balcony with air-conditioner boxes above. Red board over the shop front.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e2e0da",
+     "trim": "#c9c6bf",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 5,
+     "ends": [
+      0.6,
+      0.6
+     ],
+     "floors": [
+      {
+       "height": 4.0,
+       "kind": "shops",
+       "sign": 0.6,
+       "trim": "#a8322c",
+       "wall": "#b3262f"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 3.4,
+        "high": 2.2,
+        "sill": 0.6
+       },
+       "panes": [
+        3,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "balconies",
+       "times": 2
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "0bb37326": {
+   "front": "Four storeys in white, from the 1960s or 1970s. Dark-framed windows run across each floor, and a narrow upright slot with louvres at the side lights the stairs. A curved concrete ledge at the roof. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/1488/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e0ded7",
+     "trim": "#4a4744",
+     "glass": "#33404a",
+     "finish": "paint",
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "columns",
+         "sign": 0.5,
+         "trim": "#4a4744"
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1.0
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 1.8,
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "blank"
+        },
+        {
+         "height": 3.4,
+         "kind": "louvres",
+         "times": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "0e2b877d": {
+   "front": "Four storeys in white, a pair with the house on its left: dark-framed windows across each floor, a narrow louvred stair slot and a small panel of brown patterned tiles. A curved concrete ledge at the roof. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1655243435477745"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e0ded7",
+     "trim": "#4a4744",
+     "glass": "#33404a",
+     "finish": "paint",
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "columns",
+         "sign": 0.5,
+         "trim": "#6b4a35"
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1.0
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 1.8,
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "blank"
+        },
+        {
+         "height": 3.4,
+         "kind": "louvres",
+         "times": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "036d16d8": {
+   "name": "Singapore Hainan Society",
+   "front": "Bare grey cement render above, with white-framed windows. A coffee shop is open to the pavement below.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1442872923982352"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#9c9a94",
+     "trim": "#e2e1dc",
+     "glass": "#2f3a40",
+     "finish": "concrete",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 4.0,
+       "kind": "shops",
+       "sign": 0.5,
+       "deep": 2.4
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.8,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "7e776674": {
+   "address": "33 Seah Street",
+   "front": "White, with dark-framed windows across each floor and a slot of brown upright louvres at the right. Yellow board over the shop front.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1442872923982352"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e0ded7",
+     "trim": "#4a4744",
+     "glass": "#33404a",
+     "finish": "paint",
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "shops",
+         "sign": 0.5,
+         "trim": "#d9b23a"
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1.0
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 1.8,
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "blank"
+        },
+        {
+         "height": 3.4,
+         "kind": "louvres",
+         "times": 3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "26af1eca": {
+   "front": "White, with a strip of blue glass on each floor and plants on the top terrace. Orange board and maroon awnings over a restaurant.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1442872923982352",
+    "2026-03 https://www.mapillary.com/app/?pKey=1525470909159067"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e0ded7",
+     "trim": "#4a4744",
+     "glass": "#4d7f9f",
+     "finish": "paint",
+     "sections": [
+      {
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "shops",
+         "sign": 0.5,
+         "trim": "#d2702f"
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1.0
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "205e12a7": {
+   "front": "White, with an ornamental white grille over the upper windows. Maroon awning over the shop front.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1525470909159067"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e3e1da",
+     "trim": "#f0eee8",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 2.5,
+     "floors": [
+      {
+       "height": 4.0,
+       "kind": "shops",
+       "canopy": 1.5,
+       "sign": 0.5,
+       "trim": "#6e2a30"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 1.6,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "panes": [
+        4,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "7391d8f2": {
+   "front": "White, with dark windows and a louvred slot at the left. A bar with a black front and an awning below.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1525470909159067"
+   ],
+   "floors": 4,
+   "design": [
+    {
+     "wall": "#e0ded7",
+     "trim": "#4a4744",
+     "glass": "#33404a",
+     "finish": "paint",
+     "sections": [
+      {
+       "wide": 1.8,
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "blank"
+        },
+        {
+         "height": 3.4,
+         "kind": "louvres",
+         "times": 3
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 4.0,
+         "kind": "shops",
+         "sign": 0.5,
+         "trim": "#2a2a2c"
+        },
+        {
+         "height": 3.4,
+         "kind": "strip",
+         "times": 3,
+         "window": {
+          "high": 1.6,
+          "sill": 1.0
+         },
+         "panes": [
+          4,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "height": 16
+  },
+  "fd731f0f": {
+   "front": "Behind scaffolding and grey-brown netting in March 2026, so nothing of the front can be seen. Probably a shophouse like the one next to it.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1525470909159067"
+   ]
+  },
+  "5f8ee877": {
+   "front": "An ornate white shophouse of three storeys. Fluted pilasters with leafy capitals, an arched window in the middle with a window on each side, and white louvred shutters. Maroon striped awning.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=1525470909159067"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e6e3db",
+     "trim": "#f1eee6",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#efece4",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "white"
+   },
+   "height": 16
+  },
+  "7d8c64b1": {
+   "name": "Naumi Hotel",
+   "address": "41 Seah Street",
+   "front": "Part of one hotel on three plots of the map. Grey plaster over a glass base of two storeys that stands back behind slim white columns. Regular single windows above, dark metal lines at the edges, and a corner cut at an angle.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=963153876131721",
+    "2026-03 https://www.mapillary.com/app/?pKey=4354512734817212"
+   ],
+   "height": 35,
+   "floors": 10,
+   "design": [
+    {
+     "wall": "#8f9090",
+     "trim": "#e3e2de",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "trim": "#e3e2de",
+       "glass": "#3a454c"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 8,
+       "over": 1.2,
+       "window": {
+        "wide": 1.5,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "trim": "#3b3e40"
+      }
+     ]
+    }
+   ]
+  },
+  "6e89890e": {
+   "name": "Naumi Hotel",
+   "address": "41 Seah Street",
+   "front": "Part of one hotel on three plots of the map. Grey plaster over a glass base of two storeys that stands back behind slim white columns. Regular single windows above, dark metal lines at the edges, and a corner cut at an angle.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=963153876131721",
+    "2026-03 https://www.mapillary.com/app/?pKey=4354512734817212"
+   ],
+   "height": 35,
+   "floors": 10,
+   "design": [
+    {
+     "wall": "#8f9090",
+     "trim": "#e3e2de",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "trim": "#e3e2de",
+       "glass": "#3a454c"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 8,
+       "over": 1.2,
+       "window": {
+        "wide": 1.5,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "trim": "#3b3e40"
+      }
+     ]
+    }
+   ]
+  },
+  "1c6657b4": {
+   "name": "Naumi Hotel",
+   "address": "41 Seah Street",
+   "front": "Part of one hotel on three plots of the map. Grey plaster over a glass base of two storeys that stands back behind slim white columns. Regular single windows above, dark metal lines at the edges, and a corner cut at an angle.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2026-03 https://www.mapillary.com/app/?pKey=963153876131721",
+    "2026-03 https://www.mapillary.com/app/?pKey=4354512734817212"
+   ],
+   "height": 35,
+   "floors": 10,
+   "design": [
+    {
+     "wall": "#8f9090",
+     "trim": "#e3e2de",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "blank",
+       "trim": "#e3e2de",
+       "glass": "#3a454c"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 8,
+       "over": 1.2,
+       "window": {
+        "wide": 1.5,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "trim": "#3b3e40"
+      }
+     ],
+     "faces": [
+      "north-east"
+     ]
+    },
+    {
+     "wall": "#8f9090",
+     "trim": "#e3e2de",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 8,
+       "kind": "columns",
+       "trim": "#e3e2de",
+       "glass": "#3a454c"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 8,
+       "over": 1.2,
+       "window": {
+        "wide": 1.5,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "panes": [
+        1,
+        1
+       ],
+       "trim": "#3b3e40"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

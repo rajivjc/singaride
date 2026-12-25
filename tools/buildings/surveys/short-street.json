@@ -1,0 +1,381 @@
+{
+  "street": "Short Street",
+  "notes": [
+    "A quiet two-lane street with trees on both sides. In July 2023 it had concrete road blocks and cable works on its south-east side.",
+    "A tall hedge full of creepers on a fence, with palms behind, hides the student flats on the south-east side. A sliding gate with cream posts stands about 40 metres before the art college.",
+    "A green wire fence about 1.8 metres high and a lawn with old trees lie in front of the empty ten-storey block on the north-west side.",
+    "The art college and the student flats are in the Prinsep Street file, the corner building at Middle Road in the Middle Road file.",
+    "Photos cover the whole street in July 2023, except one spot at latitude 1.3022 where the picture is black. North of about latitude 1.3034 the street leaves the live area."
+  ],
+  "buildings": {
+    "43e6a7a7": {
+      "name": "Three shophouses beside the Methodist church",
+      "front": "Three two-storey shophouses in white with ornate plaster. One has a square bay window that stands out over the pavement, the one at the south end has dark green trim, and each has a round-arched opening at the street, one with a red awning. The roofs are dark red tiles and the end wall beside the corner building is plain white.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1020/track-info",
+        "2023-07 https://kartaview.org/details/8334265/636/track-info",
+        "2023-07 https://kartaview.org/details/8334265/638/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#ecebe5",
+          "trim": "#dcd9d0",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "arcade",
+              "bay": 4.6
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2,
+                "sill": 0.9
+              },
+              "panes": [2, 3],
+              "glass": "#46605a",
+              "deep": 0.12,
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ],
+          "bay": 2.3
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 0.7,
+          "high": 0.45,
+          "colour": "#a5563a"
+        }
+      }
+    },
+    "55826f25": {
+      "name": "Tamil Methodist Church",
+      "address": "1 Short Street",
+      "front": "A white modern church. Its front is a tall pointed arch with a thin red edge, cut into a steep gable, with dark curved glass behind and a small cross on top. A row of small round arches closes the foot of it, behind a low white fence and palms.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1023/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1025/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334265/638/track-info"
+      ],
+      "height": 18,
+      "floors": 3,
+      "design": [
+        {
+          "faces": [
+            "Short Street",
+            "north-west"
+          ],
+          "wall": "#e6e4dd",
+          "trim": "#b2564a",
+          "glass": "#26313a",
+          "sections": [
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "arcade"
+                },
+                {
+                  "height": 10,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "bay": 9,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "arcade"
+                },
+                {
+                  "height": 10,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 7,
+                    "high": 8.6,
+                    "sill": 0.2
+                  },
+                  "arch": true,
+                  "panes": [7, 8],
+                  "deep": 1.2
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "arcade"
+                },
+                {
+                  "height": 10,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e1dfd7",
+          "trim": "#b2564a",
+          "glass": "#3c4a52",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.4,
+                "high": 1.4,
+                "sill": 1.1
+              }
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [1.302101, 103.850385],
+            [1.302182, 103.850456],
+            [1.302265, 103.850531]
+          ],
+          "high": 1.2,
+          "colour": "#dcdad3",
+          "gates": [
+            {
+              "at": 7.3,
+              "wide": 3
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "gable",
+        "roofColour": "#d6d4cd"
+      }
+    },
+    "7a7b3c64": {
+      "front": "A white building behind the shophouses and the church, hardly seen from the street.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/638/track-info"
+      ],
+      "height": 10,
+      "floors": 3
+    },
+    "7ea03312": {
+      "front": "A single-storey cream service building with a hipped roof of orange-red tiles, wide pale eaves, brown slatted double doors and a low white wall in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/647/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1517/track-info"
+      ],
+      "height": 7,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#e6dfcb",
+          "trim": "#6d4a38",
+          "glass": "#5b4034",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "openings",
+              "window": {
+                "wide": 1.8,
+                "high": 2.6,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.302785, 103.850798],
+            [1.302913, 103.850918]
+          ],
+          "high": 1,
+          "colour": "#e3dfd3",
+          "gates": [
+            {
+              "at": 9.7,
+              "wide": 5
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "hip",
+        "roofColour": "#b5613f"
+      }
+    },
+    "11a90e86": {
+      "front": "A small service building in the grounds of the flats, cream under red tiles like the one beside it.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1517/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "roof": "hip",
+        "roofColour": "#b5613f"
+      }
+    },
+    "54fb3396": {
+      "front": "An open garden pavilion with a red tiled roof on white posts.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1517/track-info"
+      ],
+      "height": 3.8,
+      "look": {
+        "kind": "pavilion",
+        "roof": "hip",
+        "roofColour": "#b5613f"
+      }
+    },
+    "bfb7cfed": {
+      "front": "A white box with cooling machines on top beside the empty ten-storey block, behind a green wire fence.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/647/track-info"
+      ],
+      "height": 3,
+      "floors": 1
+    },
+    "5f74e93d": {
+      "front": "A small low building in the garden of the student flats, hidden by a hedge full of creepers.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/641/track-info",
+        "2023-07 https://kartaview.org/details/8334265/644/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1
+    },
+    "ff0f9ce7": {
+      "front": "A small low building in the garden of the student flats, hidden by a hedge full of creepers.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/641/track-info",
+        "2023-07 https://kartaview.org/details/8334265/644/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1
+    },
+    "d879abc8": {
+      "front": "A small low building in the garden of the student flats, hidden by a hedge full of creepers.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/641/track-info",
+        "2023-07 https://kartaview.org/details/8334265/644/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "29005_29529": { "stairs": [{ "path": [[28999.4, 29536.0], [28994.0, 29529.6], [28995.7, 29528.1], [28999.3, 29532.3]], "width": 2.1 }], "why": "The stairs turn back under the bridge" },
+  "29014_30010": { "stairs": [{ "path": [[29001.6, 29988.0], [28993.5, 29992.0], [28991.4, 29988.3], [29000.0, 29984.0]], "width": 2.0 }, { "path": [[29042.4, 30053.2], [29053.6, 30047.4]], "width": 2.0 }], "why": "The stairs turn back beside themselves" },
+  "29110_29622": { "stairs": [{ "path": [[29123.1, 29597.9], [29139.8, 29586.5]], "width": 2.5 }], "why": "A wide deck with planting. The squares in the outline are not stairs" },
+  "29055_29782": { "hidden": true, "why": "Inside a block that spans the street, so there is nothing to see" },
+  "29113_29760": { "skip": true, "why": "Inside the outline of the OG Building" },
+  "29477_29663": { "skip": true, "why": "Crosses South Bridge Road where the map has the street itself on a bridge. The ground tiles draw it" },
+  "29354_30023": { "stairs": [], "lifts": [{ "at": [29342.8, 30008.66], "toward": [29342.02, 30009.51] }], "why": "A footpath runs under the end, so the lift stands beside the deck" },
+  "29531_30339": { "stairs": [
+    { "path": [[29537.89, 30351.58], [29547.21, 30345.36]], "width": 2.6 },
+    { "path": [[29518.31, 30324.43], [29522.86, 30320.0], [29524.61, 30321.8], [29520.05, 30326.22]], "width": 2.45 },
+    { "path": [[29536.4, 30354.0], [29537.3, 30356.6], [29538.5, 30360.4], [29538.6, 30364.2], [29537.6, 30368.0], [29535.0, 30371.9], [29522.0, 30386.0], [29509.9, 30398.5]], "width": 2.4, "ramp": true }], "why": "The ramp down into Fort Canning Park is a survey of its own" },
+  "29537_30364": { "skip": true, "why": "The ramp of 29531_30339" },
+  "29816_31359": { "lifts": [{ "at": [29820.7, 31354.0], "toward": [29821.4, 31357.0] }, { "at": [29802.3, 31369.8], "toward": [29801.6, 31367.0] }], "why": "Covered walkways end at both stubs, so those are the lifts" },
+  "30168_29572": { "skip": true, "why": "OUE Link, drawn with the buildings" },
+  "30720_30570": { "stairs": [{ "path": [[30736.08, 30562.16], [30739.55, 30568.64], [30741.75, 30567.46], [30738.28, 30560.98]], "width": 2.45 }], "why": "The west end runs into the convention centre" },
+  "30959_30421": { "skip": true, "why": "Crosses a sunken road at street level" },
+  "31255_31567": { "stairs": [{ "path": [[31250.8, 31572.8], [31254.6, 31575.2], [31252.6, 31578.8], [31242.5, 31573.2]], "width": 2.2 }], "why": "The stairs curl round" },
+  "31264_30250": { "skip": true, "why": "Under a mapped roof that the buildings draw" },
+  "31313_31458": { "stairs": [{ "path": [[31338.0, 31419.0], [31344.2, 31408.2]], "width": 2.2 }], "lifts": [{ "at": [31306.0, 31461.0], "toward": [31312.0, 31464.0] }], "why": "The small tower on the side arm is the lift, and the north end runs into a building" },
+  "31413_31659": { "stairs": [
+    { "path": [[31404.8, 31668.7], [31394.5, 31662.7]], "width": 2.0 },
+    { "path": [[31407.4, 31671.1], [31417.8, 31677.2]], "width": 2.0 },
+    { "path": [[31422.1, 31646.5], [31433.3, 31653.0]], "width": 2.0 },
+    { "path": [[31419.5, 31645.0], [31408.9, 31639.7]], "width": 2.0 }], "why": "Four flights, two of which the map shows over the road" }
+}

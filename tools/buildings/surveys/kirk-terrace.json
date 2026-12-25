@@ -1,0 +1,326 @@
+{
+  "street": "Kirk Terrace",
+  "notes": [
+    "A short curved road down the hill beside the School of the Arts, with grey pavements, a grass verge and young trees.",
+    "West side, going up: the grey concrete retaining wall of the school, then a pale grey retaining wall with a grey mesh fence and trees on top, then a small white service building.",
+    "The east side (GR.ID and Parklane) belongs to the Selegie Road survey.",
+    "No photos were found north of 1.3003, so 684434c9, 5f180c3d, 3ff0a0f8 and cd2d5925 were not seen."
+  ],
+  "buildings": {
+    "4ea6e2bf": {
+      "name": "Sophia Residence",
+      "front": "A white and pale grey tower of flats, eleven or twelve storeys, on high ground above the road. White balconies, thin upright fins and open frames on the roof. A pale grey retaining wall with a mesh fence runs along the road below.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3486/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3493/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3466/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1549/track-info"
+      ],
+      "height": 40,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#dcdedd",
+          "trim": "#eceded",
+          "glass": "#5d6b73",
+          "bay": 4.6,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.27,
+              "times": 11,
+              "kind": "balconies",
+              "deep": 1.3
+            }
+          ],
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.35,
+            "colour": "#c3c7c9",
+            "every": 2
+          }
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.6
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30034,
+              103.84895
+            ],
+            [
+              1.30015,
+              103.84889
+            ],
+            [
+              1.30009,
+              103.84888
+            ],
+            [
+              1.30005,
+              103.84888
+            ]
+          ],
+          "high": 3,
+          "colour": "#b9bbba"
+        }
+      ]
+    },
+    "684434c9": {
+      "name": "Sophia Residence",
+      "front": "Only its upper corner shows in one photo: white and pale grey. It is taken to be like the tower south of it.",
+      "known": {
+        "colours": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3483/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east",
+            "east",
+            "west"
+          ],
+          "wall": "#dcdedd",
+          "trim": "#eceded",
+          "glass": "#5d6b73",
+          "bay": 4.6,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.27,
+              "times": 6,
+              "kind": "balconies",
+              "deep": 1.3
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "e9583836": {
+      "front": "A low white service building, one or two storeys, slightly curved, under a flat roof that reaches out. Grey steel doors with louvres and a few steps with a railing.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3483/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3486/track-info"
+      ],
+      "height": 5.6,
+      "design": [
+        {
+          "faces": [
+            "Kirk Terrace",
+            "south-east"
+          ],
+          "wall": "#e2e2de",
+          "trim": "#8d9296",
+          "bay": 3.4,
+          "ends": [
+            1.2,
+            1.2
+          ],
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "shutters",
+              "window": {
+                "high": 2.7
+              }
+            },
+            {
+              "height": 2.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.3,
+          "colour": "#c9cac7"
+        }
+      }
+    },
+    "8b1f55e7": {
+      "name": "School of the Arts",
+      "address": "1 Zubir Said Drive",
+      "front": "White and pale grey slanting walls with panels and tall slatted gates of dark brown metal at street level. Above them long black and white louvres run right across under wide overhangs. On top stand three grey concrete slabs with glass and walls of green plants between them. On the corner of Prinsep Street and Bras Basah Road there are wide steps and a base of black and white striped stone.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "text",
+        "storeys": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3489/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3491/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3493/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3495/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3466/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1549/track-info",
+        "2023-07 https://kartaview.org/details/8334233/607/track-info",
+        "2023-07 https://kartaview.org/details/8334233/603/track-info",
+        "2026-12 https://arch2o.com/school-for-the-arts-woha"
+      ],
+      "design": [
+        {
+          "faces": "Kirk Terrace",
+          "wall": "#a8aaa9",
+          "trim": "#d9d9d5",
+          "glass": "#6b8790",
+          "finish": "concrete",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank",
+              "mix": [
+                "#d9d8d4",
+                "#5a4036",
+                "#5a4036"
+              ]
+            },
+            {
+              "height": 5,
+              "kind": "blank",
+              "mix": [
+                "#d9d8d4",
+                "#5a4036"
+              ]
+            },
+            {
+              "height": 5,
+              "times": 2,
+              "kind": "louvres",
+              "trim": "#dadad6",
+              "wall": "#2f3234",
+              "window": {
+                "high": 4.2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1
+              },
+              "deep": 0.5
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Prinsep Street",
+            "Bras Basah Road",
+            "Zubir Said Drive"
+          ],
+          "wall": "#a8aaa9",
+          "trim": "#d9d9d5",
+          "glass": "#6b8790",
+          "finish": "concrete",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "wall": "#c9c8c3"
+            },
+            {
+              "height": 5,
+              "kind": "blank",
+              "mix": [
+                "#d9d8d4",
+                "#5a4036",
+                "#d9d8d4"
+              ]
+            },
+            {
+              "height": 5,
+              "times": 2,
+              "kind": "louvres",
+              "trim": "#dadad6",
+              "wall": "#2f3234",
+              "window": {
+                "high": 4.2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 4.2,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+.stories-tile {
+  display: block;
+  box-sizing: border-box;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: var(--stories-sheet, none) 0 0 / 400% 200% #f3ead6;
+  /* The shine of the glaze. */
+  box-shadow: inset 1px 1px 0 #ffffff8c, inset -1px -1px 0 #0000002e;
+}
+
+.stories-tile[hidden] {
+  display: none;
+}
+
+.stories-words {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.stories-words h3 {
+  padding-right: 0.7em;
+}
+
+.stories-words h3[hidden] {
+  display: none;
+}
+
+.stories-words p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+/* The card */
+
+.stories-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.4rem 1fr;
+  gap: 0.85rem;
+  box-sizing: border-box;
+  width: min(24rem, 45vw);
+  padding: 0.95rem 1rem 0.55rem 0.95rem;
+  border-radius: 0.9rem;
+  background: var(--screens-paper);
+  box-shadow: 0 4px 18px #0004;
+  color: var(--screens-ink);
+  font: 500 1rem/1.42 var(--screens-font);
+  animation: stories-arrive 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: opacity 0.7s, visibility 0.7s;
+}
+
+.stories-card[hidden] {
+  display: none;
+}
+
+.stories-card.stories-leaving {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.photo-open .stories-card {
+  visibility: hidden;
+  transition: none;
+}
+
+.stories-card h3 {
+  margin-right: 1.6rem;
+}
+
+@keyframes stories-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(0.8rem);
+  }
+}
+
+.stories-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.9rem;
+  align-items: center;
+  min-height: 1.9rem;
+  padding: 0.2rem 0 0;
+  border: 0;
+  background: none;
+  color: var(--screens-soft);
+  font: 600 0.85rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.stories-more:hover {
+  color: var(--screens-green);
+  text-decoration: underline;
+}
+
+.stories-close {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--screens-soft);
+  cursor: pointer;
+}
+
+.stories-close .screens-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.stories-close:hover {
+  background: #1d2b2618;
+}
+
+:is(.stories-close, .stories-more, button.stories-tile):focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+.screens-dark .stories-card {
+  background: #20302a;
+  color: #f3ecdc;
+}
+
+.screens-dark :is(.stories-more, .stories-close) {
+  color: #b9c4bb;
+}
+
+.screens-dark .stories-card .stories-tile {
+  filter: brightness(0.85);
+}
+
+/* On a phone: over the sky, under the small map. */
+.screens-touch #hud > .stories-card {
+  position: absolute;
+  top: calc(max(0.75rem, env(safe-area-inset-top)) + 9.9rem);
+  right: max(0.75rem, env(safe-area-inset-right));
+  left: max(0.75rem, env(safe-area-inset-left));
+  grid-template-columns: 2.6rem 1fr;
+  gap: 0.7rem;
+  width: auto;
+  max-width: 26rem;
+  padding: 0.7rem 0.8rem 0.3rem 0.7rem;
+  font-size: 0.93rem;
+  line-height: 1.36;
+  /* A thumb that steers may start here. */
+  pointer-events: none;
+}
+
+.screens-touch .stories-card button {
+  pointer-events: auto;
+}
+
+.screens-touch .stories-close {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+/* On its side: between the small map and the buttons. */
+@media (max-height: 30rem) {
+  .screens-touch #hud > .stories-card {
+    top: max(0.75rem, env(safe-area-inset-top));
+    right: calc(max(0.75rem, env(safe-area-inset-right)) + 13.2rem);
+    left: calc(max(0.75rem, env(safe-area-inset-left)) + 8.2rem);
+    max-width: 28rem;
+  }
+}
+
+/* The button */
+
+.stories-button {
+  position: relative;
+}
+
+.stories-count {
+  position: absolute;
+  top: -0.2rem;
+  right: -0.25rem;
+  min-width: 0.8rem;
+  padding: 0.24rem 0.28rem 0.08rem;
+  border-radius: 1rem;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 800 0.75rem/1 var(--screens-font);
+  text-align: center;
+}
+
+.stories-count[hidden] {
+  display: none;
+}
+
+/* The wall */
+
+.stories-wall {
+  width: min(64rem, calc(100vw - 1.5rem));
+  height: min(46rem, calc(100dvh - 1.5rem));
+}
+
+.stories-wall .screens-dialog-body {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 1fr 19rem;
+  min-height: 0;
+}
+
+.stories-rows {
+  padding: 0 1.4rem 1.4rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.stories-rows section + section {
+  margin-top: 1.1rem;
+}
+
+.stories-rows h3 {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin: 0 0 0.5rem;
+  font: 700 1.05rem/1.2 var(--screens-font);
+}
+
+.stories-rows small {
+  color: var(--screens-soft);
+  font-weight: 500;
+  font-size: 0.88rem;
+}
+
+/* Grout between the tiles. */
+.stories-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 4.6rem);
+  gap: 3px;
+  width: fit-content;
+  max-width: 100%;
+}
+
+button.stories-tile {
+  width: 100%;
+  cursor: pointer;
+}
+
+button.stories-tile:hover {
+  filter: brightness(1.08);
+}
+
+button.stories-tile[aria-pressed='true'] {
+  z-index: 1;
+  outline: 3px solid var(--screens-red);
+}
+
+.stories-clay {
+  background: #dfcbb4;
+  box-shadow: inset 1px 1px 0 #ffffff80, inset -1px -1px 0 #0000001a, inset 0 0 0.9rem #a26b4430;
+}
+
+.stories-reader {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.4rem;
+  overflow-y: auto;
+  background: #6f432012;
+  font-size: 1.05rem;
+}
+
+.stories-reader > .stories-tile {
+  flex: none;
+  width: 8.5rem;
+}
+
+.stories-reader.stories-unknown > .stories-tile {
+  background: #dfcbb4;
+}
+
+@media (max-width: 48rem) {
+  .stories-wall {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    border-radius: 0;
+  }
+
+  .stories-wall .screens-dialog-body {
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr;
+  }
+
+  .stories-tiles {
+    grid-template-columns: repeat(auto-fill, 3.6rem);
+  }
+
+  .stories-reader {
+    flex-direction: row;
+    min-height: 8.5rem;
+    max-height: 40dvh;
+    padding: 1rem 1.4rem max(1rem, env(safe-area-inset-bottom));
+    font-size: 1rem;
+  }
+
+  .stories-reader > .stories-tile {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
+@media (max-height: 30rem) {
+  .stories-wall {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stories-card {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* A small window on a computer: beside the small map, and below the round buttons. */
+@media (max-width: 40rem), (max-height: 30rem) {
+  body:not(.screens-touch) #hud > .slot.bottom-right {
+    max-width: none;
+  }
+
+  body:not(.screens-touch) .stories-card {
+    grid-template-columns: 2.4rem 1fr;
+    gap: 0.6rem;
+    width: min(24rem, calc(100vw - 10rem));
+    max-height: calc(100vh - 6.5rem);
+    padding: 0.7rem 0.8rem 0.3rem 0.7rem;
+    overflow-y: auto;
+    font-size: 0.9rem;
+    line-height: 1.34;
+  }
+}

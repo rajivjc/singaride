@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bike test ground</title>
+    <meta name="claude:search" content="A small 3D test area in the browser for riding a bike: streets, a bridge, a flyover, a hill, an alley and posts. Ride with the keyboard, touch or a gamepad." />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #bfd8e6; }
+      canvas { display: block; }
+      #hud { position: fixed; inset: 0; pointer-events: none; }
+      #speed { position: absolute; right: 20px; bottom: 16px; color: #fff; font: 600 28px/1 system-ui, sans-serif;
+        font-variant-numeric: tabular-nums; text-shadow: 0 1px 4px rgb(0 0 0 / 0.5); }
+    </style>
+  </head>
+  <body>
+    <div id="hud"><div id="speed"></div></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

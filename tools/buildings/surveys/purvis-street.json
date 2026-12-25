@@ -1,0 +1,1731 @@
+{
+ "street": "Purvis Street",
+ "notes": [
+  "Parking bays on both sides and hardly any trees, except four tall ones at the North Bridge Road end. Brick-red tiles on the walkways and green bins at the kerb.",
+  "Name boards hang out from many houses. The National Library closes the view at the north-west end.",
+  "Nearly all photos are from July 2023. Every house was matched to its plot by the two lanes at the ends of the row.",
+  "The office at the north corner is in middle-road.json."
+ ],
+ "buildings": {
+  "ad0d3456": {
+   "front": "The corner house. The street front is faced in small white tiles, with a wide window on each floor, Chinese characters over the ground floor and a black and white striped awning. The side wall on the lane is dark red with four yellow-framed windows, and black beams on white at the bottom.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info",
+    "2023-07 https://kartaview.org/details/8343753/368/track-info"
+   ],
+   "floors": 3,
+   "height": 11.5,
+   "sides": "same",
+   "design": [
+    {
+     "faces": "Purvis Street",
+     "wall": "#e3dfd8",
+     "trim": "#b9b5ae",
+     "glass": "#33404a",
+     "finish": "tiles",
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "canopy": 1.6,
+       "sign": 0.6,
+       "trim": "#2c2c2e"
+      },
+      {
+       "height": 3.5,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.6,
+        "sill": 1.0
+       },
+       "panes": [
+        4,
+        1
+       ]
+      }
+     ],
+     "ends": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "wall": "#8c2a26",
+     "trim": "#d8a72f",
+     "glass": "#33404a",
+     "finish": "paint",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "blank",
+       "wall": "#e6e1d6"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.0,
+        "high": 1.5,
+        "sill": 1.0
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "blank"
+      }
+     ]
+    }
+   ]
+  },
+  "cc02ec42": {
+   "name": "Kim Guan Long",
+   "front": "Two storeys. The ground floor is framed in turquoise tiles with the house name in raised letters; the upper floor is pale yellow with two tall windows behind patterned grilles.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "height": 9,
+   "design": [
+    {
+     "wall": "#e8dfae",
+     "trim": "#6fc0b0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5,
+       "wall": "#6fc0b0"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.8,
+        "high": 2.3,
+        "sill": 0.6
+       },
+       "panes": [
+        4,
+        4
+       ],
+       "trim": "#4a4744"
+      }
+     ]
+    }
+   ]
+  },
+  "5973e113": {
+   "front": "Plain white, with a row of white metal windows across the upper floor and a folding iron gate on the ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "height": 9,
+   "design": [
+    {
+     "wall": "#e4e2dd",
+     "trim": "#c9c8c4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "ends": [
+      0.4,
+      0.4
+     ],
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shutters",
+       "sign": 0.4,
+       "deep": 2.4
+      },
+      {
+       "height": 3.8,
+       "kind": "strip",
+       "times": 1,
+       "window": {
+        "high": 1.6,
+        "sill": 1.0
+       },
+       "panes": [
+        5,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "a1978300": {
+   "front": "An old house in dusky mauve with heavy mouldings and fluted pillars, beside a bare white party wall with ivy.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#a78f99",
+     "trim": "#cbb9bf",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#7f6d75",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "mauve"
+   },
+   "height": 12
+  },
+  "c85bbe67": {
+   "front": "Three storeys faced in small pale pink tiles. Low dark windows lie side by side near the top of each floor, with a larger one in the middle that hangs down. The ground floor stands back under the upper floors: a restaurant terrace under a dark awning on the left and a glass door on the right.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 3,
+   "height": 12,
+   "design": [
+    {
+     "wall": "#d6b3b1",
+     "trim": "#4a4346",
+     "glass": "#2f383d",
+     "finish": "tiles",
+     "sections": [
+      {
+       "wide": "2/5",
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "shops",
+         "canopy": 2,
+         "sign": 0.5,
+         "trim": "#5a3238"
+        },
+        {
+         "height": 3.6,
+         "kind": "strip",
+         "times": 2,
+         "window": {
+          "high": 0.9,
+          "sill": 1.9
+         },
+         "panes": [
+          2,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "1/5",
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "blank"
+        },
+        {
+         "height": 3.6,
+         "kind": "strip",
+         "times": 2,
+         "window": {
+          "high": 1.8,
+          "sill": 1.0
+         },
+         "panes": [
+          2,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wide": "2/5",
+       "floors": [
+        {
+         "height": 4.2,
+         "kind": "columns"
+        },
+        {
+         "height": 3.6,
+         "kind": "strip",
+         "times": 2,
+         "window": {
+          "high": 0.9,
+          "sill": 1.9
+         },
+         "panes": [
+          2,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e2696048": {
+   "front": "A double house of two storeys in white with a touch of pink, grey-lilac louvred shutters in arched windows and a long grey awning over the walkway.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6dfdc",
+     "trim": "#f1edea",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b3a9ac",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "aluminium"
+   },
+   "height": 12
+  },
+  "3a28e1ab": {
+   "front": "Two storeys with green pilasters and arch, white ornament, and salmon louvred shutters in three arched windows.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#6f9a8c",
+     "trim": "#eceae4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#cf9279",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "5d378091": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "afaaeaba": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "42893dbc": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/377/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "0d6e4a53": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/377/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "e39a6c73": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/377/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "70d95b7f": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "4f667728": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "a22412d4": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "9702821d": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/381/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "7a07be6e": {
+   "front": "One of a row of two-storey houses in pale pink with white mouldings and leafy capitals. One wide round arch each on the walkway, and three arched windows close together above, with coral-red frames and shutters in red and white.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/381/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e2bfba",
+     "trim": "#efe9e4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b0524c",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "7de2dbaa": {
+   "front": "One of a row of two-storey houses in pale blue-green with cream ornament, round arches, and arched windows with white and pale blue louvred shutters close together.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#b9d8d8",
+     "trim": "#eadfd0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#c3d3dc",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "aluminium"
+   },
+   "height": 12
+  },
+  "c71ad9be": {
+   "front": "A clan association in three storeys, framed in brown-pink tiles, with wide windows, a band of patterned tiles under them, and gold Chinese characters over the ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 3,
+   "height": 12,
+   "design": [
+    {
+     "wall": "#a58580",
+     "trim": "#cfc6c2",
+     "glass": "#2f3a40",
+     "finish": "tiles",
+     "ends": [
+      0.5,
+      0.5
+     ],
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.8,
+       "trim": "#a5654a"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 1.8,
+        "sill": 1.1
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "384ec59a": {
+   "front": "Newer than its neighbours: three storeys in plain white, with a row of white-framed windows across each floor and a green board over a shop front in brown stone.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 3,
+   "height": 12,
+   "design": [
+    {
+     "wall": "#e3e3e1",
+     "trim": "#bdbfbf",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "ends": [
+      0.4,
+      0.4
+     ],
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "shops",
+       "sign": 0.8,
+       "trim": "#2f4a3a"
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 2,
+       "window": {
+        "high": 2.0,
+        "sill": 0.9
+       },
+       "panes": [
+        5,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "be81c3c4": {
+   "front": "A double house of two storeys in white with lilac louvred shutters in arched windows.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/372/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e4e2e2",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#a694c0",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "mauve"
+   },
+   "height": 12
+  },
+  "9f40f228": {
+   "front": "Two storeys in white with rich ornament and a wide arch. Dark plum louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e4e3df",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#6f4b55",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "charcoal"
+   },
+   "height": 12
+  },
+  "c1fc7f5d": {
+   "front": "Two storeys in white with rich ornament and a wide arch. Turquoise louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e4e3df",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#62aba3",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "turquoise"
+   },
+   "height": 12
+  },
+  "91bc0b48": {
+   "front": "A double house of two storeys in white with dark grey louvred shutters and round arches.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/374/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e4e3df",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#6b6c70",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "mauve"
+   },
+   "height": 12
+  },
+  "1409d64a": {
+   "front": "Two storeys in rust red with white ornament between the windows. One wide arch, with black Chinese characters on white boards on both pillars.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/377/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#a9584b",
+     "trim": "#eee6de",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#b98a78",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "b16cc63a": {
+   "front": "Two storeys in white with bright red louvred shutters, a white arch and a brown awning in it.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/377/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e4e0",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#cf4038",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "coral"
+   },
+   "height": 12
+  },
+  "1e886f13": {
+   "front": "Two storeys in white with nearly black louvred shutters, and black Chinese characters over a dark ground floor.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e6e4e0",
+     "trim": "#f3f1ec",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#45434a",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "charcoal"
+   },
+   "height": 12
+  },
+  "bd9cfa7d": {
+   "front": "Two storeys in pale yellow with white ornament and a wide round arch. Three tall windows above with blue frames and cream louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e3cf8a",
+     "trim": "#f2eee2",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#3f6f9e",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "turquoise"
+   },
+   "height": 12
+  },
+  "afef213d": {
+   "front": "Two storeys in pale yellow with white ornament and a wide round arch. Three tall windows above with blue frames and cream louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/379/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e3cf8a",
+     "trim": "#f2eee2",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#3f6f9e",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "turquoise"
+   },
+   "height": 12
+  },
+  "61f9a144": {
+   "front": "Two storeys in pale yellow with white ornament and a wide round arch. Three tall windows above with blue frames and cream louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/381/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e3cf8a",
+     "trim": "#f2eee2",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#3f6f9e",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "turquoise"
+   },
+   "height": 12
+  },
+  "c260ef24": {
+   "front": "Two storeys in pale yellow with white ornament and a wide round arch. Three tall windows above with blue frames and cream louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/381/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#e3cf8a",
+     "trim": "#f2eee2",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#3f6f9e",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "turquoise"
+   },
+   "height": 12
+  },
+  "3acb7114": {
+   "front": "One of a row of two-storey houses in pale blue-green with cream ornament, round arches, and arched windows with white and pale blue louvred shutters close together.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#b9d8d8",
+     "trim": "#eadfd0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#c3d3dc",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "aluminium"
+   },
+   "height": 12
+  },
+  "135cf497": {
+   "front": "One of a row of two-storey houses in pale blue-green with cream ornament, round arches, and arched windows with white and pale blue louvred shutters close together.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#b9d8d8",
+     "trim": "#eadfd0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#c3d3dc",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "aluminium"
+   },
+   "height": 12
+  },
+  "92e9baf9": {
+   "front": "One of a row of two-storey houses in pale blue-green with cream ornament, round arches, and arched windows with white and pale blue louvred shutters close together.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/370/track-info"
+   ],
+   "floors": 2,
+   "design": [
+    {
+     "wall": "#b9d8d8",
+     "trim": "#eadfd0",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "arcade",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "shutters": "#c3d3dc",
+       "arch": true
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "arches",
+    "accent": "aluminium"
+   },
+   "height": 12
+  }
+ }
+}

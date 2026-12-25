@@ -1,0 +1,102 @@
+import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
+import { DISTRICTS, type District } from '../stories/list.ts';
+import type { GlyphName } from './glyphs.ts';
+
+/** Somewhere that gives a stamp to whoever rides past. */
+export interface StampPlace {
+  id: GlyphName;
+  page: District;
+  name: string;
+  /** What it looks like, for those who have been and those who are looking for it. */
+  about: string;
+  x: number;
+  z: number;
+  /** Metres. Close enough to be riding past it. */
+  reach: number;
+  /** Somewhere to eat. */
+  hawker?: true;
+}
+
+type Entry = [id: GlyphName, name: string, lat: number, lon: number, reach: number, about: string, hawker?: 'hawker'];
+
+/**
+ * One page for each part of the city, with the stamps on it. The pages are the same as the
+ * districts of the stories. When a new area opens, add its district there and its places here.
+ * `node tools/passport/check.ts` says whether a bike can get close enough to each.
+ */
+const PAGES: Record<District, Entry[]> = {
+  bay: [
+    ['merlion', 'Merlion', 1.28692, 103.85430, 60, 'A lion with the tail of a fish, spouting water into the bay.'],
+    ['fullerton', 'Fullerton Hotel', 1.28621, 103.85306, 85, 'A grey hotel with rows of tall columns, where the river meets the bay.'],
+    ['clifford-pier', 'Clifford Pier', 1.28428, 103.85319, 60, 'An old pier with an arched roof, on the edge of the bay.'],
+    ['esplanade', 'Esplanade', 1.28957, 103.85555, 100, 'Two spiky domes that everyone calls the durians.'],
+    ['flyer', 'Singapore Flyer', 1.28942, 103.86318, 110, 'A giant wheel beside the bay.'],
+    ['helix', 'The Helix', 1.28769, 103.86063, 80, 'A bridge shaped like a strand of DNA.'],
+    ['artscience', 'ArtScience Museum', 1.28640, 103.85930, 85, 'A white museum that opens like a flower.'],
+    ['sands', 'Marina Bay Sands', 1.28288, 103.85952, 130, 'Three towers with a park across the top.'],
+  ],
+  gardens: [
+    ['supertrees', 'Supertree Grove', 1.28210, 103.86388, 80, 'Tall steel trees with plants growing up their trunks.'],
+    ['flower-dome', 'Flower Dome', 1.28448, 103.86476, 90, 'The wider of the two great glass houses.'],
+    ['cloud-forest', 'Cloud Forest', 1.28387, 103.86607, 85, 'The taller glass house, with a mountain inside.'],
+    ['satay', 'Satay by the Bay', 1.28229, 103.86860, 60, 'Food stalls among the trees, near the water.', 'hawker'],
+    ['barrage', 'Marina Barrage', 1.28075, 103.87120, 110, 'The dam between the reservoir and the sea.'],
+  ],
+  civic: [
+    ['gallery', 'National Gallery', 1.29040, 103.85215, 90, 'The old City Hall and Supreme Court, facing the Padang.'],
+    ['victoria', 'Victoria Theatre', 1.28819, 103.85148, 60, 'Two white halls with a clock tower between them.'],
+    ['civilisations', 'Asian Civilisations Museum', 1.28744, 103.85135, 60, 'A long white building beside the river.'],
+    ['st-andrews', 'St Andrew’s Cathedral', 1.29238, 103.85221, 90, 'A white church with a tall spire, on a wide lawn.'],
+    ['chijmes', 'CHIJMES', 1.29515, 103.85188, 85, 'An old convent and its chapel, now with restaurants.'],
+    ['raffles', 'Raffles Hotel', 1.29563, 103.85460, 100, 'White verandas behind a row of palms.'],
+  ],
+  hill: [
+    ['museum', 'National Museum', 1.29659, 103.84845, 85, 'A white dome at the foot of Fort Canning Hill.'],
+    ['fort-gate', 'Fort Canning Gate', 1.29497, 103.84585, 50, 'An old stone gate near the top of the hill.'],
+    ['peranakan', 'Peranakan Museum', 1.29428, 103.84911, 55, 'An old school on Armenian Street, now a museum.'],
+    ['armenian', 'Armenian Church', 1.29311, 103.84939, 55, 'A small white church with a pointed spire, in a garden.'],
+    ['fire-station', 'Central Fire Station', 1.29217, 103.84903, 60, 'Red and white bricks, and a tall lookout tower.'],
+    ['hill-street', 'Old Hill Street Police Station', 1.29088, 103.84857, 60, 'Hundreds of windows in every colour of the rainbow.'],
+  ],
+  glam: [
+    ['sultan', 'Sultan Mosque', 1.30226, 103.85905, 90, 'Golden domes above the rooftops of Kampong Glam.'],
+    ['haji-lane', 'Haji Lane', 1.30085, 103.85905, 60, 'A narrow lane of small shops and painted walls.'],
+    ['arab-street', 'Arab Street', 1.30140, 103.85910, 40, 'Shops with rolls of cloth stacked to the ceiling.'],
+    ['malay-heritage', 'Malay Heritage Centre', 1.30287, 103.85983, 60, 'A palace in a garden, at the end of Sultan Gate.'],
+    ['parkview', 'Parkview Square', 1.30016, 103.85762, 70, 'A brown and bronze tower that looks far older than it is.'],
+    ['golden-mile', 'Golden Mile Food Centre', 1.30308, 103.86383, 75, 'A big house full of food stalls, on Beach Road.', 'hawker'],
+  ],
+  river: [
+    ['cavenagh', 'Cavenagh Bridge', 1.28680, 103.85220, 50, 'An old iron bridge for people on foot and on bikes.'],
+    ['boat-quay', 'Boat Quay', 1.28670, 103.84968, 70, 'Shophouses in a curve along the river, with towers behind.'],
+    ['elgin', 'Elgin Bridge', 1.28910, 103.84924, 50, 'A low white bridge where North and South Bridge Road meet.'],
+    ['clarke-quay', 'Clarke Quay', 1.29021, 103.84660, 80, 'Riverside warehouses, painted in bright colours.'],
+    ['robertson', 'Robertson Quay', 1.29110, 103.84193, 80, 'A quiet bend of the river, with a painted bridge.'],
+  ],
+  downtown: [
+    ['raffles-place', 'Raffles Place', 1.28400, 103.85147, 70, 'A green square with tall towers around it.'],
+    ['lau-pa-sat', 'Lau Pa Sat', 1.28065, 103.85035, 70, 'A cast-iron market hall with a clock tower, full of food stalls.', 'hawker'],
+    ['thian-hock-keng', 'Thian Hock Keng Temple', 1.28098, 103.84766, 45, 'A temple with dragons on its roof, on Telok Ayer Street.'],
+    ['nagore', 'Nagore Dargah', 1.28145, 103.84792, 40, 'A white shrine with a small tower at each corner.'],
+    ['amoy', 'Amoy Street Food Centre', 1.27947, 103.84668, 60, 'Where the offices go for lunch and kopi.', 'hawker'],
+    ['yueh-hai-ching', 'Yueh Hai Ching Temple', 1.28455, 103.84932, 55, 'A low temple in a courtyard, among the towers.'],
+  ],
+  chinatown: [
+    ['mariamman', 'Sri Mariamman Temple', 1.28268, 103.84505, 55, 'A gate tower crowded with painted figures.'],
+    ['tooth-relic', 'Buddha Tooth Relic Temple', 1.28145, 103.84428, 70, 'A red temple with roof upon roof.'],
+    ['chinatown-complex', 'Chinatown Complex', 1.28245, 103.84311, 75, 'Shops below, and a great many food stalls above.', 'hawker'],
+    ['maxwell', 'Maxwell Food Centre', 1.28048, 103.84461, 60, 'A long hall of food stalls, across from the red temple.', 'hawker'],
+    ['hong-lim', 'Hong Lim Food Centre', 1.28520, 103.84590, 65, 'Food stalls at the foot of tall flats, beside Hong Lim Park.', 'hawker'],
+    ['duxton-hill', 'Duxton Hill', 1.27943, 103.84370, 60, 'A quiet street of restored shophouses.'],
+    ['pinnacle', 'Pinnacle@Duxton', 1.27727, 103.84206, 90, 'Seven tall blocks of flats, joined by bridges in the sky.'],
+  ],
+};
+
+export const PAGE_IDS = Object.keys(DISTRICTS) as District[];
+
+export const STAMPS: readonly StampPlace[] = PAGE_IDS.flatMap((page) => PAGES[page].map(([id, name, lat, lon, reach, about, hawker]) => {
+  const { e, n } = wgs84ToSvy21(lat, lon);
+  return { id, page, name, about, reach, ...svy21ToWorld(e, n), ...(hawker && { hawker: true as const }) };
+}));
+
+export const stampsOn = (page: District): StampPlace[] => STAMPS.filter((s) => s.page === page);

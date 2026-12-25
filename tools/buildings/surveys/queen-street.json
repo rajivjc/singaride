@@ -1,0 +1,1955 @@
+{
+  "street": "Queen Street",
+  "notes": [
+    "Two or three lanes one way towards the north-east. Pavements in broad stripes of light grey, dark grey and brick red stone run right across, with steel bollards and black and white kerbs. Medium trees in small beds on both sides, large ones in front of Wilby Central and Waterloo Centre.",
+    "Between Bras Basah Road and Stamford Road thick beds of mixed shrubs and dark trees line both sides, with glass and steel all along the university.",
+    "At Bras Basah Road an entrance of Bras Basah station stands beside NTUC Trade Union House, a low dark glass hall behind a hedge.",
+    "The public housing blocks come from the housing data, not from here. Cheng Yan Court (269B): grey tower with salmon bands over a two-storey market building with long verandas, a salmon rail with white posts, slanting grey piers, awnings and a clock tower of brown stone in front. Albert Centre (270): white bands, dark red pierced screens, salmon piers and bamboo blinds, with a red and gold lattice tower at the corner.",
+    "Gantry for road pricing just before Rochor Road.",
+    "July 2023 and August 2022: building fences by Middle Road, Albert Centre and beyond Rochor Road for the North-South Corridor and the art museum. They are left out.",
+    "No usable photos beyond Rochor Road (Ophir Road end) in 2022 or 2023 besides a building site, so nothing there is written down."
+  ],
+  "buildings": {
+    "077b92df": {
+      "name": "School of Accountancy, SMU",
+      "address": "60 Stamford Road",
+      "front": "Five storeys of green-tinted glass in long bands under a thin flat roof, over an open ground floor with thick pale round columns and white walls. A long sloping glass roof on steel beams covers the drop-off at Queen Street.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5286/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5288/track-info"
+      ],
+      "height": 26,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "Stamford Road"
+          ],
+          "wall": "#d6d4cd",
+          "trim": "#c3cfcd",
+          "glass": "#2f8f89",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "wall": "#d9d3c8",
+              "canopy": 4,
+              "deep": 3.4
+            },
+            {
+              "height": 5.0,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2ec4ad2c": {
+      "name": "Li Ka Shing Library, SMU",
+      "address": "70 Stamford Road",
+      "front": "Five storeys of green-tinted glass, storey-high bands with slim grey ledges, under a wide thin grey roof that stands out. Thick shrubs and trees hide most of its lower half from Queen Street and Bras Basah Road.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4723/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4242/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4244/track-info"
+      ],
+      "height": 28,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "Bras Basah Road",
+            "south-west"
+          ],
+          "wall": "#cfd0cb",
+          "trim": "#aeb6b6",
+          "glass": "#3a8a90",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "wall": "#d9d3c8",
+              "deep": 3.2
+            },
+            {
+              "height": 5.0,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.25,
+                "colour": "#b9bfbe",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.6,
+          "high": 0.5,
+          "colour": "#9aa0a0"
+        }
+      }
+    },
+    "a1a10bce": {
+      "name": "Lee Kong Chian School of Business, SMU",
+      "address": "50 Stamford Road",
+      "front": "Seen only from a distance: long floors of green glass between grey ledges with rows of green planting, and white blocks in front, under a slanting roof.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5286/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5288/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5291/track-info"
+      ],
+      "height": 28,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "Victoria Street",
+            "Stamford Road"
+          ],
+          "wall": "#d3d4cf",
+          "trim": "#a9b0ae",
+          "glass": "#3a8a90",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "deep": 3.2
+            },
+            {
+              "height": 5.0,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 1.0,
+                "high": 0.3,
+                "colour": "#a9b0ae",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4521bbbd": {
+      "name": "Archbishop's House and parish house, Cathedral of the Good Shepherd",
+      "address": "Queen Street",
+      "front": "A two-storey villa in white plaster with rows of large round-topped windows on both storeys, grooved corners and bracketed eaves. In the middle a red-painted gabled bay with white corner stones and a bay window under a pointed white hood. Hipped orange tile roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5288/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4723/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5291/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5293/track-info"
+      ],
+      "height": 14.1,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#c4623f"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#eceae4",
+          "trim": "#f3f2ee",
+          "glass": "#5b6a74",
+          "bay": 3.4,
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 2.7,
+                    "sill": 0.7
+                  },
+                  "arch": true,
+                  "panes": [
+                    4,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 2.5,
+                    "sill": 0.8
+                  },
+                  "arch": true,
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "out": 0.8,
+              "rise": 1.2,
+              "wall": "#c4473f",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 2.2,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 2.7,
+                    "sill": 0.7
+                  },
+                  "arch": true,
+                  "panes": [
+                    4,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 2.5,
+                    "sill": 0.8
+                  },
+                  "arch": true,
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.4,
+          "colour": "#f3f2ee"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.296,
+              103.85058
+            ],
+            [
+              1.29619,
+              103.85073
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#e4e2dc"
+        }
+      ]
+    },
+    "70c1db00": {
+      "name": "Cathedral of the Good Shepherd",
+      "address": "A Queen Street",
+      "front": "The model of the cathedral stays as it is: white, with columned porches under gables and an orange tile roof. Only its fence is written down here: a low white wall with a green-grey iron railing between square white posts with pointed caps, and hedges behind.",
+      "known": {
+        "front": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5296/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5298/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5301/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5304/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5306/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5308/track-info"
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.29623,
+              103.85085
+            ],
+            [
+              1.29636,
+              103.85096
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e6e4de"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.296357, 103.85131],
+            [1.296117, 103.8516]
+          ],
+          "high": 1.6,
+          "colour": "#e6e4de"
+        }
+      ]
+    },
+    "4f0a7a0b": {
+      "name": "Kum Yan Methodist Church",
+      "address": "1 Queen Street",
+      "front": "A modern front of four storeys: a frame of tall white columns with green glass between them, a big box clad in brown metal panels at the upper right and another at the left, wooden doors under it and a slatted white screen along the top. A flat white band with the church name.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4150/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4152/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4154/track-info",
+        "2010 https://commons.wikimedia.org/wiki/File:Kum_Yan_Methodist_Church.JPG"
+      ],
+      "height": 20,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#8a7871",
+          "trim": "#e6e7e4",
+          "glass": "#3f8f8a",
+          "finish": "metal",
+          "sections": [
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#c9a878"
+                },
+                {
+                  "height": 4.6,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "times": 2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "out": -0.8,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#5a4d48"
+                },
+                {
+                  "height": 4.6,
+                  "times": 2,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.0,
+                  "kind": "louvres",
+                  "trim": "#e6e7e4"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#c9a878"
+                },
+                {
+                  "height": 4.6,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "times": 2,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "wallColour": "#c3bcb5"
+    },
+    "99704b90": {
+      "name": "Old Catholic High primary school (SAM at 8Q)",
+      "address": "8 Queen Street",
+      "front": "A school of five storeys round a yard, white, with long open corridors behind balustrades of small white posts, painted bright red, orange and yellow on the ceilings and inner walls. An orange stair tower. In July 2023 a white fence about 4 m high closed it off for building work; the fence is left out.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4152/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4154/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4156/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4158/track-info",
+        "2008 https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=SAM+at+8Q+Singapore"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "north-east",
+            "north-west"
+          ],
+          "wall": "#e9e8e2",
+          "trim": "#f2f2ee",
+          "glass": "#7f4a3a",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "wall": "#e7b23c"
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "balconies",
+              "wall": "#c8463c"
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "wall": "#df8436"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "73fe4355": {
+      "name": "Carlo Catholic Society",
+      "address": "222 Queen Street, beside the church",
+      "front": "A narrow end of four storeys in cream plaster. Two storeys of wide shop windows between plain piers under pinkish-brown ledges, and above them small upright windows, each between two panels of pink tiles. A small balustrade on the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4154/track-info"
+      ],
+      "height": 15.5,
+      "floors": 4,
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#e8dfcb",
+          "trim": "#c49a90",
+          "glass": "#2e3f3e",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "ledge": {
+                "out": 1.4,
+                "high": 0.5,
+                "colour": "#b98d84",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 2.0,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.4,
+                "colour": "#c49a90",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "34549d4b": {
+      "address": "Queen Street, by Waterloo Link",
+      "front": "A single-storey pavilion with a wide hipped roof of red-brown tiles over walls of frosted green glass strips between grey steel posts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4156/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4158/track-info"
+      ],
+      "height": 5.9,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#8f4138"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "east",
+            "south",
+            "west",
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#d8dad6",
+          "trim": "#8a9091",
+          "glass": "#8fb8a8",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "a496b23e": {
+      "address": "222 Queen Street",
+      "front": "A long white painted block of six storeys, stained by rain. At the street a blind box with one dark window strip stands out over a deep recess; above it panels of pierced blocks. Along the lane rows of dark windows with sloping white aprons. The lowest storey on the lane is covered in drawings. A beige metal fence stood in front in July 2023.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4156/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4158/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4160/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4119/track-info"
+      ],
+      "height": 21,
+      "floors": 6,
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#e3e2dc",
+          "trim": "#d3d2cb",
+          "glass": "#2f3a42",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "deep": 3
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "over": 1.4,
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "louvres",
+              "trim": "#cfcec7"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e3e2dc",
+          "trim": "#d3d2cb",
+          "glass": "#2f3a42",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "wall": "#6d6c6a"
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.4,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "6c3d2059": {
+      "name": "Oxford Hotel",
+      "address": "218 Queen Street",
+      "front": "A narrow hotel painted deep red, set back behind a small paved forecourt. Over the entrance a tall round-topped window of blue glass in a thick white frame, a round blue glass bay with yellow painting beside it higher up, and small windows on plain red walls. Along the lane pink walls with rows of windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4158/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4160/track-info"
+      ],
+      "height": 38,
+      "floors": 12,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#b3242e",
+          "trim": "#eceae6",
+          "glass": "#3a6a8c",
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "lobby",
+                  "canopy": 1.4,
+                  "sign": 0.6
+                },
+                {
+                  "height": 5.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.4,
+                    "high": 4.6,
+                    "sill": 0.4
+                  },
+                  "panes": [
+                    4,
+                    4
+                  ],
+                  "arch": true,
+                  "bay": 5
+                },
+                {
+                  "height": 3.0,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.4,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 5.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.0,
+                  "times": 9,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "south-west"
+          ],
+          "wall": "#c98583",
+          "trim": "#e0b9b4",
+          "glass": "#3b4248",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.1,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.2,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "43530932": {
+      "name": "China Cultural Centre",
+      "address": "217 Queen Street",
+      "front": "A tall block clad in white and light grey stone. Two broad white piers that lean, with a pattern of slanting lines and red Chinese writing, frame a deep dark entrance under a grey band and a tall wall of blue glass in small square panes. The upper floors are plain light grey with dark bands of windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4160/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4162/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4164/track-info",
+        "2015 https://commons.wikimedia.org/wiki/Category:Queen_Street,_Singapore"
+      ],
+      "height": 55,
+      "floors": 13,
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#d9dad8",
+          "trim": "#c3c6c7",
+          "glass": "#3d6285",
+          "finish": "stone",
+          "sections": [
+            {
+              "wide": 7,
+              "out": 1.0,
+              "wall": "#e9e9e6",
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4,
+                  "times": 12,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "lobby",
+                  "wall": "#3a3d42",
+                  "deep": 3
+                },
+                {
+                  "height": 3,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.6,
+                  "times": 2,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 7,
+              "out": 1.0,
+              "wall": "#e9e9e6",
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4,
+                  "times": 12,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "47200d68": {
+      "name": "Hotel Royal Queens",
+      "address": "12 Queen Street",
+      "front": "Built of large pale grey panels stained by rain. A low base with green glass and dark wood behind it, a wide flat canopy over the drive and a tall blind band with the name in purple. The tower of about sixteen storeys has rows of square window recesses between plain corners.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4156/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4158/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4160/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4162/track-info"
+      ],
+      "height": 57,
+      "floors": 16,
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#d3d3cf",
+          "trim": "#c1c2be",
+          "glass": "#3a4a4a",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "lobby",
+              "glass": "#23695c",
+              "canopy": 4
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 2.0,
+                "sill": 0.6
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "glass": "#3f2f2a"
+            },
+            {
+              "height": 3.4,
+              "kind": "blank",
+              "over": 1.2
+            },
+            {
+              "height": 3.2,
+              "times": 13,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#d3d3cf",
+          "glass": "#3a4a4a",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 13,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "92f1ee5d": {
+      "name": "Grace (Singapore Chinese Christian) Church",
+      "address": "14 Queen Street",
+      "front": "A church of five storeys, not a tower. At the street a tall screen of clear glass panels on a steel frame before a wall of dark and light grey tiles, with a large white cross and a red upright edge at the right. Along the side rows of plain windows between white ledges and red eaves. A white fence of upright bars and bamboo in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4162/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4164/track-info"
+      ],
+      "height": 21,
+      "floors": 5,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#8b9096",
+          "trim": "#b9c0c3",
+          "glass": "#6d9a96",
+          "bay": 2,
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 2.5
+                },
+                {
+                  "height": 4.0,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "mix": [
+                    "#6d9a96",
+                    "#83aaa5",
+                    "#5b7f80"
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 1.0,
+              "out": 0.5,
+              "wall": "#a8323a",
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.0,
+                  "times": 4,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e2e2de",
+          "trim": "#efefec",
+          "glass": "#3a444a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings"
+            },
+            {
+              "height": 4.0,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.6,
+                "high": 0.25,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [1.297869, 103.852245],
+            [1.297963, 103.852317]
+          ],
+          "high": 2.0,
+          "colour": "#dcdcd8"
+        }
+      ]
+    },
+    "9d20c8dc": {
+      "name": "Wilby Central",
+      "address": "20 Queen Street",
+      "front": "A slim tower of about eighteen storeys whose end walls carry upright strips in many greys, like a bar code; its sides have rows of balconies and windows. In front stands a curved office base of dark green glass, four storeys, with a dark entrance and a planted roof, which the map does not have as a building.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4162/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4164/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4166/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4168/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4171/track-info"
+      ],
+      "height": 64,
+      "floors": 18,
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#9a9da1",
+          "trim": "#c9cacb",
+          "glass": "#4a5258",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "lobby",
+              "glass": "#22544f"
+            },
+            {
+              "height": 3.5,
+              "times": 17,
+              "kind": "glass",
+              "panes": [
+                1,
+                1
+              ],
+              "mix": [
+                "#5b5e63",
+                "#85898e",
+                "#b3b6b9",
+                "#d2d3d4",
+                "#6e7277"
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d7d7d4",
+          "trim": "#c5c6c4",
+          "glass": "#4a5258",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 17,
+              "kind": "balconies"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "f81ef618": {
+      "name": "St Joseph's Church",
+      "address": "143 Victoria Street",
+      "front": "The back of a church, cream plaster with pointed windows of dark glass: a rounded choir with an orange tiled roof in two steps, lower aisles round it, and an orange tiled gable behind. A low cream wall with a black railing in front, and a small cream gatehouse with a grey roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4168/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4171/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4173/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4175/track-info"
+      ],
+      "height": 17,
+      "look": {
+        "colour": "#e9dfcc",
+        "roofColour": "#c9683f"
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.29852,
+              103.85279
+            ],
+            [
+              1.29867,
+              103.85291
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e4dac6"
+        }
+      ]
+    },
+    "b15cea30": {
+      "name": "National Design Centre, Queen Street wing",
+      "address": "111 Middle Road",
+      "front": "Three storeys, not two, in white plaster: rows of tall windows with grey panes in pairs, panels of pierced blocks under them, thin white ledges that stand far out over each storey, and a low hipped roof of orange tiles behind a slotted parapet. A bed of green plants along the pavement.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4175/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4177/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4178/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#eeeeea",
+          "trim": "#f4f4f1",
+          "glass": "#565e60",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.2,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                5
+              ],
+              "ledge": {
+                "out": 1.5,
+                "high": 0.2,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                5
+              ],
+              "ledge": {
+                "out": 1.0,
+                "high": 0.2,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 1.1
+              },
+              "panes": [
+                3,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25
+        }
+      }
+    },
+    "aa231395": {
+      "name": "Bugis+",
+      "address": "201 Victoria Street",
+      "front": "A mall whose upper storeys are covered by a screen of upright metal strips in brick red, dark red, orange-brown, sand and dark grey, broken into long panels, some of them pierced. It hangs over a tall ground floor with thick white piers that lean, black glass shops between them. At the corner towards Bugis Street white shells of six sides stand on a grey curved car ramp. A clipped hedge along the kerb.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4224/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6748/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6750/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6752/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6754/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6756/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6759/track-info"
+      ],
+      "height": 32,
+      "floors": 7,
+      "design": [
+        {
+          "faces": [
+            "Queen Street",
+            "north-east",
+            "south-west",
+            "Victoria Street"
+          ],
+          "wall": "#a84642",
+          "trim": "#8a3a38",
+          "glass": "#8f4038",
+          "finish": "metal",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 6.6,
+              "kind": "columns",
+              "wall": "#eceae5",
+              "trim": "#eceae5",
+              "bay": 9,
+              "deep": 3.4,
+              "glass": "#22262a"
+            },
+            {
+              "height": 4.4,
+              "times": 6,
+              "kind": "glass",
+              "over": 0.8,
+              "panes": [
+                1,
+                1
+              ],
+              "mix": [
+                "#d8564f",
+                "#c04448",
+                "#e8924f",
+                "#efb36c",
+                "#75818a",
+                "#9c4046",
+                "#de655c"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "1dcd4bbd": {
+      "address": "Queen Street, corner of Cheng Yan Place",
+      "front": "A block of four storeys painted bright red all over: pairs of dark upright windows with lattice panes between flat piers, crossed openings along the roof edge and a stair tower. At street level shops behind dark glass under a red barrel awning, below a storey with a wide dark window band in a white frame.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/6759/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6762/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1789/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1787/track-info"
+      ],
+      "height": 16.5,
+      "floors": 4,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#c02a36",
+          "trim": "#a8222e",
+          "glass": "#2b2d30",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "wall": "#eceae6",
+              "window": {
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                1
+              ]
+            },
+            {
+              "height": 3.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "south-west",
+            "north-east",
+            "south-east"
+          ],
+          "wall": "#c02a36",
+          "trim": "#a8222e",
+          "glass": "#2b2d30",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.3
+        }
+      }
+    },
+    "1a903a7d": {
+      "address": "Queen Street, south of Bugis Street",
+      "front": "Three storeys in pale grey-green plaster with white pilasters and mouldings, tall windows with white shutters in pairs, and a shop under a cloth awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1784/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#b9beae",
+          "trim": "#eeeeea",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#eeeeea"
+            }
+          ]
+        }
+      ]
+    },
+    "72a93b20": {
+      "address": "Queen Street, south of Bugis Street",
+      "front": "Three storeys in pale grey-green plaster with white pilasters and mouldings, tall windows with white shutters in pairs, and a shop under a cloth awning.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1784/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#b9beae",
+          "trim": "#eeeeea",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#eeeeea"
+            }
+          ]
+        }
+      ]
+    },
+    "9925b589": {
+      "address": "Queen Street, north of Bugis Street",
+      "front": "Three storeys in light blue-grey plaster with white ledges, tall windows with white shutters in threes, and an open walkway behind square white piers with stalls under awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1778/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#bfc3c8",
+          "trim": "#eeeeec",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ]
+    },
+    "48f05d07": {
+      "address": "Queen Street, north of Bugis Street",
+      "front": "Three storeys in light blue-grey plaster with white ledges, tall windows with white shutters in threes, and an open walkway behind square white piers with stalls under awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1778/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#bfc3c8",
+          "trim": "#eeeeec",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ]
+    },
+    "597c0586": {
+      "address": "Queen Street, north of Bugis Street",
+      "front": "Three storeys in light blue-grey plaster with white ledges, tall windows with white shutters in threes, and an open walkway behind square white piers with stalls under awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1778/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#bfc3c8",
+          "trim": "#eeeeec",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ]
+    },
+    "7b9424a7": {
+      "address": "Queen Street, north of Bugis Street",
+      "front": "Three storeys in light blue-grey plaster with white ledges, tall windows with white shutters in threes, and an open walkway behind square white piers with stalls under awnings.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1781/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1778/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#bfc3c8",
+          "trim": "#eeeeec",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#e6e6e4"
+            }
+          ]
+        }
+      ]
+    },
+    "27e3db42": {
+      "address": "Rochor Road, corner of Queen Street",
+      "front": "The corner of a long row on Rochor Road: three storeys in pale grey-green with white pilasters, small balconies, white shutters and deep bracketed eaves, over an open walkway behind thick white piers.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2022-08 https://kartaview.org/details/8315545/1775/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1772/track-info",
+        "2022-08 https://kartaview.org/details/8315545/1769/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1258/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters"
+      },
+      "design": [
+        {
+          "faces": "Queen Street",
+          "wall": "#c3c4b3",
+          "trim": "#eeeeea",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "shutters": "#eeeeea"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

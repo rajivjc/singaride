@@ -1,0 +1,3494 @@
+{
+  "street": "Sophia Road",
+  "notes": [
+    "The real road climbs a hill. Here it is flat.",
+    "One lane and a bit, one way to the west, with double yellow lines. On most of its length a strip of grass 1.5 to 2.5 m wide with trees in it lies between the kerb and the footpath. None in front of the shophouses and of numbers 71 to 75.",
+    "Trees about 10 m high with small leaves, 8 to 15 m apart. Two royal palms at number 96, fan palms at the block next to Suites at Sophia, bamboo at Sophia Lodge.",
+    "Green wheeled bins and grey boxes for cables stand on the footpath. The street signs are green."
+  ],
+  "buildings": {
+    "955d3396": {
+      "front": "No building stands here. It is an island of rain trees, grass rings and patterned paving between Sophia Road and Wilkie Road.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/775",
+        "2023-07 https://kartaview.org/details/8334265/773"
+      ],
+      "hide": true
+    },
+    "741b5e75": {
+      "name": "Church",
+      "front": "White walls with dark red ledges and tall, narrow red-framed windows, over an open walkway on square white columns. A red slab with a round end shades the walkway at the corner. The side to Selegie Road has four storeys.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5239",
+        "2023-07 https://kartaview.org/details/8334233/5237",
+        "2023-07 https://kartaview.org/details/8334233/5235",
+        "2023-07 https://kartaview.org/details/8334265/775"
+      ],
+      "height": 14.5,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": "Sophia Road",
+          "wall": "#e0ddd6",
+          "trim": "#a3262c",
+          "glass": "#3c5872",
+          "bay": 4.6,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "columns",
+              "trim": "#e0ddd6",
+              "glass": "#7e2024",
+              "deep": 2.2,
+              "back": "wall"
+            },
+            {
+              "height": 10.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.15,
+                "high": 4.6,
+                "sill": 2.2
+              },
+              "panes": [
+                3,
+                8
+              ],
+              "deep": 0.25,
+              "over": 0.4
+            }
+          ]
+        },
+        {
+          "wall": "#e0ddd6",
+          "trim": "#a3262c",
+          "glass": "#3c5872",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "columns",
+              "trim": "#e0ddd6",
+              "glass": "#7e2024",
+              "deep": 2.2,
+              "back": "wall"
+            },
+            {
+              "height": 3.3,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.14,
+                "colour": "#a3262c"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.0
+        },
+        "cornice": {
+          "out": 0.15,
+          "high": 0.3,
+          "colour": "#a3262c"
+        }
+      }
+    },
+    "71cd2d3a": {
+      "front": "A low outbuilding behind the church.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 3.4,
+      "floors": 1
+    },
+    "03fc6691": {
+      "name": "Clinic",
+      "front": "A narrow two-storey cream front with a long window of green glass over an open car porch with a red awning. A red boundary wall and door stand beside it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5239",
+        "2023-07 https://kartaview.org/details/8334233/5237"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": "Sophia Road",
+          "wall": "#ddd3bd",
+          "trim": "#b32a2c",
+          "glass": "#5fa79c",
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "wall": "#ddd3bd",
+              "window": {
+                "wide": 4.4,
+                "high": 2.8,
+                "sill": 0
+              },
+              "canopy": 1.4,
+              "deep": 2.5
+            },
+            {
+              "height": 3.3,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "trim": "#d8d5cc",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301981,
+              103.848364
+            ],
+            [
+              1.301894,
+              103.848335
+            ],
+            [
+              1.301878,
+              103.848366
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#8e2f2c"
+        }
+      ]
+    },
+    "9e16d902": {
+      "name": "Clan association hall",
+      "front": "Three storeys in cream rough-cast. A wide arch opens to a porch with a dark folding gate, three windows with air-conditioners under them sit in a frame above it, and three small round arches make a gallery at the top. The side wall is plain.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5440/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5441/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=1198012420640266"
+      ],
+      "height": 12,
+      "floors": 3,
+      "design": [
+        {
+          "faces": "north",
+          "wall": "#d9d1c4",
+          "trim": "#c9c0b1",
+          "glass": "#3a3c3d",
+          "bay": 1.45,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "arcade",
+              "bay": 8
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.05,
+                "high": 1.5,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.6,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.2,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3,
+              "kind": "openings",
+              "window": {
+                "wide": 1.05,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "arch": true,
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.7
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "87193214": {
+      "name": "Flats",
+      "front": "Pale olive-cream flats of eight storeys with groups of green-glass windows, rounded olive slabs that stand out at the stairs, and an olive band over an open car park.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4968",
+        "2023-07 https://kartaview.org/details/8334233/5239"
+      ],
+      "height": 27.5,
+      "floors": 8,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#d3d2c2",
+          "trim": "#7b846f",
+          "glass": "#4b8f8c",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns",
+              "wall": "#7b846f",
+              "trim": "#d3d2c2",
+              "bay": 4
+            },
+            {
+              "height": 3.3,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.75,
+                "sill": 0.75
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "wide": "3/5",
+              "bay": 3.3
+            },
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "columns",
+                  "wall": "#7b846f",
+                  "trim": "#d3d2c2",
+                  "bay": 4
+                },
+                {
+                  "height": 3.3,
+                  "times": 7,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 1.7,
+                    "sill": 1.0
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "deep": 1.4,
+                  "wall": "#c4c3b2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.1,
+          "colour": "#7b846f"
+        }
+      }
+    },
+    "501bafe0": {
+      "name": "Flats",
+      "front": "Pale olive-cream flats of eight storeys with groups of green-glass windows, rounded olive slabs that stand out at the stairs, and an olive band over an open car park.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4968",
+        "2023-07 https://kartaview.org/details/8334233/5239"
+      ],
+      "height": 27.5,
+      "floors": 8,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#d3d2c2",
+          "trim": "#7b846f",
+          "glass": "#4b8f8c",
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns",
+              "wall": "#7b846f",
+              "trim": "#d3d2c2",
+              "bay": 4
+            },
+            {
+              "height": 3.3,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.75,
+                "sill": 0.75
+              },
+              "panes": [
+                4,
+                2
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "wide": "3/5",
+              "bay": 3.3
+            },
+            {
+              "wide": "2/5",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "columns",
+                  "wall": "#7b846f",
+                  "trim": "#d3d2c2",
+                  "bay": 4
+                },
+                {
+                  "height": 3.3,
+                  "times": 7,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 1.7,
+                    "sill": 1.0
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "deep": 1.4,
+                  "wall": "#c4c3b2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.1,
+          "colour": "#7b846f"
+        }
+      }
+    },
+    "79333e3c": {
+      "name": "City Vale",
+      "address": "70 Sophia Road",
+      "front": "A white grid of deep square openings, each filled with a wide window of small panes behind white rails. The lowest floor is open between plain square columns, with the name in dark letters on the white band above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5242",
+        "2023-07 https://kartaview.org/details/8334233/4968",
+        "2017-01 https://www.mapillary.com/app/?pKey=303038844605651"
+      ],
+      "height": 28.5,
+      "floors": 8,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#dedbd2",
+          "trim": "#c9ccca",
+          "glass": "#4d8890",
+          "bay": 3.7,
+          "ends": [
+            0.2,
+            0.2
+          ],
+          "ribs": {
+            "wide": 0.45,
+            "out": 0.35,
+            "colour": "#dedbd2"
+          },
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "trim": "#dedbd2",
+              "deep": 3,
+              "sign": 0.6
+            },
+            {
+              "height": 3.3,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 3.1,
+                "high": 2.0,
+                "sill": 0.55
+              },
+              "panes": [
+                5,
+                4
+              ],
+              "deep": 0.55,
+              "ledge": {
+                "out": 0.35,
+                "high": 0.2,
+                "at": "sill",
+                "colour": "#dedbd2"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "c78d994a": {
+      "front": "A low white store beside the driveway of City Vale.",
+      "known": {
+        "front": "guess"
+      },
+      "sources": [
+        "2017-01 https://www.mapillary.com/app/?pKey=303038844605651"
+      ],
+      "height": 2.8,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "colour": "#dedbd2",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dedbd2",
+          "floors": [
+            {
+              "height": 2.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "8f993e29": {
+      "front": "A raised garden behind an off-white wall about 2.5 metres high, with railing panels and a small gate, seen from Wilkie Road. Still drawn as a low plain block.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 4,
+      "floors": 1
+    },
+    "3acbd1f2": {
+      "address": "80 Sophia Road",
+      "front": "Dark slate-grey brick with long windows behind black slats, held between two smooth cream walls. The one on the right leans inwards as it goes up. A car can drive in at street level.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5248"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "blank",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#cdc0a0",
+          "trim": "#2b2d31",
+          "glass": "#73828f",
+          "sections": [
+            {
+              "wide": 1.8,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.2,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wall": "#454850",
+              "finish": "brick",
+              "bay": 1.6,
+              "ends": [
+                0.8,
+                0.2
+              ],
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 4.5,
+                    "high": 3.4,
+                    "sill": 0
+                  },
+                  "ends": [
+                    2.4,
+                    0.2
+                  ],
+                  "bay": 5,
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.0,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.25,
+                  "ledge": {
+                    "out": 0.12,
+                    "high": 0.9,
+                    "at": "sill",
+                    "colour": "#33353a"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.2,
+              "out": 0.35,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.2,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "3a16b1db": {
+      "address": "88 Sophia Road",
+      "front": "Cream-peach front of six storeys with brick-red frames round tall windows of dark green glass, thin white half-columns between them and round-headed windows at the top. Two wide roller shutters at street level.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5248",
+        "2023-07 https://kartaview.org/details/8334233/5251",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#e2cbaa",
+          "trim": "#a34a45",
+          "glass": "#2f8583",
+          "bay": 3.3,
+          "ribs": {
+            "wide": 0.28,
+            "out": 0.16,
+            "colour": "#e4dfd2"
+          },
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shutters",
+              "trim": "#a5a9ab",
+              "bay": 5
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.35,
+                "sill": 0.5
+              },
+              "panes": [
+                3,
+                4
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.16,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        },
+        "cornice": {
+          "out": 0.35,
+          "high": 0.25,
+          "colour": "#e4dfd2"
+        }
+      }
+    },
+    "b81786d6": {
+      "address": "88 Sophia Road",
+      "front": "Cream-peach front of six storeys with brick-red frames round tall windows of dark green glass, thin white half-columns between them and round-headed windows at the top. Two wide roller shutters at street level.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5248",
+        "2023-07 https://kartaview.org/details/8334233/5251",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#e2cbaa",
+          "trim": "#a34a45",
+          "glass": "#2f8583",
+          "bay": 3.3,
+          "ribs": {
+            "wide": 0.28,
+            "out": 0.16,
+            "colour": "#e4dfd2"
+          },
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shutters",
+              "trim": "#a5a9ab",
+              "bay": 5
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.35,
+                "sill": 0.5
+              },
+              "panes": [
+                3,
+                4
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.16,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        },
+        "cornice": {
+          "out": 0.35,
+          "high": 0.25,
+          "colour": "#e4dfd2"
+        }
+      }
+    },
+    "bc83f825": {
+      "front": "Stands behind number 88. Not seen in any photo.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": []
+    },
+    "97baaa3c": {
+      "address": "90 Sophia Road",
+      "front": "White two-storey shophouse with black columns, beams and roof brackets, white louvred windows and doors, and a white forecourt where a car is parked.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5251",
+        "2023-07 https://kartaview.org/details/8334233/5248"
+      ],
+      "design": [
+        {
+          "wall": "#dedbd2",
+          "trim": "#2b2c30",
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "shutters": "#d8d5cc"
+            }
+          ]
+        }
+      ]
+    },
+    "1ba6191a": {
+      "address": "92 Sophia Road",
+      "front": "Mauve-grey two-storey shophouse with white plaster columns, patterned tiles under the windows, and brown wooden shutters with green and amber glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5251"
+      ],
+      "design": [
+        {
+          "wall": "#a79390",
+          "trim": "#d9d3ca",
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "shutters": "#5e4630"
+            }
+          ]
+        }
+      ]
+    },
+    "4e57b074": {
+      "address": "94 Sophia Road",
+      "front": "Two-storey shophouse painted in two dark greys, with pale grey edges and columns, plain square windows and potted plants along the side.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5253",
+        "2023-07 https://kartaview.org/details/8334233/5251",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "design": [
+        {
+          "wall": "#5d626c",
+          "trim": "#aab4bf",
+          "floors": [
+            {
+              "height": 4.0,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "shutters": "#444851"
+            }
+          ]
+        }
+      ]
+    },
+    "ef25b276": {
+      "address": "96 Sophia Road",
+      "front": "Six storeys that bow gently towards the bend: long balconies with blue-violet edges and teal rails, green glass behind them, round white columns, and turquoise pierced shutters at street level. Two royal palms in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5345",
+        "2023-07 https://kartaview.org/details/8334233/5253",
+        "2023-07 https://kartaview.org/details/8334233/5338",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road",
+            "east",
+            "south-east",
+            "west"
+          ],
+          "wall": "#d5d8da",
+          "trim": "#4d93a2",
+          "glass": "#3a9a98",
+          "bay": 6.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shutters",
+              "trim": "#47aab4",
+              "bay": 3.3,
+              "wall": "#7fb9c4"
+            },
+            {
+              "height": 3.2,
+              "times": 5,
+              "kind": "balconies",
+              "window": {
+                "wide": 6.3,
+                "high": 2.85
+              },
+              "deep": 1.4,
+              "panes": [
+                7,
+                1
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.75,
+                "colour": "#6379b4"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#6379b4"
+        },
+        "band": {
+          "high": 1.0,
+          "colour": "#6379b4"
+        }
+      }
+    },
+    "cc3b1b7b": {
+      "address": "96 Sophia Road",
+      "front": "Six storeys that bow gently towards the bend: long balconies with blue-violet edges and teal rails, green glass behind them, round white columns, and turquoise pierced shutters at street level. Two royal palms in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5345",
+        "2023-07 https://kartaview.org/details/8334233/5253",
+        "2023-07 https://kartaview.org/details/8334233/5338",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road",
+            "east",
+            "south-east",
+            "west"
+          ],
+          "wall": "#d5d8da",
+          "trim": "#4d93a2",
+          "glass": "#3a9a98",
+          "bay": 6.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shutters",
+              "trim": "#47aab4",
+              "bay": 3.3,
+              "wall": "#7fb9c4"
+            },
+            {
+              "height": 3.2,
+              "times": 5,
+              "kind": "balconies",
+              "window": {
+                "wide": 6.3,
+                "high": 2.85
+              },
+              "deep": 1.4,
+              "panes": [
+                7,
+                1
+              ],
+              "ledge": {
+                "out": 0.8,
+                "high": 0.75,
+                "colour": "#6379b4"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.0,
+          "colour": "#6379b4"
+        },
+        "band": {
+          "high": 1.0,
+          "colour": "#6379b4"
+        }
+      }
+    },
+    "bd22ade2": {
+      "name": "Sophia 98",
+      "address": "98 Sophia Road",
+      "front": "Two white blocks of deep balconies with brown wooden shutters and dark brown edges, on either side of a tower faced in cream crazy-paved stone. The right one has terracotta slatted screens. A white wall as high as a floor runs along the pavement.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5348",
+        "2023-07 https://kartaview.org/details/8334233/5345",
+        "2017-01 https://www.mapillary.com/app/?pKey=861827517878309"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dad7cd",
+          "trim": "#7a4334",
+          "glass": "#4a3a33",
+          "sections": [
+            {
+              "wide": "1/2",
+              "bay": 4.6,
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 3.0
+                  },
+                  "deep": 1.2,
+                  "trim": "#5f4a43",
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.5
+                  },
+                  "panels": "#7d4232",
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3.4,
+              "wall": "#cbbd9c",
+              "finish": "stone",
+              "rise": 1.6,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "times": 4,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": 2.2,
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.6,
+                  "times": 4,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 2.4,
+                    "sill": 0.9
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "bay": 3.6,
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "kind": "louvres",
+                  "trim": "#8b4a38",
+                  "window": {
+                    "high": 2.7,
+                    "sill": 0.3
+                  }
+                },
+                {
+                  "height": 3.6,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.9
+                  },
+                  "trim": "#5b7f84",
+                  "deep": 1.1
+                },
+                {
+                  "height": 3.6,
+                  "kind": "louvres",
+                  "trim": "#8b4a38",
+                  "window": {
+                    "high": 2.7,
+                    "sill": 0.3
+                  }
+                },
+                {
+                  "height": 3.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.2,
+                    "sill": 0.7
+                  },
+                  "trim": "#8b4a38",
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "0621a4b5": {
+      "name": "Sophia View",
+      "front": "Pale pink front with two columns of bowed windows in jade-green frames between dark blue ledges, on a dark blue ground floor with the name over the car park gate. A dark blue stair wing on the right.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5350",
+        "2023-07 https://kartaview.org/details/8334233/5348"
+      ],
+      "height": 20.5,
+      "floors": 6,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#e3b9ae",
+          "trim": "#2c4488",
+          "glass": "#1f7a70",
+          "sections": [
+            {
+              "wide": "3/4",
+              "bay": 4.3,
+              "ends": [
+                0.8,
+                0.8
+              ],
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "openings",
+                  "wall": "#2c4488",
+                  "window": {
+                    "wide": 3.2,
+                    "high": 2.7,
+                    "sill": 0
+                  },
+                  "deep": 2.5,
+                  "sign": 0.5
+                },
+                {
+                  "height": 3.25,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.9,
+                    "high": 2.4,
+                    "sill": 0.45
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ],
+                  "ledge": {
+                    "out": 0.55,
+                    "high": 0.3,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "wall": "#2c4488",
+              "out": -0.4,
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.25,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.1,
+                    "sill": 1.0
+                  },
+                  "trim": "#2f8f7f",
+                  "bay": 2.6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "e3b2ca1f": {
+      "name": "1919",
+      "address": "Sophia Road",
+      "front": "A restored white base of two levels: thick square columns, plump white balusters, and flat fan arches with slats. Above it four newer floors in thin black frames with white folding shutters and pale green rails. Hedges behind dark bars at street level.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5356",
+        "2023-07 https://kartaview.org/details/8334233/5354",
+        "2023-07 https://kartaview.org/details/8334233/5352",
+        "2023-07 https://kartaview.org/details/8334233/5350",
+        "2017-01 https://www.mapillary.com/app/?pKey=884453842119518",
+        "2017-01 https://www.mapillary.com/app/?pKey=312421493620116"
+      ],
+      "height": 19.8,
+      "floors": 6,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dcd9d0",
+          "trim": "#dcd9d0",
+          "glass": "#46545a",
+          "bay": 6.2,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings",
+              "window": {
+                "wide": 5.2,
+                "high": 2.35,
+                "sill": 0.45
+              },
+              "deep": 1
+            },
+            {
+              "height": 3.6,
+              "kind": "balconies",
+              "window": {
+                "wide": 5.1,
+                "high": 3.05
+              },
+              "arch": true,
+              "deep": 2.0,
+              "panes": [
+                4,
+                1
+              ],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.35
+              }
+            },
+            {
+              "height": 3.15,
+              "times": 4,
+              "kind": "balconies",
+              "wall": "#3b4046",
+              "trim": "#7f9a95",
+              "glass": "#46545a",
+              "panels": "#dcd9d0",
+              "window": {
+                "wide": 5.7,
+                "high": 2.6
+              },
+              "deep": 0.7,
+              "panes": [
+                7,
+                1
+              ],
+              "ledge": {
+                "out": 0.1
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#3b4046"
+        },
+        "band": {
+          "high": 0.9,
+          "colour": "#3b4046"
+        }
+      }
+    },
+    "1bf8e44e": {
+      "front": "A white block with long level bands of windows, as it stood in 2017. In 2023 it was empty behind a hoarding and sold for rebuilding, so what stands here now is not known.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5368",
+        "2023-07 https://kartaview.org/details/8334233/5364",
+        "2017-01 https://www.mapillary.com/app/?pKey=312421493620116"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#d8d5cc",
+          "trim": "#b9b7ae",
+          "glass": "#6c7b80",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.6
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.303003,
+              103.846195
+            ],
+            [
+              1.302831,
+              103.846423
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#c3c8c4"
+        }
+      ]
+    },
+    "4f5c4938": {
+      "front": "A white block with long level bands of windows, as it stood in 2017. In 2023 it was empty behind a hoarding and sold for rebuilding, so what stands here now is not known.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5368",
+        "2023-07 https://kartaview.org/details/8334233/5364",
+        "2017-01 https://www.mapillary.com/app/?pKey=312421493620116"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#d8d5cc",
+          "trim": "#b9b7ae",
+          "glass": "#6c7b80",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "8a2b358b": {
+      "name": "One Sophia",
+      "address": "1 Sophia Road",
+      "front": "A building site: the old shopping centre was pulled down in 2024 and a new block is due in 2028 or 2029. Drawn as a bare concrete frame behind a white hoarding. How far the real frame has come is a guess.",
+      "known": {
+        "front": "text"
+      },
+      "sources": [],
+      "height": 18,
+      "floors": 5,
+      "ignoreParts": true,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "colour": "#b4b1a8",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b4b1a8",
+          "trim": "#a3a097",
+          "finish": "concrete",
+          "bay": 6.5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "openings",
+              "window": {
+                "wide": 5.8,
+                "high": 3.9,
+                "sill": 0
+              },
+              "deep": 3
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "openings",
+              "window": {
+                "wide": 5.8,
+                "high": 3.0,
+                "sill": 0
+              },
+              "deep": 3
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301643,
+              103.848953
+            ],
+            [
+              1.30158,
+              103.849349
+            ]
+          ],
+          "high": 3,
+          "colour": "#d5d6d1"
+        }
+      ]
+    },
+    "1226bcec": {
+      "name": "One Sophia",
+      "front": "The same building site as 8a2b358b, mapped twice.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "hide": true
+    },
+    "773fce9f": {
+      "name": "One Sophia",
+      "front": "The same building site as 8a2b358b, mapped twice.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "hide": true
+    },
+    "64bb14e9": {
+      "name": "Sophia Residence",
+      "front": "White grid of square windows beside long glass-railed balconies and a tall mid-grey tower with a pierced screen. The entrance is a low brown portal between hedges, with palms and rain trees along the road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5239",
+        "2023-07 https://kartaview.org/details/8334233/5237",
+        "2023-07 https://kartaview.org/details/8334233/5235"
+      ],
+      "height": 31.5,
+      "floors": 9,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dedbd2",
+          "trim": "#b9bdbd",
+          "glass": "#4b5358",
+          "sections": [
+            {
+              "wide": 4,
+              "wall": "#85888a",
+              "rise": 1.8,
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 8,
+                  "kind": "louvres",
+                  "trim": "#a5a8a9",
+                  "window": {
+                    "high": 2.4,
+                    "sill": 0.5
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "bay": 5,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.4,
+                  "times": 8,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.5,
+                    "high": 2.8
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.7
+                  },
+                  "trim": "#c9ccca"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "wall": "#85888a",
+              "rise": 1.2,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.8,
+                    "high": 1.5,
+                    "sill": 1
+                  },
+                  "bay": 2
+                }
+              ]
+            },
+            {
+              "wide": "3/5",
+              "bay": 3.3,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "wall": "#5e4a44"
+                },
+                {
+                  "height": 3.4,
+                  "times": 8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 1.9,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "deep": 0.35
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.301647,
+              103.848931
+            ],
+            [
+              1.301688,
+              103.848702
+            ],
+            [
+              1.301704,
+              103.848625
+            ]
+          ],
+          "high": 1.7,
+          "low": 0.5,
+          "colour": "#8b7a6a"
+        }
+      ]
+    },
+    "d33e1cc3": {
+      "name": "Sophia Crest",
+      "address": "67 Sophia Road",
+      "front": "White with a pale blue foot. A strip of blue-green glass goes up near each corner, with rows of small-paned windows and white ledges between them, and pale blue eaves. A white garden wall with the name, a pale blue gatehouse with a small gable and a grey sliding gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4968",
+        "2023-07 https://kartaview.org/details/8334233/5239",
+        "2023-07 https://kartaview.org/details/8334233/5237",
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333"
+      ],
+      "height": 30,
+      "floors": 9,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south"
+          ],
+          "wall": "#dfddd6",
+          "trim": "#e4e2da",
+          "glass": "#3f96a6",
+          "sections": [
+            {
+              "wide": 3.4,
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "wall": "#8dbccf"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "wall": "#8dbccf",
+                  "window": {
+                    "wide": 2.5,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.5,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    2
+                  ],
+                  "trim": "#cfd3d0"
+                }
+              ]
+            },
+            {
+              "bay": 3.2,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "wall": "#8dbccf"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "wall": "#8dbccf",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.2
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 1.6,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.3,
+                    "high": 0.2
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3.4,
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "wall": "#8dbccf"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "wall": "#8dbccf",
+                  "window": {
+                    "wide": 2.5,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.5,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    2
+                  ],
+                  "trim": "#cfd3d0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.0
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4,
+          "colour": "#8dbccf"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301784,
+              103.848194
+            ],
+            [
+              1.301762,
+              103.848275
+            ],
+            [
+              1.301743,
+              103.848324
+            ]
+          ],
+          "high": 1.45,
+          "colour": "#dfddd6",
+          "metal": "#9aa0a3",
+          "gates": [
+            {
+              "at": 0,
+              "wide": 5.4,
+              "high": 1.7,
+              "leaf": "sliding"
+            }
+          ]
+        }
+      ]
+    },
+    "32a5ac38": {
+      "front": "The pale blue gatehouse of Sophia Crest, with white edges and a small white gable.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5239"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "gable"
+      },
+      "roofColour": "#c9ced0",
+      "design": [
+        {
+          "wall": "#8dbccf",
+          "trim": "#e4e2da",
+          "glass": "#3fa0a0",
+          "floors": [
+            {
+              "height": 2.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.0,
+                "high": 1.9,
+                "sill": 0.2
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "b583410e": {
+      "name": "Sophia Lodge",
+      "address": "69 Sophia Road",
+      "front": "White tower of nine storeys with wide bay windows of green glass and thin white ledges, narrow green windows at the corner, and a big slab over the roof that tilts up. Bamboo behind a brown stone wall, and a dark gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5242",
+        "2023-07 https://kartaview.org/details/8334233/4968",
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333"
+      ],
+      "height": 31,
+      "floors": 9,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#e0ded8",
+          "trim": "#e0ded8",
+          "glass": "#3f9489",
+          "bay": 3.7,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 3.0,
+                "high": 1.75,
+                "sill": 0.7
+              },
+              "panes": [
+                5,
+                2
+              ],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#d5d3cc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301839,
+              103.848005
+            ],
+            [
+              1.301812,
+              103.848104
+            ],
+            [
+              1.30179,
+              103.84819
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#8d7b72",
+          "metal": "#3b3d40",
+          "gates": [
+            {
+              "at": 1.6,
+              "wide": 5.2,
+              "high": 1.7,
+              "leaf": "sliding",
+              "posts": "#8d7b72"
+            }
+          ]
+        }
+      ]
+    },
+    "e95c69c6": {
+      "front": "A low shelter behind Sophia Lodge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 3.2,
+      "floors": 1
+    },
+    "112322fd": {
+      "address": "71 Sophia Road",
+      "front": "One of three joined white houses of two storeys with dark wooden verandas upstairs, round arches below and dark red tiled roofs. A low white wall with black iron bars, square white posts with flat caps and a black iron gate. Palms and bamboo fill the little front garden.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5242",
+        "2017-01 https://www.mapillary.com/app/?pKey=222396162606067"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#77402f",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dedcd5",
+          "trim": "#4d3a33",
+          "glass": "#3a3230",
+          "bay": 2.7,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "arcade",
+              "trim": "#dedcd5",
+              "deep": 2.0,
+              "back": "wall",
+              "glass": "#3d2a24"
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.55,
+                "high": 2.6
+              },
+              "deep": 1.9,
+              "arch": false,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.301891,
+              103.847931
+            ],
+            [
+              1.301874,
+              103.847994
+            ]
+          ],
+          "high": 1.7,
+          "low": 0.8,
+          "colour": "#dedcd5",
+          "metal": "#222427",
+          "posts": {
+            "every": 7.0,
+            "wide": 0.5,
+            "high": 2.0
+          },
+          "gates": [
+            {
+              "at": 2.0,
+              "wide": 3.2,
+              "high": 1.7,
+              "leaf": "iron"
+            }
+          ]
+        }
+      ]
+    },
+    "ea0bcde6": {
+      "address": "73 Sophia Road",
+      "front": "One of three joined white houses of two storeys with dark wooden verandas upstairs, round arches below and dark red tiled roofs. A low white wall with black iron bars, square white posts with flat caps and a black iron gate. Palms and bamboo fill the little front garden.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5242",
+        "2017-01 https://www.mapillary.com/app/?pKey=222396162606067"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#77402f",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dedcd5",
+          "trim": "#4d3a33",
+          "glass": "#3a3230",
+          "bay": 2.7,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "arcade",
+              "trim": "#dedcd5",
+              "deep": 2.0,
+              "back": "wall",
+              "glass": "#3d2a24"
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.55,
+                "high": 2.6
+              },
+              "deep": 1.9,
+              "arch": false,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.301904,
+              103.84788
+            ],
+            [
+              1.301891,
+              103.847931
+            ]
+          ],
+          "high": 1.7,
+          "low": 0.8,
+          "colour": "#dedcd5",
+          "metal": "#222427",
+          "posts": {
+            "every": 5.6,
+            "wide": 0.5,
+            "high": 2.0
+          },
+          "gates": [
+            {
+              "at": 1.3,
+              "wide": 3.2,
+              "high": 1.7,
+              "leaf": "iron"
+            }
+          ]
+        }
+      ]
+    },
+    "f9232a7b": {
+      "address": "75 Sophia Road",
+      "front": "One of three joined white houses of two storeys with dark wooden verandas upstairs, round arches below and dark red tiled roofs. A low white wall with black iron bars, square white posts with flat caps and a black iron gate. Palms and bamboo fill the little front garden.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5242",
+        "2017-01 https://www.mapillary.com/app/?pKey=222396162606067"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#77402f",
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dedcd5",
+          "trim": "#4d3a33",
+          "glass": "#3a3230",
+          "bay": 2.7,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "arcade",
+              "trim": "#dedcd5",
+              "deep": 2.0,
+              "back": "wall",
+              "glass": "#3d2a24"
+            },
+            {
+              "height": 3.2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.55,
+                "high": 2.6
+              },
+              "deep": 1.9,
+              "arch": false,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.301919,
+              103.847825
+            ],
+            [
+              1.301904,
+              103.84788
+            ]
+          ],
+          "high": 1.7,
+          "low": 0.8,
+          "colour": "#dedcd5",
+          "metal": "#222427",
+          "posts": {
+            "every": 6.2,
+            "wide": 0.5,
+            "high": 2.0
+          },
+          "gates": [
+            {
+              "at": 1.6,
+              "wide": 3.2,
+              "high": 1.7,
+              "leaf": "iron"
+            }
+          ]
+        }
+      ]
+    },
+    "010c0129": {
+      "front": "A small store behind the houses.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 3.2,
+      "floors": 1
+    },
+    "f3a8b1c1": {
+      "front": "White storeys with long curved balconies and thin black rails between tall panels of dark red-brown pierced screens. Along the pavement a beige wall with big raised leaves, and a dark metal gate with the same leaf.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5251",
+        "2023-07 https://kartaview.org/details/8334233/5248",
+        "2023-07 https://kartaview.org/details/8334233/5245",
+        "2023-07 https://kartaview.org/details/8334233/5334",
+        "2023-07 https://kartaview.org/details/8334233/5336",
+        "2023-07 https://kartaview.org/details/8334233/5338"
+      ],
+      "height": 26.5,
+      "floors": 8,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#dcdad3",
+          "trim": "#33353a",
+          "glass": "#33393c",
+          "sections": [
+            {
+              "wide": "1/4",
+              "wall": "#6f3e36",
+              "finish": "metal",
+              "bay": 1.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank",
+                  "wall": "#dcdad3"
+                },
+                {
+                  "height": 3.35,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 2.5,
+                    "sill": 0.4
+                  },
+                  "glass": "#4b2c28",
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "bay": 4.6,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.35,
+                  "times": 7,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 3.6,
+                    "high": 2.5
+                  },
+                  "ledge": {
+                    "out": 1.1,
+                    "high": 0.3,
+                    "colour": "#dcdad3"
+                  },
+                  "deep": 0.4,
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "wall": "#6f3e36",
+              "finish": "metal",
+              "bay": 1.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank",
+                  "wall": "#dcdad3"
+                },
+                {
+                  "height": 3.35,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 2.5,
+                    "sill": 0.4
+                  },
+                  "glass": "#4b2c28",
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdad3",
+          "trim": "#33353a",
+          "glass": "#33393c",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 3.0,
+              "kind": "openings"
+            },
+            {
+              "height": 3.35,
+              "times": 7,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.9,
+                "high": 2.5
+              },
+              "ledge": {
+                "out": 1.1,
+                "high": 0.3,
+                "colour": "#dcdad3"
+              },
+              "deep": 0.4,
+              "panes": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301914,
+              103.847816
+            ],
+            [
+              1.301944,
+              103.847692
+            ],
+            [
+              1.301972,
+              103.847573
+            ],
+            [
+              1.301965,
+              103.847546
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#c2b49a",
+          "metal": "#4a4644",
+          "pattern": "leaves",
+          "gates": [
+            {
+              "at": 16.9,
+              "wide": 5.5,
+              "high": 1.8,
+              "leaf": "sliding"
+            }
+          ]
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.301965,
+              103.847546
+            ],
+            [
+              1.301932,
+              103.847513
+            ],
+            [
+              1.301889,
+              103.847514
+            ],
+            [
+              1.301795,
+              103.847605
+            ],
+            [
+              1.301668,
+              103.847731
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#3e7a5c",
+          "metal": "#3e7a5c",
+          "low": 0.2
+        }
+      ]
+    },
+    "42d51c84": {
+      "name": "House on The Hill",
+      "front": "An old school of three storeys on a green slope: pale grey-blue walls, white-framed windows of small panes, open corridors with white rails, and red tiled roofs with wide eaves. In front a low stone wall, clipped hedges and a row of dark, narrow trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5348",
+        "2023-07 https://kartaview.org/details/8334233/5345",
+        "2023-07 https://kartaview.org/details/8334233/5253",
+        "2023-07 https://kartaview.org/details/8334233/5338",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 14,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#9c4a34",
+      "design": [
+        {
+          "wall": "#a4b1b5",
+          "trim": "#e2e1db",
+          "glass": "#6e7f86",
+          "bay": 3.3,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.12
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "d4d6d135": {
+      "name": "House on The Hill",
+      "front": "An old school of three storeys on a green slope: pale grey-blue walls, white-framed windows of small panes, open corridors with white rails, and red tiled roofs with wide eaves. In front a low stone wall, clipped hedges and a row of dark, narrow trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5348",
+        "2023-07 https://kartaview.org/details/8334233/5345",
+        "2023-07 https://kartaview.org/details/8334233/5253",
+        "2023-07 https://kartaview.org/details/8334233/5338",
+        "2023-07 https://kartaview.org/details/8334233/5340",
+        "2023-07 https://kartaview.org/details/8334233/5343"
+      ],
+      "height": 14,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#9c4a34",
+      "design": [
+        {
+          "faces": [
+            "north"
+          ],
+          "wall": "#a4b1b5",
+          "trim": "#e2e1db",
+          "glass": "#5b6a70",
+          "bay": 3.3,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 2.8,
+                "sill": 0.2
+              },
+              "deep": 2
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.9,
+                "high": 2.8
+              },
+              "deep": 1.8,
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#a4b1b5",
+          "trim": "#e2e1db",
+          "glass": "#6e7f86",
+          "bay": 3.3,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "ledge": {
+                "out": 0.3,
+                "high": 0.12
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.302135,
+              103.84699
+            ],
+            [
+              1.302113,
+              103.84708
+            ],
+            [
+              1.302092,
+              103.847165
+            ],
+            [
+              1.302059,
+              103.847242
+            ],
+            [
+              1.302016,
+              103.847287
+            ],
+            [
+              1.30195,
+              103.847305
+            ],
+            [
+              1.301891,
+              103.847311
+            ]
+          ],
+          "high": 1.5,
+          "low": 0.9,
+          "colour": "#b9a88f",
+          "gates": [
+            {
+              "at": 31.9,
+              "wide": 2.4,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "ebb78c87": {
+      "address": "95 Sophia Road",
+      "front": "Dark grey-brown walls with rows of white-framed windows over patterned grey panels, and short balconies with peach-orange edges and glass rails. A plain white wall with small slots and a white slatted gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5350",
+        "2023-07 https://kartaview.org/details/8334233/5348"
+      ],
+      "height": 20,
+      "floors": 6,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#5f5c5b",
+          "trim": "#d9d7d0",
+          "glass": "#7f8f98",
+          "sections": [
+            {
+              "wide": "1/2",
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "wall": "#d9d7d0"
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 1.75,
+                    "sill": 1.05
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.12,
+                    "high": 0.85,
+                    "at": "sill",
+                    "colour": "#a5a29d"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "bay": 4.2,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "wall": "#d9d7d0"
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 3.5,
+                    "high": 2.7
+                  },
+                  "trim": "#c9cbc8",
+                  "ledge": {
+                    "out": 0.9,
+                    "high": 0.4,
+                    "colour": "#dfb083"
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.302137,
+              103.846985
+            ],
+            [
+              1.302212,
+              103.846878
+            ],
+            [
+              1.302275,
+              103.846801
+            ]
+          ],
+          "high": 2.0,
+          "colour": "#dad8d1",
+          "metal": "#c9cbc8",
+          "gates": [
+            {
+              "at": 2.3,
+              "wide": 5,
+              "high": 1.8,
+              "leaf": "sliding"
+            }
+          ]
+        }
+      ]
+    },
+    "21c446a8": {
+      "front": "White concrete frames filled with wide windows and green curtains, on both sides of a tall dark brown fin over the entrance. A slanting grey canopy, a white wall with fine lines in it, a grey gate and fan palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5352",
+        "2023-07 https://kartaview.org/details/8334233/5350"
+      ],
+      "height": 19.5,
+      "floors": 6,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#d9d8d2",
+          "trim": "#d9d8d2",
+          "glass": "#3c9583",
+          "bay": 3.6,
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.3
+          },
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.1,
+                    "high": 2.2,
+                    "sill": 0.4
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": 2.4,
+              "wall": "#51433d",
+              "rise": 2.2,
+              "out": 0.8,
+              "ribs": {
+                "wide": 0.1,
+                "out": 0.02,
+                "colour": "#51433d"
+              },
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "out": -0.5,
+              "floors": [
+                {
+                  "height": 2.8,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.1,
+                    "high": 2.2,
+                    "sill": 0.4
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "deep": 0.4
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30228,
+              103.846797
+            ],
+            [
+              1.302365,
+              103.846702
+            ],
+            [
+              1.302443,
+              103.846617
+            ]
+          ],
+          "high": 2.0,
+          "colour": "#d5d4ce",
+          "metal": "#9ea3a5",
+          "gates": [
+            {
+              "at": 2.0,
+              "wide": 5,
+              "high": 1.8,
+              "leaf": "sliding"
+            }
+          ]
+        }
+      ]
+    },
+    "07ae3211": {
+      "name": "Suites at Sophia",
+      "front": "Three narrow parts side by side: smooth grey with small slanting windows, a tall screen of dark brown lattice, and white balconies with glass rails. A drive climbs beside a wall of rough dark stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5354",
+        "2023-07 https://kartaview.org/details/8334233/5352"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Sophia Road"
+          ],
+          "wall": "#a09e99",
+          "trim": "#d9d8d2",
+          "glass": "#5b6a70",
+          "sections": [
+            {
+              "wide": "2/5",
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.8,
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "wall": "#5a4336",
+              "out": 0.3,
+              "rise": 1,
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#6d5242",
+                  "window": {
+                    "high": 3.4,
+                    "sill": 0.1
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "3/5",
+              "wall": "#dad8d2",
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 3.5,
+                    "high": 3.0
+                  },
+                  "ledge": {
+                    "out": 0.8
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ],
+                  "trim": "#c9ccca"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30245,
+              103.846608
+            ],
+            [
+              1.302509,
+              103.846545
+            ],
+            [
+              1.302569,
+              103.846487
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#55534f",
+          "gates": [
+            {
+              "at": 1.2,
+              "wide": 4.2,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "5e946a8f": {
+      "front": "A guardhouse in front of the block on the corner of Mount Sophia.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 2.8,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "colour": "#dedbd2",
+        "roof": "flat"
+      }
+    },
+    "a57da430": {
+      "front": "A two-storey cream bungalow with a wide, low red-brown hipped roof and a porch, behind a hedge on a stone wall with a green rail.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2017-01 https://www.mapillary.com/app/?pKey=312421493620116"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip"
+      },
+      "roofColour": "#8a4d3a",
+      "design": [
+        {
+          "wall": "#ddd2b6",
+          "trim": "#e0ddd2",
+          "glass": "#5b666a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.0,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

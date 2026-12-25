@@ -1,0 +1,855 @@
+{
+  "street": "Armenian Street",
+  "notes": [
+    "South of Canning Rise a narrow street for cars, paved in grey stone, with a round bed of shrubs at the junction and large trees on the church side.",
+    "North of the Peranakan Museum it is a walking street closed with black bollards. A painted wall runs along the open car park next to the museum.",
+    "Street photos cover only the south half, up to the museum. The Substation, the shophouses and Wilmer Place come from Wikimedia photos with no date read, so paint colours may have changed.",
+    "The Armenian Church is a landmark and not in this file. 30 Hill Street and Stamford Court, which also touch this street, are in hill-street.json."
+  ],
+  "buildings": {
+    "a2e5510a": {
+      "name": "The Bible House",
+      "address": "7 Armenian Street",
+      "front": "A white block that is curved towards the street. Rows of small holes shaped like triangles with round corners are cut into the plaster. It stands on white columns over an open car park; above that a dark strip of glass and dark red panels, and light grey ribbed metal on the side.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2862/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4643/track-info"
+      ],
+      "height": 20,
+      "floors": 5,
+      "design": [
+        {
+          "faces": "Armenian Street",
+          "wall": "#e6e6e2",
+          "trim": "#efefec",
+          "glass": "#3c4448",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 3.4,
+              "wall": "#8d8f8f"
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "wall": "#7a2f2c"
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.4,
+                "sill": 1.2
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.5,
+              "bay": 3.4
+            }
+          ]
+        },
+        {
+          "wall": "#c4c8c9",
+          "trim": "#d6d9d9",
+          "glass": "#3c4448",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings",
+              "deep": 2
+            },
+            {
+              "height": 3.9,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "9d39a702": {
+      "name": "National Archives of Singapore",
+      "address": "1 Canning Rise",
+      "front": "White plain blocks against the hill. A large screen of brown pierced metal squares covers the upper part towards the street, over a white wall. To the right a white wing of four storeys with small dark windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2862/track-info"
+      ],
+      "height": 18,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e6e2",
+          "trim": "#d6d6d1",
+          "glass": "#4a5256",
+          "bay": 3.6,
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.0,
+                  "times": 3,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    4
+                  ],
+                  "glass": "#8a6748",
+                  "trim": "#a37d58",
+                  "wall": "#8a6748"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.0,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 1.2,
+                    "sill": 1.3
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "6dcd9600": {
+      "name": "Children's Museum Singapore (old stamp museum)",
+      "address": "23B Coleman Street",
+      "front": "An old school house in white plaster, two storeys, with a curved gable over the middle, a round-arched porch, tall windows with green, yellow and pink doors and shutters, and hipped orange tile roofs with wide eaves.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2862/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Coleman+Street+Singapore"
+      ],
+      "height": 14.2,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#c9704a"
+      },
+      "design": [
+        {
+          "wall": "#e9e8e2",
+          "trim": "#f2f1ed",
+          "glass": "#4f8a86",
+          "bay": 3.0,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "deep": 1.6
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d9b347"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.3,
+          "colour": "#f2f1ed"
+        }
+      }
+    },
+    "c8036816": {
+      "name": "Armenian Heritage Gallery (old parsonage)",
+      "address": "60 Hill Street",
+      "front": "A bungalow on low posts with a closed veranda of pale lattice and a steep red-brown hipped roof, behind a curved white wall and shrubs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2862/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore"
+      ],
+      "height": 9.7,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#8f4338"
+      },
+      "design": [
+        {
+          "wall": "#d8d2c4",
+          "trim": "#e4dfd3",
+          "glass": "#6b6156",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 2.6,
+              "kind": "openings"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 1.9,
+                "sill": 0.8
+              },
+              "panes": [
+                5,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.29304,
+              103.8489
+            ],
+            [
+              1.29315,
+              103.84896
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#dedcd4"
+        }
+      ]
+    },
+    "cf18bc56": {
+      "name": "Peranakan Museum",
+      "address": "39 Armenian Street",
+      "front": "An old school of three storeys. The front has white stucco arcades: round arches between pilasters on every storey with balustrades, a square porch part at each end, and pale green walls behind. Plain pale green side walls with shuttered windows, orange tile roof, iron railings and long red banners.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4635/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:70m,1.2944,103.8493"
+      ],
+      "height": 19.9,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#c06a48"
+      },
+      "design": [
+        {
+          "faces": "Armenian Street",
+          "wall": "#e6e9e2",
+          "trim": "#f1f2ed",
+          "glass": "#8fb3a4",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade",
+              "deep": 2.2
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 3.3,
+                "sill": 0.8
+              },
+              "arch": true,
+              "deep": 0.9,
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#b9d3c5",
+          "trim": "#eef0ea",
+          "glass": "#7f9c90",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.2,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.4,
+          "colour": "#f1f2ed"
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.29429,
+              103.84932
+            ],
+            [
+              1.29409,
+              103.84921
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#dfe3dc",
+          "metal": "#e8eae5"
+        }
+      ]
+    },
+    "4d2b9c7f": {
+      "name": "The Substation",
+      "address": "45 Armenian Street",
+      "front": "An old power station made into an arts house, three storeys: dark grey brick piers with cream plaster between, tall windows with green shutters, white balustrades, an open arched ground floor and cream side walls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4635/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Substation+Armenian+Street",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore"
+      ],
+      "height": 14,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": "Armenian Street",
+          "wall": "#e5dcc4",
+          "trim": "#efeadb",
+          "glass": "#4d6b5a",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.7,
+            "out": 0.3,
+            "colour": "#5c5a58",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "trim": "#5c5a58",
+              "deep": 1.8
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.7,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3f7a5c",
+              "ledge": {
+                "out": 0.4,
+                "high": 0.4,
+                "at": "sill",
+                "colour": "#efeadb"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#e5dcc4",
+          "trim": "#efeadb",
+          "glass": "#4d5a55",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.5,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.4
+        },
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "91fc418c": {
+      "address": "Armenian Street",
+      "front": "A row of three shophouses of two storeys in ochre yellow, pale blue-green and white-grey, with tall louvred shutters upstairs, a covered walkway at the ground and orange tile roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Substation+Armenian+Street"
+      ],
+      "height": 12.0,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "roofColour": "#c06a48"
+      },
+      "design": [
+        {
+          "faces": "Armenian Street",
+          "wall": "#dcdcd6",
+          "trim": "#f0eee6",
+          "glass": "#5b6a66",
+          "bay": 2.1,
+          "sections": [
+            {
+              "wide": "1/3",
+              "wall": "#d6a552",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "columns",
+                  "deep": 2.2,
+                  "back": "wall"
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 2.4,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#7d5a35",
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.2,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "wall": "#a9cdc6",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "columns",
+                  "deep": 2.2,
+                  "back": "wall"
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 2.4,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#5f8f8a",
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.2,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "wall": "#dcdcd6",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "columns",
+                  "deep": 2.2,
+                  "back": "wall"
+                },
+                {
+                  "height": 4.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 2.4,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#8d9694",
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.2,
+                    "at": "sill"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "wallColour": "#dcdcd6"
+    },
+    "2d67e4c7": {
+      "name": "Vanguard Building",
+      "address": "71 to 77 Stamford Road",
+      "front": "A white corner building of five storeys: a cut corner, grooved pilasters, square windows with small panes, and a heavy moulding under the top storey. Large glass shop windows between square piers at the ground.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4635/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=MPH+Building+Stamford+Road+Singapore"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e7e8e6",
+          "trim": "#f1f2f0",
+          "glass": "#515b60",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "kind": "columns",
+              "deep": 2.2
+            },
+            {
+              "height": 4.0,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.0,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "ledge": {
+                "out": 0.2,
+                "high": 0.2,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.5,
+          "colour": "#f1f2f0"
+        },
+        "parapet": {
+          "high": 1
+        }
+      }
+    },
+    "aaa04e06": {
+      "name": "Wilmer Place",
+      "address": "50 Armenian Street",
+      "front": "White plaster like its neighbour, four to five storeys, with rows of square windows and shop windows between piers at the ground.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4635/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore"
+      ],
+      "height": 20,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#e4e4df",
+          "trim": "#efefeb",
+          "glass": "#515b60",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.2
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.9,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "8058d8db": {
+      "name": "SMU Yong Pung How School of Law",
+      "address": "55 Armenian Street",
+      "front": "A long curved building in dark blue-green glass with wide ledges at each storey, a tall front part on slanting columns towards Stamford Road and tan ribbed stone at the lower storeys. Seen only from the corner of Stamford Road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2502/track-info"
+      ],
+      "height": 26,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#8fa3a3",
+          "trim": "#c3cccb",
+          "glass": "#3f6f78",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "columns",
+              "deep": 4
+            },
+            {
+              "height": 4.6,
+              "kind": "glass",
+              "wall": "#c6ab84",
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 1.0,
+                "high": 0.25,
+                "at": "top"
+              }
+            },
+            {
+              "height": 4.8,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 1.0,
+                "high": 0.25,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

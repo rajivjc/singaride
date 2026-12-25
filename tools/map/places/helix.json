@@ -1,0 +1,14 @@
+[
+  {"ways": ["The Helix"], "do": "leave to layer", "why": "The flyer-helix layer brings the whole bridge, deck included"},
+  {"circle": [1.288301, 103.860432, 9], "from": ["plaza", "footpath", "land"], "to": "water", "why": "Viewing pods are at bridge height, over water"},
+  {"circle": [1.287735, 103.860522, 9], "from": ["plaza", "footpath", "land"], "to": "water", "why": "Viewing pods are at bridge height, over water"},
+  {"circle": [1.287171, 103.860493, 9], "from": ["plaza", "footpath", "land"], "to": "water", "why": "Viewing pods are at bridge height, over water"},
+  {"circle": [1.286627, 103.860328, 9], "from": ["plaza", "footpath", "land"], "to": "water", "why": "Viewing pods are at bridge height, over water"},
+  {"ways": ["4189c5c5"], "do": "remove", "why": "The bridge layer brings its own ramp down to the promenade"},
+  {"ways": ["a11c921c", "2180d2d2", "d3bc95da"], "do": "flatten", "why": "Level with the foot of that ramp"},
+  {"ways": ["The Helix"], "slope": [1.286288, 103.860253, 25, 84, 6.78], "why": "The street line follows the bridge layer's south ramp"},
+  {"gap": [1.289052, 103.860265, 4]},
+  {"gap": [1.286288, 103.860253, 4]},
+  {"gap": [1.286496, 103.860363, 3.6], "why": "The south ramp comes down to the promenade here"},
+  {"ways": ["91ff7540"], "do": "remove", "why": "This service road is mapped through the wall of the pit building"}
+]

@@ -1,0 +1,1112 @@
+{
+  "street": "Selegie Road",
+  "notes": [
+    "Three to four lanes one way, black and white kerbs, double yellow lines. Grey tile pavement in front of GR.ID, a red and tan zigzag of bricks from Parklane to the corner of Sophia Road.",
+    "East side between Prinsep Street and Middle Road: an open lawn with large rain trees and a concrete path about three metres from the kerb.",
+    "A concrete footbridge with planted edges crosses near latitude 1.2997, with a grey lift tower and a round stair on the east side. A second footbridge with a flat roof crosses Wilkie Road at Selegie Road.",
+    "Green railing about one metre high at the corner of Wilkie Road. A planted island with a sign and a shelter roof separates Short Street.",
+    "The HDB blocks of Selegie House are drawn by the HDB files. Along the road they have a cream wall about one metre high with pierced panels, a cream gate with a name board, royal palms and hedges.",
+    "Photos cover the whole street in the live area, from both sides, in July 2023. Tops above about 40 degrees are cut off, so heights of tall buildings are estimates."
+  ],
+  "buildings": {
+    "c08a7e7d": {
+      "name": "GR.ID",
+      "address": "1 Selegie Road",
+      "front": "An older office block of long dark window strips between blue-grey bands, stepped back near the top, over a two-storey shopping front. The front to Selegie Road is dark blue glass behind uneven upright grey fins, with a red-lined café level and a row of shops under it. The south corner has a two-storey annex: an orange-red steel frame with a glass café upstairs, white ribbed panels and round porthole windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1553/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5974/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4933/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5971/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5972/track-info"
+      ],
+      "height": 34,
+      "floors": 9,
+      "design": [
+        {
+          "faces": [
+            "Selegie Road",
+            "east"
+          ],
+          "wall": "#8e979f",
+          "trim": "#6f777d",
+          "glass": "#2c3d4b",
+          "finish": "metal",
+          "sections": [
+            {
+              "wide": "4/5",
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "shops",
+                  "wall": "#c9ccce",
+                  "canopy": 1.2
+                },
+                {
+                  "height": 4.2,
+                  "kind": "glass",
+                  "glass": "#5a2f28",
+                  "trim": "#b8452f",
+                  "panes": [2, 1]
+                },
+                {
+                  "height": 4,
+                  "times": 2,
+                  "kind": "glass",
+                  "glass": "#24384a",
+                  "panes": [3, 1]
+                },
+                {
+                  "height": 3.5,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "deep": 0.3
+                }
+              ],
+              "ribs": {
+                "wide": 0.25,
+                "out": 0.6,
+                "colour": "#7d8286",
+                "every": 1
+              },
+              "bay": 2.2
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "lobby",
+                  "wall": "#8a96a0",
+                  "canopy": 2
+                },
+                {
+                  "height": 4.2,
+                  "kind": "blank",
+                  "wall": "#8a96a0"
+                },
+                {
+                  "height": 4,
+                  "times": 2,
+                  "kind": "blank",
+                  "wall": "#8a96a0"
+                },
+                {
+                  "height": 3.5,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "deep": 0.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Prinsep Street",
+            "south",
+            "south-east"
+          ],
+          "wall": "#8e979f",
+          "trim": "#c4502f",
+          "glass": "#3a5560",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops",
+              "wall": "#d9d8d3",
+              "trim": "#c4502f"
+            },
+            {
+              "height": 4.2,
+              "kind": "glass",
+              "trim": "#c4502f",
+              "panes": [4, 1],
+              "ledge": {
+                "out": 1,
+                "high": 0.35,
+                "colour": "#c4502f",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.6,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [1.29972, 103.849468],
+            [1.29983, 103.849508],
+            [1.299949, 103.849544],
+            [1.300068, 103.84958],
+            [1.300186, 103.849614]
+          ],
+          "high": 0.9,
+          "colour": "#5c6b3a",
+          "gates": [
+            {
+              "at": 24.3,
+              "wide": 10
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "38c82dfb": {
+      "name": "Parklane Shopping Mall",
+      "address": "35 Selegie Road",
+      "front": "Pale grey panels with thin joints. The upper floors hang about four metres out over two storeys of shops, and their lower edge slopes outwards. They come in three big plain blocks, the middle one gently curved, with narrow orange strips and small deep windows near the top between them. The pavement in front has a red and tan zigzag of bricks.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4933/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5976/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5978/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5980/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "Selegie Road",
+            "east"
+          ],
+          "wall": "#c6c8c5",
+          "trim": "#d39a6a",
+          "glass": "#31393d",
+          "finish": "concrete",
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "wall": "#b48f78",
+                  "canopy": 0.8
+                },
+                {
+                  "height": 3.8,
+                  "kind": "strip",
+                  "wall": "#b48f78",
+                  "window": {
+                    "high": 2.2,
+                    "sill": 0.6
+                  }
+                },
+                {
+                  "height": 4.6,
+                  "kind": "blank",
+                  "over": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 3,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 1.6,
+                    "high": 1.6,
+                    "sill": 0.8
+                  },
+                  "deep": 1
+                }
+              ]
+            },
+            {
+              "wide": 1.2,
+              "wall": "#d39a6a",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.6,
+                  "kind": "blank",
+                  "over": 3
+                },
+                {
+                  "height": 3.2,
+                  "times": 4,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "3/5",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "shops",
+                  "wall": "#b48f78",
+                  "canopy": 0.8
+                },
+                {
+                  "height": 3.8,
+                  "kind": "strip",
+                  "wall": "#b48f78",
+                  "window": {
+                    "high": 2.2,
+                    "sill": 0.6
+                  }
+                },
+                {
+                  "height": 4.6,
+                  "kind": "blank",
+                  "over": 3.4
+                },
+                {
+                  "height": 3.2,
+                  "times": 3,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.2,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 1.6,
+                    "high": 1.6,
+                    "sill": 0.8
+                  },
+                  "deep": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "57e6fa24": {
+      "front": "A single-storey dark blue-grey steel shed on the lawn, being pulled down in July 2023 behind a hoarding of grey canvas on white metal sheets. What stands there now is not known, so it is left out and the lawn with its big rain trees is open.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5980/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5983/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1194/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1192/track-info"
+      ],
+      "hide": true
+    },
+    "b63b875e": {
+      "front": "A small outbuilding of the shed on the lawn, inside the same hoarding in July 2023. Left out with it.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1194/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1192/track-info"
+      ],
+      "hide": true
+    },
+    "4d309747": {
+      "name": "Selegie Arts Centre",
+      "address": "30 Selegie Road",
+      "front": "Three storeys in very pale mint on a wedge of land, with a rounded south corner. Every window has a pair of wooden shutters, and the pairs change colour from one to the next: yellow, red, teal, green and blue. Ledges in blue, red and green run round the floors. An open five-foot way with square columns goes round the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5974/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4933/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dfe8e2",
+          "trim": "#2f6f9c",
+          "glass": "#e6ebe7",
+          "bay": 2.6,
+          "ends": [0.6, 0.6],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "trim": "#dfe8e2",
+              "deep": 2.2,
+              "ledge": {
+                "out": 0.35,
+                "high": 0.45,
+                "colour": "#2f6f9c",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "mix": [
+                "#d9a520",
+                "#c8402f",
+                "#2f7f8c",
+                "#3f7d4a",
+                "#d9a520",
+                "#2f5f9c"
+              ],
+              "panes": [2, 1],
+              "deep": 0.12,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "colour": "#b8402f",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.7,
+                "sill": 0.7
+              },
+              "mix": [
+                "#d9a520",
+                "#c8402f",
+                "#2f7f8c",
+                "#3f7d4a",
+                "#d9a520",
+                "#2f5f9c"
+              ],
+              "panes": [2, 1],
+              "deep": 0.12
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#dfe8e2"
+        },
+        "cornice": {
+          "out": 0.35,
+          "high": 0.3,
+          "colour": "#3f7d4a"
+        }
+      }
+    },
+    "72cf66b1": {
+      "name": "Wilkie Edge",
+      "address": "8 Wilkie Road",
+      "front": "Twelve storeys in small grey-white stone tiles with dark windows of different widths, over a tall open ground floor. The rounded south corner stands on round columns and is wrapped, like half of the Selegie Road side, in a curtain of patterned clear glass. Further north the podium has upright grey stripes and pale green glass. Its northern end on Selegie Road is a separate older house on the map's same outline: five storeys in cream-white, with stepped upright fins, thin ledges over green-framed windows and a shop below.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5991/track-info",
+        "2023-07 https://kartaview.org/details/8334265/636/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1023/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1025/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1007/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1009/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1011/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=830717661196385",
+        "2023 https://www.edgeprop.sg/amp/property-news/commercial-component-wilkie-edge-sale"
+      ],
+      "height": 40,
+      "floors": 12,
+      "design": [
+        {
+          "faces": [
+            "Selegie Road",
+            "east",
+            "south-east"
+          ],
+          "wall": "#c3c6c7",
+          "trim": "#5f676d",
+          "glass": "#3f5a6b",
+          "finish": "tiles",
+          "bay": 5.5,
+          "sections": [
+            {
+              "wide": "1/3",
+              "glass": "#b9cccf",
+              "bay": 2.4,
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "columns",
+                  "wall": "#5f676d",
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 6,
+                  "kind": "glass",
+                  "panes": [3, 2]
+                },
+                {
+                  "height": 3.2,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.8,
+                    "sill": 0.9
+                  },
+                  "glass": "#3f5a6b"
+                }
+              ]
+            },
+            {
+              "wide": "2/3",
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "columns",
+                  "wall": "#5f676d",
+                  "deep": 3
+                },
+                {
+                  "height": 3.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4,
+                    "high": 2.2,
+                    "sill": 0.6
+                  },
+                  "wall": "#8c9398"
+                },
+                {
+                  "height": 3.4,
+                  "times": 8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.6,
+                    "high": 2,
+                    "sill": 0.8
+                  },
+                  "deep": 0.3
+                }
+              ]
+            },
+            {
+              "wide": 14,
+              "wall": "#e6e1d3",
+              "trim": "#cfc8b6",
+              "glass": "#47604f",
+              "finish": "paint",
+              "bay": 3.5,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "shops"
+                },
+                {
+                  "height": 3.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [3, 3],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.15,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [3, 3],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.15,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [3, 3],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.15,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 3.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.6,
+                    "sill": 0.9
+                  },
+                  "panes": [3, 3],
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 0.15,
+                    "at": "top"
+                  }
+                },
+                {
+                  "height": 22.5,
+                  "kind": "blank",
+                  "wall": "#c3c6c7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Wilkie Road",
+            "south"
+          ],
+          "wall": "#c3c6c7",
+          "trim": "#5f676d",
+          "glass": "#5d7f97",
+          "finish": "tiles",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "openings",
+              "wall": "#6b7277",
+              "window": {
+                "wide": 5,
+                "high": 3.6,
+                "sill": 0
+              }
+            },
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 4.4,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "deep": 0.3
+            }
+          ]
+        },
+        {
+          "wall": "#c3c6c7",
+          "trim": "#5f676d",
+          "glass": "#3a4a57",
+          "finish": "tiles",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.4,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "13651e2b": {
+      "name": "Ten Square",
+      "front": "A very narrow tower about 60 metres high in silver-white panels, where cars are kept like toys on shelves. The south face is glass with a car on every level behind it and a large black screen across its middle. The sides are padded-looking white metal panels, the back an open steel lattice. At its foot are a glass office window, a grey door and a roller shutter.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5986/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5991/track-info",
+        "2023-07 https://kartaview.org/details/8334265/636/track-info",
+        "2023-07 https://kartaview.org/details/8334265/638/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "south",
+            "south-west",
+            "south-east"
+          ],
+          "wall": "#d3d6d7",
+          "trim": "#b9bdbf",
+          "glass": "#7fa3b5",
+          "finish": "metal",
+          "bay": 4,
+          "ends": [0.6, 0.6],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "shutters"
+            },
+            {
+              "height": 3.6,
+              "times": 5,
+              "kind": "glass",
+              "panes": [1, 1]
+            },
+            {
+              "height": 14,
+              "kind": "blank",
+              "wall": "#23262a"
+            },
+            {
+              "height": 3.6,
+              "times": 6,
+              "kind": "glass",
+              "panes": [1, 1]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "north-west"
+          ],
+          "wall": "#d3d6d7",
+          "trim": "#b9bdbf",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "times": 15,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.5
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "3ef76882": {
+      "name": "Block beside Selegie House",
+      "front": "An empty ten-storey slab painted dark grey. Thin upright fins and floor slabs make an even grid in front of long open corridors, and the two ends are plain wall with a low gable. The ground floor is closed with white boards, and a green wire fence goes round the lawn.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1025/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1027/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1029/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1031/track-info",
+        "2023-07 https://kartaview.org/details/8334265/641/track-info",
+        "2023-07 https://kartaview.org/details/8334265/644/track-info"
+      ],
+      "height": 32,
+      "floors": 10,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north",
+            "south"
+          ],
+          "wall": "#4e5356",
+          "trim": "#6a7073",
+          "glass": "#2b2f31",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.18,
+            "out": 0.9,
+            "colour": "#5c6164",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "wall": "#d4d3cd"
+            },
+            {
+              "height": 3.1,
+              "times": 9,
+              "kind": "openings",
+              "window": {
+                "wide": 3,
+                "high": 1.7,
+                "sill": 1.1
+              },
+              "deep": 1.4,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.18,
+                "colour": "#5c6164",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [1.30262, 103.850155],
+            [1.3028, 103.850156]
+          ],
+          "high": 1.8,
+          "colour": "#3f6b4f"
+        }
+      ]
+    },
+    "2c32b770": {
+      "front": "A long single-storey hall in off-white with a very low grey pitched roof, a small red door panel at the gable and a wire fence and hedge in front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1031/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1033/track-info"
+      ],
+      "height": 5.6,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#dcd8cd",
+          "trim": "#8b8d8a",
+          "glass": "#5b666a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.4,
+                "high": 1,
+                "sill": 1.6
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "roof": "gable",
+        "roofColour": "#7d8283"
+      }
+    },
+    "989a3fe4": {
+      "name": "Selegie Court",
+      "front": "Four tall storeys in pale pinkish beige. Two long window strips run across the top, set between plain sloping bands, and big raised letters stand on the plain band under them. The two lower storeys are dress shops with dark glass, reached by a raised brick path with short stairs.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1031/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1033/track-info",
+        "2023-07 https://kartaview.org/details/8334265/922/track-info",
+        "2017-01 https://www.mapillary.com/app/?pKey=1199595767136413"
+      ],
+      "height": 16,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e0bfa8",
+          "trim": "#c9a78f",
+          "glass": "#33474d",
+          "bay": 5.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#c99c80"
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.4
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.2,
+                "sill": 2.4
+              },
+              "deep": 0.35,
+              "sign": 1
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.2,
+                "sill": 1.8
+              },
+              "deep": 0.35
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.6
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ff0ddde0": {
+      "name": "Hotel 81 Selegie",
+      "front": "A row of old two-storey shophouses painted sky blue: square columns on wide feet, a five-foot way with a black and white tile pattern on its back wall, pairs of white shutters above and a thin edge of red-brown tiles. An eight-storey pale blue block with small windows rises about eight metres behind the old front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1033/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1035/track-info",
+        "2023-07 https://kartaview.org/details/8334265/922/track-info"
+      ],
+      "height": 26,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Selegie Road",
+            "east"
+          ],
+          "wall": "#7fa9cf",
+          "trim": "#6f98be",
+          "glass": "#dfe3e2",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [2, 1],
+              "deep": 0.12,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.3,
+                "colour": "#8f4a37",
+                "at": "top"
+              }
+            },
+            {
+              "height": 3,
+              "times": 6,
+              "kind": "holes",
+              "wall": "#c3dbe6",
+              "glass": "#4f6a77",
+              "window": {
+                "wide": 1.1,
+                "high": 0.9,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      },
+      "look": {
+        "roof": "flat"
+      },
+      "tower": {
+        "from": 8.1,
+        "back": {
+          "Selegie Road": 8
+        }
+      }
+    }
+  }
+}

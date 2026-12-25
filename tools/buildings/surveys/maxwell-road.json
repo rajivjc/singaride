@@ -1,0 +1,964 @@
+{
+  "street": "Maxwell Road",
+  "notes": [
+    "A wide road with a planted middle strip. Large spreading trees stand in front of the former police barracks on the south-west side.",
+    "The planting along the north-east side is dense: clipped hedges, purple and yellow leaves, and flowering beds in low walls of small beige tiles in front of the ministry.",
+    "A glass footbridge joins the two Maxwell Chambers buildings high above Wallich Street. It is not drawn.",
+    "The large site between Anson Road and Shenton Way was behind a plain grey hoarding in July 2023. The tower planned there stands in the app already and is left as it is.",
+    "A hedge with red flowers runs down the middle at the east end.",
+    "The food centre has its own model."
+  ],
+  "buildings": {
+    "ece8fecb": {
+      "name": "The URA Centre, front building",
+      "address": "45 Maxwell Road",
+      "front": "A long, gently curved wing in grey granite. Behind square stone piers lies an open covered walk with display windows. Above it, tiers of green glass sit behind close horizontal metal slats, under a thin open metal roof edge. The southern end is plain granite with one large window.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/673/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2045/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2048/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2054/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2057/track-info"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Maxwell Road",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#a5a9a9",
+          "trim": "#c3c8c8",
+          "glass": "#3f756e",
+          "finish": "stone",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.9,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 2.9,
+                "sill": 0.5
+              },
+              "panes": [2, 1],
+              "glass": "#3f756e",
+              "ledge": {
+                "out": 0.45,
+                "high": 0.12,
+                "colour": "#c9cecd",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.9,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#a5a9a9",
+          "trim": "#8f9393",
+          "glass": "#3f756e",
+          "finish": "stone",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.9,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.2,
+                "sill": 1.3
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 1.4,
+          "high": 0.25,
+          "colour": "#c3c8c8"
+        }
+      }
+    },
+    "97fcba51": {
+      "name": "The URA Centre, tower",
+      "front": "A long office slab in pale grey stone with a small square window in every bay on every floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/1989/track-info",
+        "2023-07 https://kartaview.org/details/8358329/1994/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2057/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b9bcba",
+          "trim": "#a2a5a4",
+          "glass": "#39474c",
+          "floors": [
+            {
+              "height": 6,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.3,
+              "times": 17,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [2, 1]
+            }
+          ],
+          "bay": 4.2,
+          "finish": "stone"
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    },
+    "3f6ce150": {
+      "name": "Ministry of National Development building",
+      "front": "A wide office slab of about twenty storeys: bands of blue glass behind dark sunshades between thin white uprights, with plain white panels at both ends. It stands on three lower storeys in white panels with a few small square windows, over an open floor behind white columns and planted terraces. Broad steps lead up to a deep white canopy in the middle.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/2054/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2057/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2060/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2062/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2065/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2067/track-info"
+      ],
+      "tower": {
+        "from": 12,
+        "back": {
+          "Maxwell Road": 7
+        }
+      },
+      "design": [
+        {
+          "faces": [
+            "Maxwell Road",
+            "south-west"
+          ],
+          "wall": "#d9dcdb",
+          "trim": "#c4c8c8",
+          "finish": "metal",
+          "glass": "#2f4f7d",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "columns",
+              "bay": 6
+            },
+            {
+              "height": 5.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.3,
+                "sill": 2
+              },
+              "bay": 9
+            },
+            {
+              "height": 3.3,
+              "times": 18,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "ledge": {
+                "out": 0.5,
+                "high": 0.15,
+                "colour": "#2b3038",
+                "at": "top"
+              }
+            }
+          ],
+          "ends": [5, 5],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.5,
+            "colour": "#dfe2e1",
+            "every": 2
+          }
+        },
+        {
+          "faces": [
+            "north-east"
+          ],
+          "wall": "#d9dcdb",
+          "trim": "#c4c8c8",
+          "finish": "metal",
+          "glass": "#2f4f7d",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "blank"
+            },
+            {
+              "height": 5.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.3,
+                "sill": 2
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 18,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.7
+              }
+            }
+          ],
+          "ends": [5, 5]
+        },
+        {
+          "wall": "#d9dcdb",
+          "trim": "#c4c8c8",
+          "finish": "metal",
+          "glass": "#2f4f7d",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "blank"
+            },
+            {
+              "height": 5.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.3,
+              "times": 18,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.5
+        }
+      }
+    },
+    "3bb6d5e3": {
+      "name": "Maxwell Chambers Suites",
+      "address": "28 Maxwell Road",
+      "front": "A long white police barracks of the 1920s, now offices: four storeys in smooth white plaster with grooved piers, and dark brown window frames with side shutters in every bay. The top storey sits above a strong ledge. Wider bays with doors stand at intervals under raised, weathered roof pieces.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/2057/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2060/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2062/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2065/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2067/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2069/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2075/track-info"
+      ],
+      "height": 16.5,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#eeede7",
+          "trim": "#5d544c",
+          "glass": "#3d4649",
+          "bay": 4.6,
+          "ribs": {
+            "wide": 1.3,
+            "out": 0.18,
+            "colour": "#e9e8e1"
+          },
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.8,
+                "high": 2.4,
+                "sill": 1
+              },
+              "panes": [3, 3],
+              "shutters": "#5d544c"
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2,
+                "sill": 1
+              },
+              "panes": [3, 3],
+              "shutters": "#5d544c"
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.5,
+                "sill": 1.2
+              },
+              "panes": [3, 2],
+              "shutters": "#5d544c",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.4,
+                "colour": "#dcdad2",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.35,
+          "colour": "#dcdad2"
+        }
+      }
+    },
+    "a8ea277f": {
+      "name": "Maxwell Chambers",
+      "address": "32 Maxwell Road",
+      "front": "The former customs house in clean white: three storeys of dark steel windows between grooved piers, with a round ornament between the storeys, over deep square openings at the street. A low band of glass runs along the roof edge. The southern corner is round, under a small white dome.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/2075/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2077/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2078/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2082/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2085/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2088/track-info"
+      ],
+      "height": 18,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e9e8e2",
+          "trim": "#4c4a48",
+          "glass": "#3b4447",
+          "bay": 4.8,
+          "ribs": {
+            "wide": 1.4,
+            "out": 0.2,
+            "colour": "#e9e8e2"
+          },
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "trim": "#e9e8e2"
+            },
+            {
+              "height": 4.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.7,
+                "high": 2.6,
+                "sill": 1
+              },
+              "panes": [4, 3],
+              "deep": 0.25
+            },
+            {
+              "height": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 1.1
+              },
+              "glass": "#6f8a92",
+              "trim": "#e9e8e2",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.4,
+                "colour": "#dfded7",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 0.4
+        }
+      }
+    },
+    "f7920f88": {
+      "name": "Airview Building",
+      "front": "Four storeys and an attic in pale grey plaster over a covered walk of wide flat arches on stone feet. Every window has a pair of dusty red shutters. The windows get smaller towards the top, under a dark overhanging tiled roof. The corner on Peck Seah Street is cut back, with small balconies one above the other.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/673/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2045/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2048/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2054/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2057/track-info"
+      ],
+      "height": 21,
+      "floors": 5,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "roofColour": "#6d4a3e"
+      },
+      "design": [
+        {
+          "wall": "#d3d0ca",
+          "trim": "#c9c2b6",
+          "glass": "#4a4f50",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "arcade"
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.3,
+                "sill": 0.8
+              },
+              "panes": [4, 2],
+              "shutters": "#b8605a"
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [4, 2],
+              "shutters": "#b8605a",
+              "arch": true
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [4, 1],
+              "shutters": "#b8605a"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.3
+        },
+        "cornice": {
+          "out": 1.6,
+          "high": 0.45,
+          "colour": "#6d4a3e"
+        }
+      }
+    },
+    "4866120a": {
+      "name": "Nanyang Khek Community Guild",
+      "front": "Five storeys in beige stone with tall pairs of windows between square piers.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/2054/track-info"
+      ],
+      "height": 18,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#d6c6ac",
+          "trim": "#c2b194",
+          "glass": "#4a5254",
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2,
+                "sill": 0.8
+              },
+              "panes": [2, 2],
+              "deep": 0.3
+            }
+          ],
+          "bay": 3,
+          "finish": "stone"
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    },
+    "4c33b47b": {
+      "name": "Maxwell Reserve",
+      "address": "2 Cook Street",
+      "front": "A hotel in a row of old houses of the 1920s: four storeys in white plaster and red brick with small balconies, round-headed windows and carved mouldings, under a red tiled roof with dormer windows. The northern end was behind netting in the photos of 2023.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/1994/track-info",
+        "2023-07 https://kartaview.org/details/8358329/673/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2045/track-info"
+      ],
+      "height": 20,
+      "floors": 4,
+      "look": {
+        "roof": "flat",
+        "roofColour": "#a8583f"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-west"
+          ],
+          "wall": "#a9705c",
+          "trim": "#e6e2d8",
+          "glass": "#4a5456",
+          "finish": "brick",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "wall": "#e6e2d8",
+              "finish": "paint"
+            },
+            {
+              "height": 3.9,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [2, 3],
+              "arch": true,
+              "ledge": {
+                "out": 0.25,
+                "high": 0.3,
+                "at": "top"
+              }
+            }
+          ],
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.2,
+            "colour": "#e6e2d8"
+          }
+        },
+        {
+          "wall": "#e6e2d8",
+          "trim": "#d6cfc0",
+          "glass": "#4a5456",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns"
+            },
+            {
+              "height": 3.9,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 2.3,
+                "sill": 0.7
+              },
+              "panes": [2, 3],
+              "ledge": {
+                "out": 0.45,
+                "high": 0.2,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "band": {
+          "high": 1.3,
+          "colour": "#a8583f"
+        },
+        "cornice": {
+          "out": 0.9,
+          "high": 0.4,
+          "colour": "#dcd7cb"
+        }
+      }
+    },
+    "323d668f": {
+      "name": "TMW Maxwell, flats",
+      "front": "A block of flats of twenty storeys with planted balconies one above the other, stepping in and out. It was a building site in the photos of 2023, so its look follows what was announced.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "guess",
+        "front": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/673/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2045/track-info",
+        "2024 https://www.edgeprop.sg/property-news/tmw-maxwell-sweeps-four-awards-flexible-design-concepts-modern-urbanites"
+      ],
+      "design": [
+        {
+          "wall": "#d2cec4",
+          "trim": "#8f7a63",
+          "glass": "#4c5a5e",
+          "floors": [
+            {
+              "height": 4,
+              "times": 3,
+              "kind": "glass",
+              "panes": [2, 1]
+            },
+            {
+              "height": 3.4,
+              "times": 17,
+              "kind": "balconies"
+            }
+          ],
+          "bay": 11
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    },
+    "8eb5cf3f": {
+      "name": "TMW Maxwell, shops",
+      "front": "Three storeys of shops in glass with terraces. It was a building site in the photos of 2023, so its look is a guess.",
+      "known": {
+        "height": "guess",
+        "storeys": "text",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/673/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2045/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#cfc9bd",
+          "trim": "#8f7a63",
+          "glass": "#4c5a5e",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "glass",
+              "panes": [2, 1],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "colour": "#cfc9bd",
+                "at": "top"
+              }
+            }
+          ],
+          "bay": 4.5
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    },
+    "a114a412": {
+      "name": "CapitaSky, lower floors",
+      "front": "A glass box of six storeys at the corner of Robinson Road: blue-green glass in large sheets with thin dark uprights, over a dark set-back ground floor. The long side has dark metal piers.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/2090/track-info",
+        "2023-07 https://kartaview.org/details/8358329/2096/track-info",
+        "2023-07 https://kartaview.org/details/8358329/1734/track-info",
+        "2023-07 https://kartaview.org/details/8358329/1728/track-info"
+      ],
+      "height": 27,
+      "floors": 6,
+      "design": [
+        {
+          "faces": [
+            "Maxwell Road",
+            "south-west",
+            "south"
+          ],
+          "wall": "#3b4244",
+          "trim": "#23282a",
+          "glass": "#5f8f92",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 6,
+              "kind": "lobby"
+            },
+            {
+              "height": 4.2,
+              "times": 5,
+              "kind": "glass",
+              "panes": [2, 1]
+            }
+          ]
+        },
+        {
+          "wall": "#3d4042",
+          "trim": "#26292b",
+          "glass": "#4d6a72",
+          "finish": "metal",
+          "bay": 4,
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.4,
+            "colour": "#4a4d50"
+          },
+          "floors": [
+            {
+              "height": 6,
+              "kind": "lobby"
+            },
+            {
+              "height": 4.2,
+              "times": 5,
+              "kind": "glass",
+              "panes": [2, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#2b2f31"
+        }
+      }
+    },
+    "18802fac": {
+      "name": "Downtown Gallery",
+      "front": "A shopping building of five storeys in clear grey glass sheets with thin dark frames, and shops in the dark ground floor. Fine grey mesh hangs in front of the long sides, and trees grow on the roof. The map has it 39 metres high, which the photos rule out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8358329/1728/track-info",
+        "2023-07 https://kartaview.org/details/8358329/1725/track-info",
+        "2023-07 https://kartaview.org/details/8358329/1723/track-info"
+      ],
+      "height": 24,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#565c5d",
+          "trim": "#2c3132",
+          "glass": "#7d8a8a",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "wall": "#33383a"
+            },
+            {
+              "height": 4.75,
+              "times": 4,
+              "kind": "glass",
+              "panes": [2, 1],
+              "ledge": {
+                "out": 0.15,
+                "high": 0.2,
+                "colour": "#33383a",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.1,
+          "colour": "#6e7576"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+import { DISTRICTS, type District } from './list.ts';
+
+/**
+ * One glazed tile for each district, painted here rather than downloaded. All are the
+ * same on their four sides, as the tiles on Peranakan shophouses are, so that a wall
+ * of them makes a pattern of its own.
+ */
+export const CELL = 256;
+/** Tiles across and down the sheet. */
+export const SHEET = { across: 4, down: 2 } as const;
+
+const ORDER = Object.keys(DISTRICTS) as District[];
+/** Where a district's tile is on the sheet, counted from the top left. */
+export const cellOf = (district: District): { across: number; down: number } => {
+  const i = ORDER.indexOf(district);
+  return { across: i % SHEET.across, down: Math.floor(i / SHEET.across) };
+};
+
+type Pen = CanvasRenderingContext2D;
+const CREAM = '#f3ead6';
+
+/** Draws the same thing `times` round the middle, starting `offset` turns of a step in. */
+function round(c: Pen, times: number, draw: () => void, offset = 0): void {
+  for (let i = 0; i < times; i++) {
+    c.save();
+    c.rotate(((i + offset) / times) * Math.PI * 2);
+    draw();
+    c.restore();
+  }
+}
+
+/** Draws the same thing at each corner, facing the middle. */
+function corners(c: Pen, draw: () => void): void {
+  round(c, 4, () => {
+    c.translate(-128, -128);
+    draw();
+  });
+}
+
+function fill(c: Pen, colour: string, path: () => void): void {
+  c.beginPath();
+  path();
+  c.fillStyle = colour;
+  c.fill();
+}
+
+const disc = (c: Pen, colour: string, r: number, x = 0, y = 0): void => fill(c, colour, () => c.arc(x, y, r, 0, Math.PI * 2));
+
+/** A petal from `from` to `to` above the middle. `belly` is how far up it is widest. */
+function petal(c: Pen, colour: string, from: number, to: number, width: number, belly = 0.5): void {
+  const at = -(from + (to - from) * belly);
+  fill(c, colour, () => {
+    c.moveTo(0, -from);
+    c.bezierCurveTo(-width, at + (to - from) * 0.12, -width * 0.8, at - (to - from) * 0.22, 0, -to);
+    c.bezierCurveTo(width * 0.8, at - (to - from) * 0.22, width, at + (to - from) * 0.12, 0, -from);
+  });
+}
+
+function star(c: Pen, colour: string, points: number, outer: number, inner: number, turn = 0): void {
+  fill(c, colour, () => {
+    for (let i = 0; i < points * 2; i++) {
+      const a = (i / (points * 2)) * Math.PI * 2 + turn;
+      const r = i % 2 ? inner : outer;
+      c.lineTo(Math.sin(a) * r, -Math.cos(a) * r);
+    }
+  });
+}
+
+const PAINT: Record<District, (c: Pen) => void> = {
+  /** Waves, with a lotus for the museum on the water. */
+  bay(c) {
+    corners(c, () => ['#1c5f96', CREAM, '#3f8fbd', CREAM, '#1c5f96'].forEach((colour, i) => disc(c, colour, 88 - i * 17)));
+    round(c, 4, () => petal(c, '#3f8fbd', 8, 118, 30, 0.45));
+    round(c, 8, () => petal(c, '#1c5f96', 6, 74, 21), 0.5);
+    round(c, 8, () => petal(c, '#f0a6ae', 6, 60, 17));
+    disc(c, '#f2bd42', 13);
+  },
+  /** Leaves and an orchid. */
+  gardens(c) {
+    corners(c, () => {
+      disc(c, '#2d6e4c', 60);
+      disc(c, CREAM, 45);
+      disc(c, '#8ab661', 32);
+    });
+    round(c, 4, () => {
+      petal(c, '#2d6e4c', 20, 126, 32);
+      petal(c, '#8ab661', 34, 112, 15);
+    });
+    round(c, 5, () => petal(c, '#b0478f', 4, 74, 34, 0.6));
+    round(c, 5, () => petal(c, '#dd8fc2', 8, 58, 17, 0.6));
+    disc(c, '#7c2563', 15);
+    disc(c, '#f2bd42', 8);
+  },
+  /** The floors of the old town halls. */
+  civic(c) {
+    c.fillStyle = '#d3a45c';
+    c.fillRect(-128, -128, 256, 256);
+    corners(c, () => {
+      fill(c, '#263a5c', () => { c.moveTo(0, 0); c.lineTo(86, 0); c.lineTo(0, 86); });
+      fill(c, CREAM, () => { c.moveTo(0, 0); c.lineTo(52, 0); c.lineTo(0, 52); });
+    });
+    star(c, '#263a5c', 8, 112, 62);
+    star(c, CREAM, 8, 90, 52);
+    star(c, '#a5472f', 8, 72, 40);
+    round(c, 8, () => petal(c, CREAM, 10, 52, 11));
+    disc(c, '#263a5c', 13);
+  },
+  /** Old brick, white plaster and the green of the hill. */
+  hill(c) {
+    corners(c, () => ['#a63d2c', CREAM, '#a63d2c', CREAM, '#44703c'].forEach((colour, i) => disc(c, colour, 96 - i * 17)));
+    round(c, 4, () => petal(c, '#44703c', 10, 122, 25));
+    round(c, 4, () => petal(c, '#a63d2c', 8, 86, 36), 0.5);
+    round(c, 4, () => petal(c, '#e2a13c', 14, 66, 17), 0.5);
+    disc(c, CREAM, 19);
+    disc(c, '#44703c', 11);
+  },
+  /** Eight-pointed stars. */
+  glam(c) {
+    c.fillStyle = '#0d7f7c';
+    c.fillRect(-128, -128, 256, 256);
+    corners(c, () => {
+      star(c, '#e3ab35', 8, 74, 53, Math.PI / 8);
+      star(c, '#123f5e', 8, 56, 40, Math.PI / 8);
+      star(c, CREAM, 8, 34, 15, Math.PI / 8);
+    });
+    star(c, CREAM, 8, 106, 78, Math.PI / 8);
+    star(c, '#123f5e', 8, 95, 70, Math.PI / 8);
+    star(c, '#e3ab35', 8, 74, 36, Math.PI / 8);
+    star(c, '#0d7f7c', 8, 50, 25, Math.PI / 8);
+    star(c, CREAM, 8, 27, 12, Math.PI / 8);
+  },
+  /** The scales of a carp. */
+  river(c) {
+    const scale = (x: number, y: number, warm: boolean): void => {
+      ['#174f57', CREAM, warm ? '#dd6b35' : '#3b8f95', warm ? '#f0a650' : '#8cc4c1'].forEach((colour, i) => disc(c, colour, [32, 28, 24, 13][i]!, x, y));
+    };
+    for (let row = 9; row >= -1; row--) {
+      for (let i = -1; i <= 5; i++) scale(-128 + i * 64 + (row % 2 ? 32 : 0), -128 + row * 32, (i * 3 + row) % 4 === 0);
+    }
+  },
+  /** Sunbursts, from the office buildings of the 1930s. */
+  downtown(c) {
+    corners(c, () => {
+      disc(c, '#2a3138', 124);
+      disc(c, '#d8a23a', 114);
+      for (let i = 0; i < 7; i++) {
+        fill(c, i % 2 ? CREAM : '#2a3138', () => {
+          c.moveTo(0, 0);
+          c.arc(0, 0, 104, (i / 14) * Math.PI, ((i + 1) / 14) * Math.PI);
+        });
+      }
+      disc(c, '#d8a23a', 44);
+      disc(c, '#8f3226', 32);
+    });
+    star(c, '#8f3226', 4, 46, 13);
+    star(c, '#d8a23a', 4, 26, 8);
+  },
+  /** A peony. */
+  chinatown(c) {
+    corners(c, () => {
+      disc(c, '#3f8f86', 58);
+      disc(c, CREAM, 47);
+      disc(c, '#d9566b', 34);
+      disc(c, '#f2bd42', 13);
+    });
+    round(c, 4, () => petal(c, '#3f8f86', 40, 126, 24));
+    round(c, 8, () => petal(c, '#b52a3e', 8, 86, 32, 0.62), 0.5);
+    round(c, 8, () => petal(c, '#e57787', 8, 68, 23, 0.6));
+    round(c, 6, () => petal(c, '#f7c4c6', 4, 42, 15, 0.6));
+    disc(c, '#f2bd42', 11);
+  },
+};
+
+/** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
+const BAND: Record<District, string> = {
+  bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
+  glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438',
+};
+const BAND_WIDE = 17;
+
+/** Paints every district's tile on one sheet. */
+export function paintSheet(): HTMLCanvasElement {
+  const canvas = document.createElement('canvas');
+  canvas.width = CELL * SHEET.across;
+  canvas.height = CELL * SHEET.down;
+  const c = canvas.getContext('2d')!;
+  for (const district of ORDER) {
+    const { across, down } = cellOf(district);
+    c.save();
+    c.translate(across * CELL, down * CELL);
+    c.beginPath();
+    c.rect(0, 0, CELL, CELL);
+    c.clip();
+    c.fillStyle = CREAM;
+    c.fillRect(0, 0, CELL, CELL);
+    c.translate(CELL / 2, CELL / 2);
+    c.scale(CELL / 256, CELL / 256);
+    c.save();
+    // The pattern keeps its whole shape inside the band.
+    c.scale(1 - BAND_WIDE / 128, 1 - BAND_WIDE / 128);
+    c.beginPath();
+    c.rect(-128, -128, 256, 256);
+    c.clip();
+    PAINT[district](c);
+    c.restore();
+    c.strokeStyle = BAND[district];
+    c.lineWidth = BAND_WIDE * 2;
+    c.strokeRect(-128, -128, 256, 256);
+    // Glaze gathers a little darker at the edge.
+    const edge = c.createRadialGradient(0, 0, 90, 0, 0, 185);
+    edge.addColorStop(0, '#50300000');
+    edge.addColorStop(1, '#50300055');
+    c.fillStyle = edge;
+    c.fillRect(-128, -128, 256, 256);
+    c.restore();
+  }
+  return canvas;
+}

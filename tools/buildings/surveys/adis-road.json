@@ -1,0 +1,2007 @@
+{
+  "street": "Adis Road",
+  "notes": [
+    "The real road goes down a hill round one long bend. Here it is flat.",
+    "Two lanes. A strip of grass 2 to 3 m wide with young trees every 6 to 8 m on the inner side, and a closer row of taller ones on the outer side.",
+    "The steel crash barrier and the green railing by the slope behind Sophia Crest are not drawn."
+  ],
+  "buildings": {
+    "bafce12d": {
+      "front": "One of three white blocks with pale green windows, tall panels of dark brown slats between them, white air-conditioner ledges and a thin roof slab that reaches far out. Pale grey garden wall with fine lines in it and openings full of palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333",
+        "2023-07 https://kartaview.org/details/8334233/5334",
+        "2023-07 https://kartaview.org/details/8334233/5336",
+        "2023-07 https://kartaview.org/details/8334233/5338"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dad8d1",
+          "trim": "#e2e0d9",
+          "glass": "#8bb5a8",
+          "sections": [
+            {
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "wall": "#dad8d1",
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 3.4,
+              "out": 0.7,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.7
+        },
+        "cornice": {
+          "out": 1.1,
+          "high": 0.3,
+          "colour": "#c4c1b8"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301811,
+              103.847412
+            ],
+            [
+              1.301728,
+              103.847516
+            ],
+            [
+              1.301656,
+              103.847605
+            ],
+            [
+              1.301596,
+              103.847683
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#cfcfca",
+          "metal": "#3a3f3d",
+          "slots": {
+            "every": 5,
+            "wide": 1.7
+          },
+          "low": 0.5,
+          "gates": [
+            {
+              "at": 32.4,
+              "wide": 1.6,
+              "leaf": "solid",
+              "colour": "#8b8f90"
+            }
+          ]
+        }
+      ]
+    },
+    "4fb37e18": {
+      "front": "One of three white blocks with pale green windows, tall panels of dark brown slats between them, white air-conditioner ledges and a thin roof slab that reaches far out. Pale grey garden wall with fine lines in it and openings full of palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333",
+        "2023-07 https://kartaview.org/details/8334233/5334",
+        "2023-07 https://kartaview.org/details/8334233/5336",
+        "2023-07 https://kartaview.org/details/8334233/5338"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dad8d1",
+          "trim": "#e2e0d9",
+          "glass": "#8bb5a8",
+          "sections": [
+            {
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "wall": "#dad8d1",
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 3.4,
+              "out": 0.7,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.7
+        },
+        "cornice": {
+          "out": 1.1,
+          "high": 0.3,
+          "colour": "#c4c1b8"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301516,
+              103.847781
+            ],
+            [
+              1.301471,
+              103.847839
+            ],
+            [
+              1.301428,
+              103.847893
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#766b66"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301428,
+              103.847893
+            ],
+            [
+              1.301397,
+              103.847931
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#cfcfca",
+          "metal": "#3a3f3d",
+          "slots": {
+            "every": 5,
+            "wide": 1.7
+          },
+          "low": 0.5
+        }
+      ]
+    },
+    "19b5a948": {
+      "front": "One of three white blocks with pale green windows, tall panels of dark brown slats between them, white air-conditioner ledges and a thin roof slab that reaches far out. Pale grey garden wall with fine lines in it and openings full of palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333",
+        "2023-07 https://kartaview.org/details/8334233/5334",
+        "2023-07 https://kartaview.org/details/8334233/5336",
+        "2023-07 https://kartaview.org/details/8334233/5338"
+      ],
+      "height": 25.5,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dad8d1",
+          "trim": "#e2e0d9",
+          "glass": "#8bb5a8",
+          "sections": [
+            {
+              "bay": 3.4,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "wall": "#dad8d1",
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 3.4,
+              "out": 0.7,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.9,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.35,
+                    "high": 0.16,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "floors": [
+                {
+                  "height": 4.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.55,
+                  "times": 6,
+                  "kind": "louvres",
+                  "trim": "#5f463b",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.7
+        },
+        "cornice": {
+          "out": 1.1,
+          "high": 0.3,
+          "colour": "#c4c1b8"
+        }
+      }
+    },
+    "a0705c74": {
+      "name": "Liv on Sophia",
+      "front": "Six storeys round the bend with rows of white balconies and glass rails between narrow dark fins, a thin dark roof line that curves over, and end walls in dark aubergine. An aubergine wall with grey railings in its gaps.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5327",
+        "2023-07 https://kartaview.org/details/8334233/5329",
+        "2023-07 https://kartaview.org/details/8334233/5331",
+        "2023-07 https://kartaview.org/details/8334233/5333"
+      ],
+      "height": 21.5,
+      "floors": 6,
+      "sides": "plain",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "Adis Road"
+          ],
+          "wall": "#d8d6cf",
+          "trim": "#5a5257",
+          "glass": "#3f4c52",
+          "sections": [
+            {
+              "wide": 3.4,
+              "wall": "#d8d6cf",
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.6,
+                    "sill": 0.4
+                  },
+                  "panes": [
+                    2,
+                    2
+                  ],
+                  "trim": "#33373a"
+                }
+              ]
+            },
+            {
+              "bay": 4.6,
+              "ribs": {
+                "wide": 0.3,
+                "out": 0.9,
+                "colour": "#54424a"
+              },
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.6,
+                  "times": 5,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.1,
+                    "high": 2.8
+                  },
+                  "deep": 0.8,
+                  "ledge": {
+                    "out": 0.8
+                  },
+                  "trim": "#bfc3c3",
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "wall": "#54424a",
+              "floors": [
+                {
+                  "height": 3.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.6,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "south",
+            "south-east"
+          ],
+          "wall": "#54424a",
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "times": 5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.0,
+          "high": 0.25,
+          "colour": "#5a5257"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301301,
+              103.848013
+            ],
+            [
+              1.301245,
+              103.848083
+            ],
+            [
+              1.301182,
+              103.848141
+            ],
+            [
+              1.301117,
+              103.848188
+            ],
+            [
+              1.301055,
+              103.848216
+            ]
+          ],
+          "high": 2.0,
+          "colour": "#54424a",
+          "metal": "#8b9093",
+          "slots": {
+            "every": 4.6,
+            "wide": 1.6
+          },
+          "low": 0.3
+        }
+      ]
+    },
+    "32498196": {
+      "front": "Long low blocks round a garden: bands of burnt orange at every floor, dark blue-grey glass between them, and a thin blue-grey roof that bends with the road and reaches far out. From the road they show only above a thick belt of palms and a slate-blue slatted fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5313",
+        "2023-07 https://kartaview.org/details/8334233/5315",
+        "2023-07 https://kartaview.org/details/8334233/5317",
+        "2023-07 https://kartaview.org/details/8334233/5319",
+        "2023-07 https://kartaview.org/details/8334233/5321",
+        "2023-07 https://kartaview.org/details/8334233/5323",
+        "2023-07 https://kartaview.org/details/8334233/5325",
+        "2023-07 https://kartaview.org/details/8334233/5327"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b9663c",
+          "trim": "#8f979c",
+          "glass": "#36424f",
+          "bay": 5.4,
+          "sections": [
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            },
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.45,
+          "colour": "#565f6b"
+        }
+      },
+      "edge": [
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.301031,
+              103.84823
+            ],
+            [
+              1.30093,
+              103.848264
+            ],
+            [
+              1.300805,
+              103.848288
+            ],
+            [
+              1.300709,
+              103.848294
+            ],
+            [
+              1.300627,
+              103.848286
+            ],
+            [
+              1.300562,
+              103.848272
+            ],
+            [
+              1.300458,
+              103.848235
+            ],
+            [
+              1.300334,
+              103.848161
+            ],
+            [
+              1.300261,
+              103.848092
+            ],
+            [
+              1.300192,
+              103.848007
+            ],
+            [
+              1.300144,
+              103.847922
+            ],
+            [
+              1.300114,
+              103.84783
+            ],
+            [
+              1.300075,
+              103.847656
+            ],
+            [
+              1.30004,
+              103.847501
+            ],
+            [
+              1.300031,
+              103.847436
+            ],
+            [
+              1.300041,
+              103.847372
+            ],
+            [
+              1.300069,
+              103.847315
+            ],
+            [
+              1.300112,
+              103.847266
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#59636f",
+          "metal": "#76828f",
+          "low": 0.55
+        }
+      ]
+    },
+    "f5824319": {
+      "front": "Long low blocks round a garden: bands of burnt orange at every floor, dark blue-grey glass between them, and a thin blue-grey roof that bends with the road and reaches far out. From the road they show only above a thick belt of palms and a slate-blue slatted fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5313",
+        "2023-07 https://kartaview.org/details/8334233/5315",
+        "2023-07 https://kartaview.org/details/8334233/5317",
+        "2023-07 https://kartaview.org/details/8334233/5319",
+        "2023-07 https://kartaview.org/details/8334233/5321",
+        "2023-07 https://kartaview.org/details/8334233/5323",
+        "2023-07 https://kartaview.org/details/8334233/5325",
+        "2023-07 https://kartaview.org/details/8334233/5327"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b9663c",
+          "trim": "#8f979c",
+          "glass": "#36424f",
+          "bay": 5.4,
+          "sections": [
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            },
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.45,
+          "colour": "#565f6b"
+        }
+      }
+    },
+    "71eb655f": {
+      "front": "Long low blocks round a garden: bands of burnt orange at every floor, dark blue-grey glass between them, and a thin blue-grey roof that bends with the road and reaches far out. From the road they show only above a thick belt of palms and a slate-blue slatted fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5313",
+        "2023-07 https://kartaview.org/details/8334233/5315",
+        "2023-07 https://kartaview.org/details/8334233/5317",
+        "2023-07 https://kartaview.org/details/8334233/5319",
+        "2023-07 https://kartaview.org/details/8334233/5321",
+        "2023-07 https://kartaview.org/details/8334233/5323",
+        "2023-07 https://kartaview.org/details/8334233/5325",
+        "2023-07 https://kartaview.org/details/8334233/5327"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b9663c",
+          "trim": "#8f979c",
+          "glass": "#36424f",
+          "bay": 5.4,
+          "sections": [
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            },
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.45,
+          "colour": "#565f6b"
+        }
+      }
+    },
+    "f498d3f3": {
+      "front": "Long low blocks round a garden: bands of burnt orange at every floor, dark blue-grey glass between them, and a thin blue-grey roof that bends with the road and reaches far out. From the road they show only above a thick belt of palms and a slate-blue slatted fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5313",
+        "2023-07 https://kartaview.org/details/8334233/5315",
+        "2023-07 https://kartaview.org/details/8334233/5317",
+        "2023-07 https://kartaview.org/details/8334233/5319",
+        "2023-07 https://kartaview.org/details/8334233/5321",
+        "2023-07 https://kartaview.org/details/8334233/5323",
+        "2023-07 https://kartaview.org/details/8334233/5325",
+        "2023-07 https://kartaview.org/details/8334233/5327"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b9663c",
+          "trim": "#8f979c",
+          "glass": "#36424f",
+          "bay": 5.4,
+          "sections": [
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            },
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.45,
+          "colour": "#565f6b"
+        }
+      }
+    },
+    "c4490020": {
+      "name": "Sophia Residence",
+      "front": "A long, low curve of white floors behind thin white sun slats and balconies, cut by narrow grey stair towers, with a thin roof line. A white wall of panels with dark barred gaps runs the whole length, and a close row of young trees hides much of it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5319",
+        "2023-07 https://kartaview.org/details/8334233/5321",
+        "2023-07 https://kartaview.org/details/8334233/5323",
+        "2023-07 https://kartaview.org/details/8334233/5325",
+        "2023-07 https://kartaview.org/details/8334233/5327",
+        "2023-07 https://kartaview.org/details/8334233/5329",
+        "2023-07 https://kartaview.org/details/8334233/5331"
+      ],
+      "height": 17.6,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#dcdad3",
+          "trim": "#dcdad3",
+          "glass": "#4d5a5f",
+          "sections": [
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.0,
+                    "high": 2.7
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.0,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.12
+                  },
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.0,
+                    "high": 2.7
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.0,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.12
+                  },
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.0,
+                    "high": 2.7
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.0,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.12
+                  },
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.2,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.0,
+                    "high": 2.7
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.0,
+                    "sill": 0.5
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.12
+                  },
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": 3.2,
+              "wall": "#85888b",
+              "finish": "metal",
+              "rise": 0.8,
+              "out": 0.5,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "louvres",
+                  "trim": "#9b9ea1",
+                  "window": {
+                    "high": 3.1,
+                    "sill": 0.15
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/9",
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 3.0,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 2.3,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 4.0,
+                    "high": 2.7
+                  },
+                  "ledge": {
+                    "out": 0.9
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.7
+        },
+        "cornice": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#b9bcbb"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.301357,
+              103.848273
+            ],
+            [
+              1.301308,
+              103.848315
+            ],
+            [
+              1.301236,
+              103.848366
+            ],
+            [
+              1.301146,
+              103.848409
+            ],
+            [
+              1.301041,
+              103.848436
+            ],
+            [
+              1.300896,
+              103.84845
+            ],
+            [
+              1.300715,
+              103.848459
+            ],
+            [
+              1.300616,
+              103.84845
+            ],
+            [
+              1.300516,
+              103.848429
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#dcdad3",
+          "metal": "#3d4346",
+          "slots": {
+            "every": 3.2,
+            "wide": 1.0
+          },
+          "low": 0.25
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.300184,
+              103.848242
+            ],
+            [
+              1.300143,
+              103.848208
+            ],
+            [
+              1.300055,
+              103.84811
+            ],
+            [
+              1.3,
+              103.84801
+            ],
+            [
+              1.299972,
+              103.847935
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#dcdad3",
+          "metal": "#3d4346",
+          "slots": {
+            "every": 3.2,
+            "wide": 1.0
+          },
+          "low": 0.25
+        }
+      ]
+    }
+  }
+}

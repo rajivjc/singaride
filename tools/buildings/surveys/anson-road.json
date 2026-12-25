@@ -1,0 +1,1212 @@
+{
+ "street": "Anson Road",
+ "notes": [
+  "Both pavements are planted: trees and deep beds of shrubs between the kerb and the fronts, and black and white kerbs.",
+  "Rows of small trees and deep beds of shrubs run along both pavements."
+ ],
+ "buildings": {
+  "284e990e": {
+   "name": "Twenty Anson",
+   "address": "20 Anson Road",
+   "front": "A glass office tower on a low block that fills the corner. The low block has a dark open ground floor behind planting, then a tall blind wall that curves round the corner, dark grey with a maze of raised sand-coloured zigzag strips and a pale metal band along the top. Towards the next building the wall is plain pale grey metal squares. The strips are drawn by landmarks/twenty-anson.ts.",
+   "known": {
+    "storeys": "text",
+    "height": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "podium": 14,
+   "design": [
+    {
+     "wall": "#a9acae",
+     "trim": "#8d9092",
+     "glass": "#4a4238",
+     "finish": "metal",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#6b6258"
+      },
+      {
+       "height": 9.6,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "top": {
+    "parapet": {
+     "high": 0.6
+    }
+   },
+   "edge": [
+    {
+     "kind": "hedge",
+     "line": [
+      [
+       1.2751924,
+       103.8454996
+      ],
+      [
+       1.2751114,
+       103.8456006
+      ],
+      [
+       1.2750655,
+       103.8456578
+      ],
+      [
+       1.275071,
+       103.845731
+      ],
+      [
+       1.275112,
+       103.845779
+      ],
+      [
+       1.27542,
+       103.846014
+      ]
+     ],
+     "high": 0.9,
+     "gates": [
+      {
+       "at": 14,
+       "wide": 3
+      },
+      {
+       "at": 36,
+       "wide": 4
+      }
+     ]
+    }
+   ]
+  },
+  "03a1b7fb": {
+   "name": "Twenty Anson, tower",
+   "address": "20 Anson Road",
+   "front": "Twenty storeys of blue-grey glass with thin dark bands, seen above the low block.",
+   "known": {
+    "storeys": "text",
+    "colours": "photo",
+    "front": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "height": 95,
+   "design": [
+    {
+     "wall": "#59646c",
+     "trim": "#454e55",
+     "glass": "#4c6a80",
+     "finish": "metal",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 15,
+       "kind": "glass"
+      },
+      {
+       "height": 4,
+       "times": 20,
+       "kind": "strip",
+       "window": {
+        "high": 2.9,
+        "sill": 0.6
+       },
+       "deep": 0.12
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "b1b5fae1": {
+   "name": "International Plaza",
+   "address": "10 Anson Road",
+   "front": "The long low part of a very tall 1970s block, newly clad: white metal bands, and between them a chequerboard of closed grey panels and dark gaps behind upright slats. The ground floor is open along the pavement, with thick grey columns and lit shops at the back. The chequers are drawn by landmarks/international-plaza.ts.",
+   "known": {
+    "storeys": "guess",
+    "height": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "podium": 27,
+   "design": [
+    {
+     "wall": "#d3d6d9",
+     "trim": "#c3c7ca",
+     "glass": "#7f8b95",
+     "finish": "metal",
+     "bay": 4.6,
+     "floors": [
+      {
+       "height": 6,
+       "kind": "columns",
+       "trim": "#8c8c89",
+       "wall": "#7d7468",
+       "bay": 8,
+       "deep": 4
+      },
+      {
+       "height": 21,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 1.2
+    }
+   }
+  },
+  "1a3af212": {
+   "name": "International Plaza, tower",
+   "address": "10 Anson Road",
+   "front": "Fifty storeys of offices and flats in pale concrete, with a white band at every floor.",
+   "known": {
+    "storeys": "text",
+    "height": "text",
+    "colours": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "design": [
+    {
+     "wall": "#cfcdc6",
+     "trim": "#b9b6ae",
+     "glass": "#4d565c",
+     "finish": "concrete",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 27,
+       "kind": "blank"
+      },
+      {
+       "height": 3.55,
+       "times": 46,
+       "kind": "strip",
+       "window": {
+        "high": 1.7,
+        "sill": 1.1
+       },
+       "deep": 0.4
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "7972684b": {
+   "name": "Springleaf Tower",
+   "address": "3 Anson Road",
+   "front": "The foot of a tall glass tower: a row of very thick grey granite columns five storeys high, with dark granite and tall teal glass between them, a thin glass canopy along the pavement, shops below it, and pale panels with teal strips above. Deep beds of red and green shrubs in front. At the round end towards International Plaza the wall is tall clear glass between shiny steel columns, with a glass canopy.",
+   "known": {
+    "storeys": "guess",
+    "height": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "podium": 27,
+   "design": [
+    {
+     "faces": "north",
+     "wall": "#b9bdbf",
+     "trim": "#c3c7c9",
+     "glass": "#8fb0b2",
+     "finish": "metal",
+     "bay": 4.8,
+     "ribs": {
+      "wide": 0.55,
+      "out": 0.7,
+      "colour": "#c3c6c8"
+     },
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "lobby",
+       "canopy": 2.6
+      },
+      {
+       "height": 5.4,
+       "times": 4,
+       "kind": "glass",
+       "panes": [
+        2,
+        2
+       ],
+       "mix": [
+        "#8fb0b2",
+        "#9dbbbc",
+        "#86a9ac"
+       ]
+      }
+     ],
+     "ends": [
+      0.35,
+      0.35
+     ]
+    },
+    {
+     "wall": "#857f7e",
+     "trim": "#a39d9a",
+     "glass": "#2f9c90",
+     "finish": "stone",
+     "bay": 7.6,
+     "ends": [
+      1.2,
+      1.2
+     ],
+     "ribs": {
+      "wide": 1.7,
+      "out": 1.1,
+      "colour": "#a39d9a"
+     },
+     "floors": [
+      {
+       "height": 5,
+       "kind": "shops",
+       "canopy": 2.2
+      },
+      {
+       "height": 11,
+       "kind": "holes",
+       "window": {
+        "wide": 4.4,
+        "high": 9.6,
+        "sill": 0.7
+       },
+       "panes": [
+        3,
+        5
+       ],
+       "deep": 0.4,
+       "mix": [
+        "#36a497",
+        "#33505a",
+        "#36a497"
+       ]
+      },
+      {
+       "height": 5.5,
+       "times": 2,
+       "kind": "strip",
+       "wall": "#c6c7c3",
+       "window": {
+        "high": 2.2,
+        "sill": 1.6
+       },
+       "deep": 0.15
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 1
+    }
+   },
+   "edge": [
+    {
+     "kind": "hedge",
+     "line": [
+      [
+       1.2753916,
+       103.8462939
+      ],
+      [
+       1.2749576,
+       103.8459399
+      ]
+     ],
+     "high": 0.8,
+     "gates": [
+      {
+       "at": 12,
+       "wide": 4
+      },
+      {
+       "at": 30,
+       "wide": 8
+      },
+      {
+       "at": 48,
+       "wide": 4
+      }
+     ]
+    }
+   ]
+  },
+  "1952a551": {
+   "name": "Springleaf Tower, middle",
+   "address": "3 Anson Road",
+   "front": "Smooth teal-blue glass with pale lines at every floor.",
+   "known": {
+    "storeys": "guess",
+    "colours": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "design": [
+    {
+     "wall": "#c4c9c8",
+     "trim": "#aeb5b5",
+     "glass": "#3f7f88",
+     "finish": "metal",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 27,
+       "kind": "blank"
+      },
+      {
+       "height": 4,
+       "times": 25,
+       "kind": "strip",
+       "window": {
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "deep": 0.1
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "2cdfb358": {
+   "name": "Springleaf Tower, round end",
+   "address": "3 Anson Road",
+   "front": "Smooth teal-blue glass with pale lines at every floor.",
+   "known": {
+    "storeys": "guess",
+    "colours": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880686537",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "design": [
+    {
+     "wall": "#c4c9c8",
+     "trim": "#aeb5b5",
+     "glass": "#3f7f88",
+     "finish": "metal",
+     "bay": 1.6,
+     "floors": [
+      {
+       "height": 27,
+       "kind": "blank"
+      },
+      {
+       "height": 4,
+       "times": 34,
+       "kind": "strip",
+       "window": {
+        "high": 2.9,
+        "sill": 0.7
+       },
+       "deep": 0.1
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "d85dc6f2": {
+   "name": "Mapletree Anson",
+   "address": "60 Anson Road",
+   "front": "Nineteen storeys of pale blue-grey glass in a white grid, with short upright blades scattered over it.",
+   "known": {
+    "storeys": "text",
+    "colours": "photo",
+    "front": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880617"
+   ],
+   "design": [
+    {
+     "wall": "#cdd2d4",
+     "trim": "#dfe2e2",
+     "glass": "#7c95a3",
+     "finish": "metal",
+     "bay": 3,
+     "floors": [
+      {
+       "height": 7,
+       "kind": "blank"
+      },
+      {
+       "height": 4.7,
+       "times": 19,
+       "kind": "holes",
+       "window": {
+        "wide": 2.6,
+        "high": 3.6,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        2
+       ],
+       "deep": 0.2,
+       "mix": [
+        "#7c95a3",
+        "#6b8492",
+        "#92a8b3"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "415df4ad": {
+   "name": "Anson House",
+   "address": "72 Anson Road",
+   "front": "An office block faced in grey stone squares with green metal windows. Shops stand between stone columns, then come tall green grilles two storeys high, then a square green window in every bay. A rounded bay of green glass runs up the corner.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo",
+    "edge": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "height": 22,
+   "design": [
+    {
+     "wall": "#9a9791",
+     "trim": "#88857f",
+     "glass": "#2c8177",
+     "finish": "stone",
+     "bay": 4.3,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#5d5a55",
+       "deep": 2
+      },
+      {
+       "height": 7.6,
+       "kind": "holes",
+       "window": {
+        "wide": 3.1,
+        "high": 6.6,
+        "sill": 0.5
+       },
+       "panes": [
+        3,
+        6
+       ],
+       "glass": "#1f4a42",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      },
+      {
+       "height": 3.7,
+       "kind": "holes",
+       "times": 3,
+       "window": {
+        "wide": 3.1,
+        "high": 2.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "glass": "#2c8177",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 1
+    }
+   },
+   "edge": [
+    {
+     "kind": "hedge",
+     "line": [
+      [
+       1.273673,
+       103.844613
+      ],
+      [
+       1.274041,
+       103.844948
+      ]
+     ],
+     "high": 0.8,
+     "gates": [
+      {
+       "at": 30,
+       "wide": 4
+      }
+     ]
+    }
+   ]
+  },
+  "356d9ed5": {
+   "name": "Anson House, upper part",
+   "address": "72 Anson Road",
+   "front": "The same grey stone grid and green windows go on up.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "design": [
+    {
+     "wall": "#9a9791",
+     "trim": "#88857f",
+     "glass": "#2c8177",
+     "finish": "stone",
+     "bay": 4.3,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#5d5a55",
+       "deep": 2
+      },
+      {
+       "height": 7.6,
+       "kind": "holes",
+       "window": {
+        "wide": 3.1,
+        "high": 6.6,
+        "sill": 0.5
+       },
+       "panes": [
+        3,
+        6
+       ],
+       "glass": "#1f4a42",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      },
+      {
+       "height": 3.7,
+       "kind": "holes",
+       "times": 7,
+       "window": {
+        "wide": 3.1,
+        "high": 2.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "glass": "#2c8177",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 1
+    }
+   }
+  },
+  "c9032af3": {
+   "name": "Anson House, upper part",
+   "address": "72 Anson Road",
+   "front": "The same grey stone grid and green windows go on up.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "design": [
+    {
+     "wall": "#9a9791",
+     "trim": "#88857f",
+     "glass": "#2c8177",
+     "finish": "stone",
+     "bay": 4.3,
+     "floors": [
+      {
+       "height": 5,
+       "kind": "columns",
+       "wall": "#5d5a55",
+       "deep": 2
+      },
+      {
+       "height": 7.6,
+       "kind": "holes",
+       "window": {
+        "wide": 3.1,
+        "high": 6.6,
+        "sill": 0.5
+       },
+       "panes": [
+        3,
+        6
+       ],
+       "glass": "#1f4a42",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      },
+      {
+       "height": 3.7,
+       "kind": "holes",
+       "times": 10,
+       "window": {
+        "wide": 3.1,
+        "high": 2.5,
+        "sill": 0.6
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "glass": "#2c8177",
+       "trim": "#2b5a50",
+       "deep": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 1
+    }
+   }
+  },
+  "cee80c3e": {
+   "name": "Hub Synergy Point, low part",
+   "address": "70 Anson Road",
+   "front": "The low part of an office tower, wrapped in folded panels of teal green metal that catch the light at different angles, above an open ground floor in dark green. The folds are drawn by landmarks/hub-synergy-point.ts.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "height": 18.5,
+   "design": [
+    {
+     "wall": "#2f7d73",
+     "trim": "#276b62",
+     "glass": "#2d7a70",
+     "finish": "metal",
+     "bay": 2.4,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "wall": "#285f58",
+       "bay": 4.8,
+       "deep": 3
+      },
+      {
+       "height": 14.2,
+       "kind": "blank"
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "56fc1ae1": {
+   "name": "Hub Synergy Point, tower",
+   "address": "70 Anson Road",
+   "front": "Dark blue-green glass in a frame of dark metal, set back over the teal low part.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "design": [
+    {
+     "wall": "#3a474d",
+     "trim": "#2f3a40",
+     "glass": "#3f6470",
+     "finish": "metal",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 18.4,
+       "kind": "blank"
+      },
+      {
+       "height": 3.35,
+       "kind": "holes",
+       "times": 22,
+       "window": {
+        "wide": 3,
+        "high": 2.4,
+        "sill": 0.5
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "deep": 0.25
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "2e56acb4": {
+   "name": "M Hotel Singapore",
+   "address": "81 Anson Road",
+   "front": "A long rounded car park block on the corner, with white bands at every floor, close-set white upright fins across all of them, and railings and dark gaps behind. Below is a dark glass storey with a turquoise strip, then a terrace with planters in front of the lobby.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "design": [
+    {
+     "wall": "#d9d9d5",
+     "trim": "#e0e0dc",
+     "glass": "#2b3034",
+     "finish": "concrete",
+     "bay": 1.7,
+     "ribs": {
+      "wide": 0.3,
+      "out": 0.55,
+      "colour": "#e0e0dc"
+     },
+     "floors": [
+      {
+       "height": 4,
+       "kind": "lobby",
+       "wall": "#8a8680"
+      },
+      {
+       "height": 0.9,
+       "kind": "blank",
+       "wall": "#5f9c97"
+      },
+      {
+       "height": 3.3,
+       "kind": "glass",
+       "glass": "#39434a",
+       "trim": "#6d7072",
+       "wall": "#3a3d40",
+       "panes": [
+        1,
+        1
+       ]
+      },
+      {
+       "height": 3.4,
+       "kind": "openings",
+       "times": 6,
+       "window": {
+        "wide": 1.62,
+        "high": 2.1,
+        "sill": 1.1
+       },
+       "deep": 0.6
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "podium": 29
+  },
+  "c2767837": {
+   "name": "M Hotel Singapore, tower",
+   "address": "81 Anson Road",
+   "front": "The hotel tower stands behind the car park block, in pale concrete with dark windows.",
+   "known": {
+    "colours": "guess",
+    "front": "guess",
+    "height": "guess",
+    "storeys": "text",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887819897",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879897"
+   ],
+   "design": [
+    {
+     "wall": "#cfcfca",
+     "trim": "#bdbdb7",
+     "glass": "#3d474d",
+     "finish": "concrete",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 29,
+       "kind": "blank"
+      },
+      {
+       "height": 3.3,
+       "kind": "holes",
+       "times": 21,
+       "window": {
+        "wide": 2.4,
+        "high": 1.7,
+        "sill": 0.8
+       },
+       "deep": 0.3
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "087f4c86": {
+   "name": "Mapletree Anson, lower floors",
+   "address": "60 Anson Road",
+   "front": "A tall glass lobby behind grey stone columns, under a wall of clear, pale and dark glass panels in no order, with short glass blades between the floors. A slab of grey stone closes the right-hand end. Rows of small trees and deep beds of shrubs in front.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880899161",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880441",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880907929",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880908233",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880473"
+   ],
+   "design": [
+    {
+     "wall": "#cdd2d4",
+     "trim": "#b9bfc1",
+     "glass": "#6f8a92",
+     "finish": "metal",
+     "bay": 2.6,
+     "floors": [
+      {
+       "height": 8.5,
+       "kind": "lobby",
+       "wall": "#a5abae",
+       "finish": "stone"
+      },
+      {
+       "height": 4.2,
+       "kind": "glass",
+       "times": 4,
+       "panes": [
+        2,
+        1
+       ],
+       "mix": [
+        "#6f8a92",
+        "#8fa7ab",
+        "#4f6a73",
+        "#b4c4c4",
+        "#5f7a80"
+       ],
+       "ledge": {
+        "out": 0.6,
+        "high": 0.1,
+        "colour": "#93a5a8",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "podium": 25,
+   "sides": "same"
+  },
+  "7f60f93c": {
+   "name": "Anson Centre",
+   "address": "51 Anson Road",
+   "front": "A rounded corner block. Two storeys of dark pebbled concrete with leaning white frames round narrow windows, then smooth white rings of balconies with dark windows behind, and a tall plain stair tower beside them.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880908169",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880441",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880907929",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880908233"
+   ],
+   "height": 44,
+   "design": [
+    {
+     "wall": "#6d6c6b",
+     "trim": "#c0c2c2",
+     "glass": "#2d3236",
+     "finish": "concrete",
+     "bay": 2.5,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "lobby",
+       "wall": "#4b4442",
+       "canopy": 1.6,
+       "trim": "#8c3a3c"
+      },
+      {
+       "height": 4.4,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.2,
+        "high": 3.2,
+        "sill": 0.6
+       },
+       "ribs": null,
+       "deep": 0.6,
+       "trim": "#c0c2c2",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "colour": "#c0c2c2",
+        "at": "sill"
+       }
+      },
+      {
+       "height": 3.6,
+       "kind": "strip",
+       "times": 8,
+       "window": {
+        "high": 2,
+        "sill": 1.4
+       },
+       "wall": "#b9bcbc",
+       "deep": 1.1
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "f36646b1": {
+   "name": "79 Anson Road",
+   "address": "79 Anson Road",
+   "front": "Pinkish beige stone round the foot of a tall tower: tall windows behind dark lattice screens, a big round lattice window over the corner entrance, and a colonnade on square stone columns. Blue glass and stone bands above.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880073",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880899161",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880908169"
+   ],
+   "height": 95,
+   "design": [
+    {
+     "wall": "#b39c8b",
+     "trim": "#9c8778",
+     "glass": "#3a4042",
+     "finish": "stone",
+     "bay": 5.5,
+     "ends": [
+      1.5,
+      1.5
+     ],
+     "floors": [
+      {
+       "height": 6,
+       "kind": "columns",
+       "wall": "#6d5c50",
+       "trim": "#b39c8b",
+       "bay": 5.5
+      },
+      {
+       "height": 9.5,
+       "kind": "holes",
+       "window": {
+        "wide": 2.8,
+        "high": 7.6,
+        "sill": 0.9
+       },
+       "panes": [
+        4,
+        8
+       ],
+       "trim": "#4a4644",
+       "deep": 0.3
+      },
+      {
+       "height": 3,
+       "kind": "blank"
+      },
+      {
+       "height": 3.8,
+       "kind": "strip",
+       "times": 20,
+       "window": {
+        "high": 2.2,
+        "sill": 0.9
+       },
+       "glass": "#4f7ca3",
+       "panes": [
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "eb02f743": {
+   "name": "Sky Suites@Anson, low part",
+   "address": "8 Enggor Street",
+   "front": "The car park at the foot of the flats, wrapped in dark grey level slats that ripple in and out, above an open dark ground floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887879929",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887724057",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887880073"
+   ],
+   "design": [
+    {
+     "wall": "#3b3e44",
+     "trim": "#55585e",
+     "glass": "#23262a",
+     "finish": "metal",
+     "bay": 6,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "columns",
+       "wall": "#2c2e31",
+       "trim": "#4b4e53"
+      },
+      {
+       "height": 2.6,
+       "kind": "louvres",
+       "times": 7,
+       "window": {
+        "high": 2.1,
+        "sill": 0.25
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  }
+ }
+}

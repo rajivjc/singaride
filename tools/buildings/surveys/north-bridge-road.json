@@ -1,0 +1,1355 @@
+{
+ "street": "North Bridge Road",
+ "notes": [
+  "Between Bras Basah Road and Ophir Road. Traffic runs one way towards the south-west, with a bus lane in orange and yellow dashes at the kerb.",
+  "Low clipped hedges and beds along both kerbs, single trees, black and white kerbs, and brick-red paving in front of the shops.",
+  "Most photos are from July 2023 and August 2022.",
+  "The white clock-like tower with a blue ring and a golden ship at the entrance of Bugis Junction is not on the map.",
+  "No free photo was found of Bugis Point and the upper floors of Wisma Alsagoff. KH Kea Building stood behind scaffolding or was hidden in July 2023.",
+  "Jun Xin Building is in seah-street.json. The library, the InterContinental and the offices round Middle Road are in middle-road.json. Bras Basah Complex is drawn with the HDB blocks."
+ ],
+ "buildings": {
+  "e674fbc2": {
+   "front": "Six storeys in dark bronze glass from end to end, with thin frames. The upper floors stand out in a curve over dark granite columns and an open walkway.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2019-01 https://www.mapillary.com/app/?pKey=1167207723793456",
+    "2019-01 https://www.mapillary.com/app/?pKey=1709036995950374"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#33302e",
+     "trim": "#26282a",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "bay": 3.6,
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "columns",
+       "wall": "#3a3836"
+      },
+      {
+       "height": 5.6,
+       "kind": "glass",
+       "times": 5,
+       "panes": [
+        3,
+        2
+       ],
+       "glass": "#2a2f33"
+      }
+     ]
+    }
+   ]
+  },
+  "d949c243": {
+   "name": "Bugis Cube",
+   "front": "Six storeys. The upper floors are one sheet of blue-grey mirror glass in square panes over a pale grey band with the name in coloured letters. Black shop fronts with red boards below, behind beds and brick-red paving. A bank with a red fascia at the south end.",
+   "known": {
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/842/track-info",
+    "2022-08 https://kartaview.org/details/8315545/839/track-info",
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2026-03 https://www.mapillary.com/app/?pKey=25405082009168646",
+    "2026-03 https://www.mapillary.com/app/?pKey=937725639175911"
+   ],
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#b9bcbc",
+     "trim": "#7f8d96",
+     "glass": "#2f3a40",
+     "finish": "metal",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "shops",
+       "canopy": 1.2,
+       "sign": 0.5,
+       "trim": "#8f2a2a",
+       "wall": "#2c2c2e"
+      },
+      {
+       "height": 1.2,
+       "kind": "blank"
+      },
+      {
+       "height": 3.9,
+       "kind": "glass",
+       "times": 5,
+       "glass": "#5f86a0",
+       "panes": [
+        2,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "594a8043": {
+   "front": "Corner house at Liang Seah Street, three storeys in white with grey ledges and white louvred shutters under small panes. The corner is cut, with a black board over the door.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/237/track-info",
+    "2022-08 https://kartaview.org/details/8316489/182/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e6e7e8",
+     "trim": "#c3c8cf",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#eeeeee"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "white"
+   },
+   "height": 16
+  },
+  "c2fbe210": {
+   "front": "Three storeys in turquoise with pale green louvred shutters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#8fc7bf",
+     "trim": "#dfe6dc",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#cfe0cf"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "aluminium"
+   },
+   "height": 16
+  },
+  "3639b148": {
+   "front": "Three storeys in salmon pink with cream-green louvred shutters, a red board and a dark awning over a coffee house. The blank side wall towards Bugis Cube is a deeper pink.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e2a09a",
+     "trim": "#cf7f7a",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2,
+       "shutters": "#dfe3cf"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters",
+    "accent": "white"
+   },
+   "height": 16
+  },
+  "a7b32c23": {
+   "front": "Corner house at Liang Seah Street, three storeys in white with plain windows in dark green frames. The ground floor has black pillars, a black board and a long dark awning, with open tables behind them.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "photo",
+    "height": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/182/track-info",
+    "2022-08 https://kartaview.org/details/8316489/185/track-info"
+   ],
+   "floors": 3,
+   "sides": "same",
+   "design": [
+    {
+     "wall": "#e6e6e4",
+     "trim": "#c9c9c7",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 2.7,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "canopy": 1.6,
+       "sign": 0.7,
+       "wall": "#2e2f33",
+       "trim": "#2e2f33"
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.3,
+        "high": 2.1,
+        "sill": 0.7
+       },
+       "panes": [
+        2,
+        1
+       ],
+       "glass": "#2f4a48"
+      }
+     ]
+    }
+   ],
+   "height": 14
+  },
+  "6041212c": {
+   "name": "Wisma Alsagoff",
+   "front": "Dark brown granite with a tall dark arch at street level, and star-patterned screens in blue-green metal set in the stone. A clipped hedge in a railing in front. The upper floors were not seen.",
+   "known": {
+    "colours": "photo",
+    "ground": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2019-01 https://www.mapillary.com/app/?pKey=872807350284732"
+   ],
+   "design": [
+    {
+     "wall": "#4b3a33",
+     "trim": "#5f8580",
+     "glass": "#2f3a40",
+     "finish": "stone",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 5.5,
+       "kind": "arcade"
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 7,
+       "window": {
+        "wide": 1.6,
+        "high": 2.0,
+        "sill": 0.8
+       },
+       "arch": true,
+       "panes": [
+        3,
+        4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "913471e1": {
+   "front": "Corner house at Tan Quee Lan Street in white, seen only from far away.",
+   "known": {
+    "colours": "photo",
+    "storeys": "guess",
+    "front": "guess",
+    "ground": "guess",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2019-01 https://www.mapillary.com/app/?pKey=392504418625878"
+   ],
+   "floors": 3,
+   "design": [
+    {
+     "wall": "#e4e3de",
+     "trim": "#d2d1cb",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 1.7,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.1,
+        "high": 2.1,
+        "sill": 0.6
+       },
+       "times": 2
+      }
+     ]
+    }
+   ],
+   "height": 15
+  },
+  "e2597136": {
+   "name": "Lubritrade Building",
+   "front": "Six storeys between two walls of dark grey metal panels with narrow slots. The middle is one sheet of blue-green mirror glass over a dark entrance with the house name in raised letters.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-07 https://kartaview.org/details/8343753/391/track-info"
+   ],
+   "design": [
+    {
+     "trim": "#4d5056",
+     "glass": "#3f8f9c",
+     "finish": "metal",
+     "sections": [
+      {
+       "wide": 2.6,
+       "wall": "#7a7e85",
+       "floors": [
+        {
+         "height": 5,
+         "kind": "blank"
+        },
+        {
+         "height": 4.8,
+         "kind": "holes",
+         "times": 6,
+         "window": {
+          "wide": 1.6,
+          "high": 0.6,
+          "sill": 1.6
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "wall": "#5a5d63",
+       "bay": 2.4,
+       "floors": [
+        {
+         "height": 5,
+         "kind": "lobby",
+         "deep": 1.5,
+         "sign": 0.7,
+         "wall": "#4d5056"
+        },
+        {
+         "height": 4.8,
+         "kind": "glass",
+         "times": 6,
+         "panes": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 2.6,
+       "wall": "#7a7e85",
+       "floors": [
+        {
+         "height": 5,
+         "kind": "blank"
+        },
+        {
+         "height": 4.8,
+         "kind": "holes",
+         "times": 6,
+         "window": {
+          "wide": 1.6,
+          "high": 0.6,
+          "sill": 1.6
+         },
+         "panes": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "2e0a8ce0": {
+   "name": "Bugis Junction",
+   "front": "Three storeys in cream between white pilasters and ledges, with green louvred shutters in every window and shops behind stone pillars.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/839/track-info",
+    "2022-08 https://kartaview.org/details/8315545/836/track-info"
+   ],
+   "floors": 3,
+   "height": 12.5,
+   "design": [
+    {
+     "wall": "#ded6b4",
+     "trim": "#ecebe7",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.4,
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.2,
+      "colour": "#ecebe7"
+     },
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#b5ada3"
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.5,
+        "high": 2.0,
+        "sill": 0.8
+       },
+       "shutters": "#2f8a74",
+       "panes": [
+        2,
+        3
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.25,
+        "colour": "#ecebe7",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "0e00fb02": {
+   "name": "Bugis Junction",
+   "front": "Three storeys in cream between white pilasters and ledges, with green louvred shutters in every window and shops behind stone pillars.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/839/track-info",
+    "2022-08 https://kartaview.org/details/8315545/836/track-info"
+   ],
+   "floors": 3,
+   "height": 12.5,
+   "design": [
+    {
+     "wall": "#ded6b4",
+     "trim": "#ecebe7",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.4,
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.2,
+      "colour": "#ecebe7"
+     },
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#b5ada3"
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.5,
+        "high": 2.0,
+        "sill": 0.8
+       },
+       "shutters": "#2f8a74",
+       "panes": [
+        2,
+        3
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.25,
+        "colour": "#ecebe7",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "cc48ee82": {
+   "name": "Bugis Junction",
+   "front": "Three storeys in cream between white pilasters and ledges, with green louvred shutters in every window and shops behind stone pillars.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/839/track-info",
+    "2022-08 https://kartaview.org/details/8315545/836/track-info"
+   ],
+   "floors": 3,
+   "height": 12.5,
+   "design": [
+    {
+     "wall": "#ded6b4",
+     "trim": "#ecebe7",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.4,
+     "ribs": {
+      "wide": 0.5,
+      "out": 0.2,
+      "colour": "#ecebe7"
+     },
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#b5ada3"
+      },
+      {
+       "height": 3.8,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 1.5,
+        "high": 2.0,
+        "sill": 0.8
+       },
+       "shutters": "#2f8a74",
+       "panes": [
+        2,
+        3
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.25,
+        "colour": "#ecebe7",
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "7492fc99": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "11a69694": {
+   "name": "Bugis Junction",
+   "front": "The corner house of Bugis Junction, white, two storeys with a terrace on the roof. Green-framed windows, and shops behind square columns. The corner tower is modelled in landmarks/bugis-junction-tower.ts.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 2,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 1,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 9.6,
+   "look": {
+    "kind": "block",
+    "roof": "flat"
+   },
+   "top": {
+    "parapet": {
+     "high": 0.9,
+     "colour": "#e4e4e1"
+    }
+   }
+  },
+  "c7f6c6d6": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12
+  },
+  "e176ba2a": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12
+  },
+  "2f036b7e": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12
+  },
+  "8a604abd": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "cf7a4a37": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "057f92e0": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "020097c7": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "5e50dbb5": {
+   "name": "Bugis Junction",
+   "front": "Part of a long row in white, three storeys, with green-framed windows, white ledges over them and red-brown tiled eaves. Shops behind square columns.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8315545/834/track-info",
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#e4e4e1",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "paint",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "51977f08": {
+   "name": "Bugis Junction",
+   "front": "Part of the Bugis Junction row, three storeys in grey-brown stone with green-framed windows, a little higher than the white parts on both sides.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#a89f98",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "stone",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12.5
+  },
+  "44ca5e0f": {
+   "name": "Bugis Junction",
+   "front": "Part of the Bugis Junction row, three storeys in grey-brown stone with green-framed windows, a little higher than the white parts on both sides.",
+   "known": {
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "height": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2022-08 https://kartaview.org/details/8316489/237/track-info"
+   ],
+   "floors": 3,
+   "roofColour": "#a9573a",
+   "design": [
+    {
+     "wall": "#a89f98",
+     "trim": "#d5d6d4",
+     "glass": "#2f3a40",
+     "finish": "stone",
+     "bay": 3.2,
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "sign": 0.5
+      },
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "times": 2,
+       "window": {
+        "wide": 2.2,
+        "high": 1.7,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ],
+       "glass": "#2f7d6d",
+       "ledge": {
+        "out": 0.6,
+        "high": 0.2,
+        "at": "top"
+       }
+      }
+     ]
+    }
+   ],
+   "height": 12
+  }
+ }
+}

@@ -1,0 +1,2317 @@
+{
+  "street": "Prinsep Street",
+  "notes": [
+    "From Bras Basah Road to Selegie Road it is a wide one-way road with low planted beds, a hedge and a black railing on the east side. After Selegie Road it is a two-lane street with angled parking and rain trees beside the lawn.",
+    "From Middle Road on: trees, perforated parking bays and a hedge in front of the art college; motorcycle parking in front of the shops at the far end.",
+    "Hotel Rendezvous, Burlington Square and Sim Lim Square stand on Bencoolen Street too and are written down there. The buildings at the corners of Middle Road are in the Middle Road file.",
+    "Photos cover the whole street in July 2023, except one spot at latitude 1.3005 where the picture is black."
+  ],
+  "buildings": {
+    "8fe1c347": {
+      "name": "SMU School of Economics and School of Computing",
+      "address": "80 Stamford Road",
+      "front": "Rounded blocks round a green gap. The southern ones are striped in light and dark sandy stone with green glass between, the northern one in polished dark grey stone with pale bands. In the gap every balcony is edged with hanging plants. White round columns hold a wide roof, and thick planted beds hide the foot of the building.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4014/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4016/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4018/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4020/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4023/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-west",
+            "north"
+          ],
+          "wall": "#5d6166",
+          "trim": "#b9b7ae",
+          "glass": "#3d6a66",
+          "finish": "stone",
+          "bay": 5,
+          "sections": [
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.2,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.7,
+                    "sill": 1.1
+                  },
+                  "ledge": {
+                    "out": 0.2,
+                    "high": 0.5,
+                    "colour": "#b9b7ae",
+                    "at": "top"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "wall": "#8d9a86",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.2,
+                  "times": 5,
+                  "kind": "balconies",
+                  "trim": "#5f7a45"
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "wall": "#cdb08c",
+              "trim": "#a98762",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.2,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.4,
+                    "sill": 1.4
+                  },
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.4,
+                    "colour": "#a98762",
+                    "at": "top"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "west",
+            "south-west"
+          ],
+          "wall": "#cdb08c",
+          "trim": "#a98762",
+          "glass": "#2f7a70",
+          "finish": "stone",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby"
+            },
+            {
+              "height": 4.2,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.4
+              },
+              "ledge": {
+                "out": 0.15,
+                "high": 0.4,
+                "colour": "#a98762",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        },
+        "cornice": {
+          "out": 1.6,
+          "high": 0.5,
+          "colour": "#d7d8d4"
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "7eefc18f": {
+      "name": "Income at Prinsep",
+      "front": "An office building in two halves. The northern half is reddish-brown stone with a square blue-green window in every bay, taller window pairs on the second storey and heavy piers below. The southern half is a sheet of green-blue glass with thin white upright lines over a row of shops under a dark green canopy.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5964/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5968/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5969/track-info"
+      ],
+      "floors": 11,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "north-west"
+          ],
+          "wall": "#a3614c",
+          "trim": "#8a4f3d",
+          "glass": "#3f7d86",
+          "finish": "stone",
+          "bay": 3.6,
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "shops"
+                },
+                {
+                  "height": 4.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 3.4,
+                    "sill": 0.4
+                  },
+                  "panes": [2, 3]
+                },
+                {
+                  "height": 3.4,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [2, 1],
+                  "deep": 0.15
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "wall": "#d5d9d8",
+              "trim": "#e0e3e1",
+              "glass": "#2f6660",
+              "finish": "metal",
+              "bay": 2.4,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "shops",
+                  "canopy": 2.2
+                },
+                {
+                  "height": 4.6,
+                  "kind": "glass",
+                  "panes": [2, 2]
+                },
+                {
+                  "height": 3.4,
+                  "times": 9,
+                  "kind": "glass",
+                  "panes": [2, 2]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "183a5492": {
+      "name": "Shophouses at the south end of the Prinsep Street row",
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, here with a dark grey front, a white-framed bay with a small pointed gable over it, and restaurant awnings behind a hedge and railing. The map had it 40 metres high, which the photos rule out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5969/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5971/track-info"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#6f7a7c",
+          "trim": "#e2e0d8",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#4a4f52"
+            }
+          ]
+        }
+      ]
+    },
+    "9533a0e9": {
+      "name": "Shophouses in the Prinsep Street row",
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, with dark red-brown timber fronts between cream walls, and tables under a covered path along the road. The map had it 40 metres high, which the photos rule out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5971/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1553/track-info"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "flat",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e3dccb",
+          "trim": "#efe9dc",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#6b3a30"
+            }
+          ]
+        }
+      ]
+    },
+    "88b3dc35": {
+      "name": "Shophouses at the corner of Selegie Road",
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, in cream and white with dark shutters, one house in orange. Bars put tables under a covered path and big umbrellas along the road. The map had it 40 metres high, which the photos rule out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5971/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5972/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1553/track-info"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e8e1d2",
+          "trim": "#f0ebdf",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#4b4038"
+            }
+          ]
+        }
+      ]
+    },
+    "4037729f": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, in white with grey-brown shutters. It backs on the lane beside the arts centre.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5974/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e9e5da",
+          "trim": "#f1ede2",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#6d665c"
+            }
+          ]
+        }
+      ]
+    },
+    "16fb7c41": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, in white, with a restaurant below and red lanterns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5974/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#ebe7dc",
+          "trim": "#f1ede2",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#5a5148"
+            }
+          ]
+        }
+      ]
+    },
+    "15717024": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, in off-white with a dark ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e6e2d6",
+          "trim": "#f1ede2",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#4d463f"
+            }
+          ]
+        }
+      ]
+    },
+    "28d4d49e": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, narrow, in cream with a small ornate upper window, plaster flowers and a green awning below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#eadfc4",
+          "trim": "#f1ead8",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#8a7a5c"
+            }
+          ]
+        }
+      ]
+    },
+    "4318b412": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, with a long white name board across the front, dark windows above it and an open car porch below.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d9d5ca",
+          "trim": "#ece8dd",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#3d3a37"
+            }
+          ]
+        }
+      ]
+    },
+    "470e0b13": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, dark timber upstairs with a gold sign, and a dark open front behind a white gate.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#55504a",
+          "trim": "#d8d2c4",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#2f2b28"
+            }
+          ]
+        }
+      ]
+    },
+    "a03ed165": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, nearly black upstairs with a red awning over the forecourt, and white iron gates between white posts.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#4a4643",
+          "trim": "#e4dfd3",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#2c2927"
+            }
+          ]
+        }
+      ]
+    },
+    "1d86bb59": {
+      "front": "Part of the conserved row on Prinsep Street: two storeys under a steep roof of orange-red clay tiles with a small raised roof in the middle, the last house of the row, in clean white with carved plaster, blue-grey windows and pink iron gates between white posts.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "street": "shopfront",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#eceae3",
+          "trim": "#dfe3e4",
+          "glass": "#3a4448",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "shutters": "#93a2a8"
+            }
+          ]
+        }
+      ]
+    },
+    "be96afd0": {
+      "front": "The forecourt of the shophouses, with white gate posts and a low wall. Drawn as a low shelter.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "ground": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1210/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info"
+      ],
+      "height": 3,
+      "floors": 1
+    },
+    "d4783856": {
+      "front": "Three storeys in cream with a wide flat eave. Large windows with dark steel frames in many small panes stand in five bays, the middle one with a small balcony slab over the door. A white wall with iron railings runs along the street, with royal palms behind it. The map had it 40 metres high, which the photos rule out.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/1212/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1215/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1218/track-info",
+        "2023-07 https://kartaview.org/details/8334233/1198/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e2d8c0",
+          "trim": "#d2c6ab",
+          "glass": "#3a4145",
+          "bay": 4.6,
+          "ends": [1, 1],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2.4,
+                "sill": 1.3
+              },
+              "panes": [5, 4],
+              "deep": 0.15
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.6,
+                "sill": 0.9
+              },
+              "panes": [5, 4],
+              "deep": 0.15
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.7,
+                "sill": 1
+              },
+              "panes": [4, 2],
+              "deep": 0.15
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1.1,
+          "high": 0.35,
+          "colour": "#8f9a94"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [1.300055, 103.850076],
+            [1.300141, 103.85015],
+            [1.300228, 103.850229]
+          ],
+          "high": 1.9,
+          "colour": "#e3dfd4",
+          "gates": [
+            {
+              "at": 12.8,
+              "wide": 4,
+              "high": 1.9,
+              "colour": "#c9ccca",
+              "posts": "#e3dfd4"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "85c88542": {
+      "name": "Prinsep Street Presbyterian Church",
+      "address": "77 Prinsep Street",
+      "front": "A red-brick church with its gable to the street. The front has three tall narrow round-headed windows with green panes, a cross under a small tiled hood in the middle, and a stepped dark brick edge under the gable. The long sides are cream with a red-brown tiled roof. Brick gateways about five metres high stand on both sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1497/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info"
+      ],
+      "height": 18,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "south-east"
+          ],
+          "wall": "#96604f",
+          "trim": "#7d4a3c",
+          "glass": "#3f6650",
+          "finish": "brick",
+          "bay": 4.2,
+          "ends": [1.5, 1.5],
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 4.8,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [3, 6],
+              "deep": 0.35
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e9dcbd",
+          "trim": "#b06a4f",
+          "glass": "#3f6650",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 1.4
+              }
+            },
+            {
+              "height": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 3.6,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [3, 5],
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "roof": "gable",
+        "roofColour": "#8c4a38"
+      }
+    },
+    "1f5621d9": {
+      "front": "The brick gateway on the south-west side of the church: a flat red-brick wall with raised letters, a pale stone frame round an iron gate and a small white door on either side.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1497/track-info"
+      ],
+      "height": 5.2,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#96604f",
+          "trim": "#c9bfa9",
+          "glass": "#4a4038",
+          "finish": "brick",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.5
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "e7b90dfc": {
+      "front": "The brick gateway on the north-east side of the church: a flat red-brick wall with raised letters, a pale stone frame round an iron gate and a small white door on either side.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1497/track-info"
+      ],
+      "height": 5.2,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#96604f",
+          "trim": "#c9bfa9",
+          "glass": "#4a4038",
+          "finish": "brick",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.5
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "54d70876": {
+      "name": "Hall beside the church",
+      "front": "A white building of three storeys with a red-brown tiled roof. Its gable has upright tan stripes and a red trim.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1491/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info"
+      ],
+      "height": 14,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e6e1d6",
+          "trim": "#b08a63",
+          "glass": "#45525a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "gable",
+        "roofColour": "#8c4a38"
+      }
+    },
+    "60b88783": {
+      "name": "Church rooms",
+      "front": "Three to four storeys behind the church, cream with red-brown bands and open corridors, and a low red roof.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info"
+      ],
+      "height": 13.5,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#e7dcc4",
+          "trim": "#9c5a45",
+          "glass": "#4a4a45",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 2,
+                "sill": 0.9
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "openings",
+              "window": {
+                "wide": 3,
+                "high": 1.6,
+                "sill": 1.1
+              },
+              "deep": 1.2,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.4,
+                "colour": "#9c5a45",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ee060e66": {
+      "name": "SMU Prinsep Street Residences",
+      "front": "One of three blocks of old public flats, now rooms for students: four storeys, white, with a flat roof, wide corner windows in green-grey steel frames and a thin concrete hood over every row of windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info"
+      ],
+      "height": 14,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#e9e8e0",
+          "trim": "#cfcfc6",
+          "glass": "#4d6660",
+          "bay": 3.6,
+          "ends": [0.4, 0.4],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 2]
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [4, 2],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.14,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#dcdbd2"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.301803, 103.851337],
+            [1.301846, 103.851373]
+          ],
+          "high": 2,
+          "colour": "#d9d8d0",
+          "gates": [
+            {
+              "at": 3.9,
+              "wide": 7,
+              "high": 2,
+              "colour": "#4c5155"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "ecc7803d": {
+      "name": "SMU Prinsep Street Residences",
+      "front": "One of three blocks of old public flats, now rooms for students: four storeys, white, with a flat roof, wide corner windows in green-grey steel frames and a thin concrete hood over every row of windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/644/track-info",
+        "2023-07 https://kartaview.org/details/8334265/647/track-info"
+      ],
+      "height": 14,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#e9e8e0",
+          "trim": "#cfcfc6",
+          "glass": "#4d6660",
+          "bay": 3.6,
+          "ends": [0.4, 0.4],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 2]
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [4, 2],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.14,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#dcdbd2"
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "16d5877a": {
+      "name": "SMU Prinsep Street Residences",
+      "front": "One of three blocks of old public flats, now rooms for students: four storeys, white, with a flat roof, wide corner windows in green-grey steel frames and a thin concrete hood over every row of windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/641/track-info",
+        "2023-07 https://kartaview.org/details/8334265/644/track-info"
+      ],
+      "height": 14,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-east",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#e9e8e0",
+          "trim": "#cfcfc6",
+          "glass": "#4d6660",
+          "bay": 3.6,
+          "ends": [0.4, 0.4],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 2]
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [4, 2],
+              "ledge": {
+                "out": 0.55,
+                "high": 0.14,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        },
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#dcdbd2"
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "c58099f3": {
+      "name": "Entrance of the student flats",
+      "front": "A thin flat roof about four metres up on pairs of slim leaning grey columns, over a guard counter, a turnstile and a dark grey name wall.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info"
+      ],
+      "height": 4.6,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#d2d3cf"
+      }
+    },
+    "ff25e576": {
+      "front": "A small low building between the student flats, hidden from the street by trees.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info"
+      ],
+      "height": 4,
+      "floors": 1
+    },
+    "18d0a25c": {
+      "front": "A small low building between the student flats, hidden from the street by trees.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info"
+      ],
+      "height": 4,
+      "floors": 1
+    },
+    "9db0a097": {
+      "front": "A small low building between the student flats, hidden from the street by trees.",
+      "known": {
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info"
+      ],
+      "height": 4,
+      "floors": 1
+    },
+    "8c9de3e9": {
+      "name": "LASALLE College of the Arts",
+      "address": "1 McNally Street",
+      "front": "Six blocks like a cut-up block of dark stone. The outer walls lean slightly and are covered in long flat tiles in black and dark greys, with narrow level slots scattered over them as windows. The gaps between the blocks show pale walls, slanting glass and white bridges. A hedge about a metre high runs along the pavement.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/6873/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6876/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6878/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6880/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6886/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1520/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1522/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1525/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1527/track-info"
+      ],
+      "height": 30,
+      "floors": 7,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "Short Street",
+            "McNally Street",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#43474d",
+          "trim": "#5b6067",
+          "glass": "#1f2326",
+          "finish": "stone",
+          "bay": 6.5,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 3.6,
+                "high": 1.1,
+                "sill": 1.4
+              },
+              "glass": "#a08f73"
+            },
+            {
+              "height": 4.1,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 0.6,
+                "sill": 1.8
+              },
+              "deep": 0.25
+            }
+          ]
+        },
+        {
+          "wall": "#43474d",
+          "trim": "#e1ded3",
+          "glass": "#5d7480",
+          "finish": "stone",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "openings",
+              "window": {
+                "wide": 3.6,
+                "high": 1.1,
+                "sill": 1.4
+              }
+            },
+            {
+              "height": 4.1,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 0.6,
+                "sill": 1.8
+              },
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.4
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [1.302242, 103.851699],
+            [1.302343, 103.851782],
+            [1.302444, 103.851865],
+            [1.302544, 103.851948],
+            [1.302644, 103.85203],
+            [1.302745, 103.852112],
+            [1.302846, 103.852194]
+          ],
+          "high": 1.1,
+          "colour": "#4a5a34"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [1.303009, 103.851181],
+            [1.30309, 103.851255],
+            [1.303172, 103.851328],
+            [1.303254, 103.8514]
+          ],
+          "high": 1.1,
+          "colour": "#4a5a34"
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "2eb9ec64": {
+      "name": "Singapore Life Church",
+      "front": "Two tall curved screens of white metal, punched all over with small dark triangles, open like curtains in front of a glass wall. They start above a dark walkway with wide black steps. An outside stair with a dark railing climbs between the screens and the next building. A tall plain wall like a sail closes the south side.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6876/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6878/track-info"
+      ],
+      "height": 36,
+      "floors": 9,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "north-west"
+          ],
+          "wall": "#e6e6e2",
+          "trim": "#4a4c4e",
+          "glass": "#6d858b",
+          "finish": "metal",
+          "sections": [
+            {
+              "wide": "1/6",
+              "wall": "#c9c9c4",
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 3.2,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.9,
+                  "times": 8,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 3,
+                    "high": 2.2,
+                    "sill": 0.9
+                  },
+                  "deep": 1.5
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "out": 0.8,
+              "bay": 1.6,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "wall": "#5a5c5c",
+                  "deep": 3
+                },
+                {
+                  "height": 3.9,
+                  "times": 8,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 0.5,
+                    "high": 0.5,
+                    "sill": 1.5
+                  },
+                  "deep": 0.3
+                }
+              ]
+            },
+            {
+              "wide": "1/6",
+              "bay": 2,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "wall": "#5a5c5c",
+                  "deep": 3
+                },
+                {
+                  "height": 3.9,
+                  "times": 8,
+                  "kind": "glass",
+                  "panes": [2, 2]
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "out": 0.8,
+              "bay": 1.6,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "wall": "#5a5c5c",
+                  "deep": 3
+                },
+                {
+                  "height": 3.9,
+                  "times": 8,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 0.5,
+                    "high": 0.5,
+                    "sill": 1.5
+                  },
+                  "deep": 0.3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.5
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "8671ad11": {
+      "name": "Life Care Society",
+      "address": "138 Prinsep Street",
+      "front": "Four storeys in two greys. A plain light grey tower on the left carries the name. The middle has two rows of dark-framed windows in small panes with thin coloured uprights in yellow, pink and orange on white rough-cast, and a narrow stair tower stands at the right. A black flat canopy runs along the pavement over a dark glass front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6873/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6876/track-info"
+      ],
+      "height": 14.5,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "north-west"
+          ],
+          "wall": "#b9b8b3",
+          "trim": "#6f706e",
+          "glass": "#3b3f41",
+          "sections": [
+            {
+              "wide": 6,
+              "rise": 1,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "lobby",
+                  "wall": "#6f706e",
+                  "canopy": 2.4
+                },
+                {
+                  "height": 3,
+                  "kind": "strip",
+                  "wall": "#8f8f8b",
+                  "window": {
+                    "high": 1.2,
+                    "sill": 0.9
+                  }
+                },
+                {
+                  "height": 3.6,
+                  "times": 2,
+                  "kind": "holes",
+                  "wall": "#e4e3dd",
+                  "trim": "#c98a4a",
+                  "window": {
+                    "wide": 1.5,
+                    "high": 1.6,
+                    "sill": 1
+                  },
+                  "panes": [3, 4]
+                }
+              ],
+              "bay": 2
+            },
+            {
+              "wide": 3.4,
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 3.8,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#a9a8a3",
+          "trim": "#c98a4a",
+          "glass": "#3b3f41",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.3,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "7b77e66d": {
+      "front": "No building could be seen here in July 2023: a small fenced garden with potted plants and a tree, next to a childcare entrance. Drawn as a low shelter.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6873/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1
+    },
+    "29eec771": {
+      "name": "Sin Thai Hin Building",
+      "front": "About ten storeys in small pale grey-beige tiles. The office floors step back in shallow bays with long bands of dark blue glass and planted ledges. They stand on a wide two-storey base that reaches out to the pavement: a plain tiled band with long windows over a deep dark entrance.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1503/track-info",
+        "2023-07 https://kartaview.org/details/8334233/6873/track-info"
+      ],
+      "height": 36,
+      "floors": 10,
+      "design": [
+        {
+          "wall": "#c4bfb2",
+          "trim": "#aaa598",
+          "glass": "#37506b",
+          "finish": "tiles",
+          "bay": 4,
+          "ends": [0.8, 0.8],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 3.2,
+              "glass": "#33393b"
+            },
+            {
+              "height": 4.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.8
+              },
+              "deep": 0.5
+            },
+            {
+              "height": 3.3,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1
+              },
+              "deep": 0.5,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.4,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "roof": "flat"
+      },
+      "tower": {
+        "from": 8.8,
+        "back": {
+          "Prinsep Street": 3
+        }
+      }
+    },
+    "75b0a609": {
+      "name": "DECK",
+      "address": "120A Prinsep Street",
+      "front": "The art centre made of shipping containers was taken down in 2021. In July 2023 the plot was an open yard behind a gate, a thick tree and an old stained wall. A new three-storey building is planned, with a return announced for 2028, so nothing is drawn.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "ground": "text",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info",
+        "2025-11 https://bakchormeeboy.com/2025/11/01/a-new-chapter-for-deck-as-they-build-a-new-home-for-photography-at-shop-house"
+      ],
+      "hide": true
+    },
+    "b67110bf": {
+      "front": "An old block of flats from about the 1950s: five storeys, white and streaked with dirt, with a brown tiled panel and two upright rows of narrow windows up the middle and small open balconies on both sides. At the street are two folding doors in yellow wood and a dark entrance between them. The long plain side wall has small steel windows, pipes and creepers.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1497/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1499/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1501/track-info"
+      ],
+      "height": 18,
+      "floors": 5,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "north-west"
+          ],
+          "wall": "#e2dfd6",
+          "trim": "#8a6152",
+          "glass": "#3f4644",
+          "sections": [
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 3.9,
+                  "kind": "shutters",
+                  "trim": "#c99a3c",
+                  "glass": "#c99a3c"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "out": 0.5,
+              "bay": 2.6,
+              "floors": [
+                {
+                  "height": 3.9,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.4,
+                    "high": 1.4,
+                    "sill": 0.9
+                  },
+                  "ledge": {
+                    "out": 1,
+                    "high": 0.2,
+                    "at": "sill"
+                  }
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "wall": "#8a6152",
+                  "window": {
+                    "wide": 0.7,
+                    "high": 2,
+                    "sill": 0.7
+                  },
+                  "panes": [1, 5]
+                }
+              ]
+            },
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 3.9,
+                  "kind": "shutters",
+                  "trim": "#c99a3c",
+                  "glass": "#c99a3c"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "balconies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#d8d5cb",
+          "trim": "#6b6a64",
+          "glass": "#3f4644",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 1.1,
+                "high": 1.1,
+                "sill": 1.4
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [2, 3]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [1.301866, 103.851576],
+            [1.301894, 103.8516]
+          ],
+          "high": 1.7,
+          "colour": "#8d8679",
+          "gates": [
+            {
+              "at": 1.2,
+              "wide": 5,
+              "high": 1.7,
+              "colour": "#4a4a46"
+            }
+          ]
+        }
+      ],
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "9160f6d8": {
+      "name": "Keng Soon Building",
+      "front": "About eight storeys in off-white. Deep wide balconies with solid sloping fronts and dark railings are stacked on both sides of a narrow middle strip of blue windows. The base is a plain white block with the name on it, held on big piers over a glass showroom on the left and a car ramp on the right.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1493/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1497/track-info"
+      ],
+      "height": 28,
+      "floors": 8,
+      "design": [
+        {
+          "faces": [
+            "Prinsep Street",
+            "north-west"
+          ],
+          "wall": "#dedacf",
+          "trim": "#a9a294",
+          "glass": "#3a6478",
+          "sections": [
+            {
+              "wide": "2/5",
+              "bay": 8,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank",
+                  "over": 1.5
+                },
+                {
+                  "height": 3.3,
+                  "times": 6,
+                  "kind": "balconies",
+                  "trim": "#5d5a52"
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "out": -1,
+              "bay": 1.8,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "columns",
+                  "deep": 3
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.3,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.5,
+                    "high": 1.2,
+                    "sill": 1
+                  },
+                  "panes": [2, 1]
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "bay": 8,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 5,
+                    "high": 3.6,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "kind": "blank",
+                  "over": 1.5
+                },
+                {
+                  "height": 3.3,
+                  "times": 6,
+                  "kind": "balconies",
+                  "trim": "#5d5a52"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "d66d48f4": {
+      "front": "The roof of the bus stop beside the School of the Arts: flat and dark grey, on posts.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5964/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5966/track-info"
+      ],
+      "height": 3.2,
+      "look": {
+        "kind": "canopy",
+        "colour": "#4a4d4f"
+      }
+    }
+  }
+}

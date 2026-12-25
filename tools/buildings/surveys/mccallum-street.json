@@ -1,0 +1,435 @@
+{
+ "street": "McCallum Street",
+ "notes": [
+  "A short street: old corner houses at the west end, office towers towards Robinson Road. Tall trees stand in beds of shrubs before Tung Ann and Tokio Marine, and pavements are grey stone."
+ ],
+ "buildings": {
+  "f1cb42b8": {
+   "name": "Corner shophouse at Telok Ayer Street",
+   "front": "Three storeys in white with pale pink mouldings and curved gables. The shutters are grey on the middle floor, and yellow, blue and pink on the top floor. A row of green roof tiles runs round over blue awnings.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753833",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753785"
+   ],
+   "design": [
+    {
+     "wall": "#e3e0d6",
+     "trim": "#dcb5ab",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 1,
+       "shutters": "#b4b8bc"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 1,
+       "shutters": "#3f9db5"
+      }
+     ]
+    }
+   ]
+  },
+  "012dfc85": {
+   "name": "Shophouse beside the lane",
+   "front": "Dark blue-grey walls with white mouldings, white shutters and small balustrades in the windows, and a black and white striped awning.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753865"
+   ],
+   "design": [
+    {
+     "wall": "#474b57",
+     "trim": "#d2d2cd",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      }
+     ]
+    }
+   ]
+  },
+  "1e3436c2": {
+   "name": "120 Robinson Road",
+   "address": "120 Robinson Road",
+   "front": "Clear teal glass folded in and out, on thick round columns clad in grey metal with an escalator between them. The side along the lane is white, with short dark windows and an open car park below.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880846569",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880891113",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880891161",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880856201",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880890953",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880858489"
+   ],
+   "design": [
+    {
+     "faces": [
+      "McCallum Street",
+      "Robinson Road"
+     ],
+     "wall": "#aeb2b3",
+     "trim": "#8fa3a2",
+     "glass": "#3f9c90",
+     "finish": "metal",
+     "bay": 2.2,
+     "floors": [
+      {
+       "height": 5.6,
+       "kind": "columns",
+       "wall": "#b4b5b3",
+       "trim": "#94989a",
+       "bay": 7,
+       "deep": 4
+      },
+      {
+       "height": 3.6,
+       "kind": "glass",
+       "times": 14,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#3f9c90",
+        "#55ab9f",
+        "#328679"
+       ]
+      }
+     ]
+    },
+    {
+     "wall": "#c9ccce",
+     "trim": "#bfc2c4",
+     "glass": "#2d3235",
+     "finish": "paint",
+     "bay": 5.6,
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "openings",
+       "window": {
+        "wide": 4.6,
+        "high": 2.6,
+        "sill": 0.4
+       }
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "times": 15,
+       "window": {
+        "wide": 2.8,
+        "high": 1,
+        "sill": 1.4
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "86c66f74": {
+   "name": "Afro-Asia Building",
+   "address": "63 Robinson Road",
+   "front": "Glass behind broad white columns that lean against each other in tall zigzags. The hall below is open and dark, up some steps.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880890777",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880772713",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880858617",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880764857"
+   ],
+   "height": 68,
+   "design": [
+    {
+     "wall": "#8f9799",
+     "trim": "#c4c7c8",
+     "glass": "#64777a",
+     "finish": "metal",
+     "bay": 7,
+     "ribs": {
+      "wide": 1.5,
+      "out": 1.3,
+      "colour": "#d0d2d3"
+     },
+     "floors": [
+      {
+       "height": 5.4,
+       "kind": "lobby",
+       "canopy": 1.5,
+       "wall": "#5c4a43"
+      },
+      {
+       "height": 4.4,
+       "kind": "glass",
+       "times": 14,
+       "panes": [
+        4,
+        1
+       ],
+       "mix": [
+        "#64777a",
+        "#718588",
+        "#586a6e"
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": "same",
+   "ignoreParts": true
+  },
+  "d1b9d620": {
+   "name": "71 Robinson Road",
+   "address": "71 Robinson Road",
+   "front": "A long glass office block. Two storeys of glass with thin upright fins stand out over tall round columns of pale metal. Above, long slanting white bands run along every floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1880890777",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880858617",
+    "2023-07 https://api.kartaview.org/2.0/photo/1880764857"
+   ],
+   "design": [
+    {
+     "wall": "#d2d5d6",
+     "trim": "#c5c9ca",
+     "glass": "#5c8280",
+     "finish": "metal",
+     "bay": 1.8,
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "columns",
+       "wall": "#8c7a70",
+       "trim": "#b9bcbd",
+       "bay": 8,
+       "deep": 4
+      },
+      {
+       "height": 4.3,
+       "kind": "glass",
+       "times": 2,
+       "panes": [
+        1,
+        2
+       ],
+       "mix": [
+        "#5c8280",
+        "#6b918e"
+       ],
+       "ledge": {
+        "out": 0.5,
+        "high": 0.4,
+        "colour": "#d2d5d6"
+       }
+      },
+      {
+       "height": 3.4,
+       "kind": "strip",
+       "times": 11,
+       "window": {
+        "high": 2.4,
+        "sill": 0.3
+       },
+       "ledge": {
+        "out": 0.7,
+        "high": 0.45,
+        "colour": "#d2d5d6",
+        "at": "sill"
+       }
+      }
+     ]
+    }
+   ],
+   "sides": "same"
+  },
+  "1ae172ea": {
+   "name": "Corner shophouse",
+   "front": "Dark blue-grey with white mouldings, white shutters and small balustrades in the windows. The corner is rounded, over an arch, and white lattice runs along the top floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753865",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753993"
+   ],
+   "design": [
+    {
+     "wall": "#4d5461",
+     "trim": "#d2d2cd",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "57f630f9": {
+   "name": "Corner shophouse",
+   "front": "Dark blue-grey with white mouldings, white shutters and small balustrades in the windows. The corner is rounded, over an arch, and white lattice runs along the top floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753865",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753993"
+   ],
+   "design": [
+    {
+     "wall": "#4d5461",
+     "trim": "#d2d2cd",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  },
+  "30511090": {
+   "name": "Corner shophouse",
+   "front": "Dark blue-grey with white mouldings, white shutters and small balustrades in the windows. The corner is rounded, over an arch, and white lattice runs along the top floor.",
+   "known": {
+    "colours": "photo",
+    "front": "photo",
+    "height": "guess",
+    "storeys": "photo",
+    "sides": "guess",
+    "roof": "guess",
+    "ground": "photo"
+   },
+   "sources": [
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753865",
+    "2023-07 https://api.kartaview.org/2.0/photo/1887753993"
+   ],
+   "design": [
+    {
+     "wall": "#4d5461",
+     "trim": "#d2d2cd",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      },
+      {
+       "height": 3.5,
+       "kind": "holes",
+       "shutters": "#d0d0ca"
+      }
+     ]
+    }
+   ],
+   "look": {
+    "wall": "shutters"
+   },
+   "floors": 3
+  }
+ }
+}

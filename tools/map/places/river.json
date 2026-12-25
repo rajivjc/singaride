@@ -1,0 +1,11 @@
+[
+  {"ways": ["Cavenagh Bridge"], "raised": true, "width": 9.4, "railing": false},
+  {"ways": ["adff1cc4"], "raised": true, "width": 9, "railing": false, "why": "Read Bridge"},
+  {"ways": ["Ord Bridge"], "raised": true, "width": 7, "railing": false},
+  {"ways": ["eaa79308"], "raised": true, "width": [3.3, 21], "railing": false, "why": "Anderson Bridge, 24 m across with both footpaths as one deck"},
+  {"ways": ["72f68858", "ce187524"], "raised": true, "do": "leave to layer", "why": "Anderson Bridge's footpaths, which are part of its deck now"},
+  {"ways": ["f5dc74cf", "db67ac40", "95705036", "e8f49183", "eb0cc308", "22b9cfc7", "bc005853", "34dd2b5e", "448763e5"], "raised": true, "railing": false, "why": "Elgin and Coleman bridges have their own railings in the river layer"},
+  {"open": ["e9d2adf6"], "why": "Covered streets at Clarke Quay, open at the sides"},
+  {"area": [[1.2922, 103.842], [1.2922, 103.8462], [1.2912, 103.8492], [1.2893, 103.8517], [1.2882, 103.8535], [1.2862, 103.8538], [1.2856, 103.8524], [1.2873, 103.8492], [1.2882, 103.8455], [1.2895, 103.842]], "from": ["land"], "to": "plaza", "near": "water", "within": 30, "why": "Paved river edge from Clemenceau Avenue to the Fullerton Hotel"},
+  {"area": [[1.2895, 103.8448], [1.2895, 103.84615], [1.2913, 103.84615], [1.2913, 103.8448]], "from": ["land"], "to": "plaza", "why": "Streets of the Clarke Quay block"}
+]

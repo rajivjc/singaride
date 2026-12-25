@@ -1,0 +1,584 @@
+/* Everything else on the screen steps aside. */
+.photo-open #hud > .slot,
+.photo-open #hud > .screens-stick,
+.photo-open #credits-open {
+  visibility: hidden;
+}
+
+#hud > .photo {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  color: #fff;
+  font: 500 1rem/1.45 var(--screens-font);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+#hud > .photo[hidden],
+.photo [hidden] {
+  display: none;
+}
+
+.photo-catcher {
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.photo-catcher:active {
+  cursor: grabbing;
+}
+
+/* What will be in the picture. The rest of the window is dimmed. */
+
+.photo-window {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.photo-frame {
+  position: relative;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 100vmax #08130fb8;
+}
+
+/* The same plate as the one drawn by drawSign in save.ts. */
+.photo-sign {
+  position: absolute;
+  top: calc(var(--photo-unit) * 3);
+  left: calc(var(--photo-unit) * 3);
+  box-sizing: border-box;
+  max-width: calc(100% - var(--photo-unit) * 6);
+  margin: 0;
+  padding: 0.4em 0.6em 0.42em;
+  border-radius: 0.3em;
+  background: var(--screens-green);
+  box-shadow: inset 0 0 0 0.085em var(--screens-green), inset 0 0 0 0.155em #ffffffe0, 0 0.05em 0.25em #0005;
+  font: 700 calc(var(--photo-unit) * 4) / 1 var(--screens-font);
+}
+
+.photo-sign.photo-special {
+  background: var(--screens-brown);
+  box-shadow: inset 0 0 0 0.085em var(--screens-brown), inset 0 0 0 0.155em #ffffffe0, 0 0.05em 0.25em #0005;
+}
+
+.photo-sign::after {
+  display: block;
+  margin-top: 0.3em;
+  color: #ffffffd9;
+  font-size: 0.42em;
+  font-weight: 600;
+  line-height: 1;
+  content: 'Ride Around Singapore';
+}
+
+.photo-flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.photo-flash.photo-now {
+  animation: photo-flash 0.45s ease-out;
+}
+
+@keyframes photo-flash {
+  from {
+    opacity: 0.85;
+  }
+}
+
+/* Below the other round buttons on a phone, where their row is full. */
+#hud > .slot > .photo-button {
+  order: 1;
+}
+
+/* On its side there is no room below that row, but there is beside it. */
+@media (max-height: 30rem) {
+  #hud > .slot.top-right {
+    flex-direction: row;
+  }
+
+  #hud > .slot > .photo-button {
+    order: -1;
+  }
+}
+
+/* Controls */
+
+.photo-hint {
+  position: absolute;
+  top: max(0.75rem, env(safe-area-inset-top));
+  left: 50%;
+  width: max-content;
+  box-sizing: border-box;
+  max-width: calc(100vw - 26rem);
+  margin: 0;
+  padding: 0.7rem 1rem 0.6rem;
+  border-radius: 0.6rem;
+  background: #12211ccc;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  transform: translateX(-50%);
+  transition: opacity 0.6s 1.2s;
+  pointer-events: none;
+}
+
+.photo-hint.photo-gone {
+  opacity: 0;
+}
+
+.photo-hint kbd {
+  display: inline-block;
+  min-width: 1.1em;
+  margin-left: 0.2em;
+  padding: 0.3em 0.45em 0.12em;
+  border-radius: 0.3em;
+  background: #fff;
+  box-shadow: 0 0 0 1px #0002, 0 2px 0 #0003;
+  color: var(--screens-ink);
+  font: 700 0.85em/1.1 var(--screens-font);
+}
+
+.photo-leave {
+  position: absolute;
+  top: max(0.75rem, env(safe-area-inset-top));
+  right: max(0.75rem, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.1rem 0 0.9rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--screens-gold);
+  box-shadow: 0 2px 8px #0003;
+  color: #221a00;
+  font: 700 1rem/1 var(--screens-font);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.photo-leave:hover {
+  background: #ffd75e;
+}
+
+.photo-leave span {
+  padding-top: 0.15rem;
+}
+
+.photo-bar {
+  position: absolute;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  left: 50%;
+  display: grid;
+  grid-template-columns: repeat(3, 2.75rem) 4.75rem repeat(3, 2.75rem);
+  align-items: center;
+  justify-items: center;
+  gap: 0.6rem;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.photo-bar > button {
+  pointer-events: auto;
+}
+
+.photo-bar .screens-round {
+  box-shadow: 0 0 0 1px #ffffff30;
+}
+
+/* Left out of the picture. */
+.photo-bar .screens-round[aria-pressed='false'] {
+  color: #ffffff80;
+}
+
+.photo-bar .screens-round[aria-pressed='false']::after {
+  position: absolute;
+  width: 1.9rem;
+  height: 2px;
+  border-radius: 1px;
+  background: #fff;
+  content: '';
+  rotate: -45deg;
+}
+
+.photo-bar .screens-round {
+  position: relative;
+}
+
+.photo-bar .screens-round:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* The name of the shape, over its button. */
+.photo-bar .screens-round[data-name]::before {
+  position: absolute;
+  bottom: calc(100% + 0.3rem);
+  padding: 0.25rem 0.5rem 0.1rem;
+  border-radius: 0.3rem;
+  background: #12211ccc;
+  font: 600 0.8rem/1.2 var(--screens-font);
+  content: attr(data-name);
+}
+
+.photo-shutter {
+  width: 4.5rem;
+  height: 4.5rem;
+  padding: 0;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #fff content-box;
+  box-shadow: 0 0 0 1px #0004, 0 2px 12px #0006, inset 0 0 0 4px #12211c;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: scale 0.12s;
+}
+
+.photo-shutter:active {
+  scale: 0.92;
+}
+
+.photo-shutter:disabled {
+  opacity: 0.6;
+}
+
+:is(.photo-shutter, .photo-leave, .photo-save):focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 3px;
+}
+
+/* The picture that was taken */
+
+.photo-card {
+  position: absolute;
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 6.2rem);
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: calc(100vw - 1.5rem);
+  padding: 0.7rem;
+  border-radius: 0.8rem;
+  background: var(--screens-paper);
+  box-shadow: 0 0.6rem 2rem #0007;
+  color: var(--screens-ink);
+  transform: translateX(-50%);
+  animation: screens-appear 0.25s;
+}
+
+.photo-card img {
+  max-width: 11rem;
+  max-height: 8rem;
+  border-radius: 0.35rem;
+}
+
+.photo-card img {
+  cursor: zoom-in;
+}
+
+/* Over everything, with the phone's own menu for a finger held on the picture. */
+.photo-large {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  box-sizing: border-box;
+  padding: max(0.75rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right)) max(0.75rem, env(safe-area-inset-bottom)) max(0.75rem, env(safe-area-inset-left));
+  background: #08130f;
+}
+
+.photo-large p {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin: 0 6rem 0 0;
+}
+
+.photo-large img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.photo :is(.photo-card, .photo-large) img {
+  user-select: auto;
+  -webkit-user-select: auto;
+  -webkit-touch-callout: default;
+}
+
+.photo-touch .photo-large .photo-leave {
+  right: max(0.75rem, env(safe-area-inset-right));
+  left: auto;
+  padding: 0.15rem 1.1rem 0;
+  transform: none;
+}
+
+.photo-card p {
+  max-width: 17rem;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.photo-card-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.photo-card .screens-round {
+  align-self: flex-start;
+  margin: -0.4rem -0.4rem 0 -0.6rem;
+  background: none;
+  color: inherit;
+}
+
+.photo-save {
+  min-height: 2.75rem;
+  padding: 0.2rem 1rem 0;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 700 1rem/1 var(--screens-font);
+  cursor: pointer;
+}
+
+/* The tick doesn't change the size of the button. */
+.photo-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-width: 7.6rem;
+}
+
+.photo-copy svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: -0.2rem;
+}
+
+.photo-copy.photo-done {
+  border-color: var(--screens-green);
+  background: var(--screens-green);
+  color: #fff;
+}
+
+.photo-bar .screens-round[data-name]::before {
+  white-space: nowrap;
+}
+
+#hud > .photo-link {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
+  box-sizing: border-box;
+  width: min(26rem, calc(100vw - 1.5rem));
+  padding: 1rem;
+  border-radius: 0.8rem;
+  background: var(--screens-paper);
+  box-shadow: 0 0.6rem 2rem #0007;
+  color: var(--screens-ink);
+  font: 500 1rem/1.45 var(--screens-font);
+  transform: translate(-50%, -50%);
+}
+
+#hud > .photo-link[hidden] {
+  display: none;
+}
+
+.photo-link p {
+  margin: 0;
+}
+
+.photo-link input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6rem;
+  border: 1.5px solid currentcolor;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: inherit;
+  /* Smaller than this, iPhones zoom the page in. */
+  font: 500 1rem/1.2 var(--screens-font);
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-touch-callout: default;
+}
+
+#hud > .photo-toast {
+  position: absolute;
+  z-index: 3;
+  top: max(4.5rem, calc(env(safe-area-inset-top) + 4.5rem));
+  left: 50%;
+  width: max-content;
+  box-sizing: border-box;
+  max-width: calc(100vw - 2rem);
+  margin: 0;
+  padding: 0.75rem 1.1rem 0.6rem;
+  border-radius: 0.6rem;
+  background: #12211ce6;
+  color: #fff;
+  font: 600 1rem/1.4 var(--screens-font);
+  text-align: center;
+  opacity: 0;
+  transform: translateX(-50%);
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+
+#hud > .photo-toast.photo-shown {
+  opacity: 1;
+}
+
+/* Fingers */
+
+.photo-thumbs {
+  position: absolute;
+  right: max(1.1rem, env(safe-area-inset-right));
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 6.6rem);
+  left: max(1.1rem, env(safe-area-inset-left));
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.photo-pad {
+  position: relative;
+  box-sizing: border-box;
+  width: 7.4rem;
+  height: 7.4rem;
+  border: 2px solid #ffffffb0;
+  border-radius: 50%;
+  background: #12211c4d;
+  touch-action: none;
+  pointer-events: auto;
+}
+
+.photo-pad i {
+  position: absolute;
+  inset: 0;
+  width: 2.8rem;
+  height: 2.8rem;
+  margin: auto;
+  border-radius: 50%;
+  background: #ffffffd9;
+  box-shadow: 0 1px 6px #0005;
+}
+
+.photo-lift {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  pointer-events: auto;
+}
+
+.photo-lift .screens-round {
+  width: 3.2rem;
+  height: 3.2rem;
+  touch-action: none;
+}
+
+.photo-touch .photo-hint {
+  top: calc(max(0.75rem, env(safe-area-inset-top)) + 3.4rem);
+  max-width: calc(100vw - 1.5rem);
+}
+
+/* The bike's buttons and the sign must not cover each other on a phone. */
+.photo-touch .photo-sign {
+  opacity: 0.92;
+}
+
+/* An upright phone: the bar runs the full width. */
+@media (max-width: 26rem) {
+  .photo-bar {
+    gap: 0.3rem;
+  }
+}
+
+/* The narrowest ones have no room to keep the shutter in the middle. */
+@media (max-width: 23rem) {
+  .photo-bar {
+    grid-template-columns: repeat(3, 2.75rem) 4.5rem repeat(2, 2.75rem);
+    gap: 0.25rem;
+  }
+
+  .photo-bar > i {
+    display: none;
+  }
+}
+
+/* A phone on its side: the bar stands at the right, as on a phone's own camera. */
+@media (max-height: 30rem) {
+  .photo-touch .photo-bar {
+    top: 50%;
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: auto;
+    left: auto;
+    grid-template-columns: repeat(2, 2.75rem);
+    transform: translateY(-50%);
+  }
+
+  .photo-touch .photo-bar > i {
+    display: none;
+  }
+
+  .photo-touch .photo-shutter {
+    grid-row: 2;
+    grid-column: 1 / 3;
+  }
+
+  .photo-touch .photo-bar .screens-round[data-name]::before {
+    right: calc(100% + 0.3rem);
+    bottom: auto;
+  }
+
+  .photo-touch .photo-leave {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .photo-touch .photo-thumbs {
+    right: calc(max(0.75rem, env(safe-area-inset-right)) + 7.5rem);
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .photo-touch .photo-card {
+    bottom: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-flash.photo-now {
+    animation: none;
+  }
+
+  .photo-card {
+    animation: none;
+  }
+}

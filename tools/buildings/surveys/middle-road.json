@@ -1,0 +1,5081 @@
+{
+  "street": "Middle Road",
+  "notes": [
+    "Two carriageways, with a clipped hedge about 1 m high in a black and white kerb between them. Large rain trees stand in that strip near Queen Street and Victoria Street.",
+    "Hedges and beds between the pavement and the kerb on most of the south-west side. Dense, tall trees along the library.",
+    "Street lamps with long banners, traffic signals on big curved arms, and railings at the crossings."
+  ],
+  "buildings": {
+    "5c1c3f04": {
+      "name": "Sunshine Plaza",
+      "address": "91 Bencoolen Street",
+      "front": "The long front on Middle Road: a white tiled wall with four rows of small square windows, each with a dark diamond grille, standing on thick round columns with shops behind.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/3817/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1483/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1481/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=550522669307112"
+      ],
+      "podium": 21,
+      "design": [
+        {
+          "wall": "#d3d4cf",
+          "trim": "#33383a",
+          "glass": "#4a5354",
+          "finish": "tiles",
+          "bay": 3.1,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "columns",
+              "deep": 3,
+              "bay": 7,
+              "trim": "#cfd0cb"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.35,
+                "high": 1.35,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.12
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      }
+    },
+    "34060044": {
+      "name": "NAFA Campus 1",
+      "address": "80 Bencoolen Street",
+      "front": "Seven storeys, plain white. On every floor a few long groups of dark windows with upright bars, far apart, with small vent strips over some. The ground floor is wall, with wide dark openings here and there. Young trees and a clipped hedge in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2023-07 https://kartaview.org/details/8334265/445/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1565/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1567/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1569/track-info"
+      ],
+      "height": 27.5,
+      "design": [
+        {
+          "wall": "#dfded8",
+          "trim": "#8b8f90",
+          "glass": "#4a5a63",
+          "finish": "paint",
+          "bay": 7.6,
+          "ends": [
+            1.2,
+            1.2
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "wide": 5.4,
+                "high": 3.2,
+                "sill": 0
+              },
+              "deep": 1.2
+            },
+            {
+              "height": 3.6,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 5.1,
+                "high": 1.75,
+                "sill": 0.95
+              },
+              "panes": [
+                8,
+                1
+              ],
+              "deep": 0.2
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      }
+    },
+    "4344909b": {
+      "name": "Workshop",
+      "front": "Seen in no photo. A low block between the towers of Sunshine Plaza, left as the map has it.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "f5abba27": {
+      "name": "Objectifs, once the Middle Road Church",
+      "address": "155 Middle Road",
+      "front": "A very small old church under a big tree. White walls with a yellow gable, a round window high up, white doors under a small tiled porch, and a steep grey roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2025 https://commons.wikimedia.org/wiki/Category:Middle_Road_Church",
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2023-07 https://kartaview.org/details/8334233/3795/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3792/track-info"
+      ],
+      "height": 8.5,
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "roofColour": "#8b867c",
+        "colour": "#dcb545"
+      },
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#e2dfd2",
+          "trim": "#d9d4c4",
+          "glass": "#6b6f6a",
+          "finish": "paint",
+          "bay": 8,
+          "ends": [
+            2.6,
+            2.6
+          ],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.6,
+                "sill": 0.15
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "deep": 0.25,
+              "arch": true
+            }
+          ]
+        },
+        {
+          "wall": "#dcb545",
+          "trim": "#e6e0cc",
+          "glass": "#4a5a50",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "deep": 0.25,
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "482718cd": {
+      "name": "Objectifs, the old workshop beside the church",
+      "front": "Two storeys, white above with pink-red window frames, a row of round-topped red doors below, dark timber at the corner and an orange tiled roof. A black iron fence and trees in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2025 https://commons.wikimedia.org/wiki/Category:Middle_Road_Church",
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2023-07 https://kartaview.org/details/8334233/3795/track-info"
+      ],
+      "height": 8.5,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#a9573a"
+      },
+      "design": [
+        {
+          "wall": "#d9d4c8",
+          "trim": "#9a5349",
+          "glass": "#74504a",
+          "finish": "paint",
+          "bay": 2.7,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.5,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true
+            },
+            {
+              "height": 2.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.4,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "1c3cd6df": {
+      "name": "GSM Building",
+      "address": "141 Middle Road",
+      "front": "Five storeys. Four long dark window strips lie deep between broad smooth bands the colour of milky tea, with a white band over the shops and a cut corner at Waterloo Street. A white stair shaft with small dark slots stands at the other end, a little higher than the roof. Shops behind a covered walk.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2026-02 https://www.mapillary.com/app/?pKey=916780104144077",
+        "2026-02 https://www.mapillary.com/app/?pKey=1429961108758340",
+        "2022-08 https://kartaview.org/details/8316489/1562/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1576/track-info"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "faces": [
+            "Middle Road",
+            "north"
+          ],
+          "wall": "#c6bbb2",
+          "trim": "#7f8588",
+          "glass": "#2c353a",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#b39e92",
+              "wall": "#dfdedb",
+              "bay": 6
+            },
+            {
+              "height": 3.7,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.55,
+              "times": 4
+            }
+          ],
+          "sections": [
+            {
+              "wide": 4.5,
+              "wall": "#dcdcd7",
+              "rise": 2,
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.6
+                  },
+                  "deep": 0.35,
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "bay": 4.5
+            },
+            {}
+          ]
+        },
+        {
+          "wall": "#c6bbb2",
+          "trim": "#7f8588",
+          "glass": "#2c353a",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#b39e92",
+              "wall": "#dfdedb",
+              "bay": 6
+            },
+            {
+              "height": 3.7,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.55,
+              "times": 4
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "829449f6": {
+      "name": "Bylands Building",
+      "address": "135 Middle Road",
+      "front": "Five storeys in small cream tiles. Four long dark window strips run from end to end, set deep between plain tiled bands. The upper floors stand out over a low dark ground floor, which has a flight of steps and a planted bed in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2026-02 https://www.mapillary.com/app/?pKey=916780104144077"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "faces": "Middle Road",
+          "wall": "#d3cab8",
+          "trim": "#b9b1a1",
+          "glass": "#2f3a40",
+          "finish": "tiles",
+          "ends": [
+            1.2,
+            1.2
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "wall": "#8f8a80"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.5
+              },
+              "deep": 0.9
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "2bee828c": {
+      "address": "131 Middle Road",
+      "front": "White, five storeys. Four long dark window strips over a glazed ground floor that stands back behind slanting columns, with planters in front. The Queen Street corner is cut off, and a white stair shaft with small dark slots stands at the other end.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2026-02 https://www.mapillary.com/app/?pKey=1168212373613370",
+        "2023-07 https://kartaview.org/details/8334265/1585/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1587/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1589/track-info"
+      ],
+      "height": 20,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#dfe0db",
+          "trim": "#83898b",
+          "glass": "#303a40",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#c9c0b3",
+              "bay": 5
+            },
+            {
+              "height": 3.7,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 1.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.3,
+              "times": 4
+            }
+          ],
+          "sections": [
+            {
+              "ends": [
+                2,
+                0.4
+              ]
+            },
+            {
+              "wide": 5,
+              "rise": 2,
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.7,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.6
+                  },
+                  "deep": 0.35,
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "bay": 5
+            }
+          ]
+        },
+        {
+          "wall": "#dfe0db",
+          "trim": "#83898b",
+          "glass": "#303a40",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            1,
+            2
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "deep": 2.4,
+              "trim": "#c9c0b3",
+              "bay": 5
+            },
+            {
+              "height": 3.7,
+              "kind": "strip",
+              "window": {
+                "high": 1.35,
+                "sill": 1.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.3,
+              "times": 4
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "8eff2c76": {
+      "name": "David Elias Building",
+      "address": "270 Middle Road",
+      "front": "Three storeys of 1928. White plaster above, drawn with fine joints; below, a grey banded arcade of wide, low arches. Shallow bay windows alternate with flat parts that have small balconies. Every window has orange-yellow shutters. Steep orange tiled roof with a round gable at each end.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2025 https://commons.wikimedia.org/wiki/Category:David_Elias_Buildings",
+        "2023-07 https://kartaview.org/details/8334233/3553/track-info",
+        "2023-07 https://kartaview.org/details/8334265/759/track-info"
+      ],
+      "height": 20,
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "roofColour": "#b5613c"
+      },
+      "design": [
+        {
+          "faces": [
+            "Middle Road",
+            "Selegie Road",
+            "Short Street"
+          ],
+          "wall": "#d9d7cf",
+          "trim": "#e2dfd6",
+          "glass": "#4a5a66",
+          "finish": "paint",
+          "floors": [
+            {
+              "height": 4.7,
+              "kind": "arcade",
+              "wall": "#a5a39c",
+              "bay": 5.4,
+              "window": {
+                "wide": 4.4,
+                "high": 4.0
+              },
+              "deep": 2.4
+            },
+            {
+              "height": 4.1,
+              "kind": "holes",
+              "window": {
+                "wide": 0.75,
+                "high": 2.2,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c9863a",
+              "deep": 0.15,
+              "trim": "#c9863a"
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 0.75,
+                "high": 2.2,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c9863a",
+              "deep": 0.15,
+              "trim": "#c9863a"
+            }
+          ],
+          "bay": 1.85,
+          "sections": [
+            {
+              "bay": 2.7,
+              "ends": [
+                0.3,
+                0.3
+              ],
+              "floors": [
+                {
+                  "height": 4.7,
+                  "kind": "arcade",
+                  "wall": "#a5a39c",
+                  "bay": 5.4,
+                  "window": {
+                    "wide": 4.4,
+                    "high": 4.0
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.15
+                  },
+                  "panes": [
+                    2,
+                    4
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.2,
+                  "trim": "#c9863a",
+                  "ledge": {
+                    "out": 1.0,
+                    "high": 0.16,
+                    "at": "sill",
+                    "colour": "#d9d6cc"
+                  }
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.4,
+                    "sill": 0.15
+                  },
+                  "panes": [
+                    2,
+                    4
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.2,
+                  "trim": "#c9863a",
+                  "ledge": {
+                    "out": 1.0,
+                    "high": 0.16,
+                    "at": "sill",
+                    "colour": "#d9d6cc"
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 1.85,
+              "ends": [
+                0.25,
+                0.25
+              ],
+              "floors": [
+                {
+                  "height": 4.7,
+                  "kind": "arcade",
+                  "wall": "#a5a39c",
+                  "bay": 5.4,
+                  "window": {
+                    "wide": 4.4,
+                    "high": 4.0
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                }
+              ]
+            },
+            {
+              "bay": 1.85,
+              "ends": [
+                0.25,
+                0.25
+              ],
+              "floors": [
+                {
+                  "height": 4.7,
+                  "kind": "arcade",
+                  "wall": "#a5a39c",
+                  "bay": 5.4,
+                  "window": {
+                    "wide": 4.4,
+                    "high": 4.0
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                }
+              ]
+            },
+            {
+              "bay": 2.7,
+              "ends": [
+                0.3,
+                0.3
+              ],
+              "floors": [
+                {
+                  "height": 4.7,
+                  "kind": "arcade",
+                  "wall": "#a5a39c",
+                  "bay": 5.4,
+                  "window": {
+                    "wide": 4.4,
+                    "high": 4.0
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.5,
+                    "sill": 0.15
+                  },
+                  "panes": [
+                    2,
+                    4
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.2,
+                  "trim": "#c9863a",
+                  "ledge": {
+                    "out": 1.0,
+                    "high": 0.16,
+                    "at": "sill",
+                    "colour": "#d9d6cc"
+                  }
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 2.4,
+                    "sill": 0.15
+                  },
+                  "panes": [
+                    2,
+                    4
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.2,
+                  "trim": "#c9863a",
+                  "ledge": {
+                    "out": 1.0,
+                    "high": 0.16,
+                    "at": "sill",
+                    "colour": "#d9d6cc"
+                  }
+                }
+              ]
+            },
+            {
+              "bay": 1.85,
+              "ends": [
+                0.25,
+                0.25
+              ],
+              "floors": [
+                {
+                  "height": 4.7,
+                  "kind": "arcade",
+                  "wall": "#a5a39c",
+                  "bay": 5.4,
+                  "window": {
+                    "wide": 4.4,
+                    "high": 4.0
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                },
+                {
+                  "height": 4.0,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.75,
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "shutters": "#c9863a",
+                  "deep": 0.15,
+                  "trim": "#c9863a"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.3,
+          "colour": "#cfccc2"
+        }
+      }
+    },
+    "05a93c83": {
+      "name": "National Design Centre",
+      "address": "111 Middle Road",
+      "front": "White from end to end, in parts of different ages; once a convent school. From Victoria Street: a corner piece with small windows and a tall shaft with one long dark slot; a long wing with a window strip and a louvred strip on each of five floors, standing on square columns; a chapel front with five round arches, windows in pairs and four-leaf openings high up; a narrow tower with one arch; and at Queen Street a wing of three storeys with ornate hoods over every row of grey shutters and an orange tiled edge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2026-02 https://www.mapillary.com/app/?pKey=154909376509903",
+        "2025 https://commons.wikimedia.org/wiki/Category:National_Design_Centre",
+        "2023-07 https://kartaview.org/details/8334265/1589/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1594/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1596/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1599/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1602/track-info"
+      ],
+      "height": 20,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#dcddd8",
+          "trim": "#dcdcd6",
+          "glass": "#454f54",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            }
+          ],
+          "sections": [
+            {
+              "wide": 5,
+              "bay": 2.6,
+              "ends": [
+                1.2,
+                1.2
+              ],
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 3
+                },
+                {
+                  "height": 3.8,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "deep": 0.15
+                }
+              ]
+            },
+            {
+              "wide": 4.4,
+              "rise": 2.6,
+              "out": 0.5,
+              "bay": 4.4,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 18,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 15.4,
+                    "sill": 0.8
+                  },
+                  "deep": 0.3,
+                  "panes": [
+                    2,
+                    14
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 29,
+              "ends": [
+                0.3,
+                0.3
+              ],
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "columns",
+                  "deep": 3,
+                  "bay": 5.6,
+                  "trim": "#dcdcd6"
+                },
+                {
+                  "height": 1.75,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.25,
+                    "sill": 0.35
+                  },
+                  "bay": 2.8,
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.35
+                },
+                {
+                  "height": 1.4,
+                  "kind": "louvres",
+                  "window": {
+                    "high": 0.95,
+                    "sill": 0.1
+                  },
+                  "trim": "#c9cac5"
+                },
+                {
+                  "height": 1.75,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.25,
+                    "sill": 0.35
+                  },
+                  "bay": 2.8,
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.35
+                },
+                {
+                  "height": 1.4,
+                  "kind": "louvres",
+                  "window": {
+                    "high": 0.95,
+                    "sill": 0.1
+                  },
+                  "trim": "#c9cac5"
+                },
+                {
+                  "height": 1.75,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.25,
+                    "sill": 0.35
+                  },
+                  "bay": 2.8,
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.35
+                },
+                {
+                  "height": 1.4,
+                  "kind": "louvres",
+                  "window": {
+                    "high": 0.95,
+                    "sill": 0.1
+                  },
+                  "trim": "#c9cac5"
+                },
+                {
+                  "height": 1.75,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.25,
+                    "sill": 0.35
+                  },
+                  "bay": 2.8,
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.35
+                },
+                {
+                  "height": 1.4,
+                  "kind": "louvres",
+                  "window": {
+                    "high": 0.95,
+                    "sill": 0.1
+                  },
+                  "trim": "#c9cac5"
+                },
+                {
+                  "height": 1.75,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.25,
+                    "sill": 0.35
+                  },
+                  "bay": 2.8,
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.35
+                },
+                {
+                  "height": 1.4,
+                  "kind": "louvres",
+                  "window": {
+                    "high": 0.95,
+                    "sill": 0.1
+                  },
+                  "trim": "#c9cac5"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.3,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 22.5,
+              "bay": 4.5,
+              "floors": [
+                {
+                  "height": 5.6,
+                  "kind": "arcade",
+                  "window": {
+                    "wide": 3.6,
+                    "high": 5.1
+                  },
+                  "deep": 2.6
+                },
+                {
+                  "height": 2.2,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4,
+                  "kind": "holes",
+                  "bay": 2.25,
+                  "ends": [
+                    0.5,
+                    0.5
+                  ],
+                  "window": {
+                    "wide": 0.95,
+                    "high": 2.1,
+                    "sill": 0.3
+                  },
+                  "panes": [
+                    2,
+                    4
+                  ],
+                  "deep": 0.2
+                },
+                {
+                  "height": 3.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.1,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    2
+                  ],
+                  "deep": 0.15,
+                  "arch": true
+                }
+              ]
+            },
+            {
+              "wide": 6,
+              "bay": 6,
+              "rise": 1.2,
+              "floors": [
+                {
+                  "height": 5.6,
+                  "kind": "arcade",
+                  "window": {
+                    "wide": 3.8,
+                    "high": 5.1
+                  },
+                  "deep": 2.6
+                },
+                {
+                  "height": 2.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.8,
+                    "high": 1.3,
+                    "sill": 0.6
+                  },
+                  "bay": 3,
+                  "panes": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4,
+                    "high": 1.6,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "height": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4,
+                    "high": 1.6,
+                    "sill": 1.0
+                  },
+                  "panes": [
+                    4,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "ends": [
+                0.6,
+                0.6
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Queen Street"
+          ],
+          "wall": "#dcddd8",
+          "trim": "#dcdcd6",
+          "glass": "#454f54",
+          "finish": "paint",
+          "floors": [
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "bay": 2.5,
+              "window": {
+                "wide": 1.05,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                4
+              ],
+              "glass": "#7d7a72",
+              "deep": 0.15,
+              "ledge": {
+                "out": 0.75,
+                "high": 0.3
+              }
+            }
+          ],
+          "bay": 2.5
+        },
+        {
+          "wall": "#dcddd8",
+          "trim": "#dcdcd6",
+          "glass": "#454f54",
+          "finish": "paint",
+          "bay": 4,
+          "ends": [
+            0.8,
+            0.8
+          ],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.3,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "deep": 0.15
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        },
+        "cornice": {
+          "out": 0.45,
+          "high": 0.22,
+          "colour": "#b9714c"
+        }
+      }
+    },
+    "21f907da": {
+      "name": "250 Middle Road",
+      "address": "250 Middle Road",
+      "front": "White Art Deco building of three storeys, once a hospital. Blue string bands and thin ledges run round it, over windows in threes, a wide one between two narrow. A pale green slab over the way in, and an open ground floor behind square columns.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2025 https://commons.wikimedia.org/wiki/Category:250_Middle_Road,_Singapore",
+        "2023-07 https://kartaview.org/details/8334233/3558/track-info",
+        "2023-07 https://kartaview.org/details/8334265/755/track-info"
+      ],
+      "height": 14.5,
+      "design": [
+        {
+          "wall": "#dfe0dc",
+          "trim": "#5b86a3",
+          "glass": "#33505f",
+          "finish": "paint",
+          "bay": 5.2,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "columns",
+              "trim": "#d3d3cd",
+              "deep": 2.2,
+              "bay": 6,
+              "canopy": 1.4
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 1.2
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.2,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.16,
+                "colour": "#dfe0dc"
+              }
+            },
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.2,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.34
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.6
+        },
+        "cornice": {
+          "out": 0.22,
+          "high": 0.2,
+          "colour": "#b8655a"
+        }
+      }
+    },
+    "f50ceecb": {
+      "name": "National Library",
+      "front": "Drawn by its entry in corrections.json: a white tower with curved ends and sunshades at every floor.",
+      "known": {
+        "storeys": "photo",
+        "front": "photo"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=1423859484619223"
+      ]
+    },
+    "0b6822fe": {
+      "front": "A small shelter or kiosk, seen in no photo. Left as the map has it.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "1e053db7": {
+      "name": "North Bridge Centre",
+      "address": "420 North Bridge Road",
+      "front": "Black-brown glass in a grid of thin white lines, over a ground floor of pale brown stone that stands back a little. Purvis Street and the lane behind get the same dark glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3528/track-info",
+        "2022-08 https://kartaview.org/details/8315513/534/track-info",
+        "2022-08 https://kartaview.org/details/8315513/531/track-info"
+      ],
+      "height": 25,
+      "design": [
+        {
+          "wall": "#c9c4b9",
+          "trim": "#d9d8d4",
+          "glass": "#2e2628",
+          "finish": "tiles",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "wall": "#a99a89",
+              "deep": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 6,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.05
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      }
+    },
+    "5866915c": {
+      "name": "Evershine and Century Complex",
+      "front": "Seen only in part, on Beach Road: a pale block with window strips.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2017-01 https://www.mapillary.com/app/?pKey=964195477742736"
+      ],
+      "like": "strip-office-1970s",
+      "height": 25
+    },
+    "65733630": {
+      "name": "Hotel G",
+      "address": "200 Middle Road",
+      "front": "The podium: three floors behind a screen of pale perforated metal, clear glass in its lowest part, over a dark open ground floor with a planted bed in front. A tall dark portal frames the middle.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-08 https://commons.wikimedia.org/wiki/File:Hotel_G,_Middle_Road,_Singapur,_2023-08-16,_DD_03.jpg",
+        "2018-12 https://www.mapillary.com/app/?pKey=761134224604210",
+        "2023-07 https://kartaview.org/details/8334265/1479/track-info"
+      ],
+      "podium": 17,
+      "design": [
+        {
+          "wall": "#a9adac",
+          "trim": "#2f3436",
+          "glass": "#74888a",
+          "finish": "metal",
+          "bay": 1.4,
+          "ribs": {
+            "wide": 0.06,
+            "out": 0.1,
+            "colour": "#8d9294"
+          },
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns",
+              "deep": 2,
+              "bay": 5,
+              "trim": "#2c2f32",
+              "wall": "#2c2f32"
+            },
+            {
+              "height": 2.2,
+              "kind": "glass"
+            },
+            {
+              "height": 4.4,
+              "times": 2,
+              "kind": "blank",
+              "mix": [
+                "#a9adac",
+                "#b4b8b6",
+                "#9da2a2"
+              ]
+            }
+          ],
+          "sections": [
+            {},
+            {
+              "wide": 1,
+              "wall": "#2c2f32",
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4,
+                  "times": 3,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": 8.5
+            },
+            {
+              "wide": 1,
+              "wall": "#2c2f32",
+              "out": 0.6,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4,
+                  "times": 3,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {}
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "bb546691": {
+      "name": "Singapore Pools Building",
+      "address": "210 Middle Road",
+      "front": "Twelve storeys. The corner is a curved bay of deep blue glass. On the long walls white metal panels, with small dark windows in threes on the lower floors and tall blue glass between white piers above. The ground floor is glass, with thick round columns at the corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1488/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3817/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1485/track-info"
+      ],
+      "height": 45,
+      "design": [
+        {
+          "faces": [
+            "west"
+          ],
+          "wall": "#cfd4d5",
+          "trim": "#6f9db5",
+          "glass": "#23607f",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "trim": "#5c767f",
+              "window": {
+                "high": 4.4
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 10,
+              "kind": "glass"
+            },
+            {
+              "height": 3.4,
+              "kind": "blank",
+              "wall": "#b9c2c6"
+            }
+          ]
+        },
+        {
+          "wall": "#d3d5d3",
+          "trim": "#c0c4c4",
+          "glass": "#2b6382",
+          "finish": "metal",
+          "bay": 5.4,
+          "ends": [
+            1.2,
+            1.2
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "trim": "#5c767f",
+              "window": {
+                "high": 4
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "holes",
+              "bay": 1.8,
+              "window": {
+                "wide": 1.15,
+                "high": 1.25,
+                "sill": 1.1
+              },
+              "deep": 0.4,
+              "glass": "#2a3238"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 3.5,
+                "sill": 0
+              },
+              "deep": 0.25,
+              "panes": [
+                3,
+                2
+              ]
+            },
+            {
+              "height": 2.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        },
+        "band": {
+          "high": 1.1,
+          "colour": "#a9b3b8"
+        }
+      }
+    },
+    "7878924f": {
+      "front": "Plain white, six storeys, with pairs of blue-green windows and a glazed corner shop on the ground floor under a white slab.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3532/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info"
+      ],
+      "height": 25,
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#dedfdc",
+          "trim": "#c9cbc9",
+          "glass": "#4f8a86",
+          "finish": "paint",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "window": {
+                "high": 3.6
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "times": 6
+            }
+          ]
+        }
+      ]
+    },
+    "df4ef106": {
+      "front": "Bands of dark blue-green glass between white bands, with a teal steel ladder up the middle and a row of teal frames on the top floor. Peach and yellow panels over the way in, between fat blue columns.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3532/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2022-08 https://kartaview.org/details/8316489/1308/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "design": [
+        {
+          "wall": "#d3d8d8",
+          "trim": "#3f8f98",
+          "glass": "#2c6673",
+          "finish": "metal",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "columns",
+              "trim": "#2f78a8",
+              "bay": 5.6,
+              "deep": 2.2
+            },
+            {
+              "height": 1.8,
+              "kind": "blank",
+              "wall": "#e0b878",
+              "sign": 0.8
+            },
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.1,
+              "times": 5
+            },
+            {
+              "height": 3,
+              "kind": "openings",
+              "trim": "#3f8f98",
+              "wall": "#3f8f98",
+              "window": {
+                "wide": 2.9,
+                "high": 2,
+                "sill": 0.5
+              },
+              "deep": 0.8
+            }
+          ],
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "columns",
+                  "trim": "#2f78a8",
+                  "bay": 5.6,
+                  "deep": 2.2
+                },
+                {
+                  "height": 1.8,
+                  "kind": "blank",
+                  "wall": "#e0b878"
+                },
+                {
+                  "height": 3.5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.1,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ],
+                  "deep": 0.1,
+                  "times": 5
+                },
+                {
+                  "height": 3,
+                  "kind": "openings",
+                  "trim": "#3f8f98",
+                  "wall": "#3f8f98",
+                  "window": {
+                    "wide": 2.9,
+                    "high": 2,
+                    "sill": 0.5
+                  },
+                  "deep": 0.8
+                }
+              ]
+            },
+            {
+              "wide": 1.6,
+              "wall": "#3f8f98",
+              "out": 0.35,
+              "bay": 1.6,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "columns",
+                  "deep": 2.2
+                },
+                {
+                  "height": 1.8,
+                  "kind": "blank",
+                  "wall": "#d9c24a"
+                },
+                {
+                  "height": 1.0,
+                  "times": 19,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 1.25,
+                    "high": 0.6,
+                    "sill": 0.15
+                  },
+                  "deep": 0.35
+                }
+              ]
+            },
+            {}
+          ]
+        }
+      ]
+    },
+    "fbb5996a": {
+      "front": "A white frame of square openings, deep and empty like balconies, on either side of a bay of blue glass that runs up the middle. A round-topped gable stands over it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#d9dad3",
+          "trim": "#cfd0c9",
+          "glass": "#2f86ad",
+          "finish": "paint",
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops"
+            },
+            {
+              "height": 3.6,
+              "times": 5,
+              "kind": "openings",
+              "window": {
+                "wide": 3.3,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "deep": 1.6
+            },
+            {
+              "height": 2,
+              "kind": "blank"
+            }
+          ],
+          "bay": 3.9,
+          "sections": [
+            {
+              "wide": "1/2"
+            },
+            {
+              "wide": 3.6,
+              "out": 0.3,
+              "rise": 1.8,
+              "bay": 1.8,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.6,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "height": 2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2"
+            }
+          ]
+        }
+      ]
+    },
+    "d5462c20": {
+      "name": "TEG International College",
+      "front": "White, with bright blue lines and blue glass. A tall panel with a pattern of six-sided panes runs up the middle, under a pointed white gable, and pairs of wide blue windows stand on either side. The covered walk has pink-brown piers and one broad arch edged in blue.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info",
+        "2022-08 https://kartaview.org/details/8315513/524/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#dedfda",
+          "trim": "#3f8cb0",
+          "glass": "#2b5f8c",
+          "finish": "paint",
+          "bay": 3.6,
+          "ends": [
+            0.4,
+            0.4
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "arcade",
+              "wall": "#c9aba0",
+              "window": {
+                "wide": 3.1,
+                "high": 4.1
+              },
+              "deep": 2.4
+            },
+            {
+              "height": 3.2,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "ledge": {
+                "out": 0.25,
+                "high": 0.12,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 1.6,
+              "kind": "blank"
+            }
+          ],
+          "sections": [
+            {
+              "wide": "1/2"
+            },
+            {
+              "wide": 4,
+              "out": 0.35,
+              "rise": 2.4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "arcade",
+                  "wall": "#c9aba0",
+                  "window": {
+                    "wide": 3.4,
+                    "high": 4.1
+                  },
+                  "deep": 2.4
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    2
+                  ]
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2"
+            }
+          ]
+        }
+      ]
+    },
+    "3ce14ccb": {
+      "name": "Fragrance Hotel",
+      "front": "Cream, with upright stripes in grey and few, small windows. A yellow covered walk below. In the pictures there are thin pale yellow stripes too.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info",
+        "2022-08 https://kartaview.org/details/8315513/524/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#ddd6bf",
+          "trim": "#8b8880",
+          "glass": "#46505a",
+          "finish": "paint",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.4,
+              "wall": "#d9b65f",
+              "trim": "#d9b65f"
+            },
+            {
+              "height": 3.3,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 1.3,
+            "out": 0.06,
+            "colour": "#8f8e8a"
+          }
+        }
+      ]
+    },
+    "99904d07": {
+      "front": "Part of one hotel front of seven storeys: a dark grey slab at each floor, and between them upright slatted panels in greys and dull gold, with narrow windows here and there. A plain grey-white band over a deep covered way in with a flat canopy.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3539/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#6f7478",
+          "trim": "#4c5155",
+          "glass": "#39434a",
+          "finish": "metal",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "wall": "#b9b9b5",
+              "trim": "#9a9b98",
+              "canopy": 1.8
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#b9b9b5"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    "c738d47b": {
+      "name": "Hotel 81",
+      "front": "A white grid in front of dark teal glass, two panes high on each floor, between white side walls. An open steel frame on the roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3539/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#d8dcdc",
+          "trim": "#d8dcdc",
+          "glass": "#1d5560",
+          "finish": "paint",
+          "bay": 1.9,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby",
+              "canopy": 1.6,
+              "sign": 0.6
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.65,
+                "high": 2.7,
+                "sill": 0.35
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.2
+            },
+            {
+              "height": 2.6,
+              "kind": "openings",
+              "window": {
+                "wide": 1.6,
+                "high": 2,
+                "sill": 0.2
+              },
+              "deep": 1
+            }
+          ]
+        }
+      ]
+    },
+    "3b46c62d": {
+      "front": "Part of one hotel front of seven storeys: a dark grey slab at each floor, and between them upright slatted panels in greys and dull gold, with narrow windows here and there. A plain grey-white band over a deep covered way in with a flat canopy.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3539/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#6f7478",
+          "trim": "#4c5155",
+          "glass": "#39434a",
+          "finish": "metal",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "wall": "#b9b9b5",
+              "trim": "#9a9b98",
+              "canopy": 1.8
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#b9b9b5"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    "bea43272": {
+      "front": "Part of one hotel front of seven storeys: a dark grey slab at each floor, and between them upright slatted panels in greys and dull gold, with narrow windows here and there. A plain grey-white band over a deep covered way in with a flat canopy.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3539/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info"
+      ],
+      "height": 25,
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#6f7478",
+          "trim": "#4c5155",
+          "glass": "#39434a",
+          "finish": "metal",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "wall": "#b9b9b5",
+              "trim": "#9a9b98",
+              "canopy": 1.8
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#b9b9b5"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.55,
+                "sill": 0.42
+              },
+              "mix": [
+                "#7d8286",
+                "#6c7176",
+                "#c9b57c",
+                "#8c9195",
+                "#5d6368",
+                "#7d8286"
+              ],
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    "060ad8e9": {
+      "name": "ST Signature Bugis Middle",
+      "front": "The end of the row on the lane: pale panels with a few small square windows. In the pictures a large mural of an opera singer in reds and blues covers it; here only its colours are kept.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3546/track-info"
+      ],
+      "height": 22,
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      },
+      "design": [
+        {
+          "wall": "#b5a79f",
+          "trim": "#4c5155",
+          "glass": "#2f383d",
+          "finish": "metal",
+          "bay": 3.6,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby",
+              "wall": "#4d8ba6"
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.1,
+                "sill": 1.2
+              },
+              "panes": [
+                1,
+                1
+              ]
+            },
+            {
+              "height": 1,
+              "kind": "blank"
+            }
+          ]
+        }
+      ]
+    },
+    "7af8be62": {
+      "front": "A small shelter or kiosk, seen in no photo. Left as the map has it.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "370c82e8": {
+      "front": "The Beach Road corner: six storeys of pale green glass in bands, with white metal bands between, turning a cut corner. The wall towards the lane is grey metal panels with green window strips. All of it stands on grey piers over a red brick pavement.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3548/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3551/track-info"
+      ],
+      "height": 24,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#c4c9c9",
+          "trim": "#c9cfcd",
+          "glass": "#4f9a88",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "trim": "#85898a",
+              "bay": 6
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.06,
+              "times": 5
+            }
+          ],
+          "sections": [
+            {
+              "wide": "6/10",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "columns",
+                  "deep": 2.6,
+                  "trim": "#85898a",
+                  "bay": 6
+                },
+                {
+                  "height": 3.6,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.65
+                  },
+                  "panes": [
+                    2,
+                    2
+                  ],
+                  "deep": 0.05,
+                  "times": 5
+                }
+              ]
+            },
+            {
+              "wide": "4/10",
+              "wall": "#a4a9aa",
+              "ends": [
+                0.4,
+                1.6
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Beach Road",
+            "east"
+          ],
+          "wall": "#cdd2d0",
+          "trim": "#c9cfcd",
+          "glass": "#4f9a88",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2.6,
+              "trim": "#85898a",
+              "bay": 6
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.65
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.05,
+              "times": 5
+            }
+          ]
+        },
+        {
+          "wall": "#a4a9aa",
+          "trim": "#8a8f90",
+          "glass": "#3f7f72",
+          "finish": "metal",
+          "bay": 3.2,
+          "ends": [
+            1.2,
+            1.2
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 1.1
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.06,
+              "times": 5
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      }
+    },
+    "3373f394": {
+      "name": "Fortune Centre",
+      "address": "190 Middle Road",
+      "front": "The podium: white, on a ground floor of shops with a dark glazed floor over them. Towards Bencoolen Street three rows of square windows sit in deep yellow niches. The higher part has one more row of niches, a plain band for the name, and three long open slots with yellow beams.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2025-03 https://commons.wikimedia.org/wiki/File:Middle_Road,_Singapore_-_Junction_with_Bencoolen_Street,_eastwards_-_RSKY_20250315.jpg",
+        "2023-07 https://kartaview.org/details/8334265/445/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1567/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3797/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3795/track-info"
+      ],
+      "podium": 18.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#dcdad1",
+          "trim": "#d3d0c5",
+          "glass": "#39424a",
+          "finish": "paint",
+          "bay": 2.4,
+          "sections": [
+            {
+              "wide": "48/100",
+              "ends": [
+                0.3,
+                0.6
+              ],
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "shops"
+                },
+                {
+                  "height": 3,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.9,
+                    "sill": 0.6
+                  },
+                  "deep": 0.4,
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "bay": 2.4,
+                  "window": {
+                    "wide": 2.1,
+                    "high": 1.75,
+                    "sill": 1.2
+                  },
+                  "trim": "#cf9a2f",
+                  "deep": 0.8,
+                  "panes": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "44/100",
+              "bay": 6,
+              "ends": [
+                0.8,
+                0.4
+              ],
+              "rise": 6,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "shops"
+                },
+                {
+                  "height": 3,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.9,
+                    "sill": 0.6
+                  },
+                  "deep": 0.4,
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.4,
+                  "times": 1,
+                  "kind": "holes",
+                  "bay": 2.4,
+                  "window": {
+                    "wide": 2.1,
+                    "high": 1.75,
+                    "sill": 1.2
+                  },
+                  "trim": "#cf9a2f",
+                  "deep": 0.8,
+                  "panes": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.4,
+                  "kind": "blank",
+                  "sign": 1.5
+                },
+                {
+                  "height": 3.5,
+                  "times": 3,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 5.8,
+                    "high": 1.5,
+                    "sill": 1.4
+                  },
+                  "deep": 1.3
+                }
+              ]
+            },
+            {
+              "wide": "8/100",
+              "rise": 6,
+              "floors": [
+                {
+                  "height": 6.6,
+                  "kind": "blank",
+                  "wall": "#8d8c86"
+                },
+                {
+                  "height": 17,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdad1",
+          "trim": "#d3d0c5",
+          "glass": "#39424a",
+          "finish": "paint",
+          "bay": 2.4,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shops"
+            },
+            {
+              "height": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "deep": 0.4,
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "bay": 2.4,
+              "window": {
+                "wide": 2.1,
+                "high": 1.75,
+                "sill": 1.2
+              },
+              "trim": "#cf9a2f",
+              "deep": 0.8,
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    },
+    "222b08d9": {
+      "name": "Mercure",
+      "address": "122 Middle Road",
+      "front": "A tall hotel in layers. The podium is a wall of glass, part of it printed white like frost and part clear blue, over a glazed ground floor behind pale columns. Then seven floors of chequered panels in ochre, blue-grey and white, an open floor on columns, and above it blue windows in white frames.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-08 https://commons.wikimedia.org/wiki/File:Hotel_Mercure,_Middle_Road,_Singapur,_2023-08-16,_DD_04.jpg",
+        "2026-02 https://www.mapillary.com/app/?pKey=1168212373613370",
+        "2023-07 https://kartaview.org/details/8334265/1579/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1582/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1585/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dcdcd6",
+          "trim": "#d9dddb",
+          "glass": "#45677f",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns",
+              "trim": "#b9b2a4",
+              "bay": 6,
+              "deep": 1.6
+            },
+            {
+              "height": 3.4,
+              "kind": "glass",
+              "glass": "#a9bdba",
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.2,
+              "kind": "glass",
+              "glass": "#4f86a8",
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "glass",
+              "mix": [
+                "#b3c3c0",
+                "#a9bab8",
+                "#9fb5b4",
+                "#b3c3c0",
+                "#6d97ab"
+              ],
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "times": 7,
+              "kind": "blank",
+              "bay": 1.6,
+              "mix": [
+                "#c99b45",
+                "#dbd8cc",
+                "#8fa3ad",
+                "#dbd8cc",
+                "#4c5a66",
+                "#a4683f",
+                "#dbd8cc",
+                "#4c7a9a"
+              ]
+            },
+            {
+              "height": 5.5,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 4.6,
+                "sill": 0.4
+              },
+              "deep": 2.5
+            },
+            {
+              "height": 3.3,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 2.35,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.18
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.3
+        }
+      }
+    },
+    "63225340": {
+      "name": "ICB Enterprise House",
+      "front": "Eight storeys. White bands stand out in front of dark window strips, with a narrow recess beside them for the stairs and cooling units. Shops and a small entrance in polished stone under the first band.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1589/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1592/track-info"
+      ],
+      "height": 29.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#d9d8d2",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#cfc4ae",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ],
+          "sections": [
+            {
+              "out": 0.3,
+              "ends": [
+                0.2,
+                0.2
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "wall": "#cfc4ae"
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ],
+                  "deep": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d9d8d2",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#cfc4ae",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "a820863b": {
+      "name": "Lee Kai House",
+      "front": "Eight storeys. White bands stand out in front of dark window strips, with a narrow recess beside them for the stairs and cooling units. Shops and a small entrance in polished stone under the first band.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1592/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1594/track-info"
+      ],
+      "height": 29.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#dcdad3",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#6b2f28",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ],
+          "sections": [
+            {
+              "out": 0.3,
+              "ends": [
+                0.2,
+                0.2
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "wall": "#6b2f28"
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ],
+                  "deep": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdad3",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#6b2f28",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "d270d3f2": {
+      "front": "Eight storeys. White bands stand out in front of dark window strips, with a narrow recess beside them for the stairs and cooling units. Shops and a small entrance in polished stone under the first band.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1594/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1596/track-info"
+      ],
+      "height": 29.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#d6d5d0",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#6b2f28",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ],
+          "sections": [
+            {
+              "out": 0.3,
+              "ends": [
+                0.2,
+                0.2
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "wall": "#6b2f28"
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ],
+                  "deep": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d6d5d0",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#6b2f28",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "e28e6e33": {
+      "front": "Eight storeys. White bands stand out in front of dark window strips, with a narrow recess beside them for the stairs and cooling units. Shops and a small entrance in polished stone under the first band.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1596/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1599/track-info"
+      ],
+      "height": 29.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#d9d7d0",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#b7a98f",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ],
+          "sections": [
+            {
+              "out": 0.3,
+              "ends": [
+                0.2,
+                0.2
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "wall": "#b7a98f"
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 0.9,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    1,
+                    1
+                  ],
+                  "deep": 0.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d9d7d0",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            0.3,
+            0.3
+          ],
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops",
+              "wall": "#b7a98f",
+              "canopy": 1.8
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.5,
+              "times": 7
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "08e3d62b": {
+      "front": "The Victoria Street corner: eight storeys. White bands and dark strips on the left, then a tall dark panel of upright slats, then bright blue glass with grey bands round the cut corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/1599/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1602/track-info"
+      ],
+      "height": 29.5,
+      "design": [
+        {
+          "faces": [
+            "Middle Road"
+          ],
+          "wall": "#d9d7d0",
+          "trim": "#8d9294",
+          "glass": "#39444b",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "lobby",
+              "wall": "#8f8a80"
+            },
+            {
+              "height": 3.45,
+              "kind": "strip",
+              "window": {
+                "high": 1.45,
+                "sill": 1.55
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.4,
+              "times": 7
+            }
+          ],
+          "sections": [
+            {
+              "wide": "1/2"
+            },
+            {
+              "wide": 3.6,
+              "out": 0.4,
+              "wall": "#4a4f53",
+              "bay": 0.4,
+              "ribs": {
+                "wide": 0.12,
+                "out": 0.12,
+                "colour": "#33373a"
+              },
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "wall": "#9aa1a3",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "window": {
+                    "high": 4.2
+                  }
+                },
+                {
+                  "height": 3.45,
+                  "times": 7,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.35,
+                    "sill": 0.75
+                  },
+                  "panes": [
+                    2,
+                    2
+                  ],
+                  "deep": 0.06,
+                  "glass": "#2a6f92"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#9aa1a3",
+          "trim": "#7d8a90",
+          "glass": "#2a6f92",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "lobby",
+              "window": {
+                "high": 4.2
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 2.35,
+                "sill": 0.75
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.06,
+              "glass": "#2a6f92"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "b9310c16": {
+      "front": "Shophouses on the Victoria Street corner. Not checked against a photo yet.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "0c260fd1": {
+      "front": "Shophouses on the Victoria Street corner. Not checked against a photo yet.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "b565c3b4": {
+      "name": "Shaw Tower",
+      "front": "The old Shaw Towers came down and a new tower stands here. No photo of the finished front was found yet, so it stays as the map has it.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": []
+    },
+    "150f504e": {
+      "name": "Chan Brothers Building",
+      "front": "The North Bridge Road corner: smooth blue-green glass in a thin pale grid, with many cut corners, over a ground floor of grey and brown stone with shops under a deep stone band.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3530/track-info",
+        "2022-08 https://kartaview.org/details/8315513/534/track-info"
+      ],
+      "height": 24,
+      "design": [
+        {
+          "wall": "#a9a29b",
+          "trim": "#c4ccd0",
+          "glass": "#33606d",
+          "finish": "metal",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "shops",
+              "wall": "#8d827a",
+              "window": {
+                "high": 3.6
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.05
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.0
+        }
+      }
+    },
+    "95a8f9d5": {
+      "name": "Milieu @ Middle Road",
+      "front": "The new low front, finished in 2023: dark grey ribbed metal panels of many shades in two rows, with a planted gap between, on dark steel columns over a glazed ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3532/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info"
+      ],
+      "height": 11.5,
+      "podium": 11.5,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#565b63",
+          "trim": "#43484e",
+          "glass": "#46525a",
+          "finish": "metal",
+          "bay": 4,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "every": 2,
+            "colour": "#3d4147"
+          },
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "columns",
+              "deep": 2.4,
+              "bay": 8,
+              "trim": "#3d4147",
+              "wall": "#3d4147"
+            },
+            {
+              "height": 3.4,
+              "times": 1,
+              "kind": "blank",
+              "mix": [
+                "#565b63",
+                "#61666e",
+                "#4d5259",
+                "#565b63"
+              ]
+            },
+            {
+              "height": 1.5,
+              "kind": "openings",
+              "wall": "#3d4147",
+              "window": {
+                "high": 1,
+                "sill": 0.2,
+                "wide": 3
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "mix": [
+                "#61666e",
+                "#565b63",
+                "#6a6f77",
+                "#4d5259"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "49b653fc": {
+      "front": "The new flats behind the same dark metal front: two rows of dark grey ribbed panels over a glazed ground floor, and flats with dark balconies above, set in dark frames.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3539/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3542/track-info"
+      ],
+      "height": 26,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#565b63",
+          "trim": "#43484e",
+          "glass": "#4b5a63",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "columns",
+              "deep": 2.4,
+              "bay": 8,
+              "trim": "#3d4147",
+              "wall": "#3d4147"
+            },
+            {
+              "height": 3.4,
+              "times": 1,
+              "kind": "blank",
+              "mix": [
+                "#565b63",
+                "#61666e",
+                "#4d5259",
+                "#565b63"
+              ]
+            },
+            {
+              "height": 1.5,
+              "kind": "openings",
+              "wall": "#3d4147",
+              "window": {
+                "high": 1,
+                "sill": 0.2,
+                "wide": 3
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "mix": [
+                "#61666e",
+                "#565b63",
+                "#6a6f77",
+                "#4d5259"
+              ]
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 2.3,
+                "sill": 0.3
+              },
+              "deep": 0.3,
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "52d57ece": {
+      "name": "InterContinental Singapore",
+      "address": "80 Middle Road",
+      "front": "The low front of the hotel. Tall paired piers of brown-grey granite stand between low arches on the ground floor and tall sea-green windows on the first. Above, white walls with small square windows, white mouldings and a planted roof. Royal palms, flowering beds and flags in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2022-09 https://kartaview.org/details/8315609/2056/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3523/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3525/track-info",
+        "2022-08 https://kartaview.org/details/8315513/543/track-info"
+      ],
+      "height": 17.5,
+      "look": {
+        "kind": "block",
+        "green": true
+      },
+      "design": [
+        {
+          "wall": "#dcdad2",
+          "trim": "#e0ded6",
+          "glass": "#1f7a66",
+          "finish": "paint",
+          "bay": 5.4,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "arcade",
+              "wall": "#c9bfb2",
+              "window": {
+                "wide": 4.1,
+                "high": 4.7
+              },
+              "deep": 2.6
+            },
+            {
+              "height": 5,
+              "kind": "holes",
+              "bay": 1.8,
+              "window": {
+                "wide": 1.25,
+                "high": 3.4,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "deep": 0.35
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "bay": 1.8,
+              "window": {
+                "wide": 0.85,
+                "high": 0.95,
+                "sill": 1.4
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.2,
+              "glass": "#4d6a66"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank"
+            }
+          ],
+          "ribs": {
+            "wide": 0.9,
+            "out": 0.28,
+            "every": 2,
+            "colour": "#a89a8d"
+          }
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        },
+        "cornice": {
+          "out": 0.7,
+          "high": 0.35,
+          "colour": "#dcdad2"
+        }
+      }
+    },
+    "ec48066f": {
+      "front": "The corner by Beach Road: blue-green mirror glass in a dark grid, over a stone band, on thick round grey columns with a coffee shop behind. The wall on the lane is bare grey stone with a few louvres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3544/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3546/track-info",
+        "2022-08 https://kartaview.org/details/8315513/1162/track-info"
+      ],
+      "height": 26,
+      "design": [
+        {
+          "faces": [
+            "Middle Road",
+            "Beach Road"
+          ],
+          "wall": "#7f8489",
+          "trim": "#4c565b",
+          "glass": "#2f7a76",
+          "finish": "stone",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "columns",
+              "deep": 2.8,
+              "bay": 6,
+              "trim": "#5d6368"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "sign": 0.8
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.06
+            }
+          ]
+        },
+        {
+          "wall": "#9a9c99",
+          "trim": "#6f7476",
+          "glass": "#3f6f6e",
+          "finish": "stone",
+          "bay": 8,
+          "ends": [
+            2,
+            2
+          ],
+          "floors": [
+            {
+              "height": 5.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "louvres",
+              "window": {
+                "high": 1.2,
+                "sill": 1.2
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "96a3f0fd": {
+      "front": "Seen only from the side: a white mid-rise block behind the corner building.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2017-01 https://www.mapillary.com/app/?pKey=271491484693875"
+      ],
+      "like": "strip-office-1970s",
+      "height": 24
+    },
+    "e179bef8": {
+      "name": "Hotel G",
+      "front": "The taller tower: a dark charcoal slab, plain but for one upright row of small pale-framed windows.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-08 https://commons.wikimedia.org/wiki/File:Hotel_G,_Middle_Road,_Singapur,_2023-08-16,_DD_03.jpg",
+        "2018-12 https://www.mapillary.com/app/?pKey=761134224604210"
+      ],
+      "height": 60,
+      "design": [
+        {
+          "faces": [
+            "south-east",
+            "south-west",
+            "north-west",
+            "north-east"
+          ],
+          "wall": "#43474c",
+          "trim": "#c9c8c2",
+          "glass": "#aab2b4",
+          "finish": "metal",
+          "bay": 5,
+          "ends": [
+            2,
+            2
+          ],
+          "floors": [
+            {
+              "height": 17,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "deep": 0.1
+            },
+            {
+              "height": 4.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "57b64479": {
+      "name": "Hotel G",
+      "front": "The lower tower: blue-green glass with thin frames, set in the dark slab.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-08 https://commons.wikimedia.org/wiki/File:Hotel_G,_Middle_Road,_Singapur,_2023-08-16,_DD_03.jpg",
+        "2018-12 https://www.mapillary.com/app/?pKey=761134224604210"
+      ],
+      "height": 54,
+      "design": [
+        {
+          "faces": [
+            "south-east",
+            "south-west",
+            "north-west",
+            "north-east"
+          ],
+          "wall": "#43474c",
+          "trim": "#5b666b",
+          "glass": "#4e7f8f",
+          "finish": "metal",
+          "bay": 3,
+          "ends": [
+            1.5,
+            1
+          ],
+          "floors": [
+            {
+              "height": 17,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 10,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 2.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "73ad0499": {
+      "name": "Sunshine Plaza",
+      "front": "The towers behind, with many cut corners. White tiled bands and sea-green glass strips in turn, all the way up.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=550522669307112",
+        "2023-07 https://kartaview.org/details/8334265/1479/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1476/track-info"
+      ],
+      "height": 43,
+      "design": [
+        {
+          "wall": "#d8dad6",
+          "trim": "#c4c9c8",
+          "glass": "#2f7a68",
+          "finish": "tiles",
+          "bay": 3.6,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 6,
+              "kind": "columns",
+              "deep": 2.6,
+              "bay": 6
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.75
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.08,
+              "times": 9
+            },
+            {
+              "height": 2.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "046f5161": {
+      "name": "Sunshine Plaza",
+      "front": "The rounded tower on the corner of Bencoolen Street, on tall round columns. White tiled bands and sea-green glass strips in turn, all the way up.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=550522669307112",
+        "2023-07 https://kartaview.org/details/8334265/1479/track-info",
+        "2023-07 https://kartaview.org/details/8334265/1476/track-info"
+      ],
+      "height": 46.5,
+      "design": [
+        {
+          "wall": "#d8dad6",
+          "trim": "#c4c9c8",
+          "glass": "#2f7a68",
+          "finish": "tiles",
+          "bay": 3.6,
+          "ends": [
+            0.5,
+            0.5
+          ],
+          "floors": [
+            {
+              "height": 6,
+              "kind": "columns",
+              "deep": 2.6,
+              "bay": 6
+            },
+            {
+              "height": 3.6,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.75
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.08,
+              "times": 9
+            },
+            {
+              "height": 2.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "2fcc3da4": {
+      "name": "Fortune Centre",
+      "front": "The tower: white, with cut corners. Every storey is a row of small dark windows set deep between ribs and slabs, like a waffle. A yellow band goes round the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2018-12 https://www.mapillary.com/app/?pKey=1772405749618498",
+        "2025-03 https://commons.wikimedia.org/wiki/File:Middle_Road,_Singapore_-_Junction_with_Bencoolen_Street,_eastwards_-_RSKY_20250315.jpg"
+      ],
+      "height": 72,
+      "design": [
+        {
+          "wall": "#e3e1d9",
+          "trim": "#e8e6de",
+          "glass": "#363f46",
+          "finish": "paint",
+          "bay": 2.4,
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.45
+          },
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 19,
+              "kind": "strip",
+              "window": {
+                "high": 1.55,
+                "sill": 0.95
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.1,
+              "ledge": {
+                "out": 0.45,
+                "high": 0.16,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 2.4,
+              "kind": "blank",
+              "wall": "#d8a63c"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "3d923783": {
+      "name": "Milieu @ Middle Road",
+      "front": "The new low front, finished in 2023: dark grey ribbed metal panels of many shades in two rows, with a planted gap between, on dark steel columns over a glazed ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3532/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3534/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3536/track-info"
+      ],
+      "height": 14.2,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#565b63",
+          "trim": "#43484e",
+          "glass": "#46525a",
+          "finish": "metal",
+          "bay": 4,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "every": 2,
+            "colour": "#3d4147"
+          },
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "columns",
+              "deep": 2.4,
+              "bay": 8,
+              "trim": "#3d4147",
+              "wall": "#3d4147"
+            },
+            {
+              "height": 3.4,
+              "times": 1,
+              "kind": "blank",
+              "mix": [
+                "#565b63",
+                "#61666e",
+                "#4d5259",
+                "#565b63"
+              ]
+            },
+            {
+              "height": 1.5,
+              "kind": "openings",
+              "wall": "#3d4147",
+              "window": {
+                "high": 1,
+                "sill": 0.2,
+                "wide": 3
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 3.6,
+              "kind": "blank",
+              "mix": [
+                "#61666e",
+                "#565b63",
+                "#6a6f77",
+                "#4d5259"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

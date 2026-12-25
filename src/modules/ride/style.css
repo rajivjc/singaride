@@ -1,0 +1,218 @@
+.ride-stop {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  pointer-events: none;
+  animation: screens-appear 0.4s;
+}
+
+.ride-stop > * {
+  pointer-events: auto;
+}
+
+.ride-stop[hidden] {
+  display: none;
+}
+
+.ride-chip {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.1rem 1.1rem 0 0.8rem;
+  border: 0;
+  border-radius: 1.4rem;
+  background: var(--screens-paper);
+  box-shadow: 0 2px 10px #0004;
+  color: var(--screens-ink);
+  font: 700 1.05rem/1 var(--screens-font);
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ride-chip .screens-icon {
+  margin-top: -0.15rem;
+  color: var(--screens-green);
+}
+
+.ride-chip:focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+/* Below the round buttons of a narrow window, as the reminder is. */
+@media (max-width: 70rem) {
+  body:not(.screens-touch) .ride-stop {
+    margin-top: 3.5rem;
+  }
+
+  body:not(.screens-touch) .screens-reminder:not(.screens-leaving) ~ .ride-stop {
+    margin-top: 0;
+  }
+}
+
+/* After sunset, as bright as the small map. */
+.screens-dark .ride-chip {
+  filter: brightness(0.82);
+}
+
+/* A story has just been found. One thing at a time where there is little room. */
+.screens-touch:has(.stories-card:not([hidden], .stories-leaving)) .ride-stop {
+  display: none;
+}
+
+/* The window */
+
+.ride-window {
+  width: min(52rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+}
+
+.ride-window .screens-dialog-body {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 1.6rem;
+  align-items: start;
+  min-height: 0;
+  padding: 0 1.4rem 1.4rem;
+  overflow-y: auto;
+}
+
+/* It keeps the picture's shape while that is drawn, so that nothing jumps. */
+.ride-frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  height: min(40rem, calc(100dvh - 8rem));
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #6f432012;
+}
+
+.ride-empty .ride-frame {
+  height: auto;
+  min-height: 9rem;
+  aspect-ratio: auto;
+}
+
+.ride-empty :is(.ride-give, .ride-note, .ride-buttons > .screens-quiet) {
+  display: none;
+}
+
+.ride-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-touch-callout: default;
+}
+
+.ride-picture[hidden] {
+  display: none;
+}
+
+.ride-words {
+  max-width: 22rem;
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.ride-words:empty {
+  display: none;
+}
+
+.ride-side {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ride-side p {
+  margin: 0;
+}
+
+.ride-side :is(p, button):is(:empty, [hidden]) {
+  display: none;
+}
+
+.ride-give {
+  width: 100%;
+  min-width: 0;
+}
+
+.ride-give:disabled {
+  opacity: 0.45;
+  cursor: progress;
+}
+
+.ride-note {
+  font-weight: 600;
+}
+
+.ride-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.ride-more {
+  display: contents;
+}
+
+.ride-buttons .screens-quiet {
+  flex: 1;
+  white-space: nowrap;
+}
+
+.ride-total {
+  color: var(--screens-soft);
+}
+
+.ride-offer {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.ride-offer input {
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0;
+  accent-color: #1f6b4f;
+}
+
+/* An upright phone: the card, and everything else under it. */
+@media (max-width: 44rem) and (min-height: 30.01rem) {
+  .ride-window .screens-dialog-body {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0 1rem max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .ride-frame {
+    justify-self: center;
+    width: min(100%, calc((100dvh - 17rem) * 0.8));
+    height: auto;
+  }
+
+  .ride-empty .ride-frame {
+    width: 100%;
+  }
+
+  .ride-side {
+    gap: 0.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ride-stop {
+    animation: none;
+  }
+}

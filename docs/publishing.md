@@ -1,0 +1,33 @@
+# Publishing
+
+The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its free plan. Nothing runs on a server.
+
+- [`wrangler.jsonc`](../wrangler.jsonc) says what to publish. [`public/_headers`](../public/_headers) says how long browsers may keep each file.
+- The address is <https://singaride.com>. It was added in Cloudflare, on the Worker's Domains tab, and `www` is redirected to it there. The `workers.dev` address serves the same files, for testing.
+- Search engines may list `singaride.com`. `public/_headers` keeps the `workers.dev` address out of their results.
+- Cloudflare builds and publishes every push to `main`. Its build command is `npm run build` and its deploy command is `npx wrangler deploy`.
+- `SITE_URL` must be set to the site's address in Cloudflare's build variables. Without it, posts that link to the ride show no picture. Change it when the address changes, then build again.
+
+`index.html`, `packs/index.json` and most other files are checked for changes on every visit, because their names stay the same from one build to the next. Files in `dist/assets/` and the map's packs in `dist/packs/` have a new name whenever they change, so browsers keep them for a year. A page that was open while a new version was published asks for packs that are gone. It then reads `packs/index.json` again and goes on with the new ones.
+
+To try it the way Cloudflare serves it, run `npm run build`, then `npx wrangler dev`.
+
+The free plan allows 20,000 files in one version. `find dist -type f | wc -l` counts them, and the build stops above 19,000. The map is most of them. As it grows, the build joins more tiles into each pack to stay under 12,000. See [`tools/release/README.md`](../tools/release/README.md). No file may be larger than 25 MiB. Cloudflare always sends whole files, even if only a part is asked for.
+
+## If a new version is broken
+
+Going back takes under a minute, and no build:
+
+1. In the [Cloudflare dashboard](https://dash.cloudflare.com/?to=/:account/workers-and-pages), open **Workers & Pages**, then `ride-around-singapore`, then **Deployments**.
+2. Find the last version that worked. Press the three dots beside it, then **Rollback**.
+
+Then undo the change on `main` before anything else is pushed, because the next push publishes `main` again. Cloudflare keeps the [100 latest versions](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/). Versions from before 24 December 2026, 13:54 in Singapore, have no packs, so rides that are open during a rollback to one of them have to be loaded again.
+
+## Many visitors
+
+Every request is for a plain file, and those are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), on the free plan too. The limit of 100,000 requests a day is only for Workers that run code. This one has none. Adding a Worker script with `run_worker_first` would bring that limit in, so don't.
+
+## Visitor numbers
+
+- [Traffic](https://dash.cloudflare.com/?to=/:account/:zone/analytics/traffic), for `singaride.com`: requests, data and unique visitors, counted by Cloudflare itself. It includes robots.
+- [Web Analytics](https://dash.cloudflare.com/?to=/:account/web-analytics): visits, page views and where people came from, counted by a small script in the page. Ad blockers stop it, so it shows too few.

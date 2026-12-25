@@ -1,0 +1,549 @@
+{
+  "street": "Bras Basah Road",
+  "notes": [
+    "One way, five lanes, towards the bay. Huge old trees along both pavements from Prinsep Street to Victoria Street, hedges and plant beds in between. Tall black lamp posts with curved arms and banners, dark grey stone bollards at the crossings.",
+    "The bus lane has dashed red and yellow lines. Bus shelters by Hotel Rendezvous and Income Centre have pale hipped roofs on dark posts and green round kiosks.",
+    "The university's open lawn and shrubs lie on the south-west side between Bencoolen Street and Queen Street; its buildings are in the Queen Street and Bencoolen Street surveys. So are Hotel Rendezvous, Lazada One and the old St Joseph's Institution.",
+    "CHIJMES closes its garden towards the road with a white plaster wall about 1.8 m high with square posts, and a low white gabled gatehouse at the corner of Victoria Street. It keeps its own model.",
+    "No photos yet between Victoria Street and Beach Road: the rest of the Carlton Hotel (its lower towers, 57 m), the Raffles Hotel row and Raffles City are not written down."
+  ],
+  "buildings": {
+    "5b15a287": {
+      "name": "NTUC Trade Union House",
+      "address": "73 Bras Basah Road",
+      "front": "A corner of green-blue glass from the pavement to the roof, curved, in large square panes, over a dark entrance with a wide red sign band. To the right a tall wall of dark grey stone with a recessed strip of blue-green windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4256/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5299/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5301/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5304/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5298/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4145/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4147/track-info"
+      ],
+      "height": 44,
+      "floors": 10,
+      "design": [
+        {
+          "faces": "Bras Basah Road",
+          "wall": "#4c5058",
+          "trim": "#5f646b",
+          "glass": "#1f8f8a",
+          "finish": "stone",
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#2f3236",
+                  "glass": "#23282c"
+                },
+                {
+                  "height": 4.2,
+                  "times": 9,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.2,
+                  "times": 9,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.2,
+                  "times": 9,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.6,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Queen Street",
+            "west",
+            "north-west",
+            "south-west"
+          ],
+          "wall": "#4c5058",
+          "trim": "#3fa19c",
+          "glass": "#1f8f8a",
+          "finish": "stone",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "lobby",
+              "wall": "#2f3236",
+              "glass": "#23282c"
+            },
+            {
+              "height": 4.2,
+              "times": 9,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "ef3edd3e": {
+      "name": "Income Centre",
+      "address": "75 Bras Basah Road",
+      "front": "Eight storeys in silver-grey metal: storey-high bands of dark glass with close upright silver fins between flat grey ledges, and a tall glass ground floor with a wide grey canopy frame. A small bus shelter with a pale tiled roof stands in front.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5301/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5304/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5306/track-info"
+      ],
+      "height": 44,
+      "floors": 8,
+      "design": [
+        {
+          "faces": "Bras Basah Road",
+          "wall": "#b6bbc0",
+          "trim": "#c9cdd0",
+          "glass": "#3a474c",
+          "finish": "metal",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 6.0,
+              "kind": "lobby",
+              "wall": "#8d9398"
+            },
+            {
+              "height": 5.4,
+              "times": 7,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ],
+              "trim": "#c9cdd0",
+              "ledge": {
+                "out": 0.4,
+                "high": 0.6,
+                "colour": "#b6bbc0",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "bd09c449": {
+      "name": "SMU Administration Building",
+      "address": "81 Victoria Street",
+      "front": "A tower of about fourteen storeys. Pale grey stone fins that slant a little stand from the ground to the roof with bands of blue-green glass between them, and the long side on Victoria Street is all green glass in thin panes with red upright strips here and there, over a dark walkway behind round concrete columns and a band of brown slats. At the bottom a hall three storeys high, open to the pavement, behind grey stone piers, with a flat white ceiling.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5306/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5308/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5310/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5312/track-info",
+        "2023-07 https://kartaview.org/details/8334233/3739/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3485/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3487/track-info",
+        "2023-07 https://kartaview.org/details/8334233/2932/track-info"
+      ],
+      "height": 67,
+      "floors": 14,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": "Bras Basah Road",
+          "wall": "#c3c7ca",
+          "trim": "#d5d8d9",
+          "glass": "#3a95a3",
+          "finish": "stone",
+          "bay": 7,
+          "ribs": {
+            "wide": 0.9,
+            "out": 0.5,
+            "colour": "#c3c7ca",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 10.5,
+              "kind": "columns",
+              "deep": 3.4,
+              "wall": "#7a8088"
+            },
+            {
+              "height": 4.2,
+              "times": 13,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.9
+              },
+              "panes": [
+                5,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Victoria Street",
+            "south-east",
+            "north-west"
+          ],
+          "wall": "#6f7a78",
+          "trim": "#6fa79c",
+          "glass": "#4fae9c",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "columns",
+              "deep": 3.2,
+              "wall": "#4a4d50",
+              "trim": "#a9aca8",
+              "bay": 8
+            },
+            {
+              "height": 4.1,
+              "kind": "louvres",
+              "trim": "#6b635c",
+              "wall": "#4a4642"
+            },
+            {
+              "height": 4.2,
+              "times": 13,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "trim": "#6fa79c"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "3a018933": {
+      "name": "Carlton Hotel, base",
+      "address": "76 Bras Basah Road",
+      "front": "A base of tan stone, three to four storeys, that curves round the corner of Victoria Street: a row of thick square piers with dark grey feet, shop windows and blind panels between them, one tall storey of wide windows in pale frames above, and a deep plain band.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5308/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5310/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5312/track-info",
+        "2023-07 https://kartaview.org/details/8343753/3485/track-info",
+        "2023-07 https://kartaview.org/details/8343753/573/track-info",
+        "2023-07 https://kartaview.org/details/8334233/2935/track-info",
+        "2023-07 https://kartaview.org/details/8343753/565/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4479/track-info"
+      ],
+      "height": 14,
+      "floors": 3,
+      "design": [
+        {
+          "faces": [
+            "Bras Basah Road",
+            "Victoria Street",
+            "west",
+            "north"
+          ],
+          "wall": "#b9a78f",
+          "trim": "#cfc2ae",
+          "glass": "#3f4a44",
+          "finish": "stone",
+          "bay": 7,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 5.6,
+                "high": 3.6,
+                "sill": 0.4
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.2,
+                "colour": "#cfc2ae",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#c2b09a"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.4
+        }
+      }
+    },
+    "30d64ff6": {
+      "name": "Carlton Hotel, newer wing",
+      "address": "76 Bras Basah Road",
+      "front": "A slab in the same tan stone as the base, beside the darker tower: a close even grid of large square windows of dark glass between thin flat piers, over a few taller windows at the bottom.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8343753/3485/track-info",
+        "2023-07 https://kartaview.org/details/8334233/2935/track-info"
+      ],
+      "height": 60.5,
+      "floors": 17,
+      "design": [
+        {
+          "wall": "#b5a48e",
+          "trim": "#c4b5a0",
+          "glass": "#3a4048",
+          "finish": "stone",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 16,
+              "kind": "holes",
+              "window": {
+                "wide": 2.9,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "688b9ddc": {
+      "name": "Carlton Hotel, corner",
+      "address": "76 Bras Basah Road",
+      "front": "The rounded corner of the tan stone base, with the hotel name in light letters on its upper band.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5312/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Bras Basah Road",
+            "Victoria Street",
+            "west",
+            "north",
+            "south"
+          ],
+          "wall": "#b9a78f",
+          "trim": "#cfc2ae",
+          "glass": "#3f4a44",
+          "finish": "stone",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns",
+              "deep": 2
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 2.8,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.4
+            },
+            {
+              "height": 3.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "3c81e88a": {
+      "name": "Carlton Hotel, tower",
+      "address": "76 Bras Basah Road",
+      "front": "A slab of about 25 storeys in brown-grey concrete. Each room is a deep dark opening between slanting ledges and short upright walls, so the whole front looks like a coarse woven grid. The end walls are nearly blind.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5308/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5310/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5312/track-info"
+      ],
+      "height": 88.5,
+      "floors": 25,
+      "design": [
+        {
+          "faces": [
+            "Bras Basah Road",
+            "Victoria Street",
+            "north-west",
+            "south-west"
+          ],
+          "wall": "#a39584",
+          "trim": "#b5a795",
+          "glass": "#33302f",
+          "finish": "concrete",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 24,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 2.0,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.7,
+              "ledge": {
+                "out": 0.5,
+                "high": 0.35,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

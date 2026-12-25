@@ -1,0 +1,1186 @@
+{
+  "street": "Orchard Road",
+  "notes": [
+    "Only the Dhoby Ghaut end, from Plaza Singapura to the YMCA.",
+    "Five lanes one way towards Bras Basah Road, a wide stone pavement on the north side with banners on tall dark lamp posts, and a gantry over the road near the YMCA.",
+    "South side: the park over Dhoby Ghaut station, with wide steps, palms, planted beds and black railings along the pavement.",
+    "In front of the church: a black railing with a hedge behind it, tall royal palms and a bus shelter with a red tiled roof.",
+    "The two station entrances (6bc50d84 and 8a0ab4cf) are drawn elsewhere and left out here. The Visual Arts Centre e67eb902, the round ramp fd715fa6, 9 Penang Road and the small buildings behind the church and the YMCA were not seen close up."
+  ],
+  "buildings": {
+    "2ed2fc80": {
+      "name": "Plaza Singapura",
+      "address": "68 Orchard Road",
+      "front": "A long shopping centre. White bands sweep across dark glass in loose curves above a row of shops under a flat canopy. At the north end, on Handy Road, stands a round car park ramp behind grey perforated panels, with a beige car park behind it.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "text",
+        "storeys": "text",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5953/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5955/track-info",
+        "2023-07 https://kartaview.org/details/8334233/725/track-info",
+        "2023-07 https://kartaview.org/details/8334233/727/track-info",
+        "2023-07 https://kartaview.org/details/8334233/722/track-info"
+      ],
+      "design": [
+        {
+          "faces": "north",
+          "wall": "#a9acad",
+          "trim": "#8e9294",
+          "glass": "#5a6166",
+          "finish": "metal",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank",
+              "wall": "#c9c0b0"
+            },
+            {
+              "height": 4.1,
+              "times": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        },
+        {
+          "faces": [
+            "Orchard Road",
+            "Handy Road",
+            "Oldham Lane"
+          ],
+          "wall": "#e4e4e1",
+          "trim": "#e4e4e1",
+          "glass": "#38434a",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "shops",
+              "canopy": 3
+            },
+            {
+              "height": 4.1,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.8
+              },
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.6,
+                "high": 0.35,
+                "colour": "#ebebe8"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "28fdb7ea": {
+      "name": "The Atrium @ Orchard",
+      "address": "60A Orchard Road",
+      "front": "A curved office block. Round white columns and shops at street level, then two storeys of dark glass behind white bands and slanting struts, then seven storeys of pale green glass with a white fin across at every floor.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "text",
+        "storeys": "text",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5955/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4544/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4547/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4549/track-info",
+        "2023-07 https://kartaview.org/details/8334233/730/track-info"
+      ],
+      "height": 43,
+      "design": [
+        {
+          "faces": [
+            "Orchard Road",
+            "Oldham Lane"
+          ],
+          "wall": "#e2e4e2",
+          "trim": "#e8e9e7",
+          "glass": "#9fc4b8",
+          "finish": "metal",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "columns",
+              "trim": "#e8e8e5",
+              "deep": 3
+            },
+            {
+              "height": 4.6,
+              "times": 2,
+              "kind": "glass",
+              "glass": "#3c484d",
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "colour": "#eeeeeb"
+              }
+            },
+            {
+              "height": 4.1,
+              "times": 7,
+              "kind": "glass",
+              "ledge": {
+                "out": 0.9,
+                "high": 0.12,
+                "colour": "#eeeeeb"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "b9a99d4f": {
+      "name": "The Atrium @ Orchard",
+      "address": "60B Orchard Road",
+      "front": "The other half of the same office block, round the corner of Oldham Lane and Handy Road: louvres and a car park entrance at street level, two storeys of dark glass behind white bands, then pale green glass with a white fin across at every floor.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "text",
+        "storeys": "text",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/730/track-info",
+        "2023-07 https://kartaview.org/details/8334233/735/track-info",
+        "2023-07 https://kartaview.org/details/8334233/742/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4549/track-info"
+      ],
+      "height": 43,
+      "design": [
+        {
+          "faces": [
+            "Handy Road",
+            "Oldham Lane"
+          ],
+          "wall": "#e2e4e2",
+          "trim": "#e8e9e7",
+          "glass": "#9fc4b8",
+          "finish": "metal",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "louvres",
+              "trim": "#b4b8b8",
+              "window": {
+                "high": 3.6,
+                "sill": 0.6
+              }
+            },
+            {
+              "height": 4.6,
+              "times": 2,
+              "kind": "glass",
+              "glass": "#3c484d",
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "colour": "#eeeeeb"
+              }
+            },
+            {
+              "height": 4.1,
+              "times": 7,
+              "kind": "glass",
+              "ledge": {
+                "out": 0.9,
+                "high": 0.12,
+                "colour": "#eeeeeb"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "87548575": {
+      "name": "MacDonald House",
+      "address": "40A Orchard Road",
+      "front": "A red-brown brick office block from 1949, about ten storeys with a top floor set back. Paired windows in white frames sit in even rows. Two white bay windows run up the front, one near each end, from a white band above the ground floor. The ground floor is two storeys high in beige stone with square pillars and dark doors between them. The back on Handy Road is a plain white wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "text",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4547/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4549/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4552/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4555/track-info",
+        "2023-07 https://kartaview.org/details/8334233/742/track-info",
+        "2023-07 https://kartaview.org/details/8334233/749/track-info",
+        "2023-07 https://kartaview.org/details/8334233/751/track-info",
+        "2026-12 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail/macdonald-house"
+      ],
+      "height": 40,
+      "design": [
+        {
+          "faces": "Orchard Road",
+          "wall": "#8e5a47",
+          "trim": "#e2dfd8",
+          "glass": "#5f7a88",
+          "finish": "brick",
+          "bay": 3.9,
+          "sections": [
+            {
+              "wide": 5.5,
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "columns",
+                  "wall": "#c9b9a4",
+                  "trim": "#cdbea9",
+                  "finish": "stone",
+                  "deep": 1.6
+                },
+                {
+                  "height": 1.4,
+                  "kind": "blank",
+                  "wall": "#ddd9d0",
+                  "finish": "stone"
+                },
+                {
+                  "height": 3.5,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.1,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "out": 0.7,
+              "wall": "#e2dfd8",
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "blank",
+                  "wall": "#c9b9a4",
+                  "finish": "stone"
+                },
+                {
+                  "height": 1.4,
+                  "kind": "blank",
+                  "finish": "paint"
+                },
+                {
+                  "height": 3.5,
+                  "times": 9,
+                  "kind": "holes",
+                  "finish": "paint",
+                  "bay": 2.6,
+                  "window": {
+                    "wide": 2,
+                    "high": 2,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "columns",
+                  "wall": "#c9b9a4",
+                  "trim": "#cdbea9",
+                  "finish": "stone",
+                  "deep": 1.6
+                },
+                {
+                  "height": 1.4,
+                  "kind": "blank",
+                  "wall": "#ddd9d0",
+                  "finish": "stone"
+                },
+                {
+                  "height": 3.5,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.1,
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "out": 0.7,
+              "wall": "#e2dfd8",
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "blank",
+                  "wall": "#c9b9a4",
+                  "finish": "stone"
+                },
+                {
+                  "height": 1.4,
+                  "kind": "blank",
+                  "finish": "paint"
+                },
+                {
+                  "height": 3.5,
+                  "times": 9,
+                  "kind": "holes",
+                  "finish": "paint",
+                  "bay": 2.6,
+                  "window": {
+                    "wide": 2,
+                    "high": 2,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 5.5,
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "columns",
+                  "wall": "#c9b9a4",
+                  "trim": "#cdbea9",
+                  "finish": "stone",
+                  "deep": 1.6
+                },
+                {
+                  "height": 1.4,
+                  "kind": "blank",
+                  "wall": "#ddd9d0",
+                  "finish": "stone"
+                },
+                {
+                  "height": 3.5,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.7,
+                    "high": 1.7,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.15,
+                    "high": 0.1,
+                    "at": "sill"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": "north",
+          "wall": "#e2dfd8",
+          "trim": "#cfccc4",
+          "floors": [
+            {
+              "height": 8.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 9,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "east",
+            "west"
+          ],
+          "wall": "#8e5a47",
+          "trim": "#e2dfd8",
+          "glass": "#5f7a88",
+          "finish": "brick",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 7,
+              "kind": "blank",
+              "wall": "#c9b9a4",
+              "finish": "stone"
+            },
+            {
+              "height": 1.4,
+              "kind": "blank",
+              "wall": "#ddd9d0"
+            },
+            {
+              "height": 3.5,
+              "times": 9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "2084ef8f": {
+      "name": "Temasek Shophouse",
+      "address": "22, 28 and 38 Orchard Road",
+      "front": "Three old houses in one outline. No. 38 on the left is narrow, cream, four storeys, with green shutters and awnings. No. 28 is white, three storeys, with grooved walls, balustrades, a bay window in the middle, paired columns at the corners and dark glass between thick square pillars below. No. 22 on the right is white and ornate, with a curved gable, bay windows with shutters and three arches at street level. The back on Handy Road is white with even rows of dark windows and a white stair tower.",
+      "known": {
+        "storeys": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4552/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4555/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4558/track-info",
+        "2023-07 https://kartaview.org/details/8334233/749/track-info",
+        "2023-07 https://kartaview.org/details/8334233/751/track-info",
+        "2023-07 https://kartaview.org/details/8334233/754/track-info",
+        "2025-09 https://alvinology.com/2025/09/26/temasek-shophouse-to-reopen-with-expanded-spaces-new-initiatives-and-a-mission-to-empower-changemakers/amp/"
+      ],
+      "height": 16,
+      "look": {
+        "kind": "block"
+      },
+      "design": [
+        {
+          "faces": "Orchard Road",
+          "wall": "#e6e5e0",
+          "trim": "#efeeea",
+          "glass": "#3a4144",
+          "bay": 4,
+          "sections": [
+            {
+              "wide": 6,
+              "wall": "#dcd7c4",
+              "bay": 5,
+              "floors": [
+                {
+                  "height": 4.6,
+                  "kind": "shutters",
+                  "wall": "#dcd7c4",
+                  "trim": "#2f5a4a"
+                },
+                {
+                  "height": 3.6,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 1.5,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.7,
+                    "high": 0.12,
+                    "colour": "#4f8a74"
+                  }
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "trim": "#e6e5e0",
+                  "bay": 4.6,
+                  "deep": 1.8
+                },
+                {
+                  "height": 4.8,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 3.3,
+                    "sill": 0
+                  },
+                  "deep": 0.5,
+                  "panes": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 3,
+                    "sill": 0
+                  },
+                  "deep": 1.2
+                }
+              ]
+            },
+            {
+              "wide": 9,
+              "rise": 2.4,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "arcade",
+                  "bay": 3,
+                  "window": {
+                    "wide": 2.4,
+                    "high": 4.2,
+                    "sill": 0
+                  },
+                  "deep": 1.6
+                },
+                {
+                  "height": 4.8,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 3.3,
+                    "sill": 0
+                  },
+                  "deep": 0.7,
+                  "panes": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.2,
+                    "high": 2.6,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": "north",
+          "wall": "#e6e5e0",
+          "trim": "#d9d8d2",
+          "glass": "#3f474b",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.9,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.8,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 1
+        },
+        "cornice": {
+          "out": 0.4,
+          "high": 0.35,
+          "colour": "#efeeea"
+        }
+      }
+    },
+    "a8c15077": {
+      "name": "Former Malayan Motors showroom",
+      "address": "14 and 16 Orchard Road",
+      "front": "A car showroom from the 1920s. A huge half-round gable with a scalloped edge and fan-shaped windows rises over the front. A tower with a bay of blue glass stands in the middle, over a long balcony. Large shop windows sit between four leaning piers. The back on Handy Road is two storeys with three tiled gables and wide windows of small panes. Since the restoration finished in 2025 the upper part is bare dark grey plaster and the ground floor white. In July 2023 all of it was white with orange trim. Modelled by hand in landmarks/malayan-motors.ts.",
+      "known": {
+        "storeys": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "colours": "photo",
+        "sides": "text",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4558/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4561/track-info",
+        "2023-07 https://kartaview.org/details/8334233/754/track-info",
+        "2023-07 https://kartaview.org/details/8334233/757/track-info",
+        "2023-07 https://kartaview.org/details/8334233/760/track-info",
+        "2026-12 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail/sma-house",
+        "2026-09 https://commons.wikimedia.org/wiki/File:Temasek_Shophouse_exterior_20260912_173802.jpg",
+        "2026-06 https://sg.news.yahoo.com/temasek-shophouse-century-old-buildings-121500539.html"
+      ]
+    },
+    "441ba553": {
+      "front": "A one-storey park building by the station: pale grey-beige panels, dark openings and a flat slab roof with rounded corners that reaches far out, steps and flowerbeds round it.",
+      "known": {
+        "height": "photo",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4544/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4555/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "wall": "#c4beb2",
+          "trim": "#d6d3cb",
+          "glass": "#3b3f41",
+          "finish": "stone",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#d6d3cb"
+        }
+      }
+    },
+    "af980335": {
+      "front": "A one-storey park building by the station: pale grey-beige panels, dark openings and a flat slab roof with rounded corners that reaches far out, steps and flowerbeds round it.",
+      "known": {
+        "height": "photo",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4555/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4561/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "wall": "#c4beb2",
+          "trim": "#d6d3cb",
+          "glass": "#3b3f41",
+          "finish": "stone",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#d6d3cb"
+        }
+      }
+    },
+    "f6b0c501": {
+      "front": "A one-storey park building by the station: pale grey-beige panels, dark openings and a flat slab roof with rounded corners that reaches far out, steps and flowerbeds round it.",
+      "known": {
+        "height": "photo",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/4561/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "wall": "#c4beb2",
+          "trim": "#d6d3cb",
+          "glass": "#3b3f41",
+          "finish": "stone",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#d6d3cb"
+        }
+      }
+    },
+    "eb0fa568": {
+      "front": "Not seen close up. It is taken to be like the other one-storey buildings in the park: pale grey-beige panels, dark openings and a flat roof that reaches out.",
+      "known": {
+        "height": "photo",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5955/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "wall": "#c4beb2",
+          "trim": "#d6d3cb",
+          "glass": "#3b3f41",
+          "finish": "stone",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#d6d3cb"
+        }
+      }
+    },
+    "4cc36f05": {
+      "front": "Not seen close up. It is taken to be like the other one-storey buildings in the park: pale grey-beige panels, dark openings and a flat roof that reaches out.",
+      "known": {
+        "height": "photo",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5955/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "wall": "#c4beb2",
+          "trim": "#d6d3cb",
+          "glass": "#3b3f41",
+          "finish": "stone",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.4
+        },
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#d6d3cb"
+        }
+      }
+    },
+    "c19ebc06": {
+      "name": "Orchard Road Presbyterian Church",
+      "address": "3 Orchard Road",
+      "front": "A small white church from 1878 with a stepped gable, an arched porch on paired columns and an open belfry with a little dome. Next to it a white annex of three storeys with half-round windows and orange-red tiled roofs. A long canopy with a red tiled roof links them. The whole stands behind a black railing with a hedge and royal palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "edge": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/779/track-info",
+        "2023-07 https://kartaview.org/details/8334233/607/track-info",
+        "2023-07 https://kartaview.org/details/8334233/603/track-info"
+      ],
+      "wallColour": "#ecebe5",
+      "roofColour": "#b5532f"
+    },
+    "39c14cc9": {
+      "name": "YMCA",
+      "address": "1 Orchard Road",
+      "front": "A white hotel block, about nine storeys. The lower three have grey and dark glass between white bands, a flat glass canopy and a large pale panel for a sign. Above are rows of deep square window boxes in a white grid, cut in two by a broad plain grey strip.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/600/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4013/track-info",
+        "2023-07 https://kartaview.org/details/8334233/4010/track-info"
+      ],
+      "height": 32,
+      "design": [
+        {
+          "faces": [
+            "Orchard Road",
+            "Prinsep Street"
+          ],
+          "wall": "#e4e4e0",
+          "trim": "#e4e4e0",
+          "glass": "#3f4a4e",
+          "bay": 3.6,
+          "sections": [
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "trim": "#767c7f",
+                  "canopy": 2.4
+                },
+                {
+                  "height": 4,
+                  "times": 2,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2,
+                    "sill": 1
+                  },
+                  "deep": 0.8,
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.5,
+                    "colour": "#e9e9e5"
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 2.1,
+                    "sill": 0.5
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "wall": "#8f9294",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "trim": "#767c7f",
+                  "canopy": 2.4
+                },
+                {
+                  "height": 4,
+                  "times": 2,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2,
+                    "sill": 1
+                  },
+                  "deep": 0.8,
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.5,
+                    "colour": "#e9e9e5"
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby",
+                  "trim": "#767c7f",
+                  "canopy": 2.4
+                },
+                {
+                  "height": 4,
+                  "times": 2,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2,
+                    "sill": 1
+                  },
+                  "deep": 0.8,
+                  "ledge": {
+                    "out": 0.8,
+                    "high": 0.5,
+                    "colour": "#e9e9e5"
+                  }
+                },
+                {
+                  "height": 3.2,
+                  "times": 6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.7,
+                    "high": 2.1,
+                    "sill": 0.5
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "faces": "Fort Canning Road",
+          "wall": "#e4e4e0",
+          "trim": "#e4e4e0",
+          "glass": "#3f4a4e",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.7,
+                "high": 2.1,
+                "sill": 0.5
+              },
+              "deep": 0.8
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      }
+    }
+  }
+}

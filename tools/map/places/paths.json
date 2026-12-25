@@ -1,0 +1,13 @@
+[
+  {"ways": ["ec8698bd"], "circle": [1.285615, 103.844866, 10.5], "do": "remove", "why": "Mapped along the same line as a flight of steps, so the bike rode up and off the side"},
+  {"area": [[1.278201, 103.848486], [1.278745, 103.848815], [1.27869, 103.848904], [1.278147, 103.848575]], "from": ["road"], "to": "footpath", "why": "Robinson Road: the surveyed road runs under the edge of a building, so people had no pavement"},
+  {"area": [[1.285422, 103.84464], [1.285639, 103.844793], [1.285694, 103.844847], [1.285658, 103.844883], [1.285594, 103.844905], [1.285522, 103.844901], [1.28545, 103.844856], [1.285395, 103.844766], [1.285395, 103.844694]], "from": ["road"], "to": "plaza", "why": "Upper Cross Street: the middle of a service loop, for walking"},
+  {"ways": ["20aa89b7", "5de4872f"], "slope": [1.295251, 103.870238, 8, 56, 5.28], "why": "Steps up to the footway beside East Coast Parkway: the map gives them one short rise, too steep to ride up"},
+  {"ways": ["007e988d"], "circle": [1.295144, 103.870069, 28], "width": [7.2, 7.3], "why": "East Coast Parkway beside those steps: measured to its outer kerb, it hung over the footway and stopped bikes on the way up"},
+  {"area": [[1.289728, 103.853128], [1.289738, 103.853111], [1.289644, 103.853062], [1.289635, 103.85308]], "from": ["plaza", "land"], "to": "grass", "why": "A tooth of paving in the Padang's straight edge"},
+  {"area": [[1.283066, 103.866018], [1.283066, 103.866029], [1.282935, 103.866049], [1.282935, 103.866018]], "from": ["water"], "to": "grass", "why": "The thin tip of a pond in Gardens by the Bay, too narrow to see but it stopped bikes"},
+  {"ways": ["24dc97b1"], "do": "remove", "why": "An unnamed 12 m link from the expressway tunnel to the plant's roads on the surface. It pulled them all underground"},
+  {"ways": ["03a5ce7d", "4939daf5", "6b63d38a", "b54767f7", "f543918e"], "do": "flatten", "why": "Those roads of the Keppel Marina East plant lie on the ground"},
+  {"ways": ["c09b6865", "81ae4f69"], "circle": [1.294104, 103.865792, 14], "width": [3.0, 6.5], "why": "East Coast Parkway: only 1.5 m of road was left of the line, less than half a lane"},
+  {"ways": ["d70e3027"], "circle": [1.275583, 103.867930, 12], "width": [3.0, 7.0], "why": "Marina South Drive underpass: the same"}
+]

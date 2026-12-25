@@ -1,0 +1,414 @@
+/* The way in, on the start screen */
+
+.today-entry {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 3.4rem;
+  margin-top: 1rem;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--screens-paper);
+  color: var(--screens-ink);
+  font: 700 1.1rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.today-entry:hover {
+  background: #fff;
+}
+
+.today-entry small {
+  display: block;
+  color: var(--screens-soft);
+  font: 600 0.85rem/1.2 var(--screens-font);
+}
+
+.today-entry .screens-icon {
+  flex: none;
+  width: 1.2rem;
+  rotate: 90deg;
+}
+
+.today-pips {
+  display: flex;
+  flex: none;
+  gap: 2px;
+}
+
+.today-pips i {
+  width: 1.5rem;
+}
+
+.today-clay {
+  background: #dfcbb4;
+}
+
+:is(.today-entry, .today-text, .today-see, .today-fold):focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+/* The clue */
+
+.today-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.8rem;
+  align-items: center;
+  box-sizing: border-box;
+  width: min(27rem, 42vw);
+  padding: 0.75rem 3rem 0.35rem 0.9rem;
+  border-radius: 0.9rem;
+  background: var(--screens-paper);
+  box-shadow: 0 4px 18px #0004;
+  color: var(--screens-ink);
+  font: 500 1rem/1.35 var(--screens-font);
+}
+
+.today-strip[hidden],
+.today-strip [hidden],
+.photo-open .today-strip {
+  display: none;
+}
+
+.today-words b {
+  display: block;
+  color: var(--screens-soft);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.today-words p {
+  margin: 0;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.today-guide {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 0.2rem;
+  font-weight: 600;
+}
+
+.today-arrow {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--screens-green);
+  color: #fff;
+}
+
+.today-arrow svg {
+  width: 1.25rem;
+}
+
+.today-row {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 1.3rem;
+  align-items: center;
+}
+
+.today-text {
+  min-height: 2.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--screens-green);
+  font: 700 0.95rem/1 var(--screens-font);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.today-see {
+  min-height: 2.75rem;
+  margin: 0.4rem 0;
+  padding: 0.15rem 1.1rem 0;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 800 1rem/1 var(--screens-font);
+  cursor: pointer;
+}
+
+.today-fold {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--screens-soft);
+  cursor: pointer;
+}
+
+.today-fold:hover {
+  background: #1d2b2618;
+}
+
+/* Folded up: the three tiles, and the arrow if it is on. */
+.today-folded {
+  grid-template-columns: auto auto;
+  width: fit-content;
+  min-height: 3.25rem;
+  padding-block: 0.4rem;
+}
+
+.today-folded :is(.today-words, .today-row, .today-guide > :last-child) {
+  display: none;
+}
+
+.today-folded .today-guide {
+  grid-column: auto;
+  padding: 0;
+}
+
+.today-folded .today-fold {
+  rotate: 180deg;
+}
+
+.screens-dark .today-strip {
+  background: #20302a;
+  color: #f3ecdc;
+}
+
+.screens-dark .today-strip :is(.today-words b, .today-fold) {
+  color: #b9c4bb;
+}
+
+.screens-dark .today-strip .today-text {
+  color: #8fd6bd;
+}
+
+.screens-dark .today-strip .stories-tile {
+  filter: brightness(0.85);
+}
+
+/* On a phone: over the sky, under the small map, where the story's card also shows. */
+.screens-touch #hud > .today-strip {
+  position: absolute;
+  top: calc(max(0.75rem, env(safe-area-inset-top)) + 9.9rem);
+  right: max(0.75rem, env(safe-area-inset-right));
+  left: max(0.75rem, env(safe-area-inset-left));
+  width: auto;
+  max-width: 26rem;
+  font-size: 0.95rem;
+  /* A thumb that steers may start here. */
+  pointer-events: none;
+}
+
+.screens-touch #hud > .today-strip.today-folded {
+  right: auto;
+}
+
+.screens-touch .today-strip button {
+  pointer-events: auto;
+}
+
+/* One at a time: first the story, and then the next clue. */
+.screens-touch #hud:has(> .stories-card:not([hidden], .stories-leaving)) > .today-strip {
+  display: none;
+}
+
+/* A low screen has no room for a second message under the clue, so the clue waits its turn. */
+@media (max-height: 46rem) and (orientation: portrait) {
+  .screens-touch #hud:has(:is(.screens-reminder:not([hidden], .screens-leaving), .passport-note:not([hidden]))) > .today-strip {
+    display: none;
+  }
+}
+
+/* Lower still, the ride card's button comes when the clue is folded up. */
+@media (max-height: 41rem) and (orientation: portrait) {
+  .screens-touch #hud:has(> .today-strip:not([hidden], .today-folded)) .ride-stop {
+    display: none;
+  }
+}
+
+/* On its side: between the small map and the buttons. */
+@media (max-height: 30rem) {
+  .screens-touch #hud > .today-strip {
+    top: max(0.75rem, env(safe-area-inset-top));
+    /* The camera's button is in the row here. */
+    right: calc(max(0.75rem, env(safe-area-inset-right)) + 16.5rem);
+    left: calc(max(0.75rem, env(safe-area-inset-left)) + 8.2rem);
+    padding-top: 0.5rem;
+  }
+
+  .today-large {
+    display: none;
+  }
+
+  .today-window {
+    gap: 0.5rem;
+  }
+
+  .today-window .screens-sign {
+    font-size: 1.3rem;
+  }
+
+  .today-window > .screens-go {
+    min-height: 2.75rem;
+  }
+
+  .today-dialog .screens-dialog-top {
+    padding-bottom: 0;
+  }
+}
+
+/* A low start screen: beside the time of day, where there is room for a few words. */
+@media (max-height: 38rem) and (min-width: 34rem) {
+  .screens-start-panel > .screens-times {
+    display: inline-flex;
+    vertical-align: bottom;
+  }
+
+  .screens-start-extras {
+    display: inline-block;
+    margin-left: 0.6rem;
+    vertical-align: bottom;
+  }
+
+  .today-entry {
+    min-height: 2.95rem;
+    margin: 0;
+    padding-block: 0;
+  }
+
+  .today-entry :is(.today-pips, b) {
+    display: none;
+  }
+
+  .today-entry small {
+    color: inherit;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+}
+
+/* A small phone: the name of the ride on one line makes room. */
+@media (max-height: 40rem) and (max-width: 34rem) {
+  .screens-start:has(.today-entry) .screens-title {
+    display: block;
+    font-size: clamp(1.45rem, 7.2vw, 1.9rem);
+  }
+
+  .today-entry {
+    min-height: 2.9rem;
+    margin-top: 0.6rem;
+    padding-block: 0.2rem;
+  }
+}
+
+@media (max-height: 30rem) and (max-width: 34rem) {
+  .screens-start:has(.today-entry) .screens-welcome {
+    display: none;
+  }
+}
+
+/* A small window on a computer: below the round buttons. */
+@media (max-width: 40rem), (max-height: 30rem) {
+  body:not(.screens-touch) .today-strip {
+    width: min(24rem, calc(100vw - 2rem));
+    margin-top: 3.5rem;
+    font-size: 0.92rem;
+  }
+}
+
+/* The window */
+
+.today-dialog {
+  width: min(30rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+}
+
+.today-dialog .screens-dialog-body {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.today-window {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+  padding: 0 1.4rem 1.4rem;
+}
+
+.today-window p {
+  margin: 0;
+}
+
+.today-window .screens-sign {
+  font-size: 1.6rem;
+}
+
+.today-date,
+.today-area,
+.today-note,
+.today-tomorrow {
+  color: var(--screens-soft);
+}
+
+.today-note:empty {
+  display: none;
+}
+
+.today-large i {
+  width: 4rem;
+}
+
+.today-card {
+  justify-self: center;
+  width: auto;
+  max-width: 100%;
+  height: min(30rem, 100dvh - 17rem);
+  min-height: 14rem;
+  aspect-ratio: 4 / 5;
+  border-radius: 0.5rem;
+  background: #f1e7d0;
+  box-shadow: 0 2px 12px #0003;
+  /* The page keeps fingers from selecting things, but this is saved by touch and hold. */
+  user-select: auto;
+  -webkit-user-select: auto;
+  -webkit-touch-callout: default;
+}
+
+.today-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.today-buttons .screens-go {
+  min-width: 0;
+  padding-inline: 1.2rem;
+  font-size: 1.1rem;
+}
+
+.today-buttons .screens-quiet {
+  min-height: 3.4rem;
+}
+
+.today-dialog .screens-go[aria-disabled] {
+  background: #1d2b2618;
+  color: var(--screens-ink);
+}

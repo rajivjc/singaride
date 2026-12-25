@@ -1,0 +1,275 @@
+"""Run with: python -m pytest tools/map"""
+
+import numpy as np
+import pytest
+import shapely
+from shapely.geometry import Polygon, box
+
+import config as cfg
+import junctions
+import kerbs
+import places
+import tiles
+import verges
+from network import spread, storey
+from tiles import Mesh, clip_line, clip_triangle, outline, triangulate
+
+
+def facing(tri):
+    p, q, r = (np.array(v, float) for v in tri)
+    return np.cross(q - p, r - p)
+
+
+def test_heights_fall_along_the_network():
+    # A chain of five nodes 10 m apart, with a 5 m bridge at one end and a 10% slope.
+    a, b = np.array([0, 1, 2, 3]), np.array([1, 2, 3, 4])
+    y = spread(5, a, b, np.full(4, 1.0), np.array([0]), np.array([3.0]), 60.0)
+    assert y == pytest.approx([3, 2, 1, 0, 0], abs=1e-4)
+
+
+@pytest.mark.parametrize(
+    "cls,level,flags,expected",
+    [
+        ("primary", 0, set(), 0),
+        ("primary", 0, {"is_bridge"}, 1),
+        ("motorway", -2, {"is_tunnel"}, -2),
+        ("motorway", 0, {"is_tunnel"}, -1),
+        ("primary", 0, {"is_tunnel"}, 0),  # Raffles Boulevard, under Marina Square
+        ("primary", -1, {"is_tunnel"}, -1),
+        ("footway", -1, {"is_tunnel"}, None),  # underground mall
+        ("footway", 0, {"is_tunnel"}, 0),  # passage through a building
+        ("service", 3, set(), None),  # car park deck
+        ("footway", 1, {"is_bridge"}, 1),
+        ("primary", 0, {"is_under_construction"}, None),
+    ],
+)
+def test_storeys(cls, level, flags, expected):
+    assert storey(cls, level, flags) == expected
+
+
+def test_ground_faces_up_and_keeps_its_holes():
+    shape = Polygon(box(0, 0, 10, 10).exterior.coords, [box(4, 4, 6, 6).exterior.coords])
+    tris = triangulate(shape)
+    normals = [facing([(x, 0, z) for x, z in t]) for t in tris]
+    assert all(n[1] > 0 for n in normals)
+    assert sum(np.linalg.norm(n) / 2 for n in normals) == pytest.approx(96)
+
+
+def test_building_walls_face_outwards():
+    for a, b in outline(box(10, 10, 20, 20), 1):
+        mesh = Mesh(sharp=True)
+        mesh.fence(a, b, (0, 0), (5, 5))
+        p = np.array(mesh.xyz).reshape(-1, 3)
+        out = p.mean(axis=0) - [15, 2.5, 15]
+        assert facing(p[mesh.index[:3]]) @ out > 0
+
+
+def test_kerbs_are_not_drawn_along_the_tile_edge():
+    assert len(list(outline(box(0, 0, cfg.TILE, 50), 1))) == 1
+
+
+def test_deck_heights_match_across_a_tile_edge():
+    tri = ((250, 3, 10), (250, 3, 20), (262, 4.2, 10))
+    here = clip_triangle(tri)
+    there = clip_triangle([(x - cfg.TILE, y, z) for x, y, z in tri])
+    at_edge = lambda tris, x: {(round(p[1], 6), round(p[2], 6)) for t in tris for p in t if p[0] == pytest.approx(x)}
+    assert at_edge(here, cfg.TILE) == at_edge(there, 0) != set()
+
+
+def test_lines_are_cut_at_the_tile_edge():
+    p, q = clip_line((-10, 100, 0), (10, 100, 2), 0, 200)
+    assert p == pytest.approx([0, 100, 1])
+    assert q == pytest.approx([10, 100, 2])
+    assert clip_line((-10, 100, 0), (-5, 100, 0), 0, 200) is None
+
+
+def road_net(pieces, reach=5.0):
+    """A small network: (start, end, start height, end height, node, node, class) for each piece."""
+    pa, pb = np.array([p[0] for p in pieces], float), np.array([p[1] for p in pieces], float)
+    ya, yb = np.array([p[2] for p in pieces], float), np.array([p[3] for p in pieces], float)
+    n = len(pieces)
+    return {
+        "pa": pa, "pb": pb, "ya": ya, "yb": yb, "na": np.array([p[4] for p in pieces]), "nb": np.array([p[5] for p in pieces]),
+        "width": np.full(n, 2 * reach), "reach": np.full((n, 4), reach), "level": np.zeros(n, int), "seg": np.arange(n),
+        "surface": np.full(n, "road", dtype=object), "flat": (ya == 0) & (yb == 0),
+        "info": np.array([("", p[6], "", "", "road", 0.0, False) for p in pieces], dtype=object),
+        "line": shapely.linestrings(np.stack([pa, pb], axis=1)),
+    }
+
+
+def test_road_is_measured_to_its_kerbs():
+    net = road_net([((0, 0), (40, 0), 0, 0, 0, 1, "primary")])
+    pieces = kerbs.Pieces(shapely.linestrings([[(-5, 7), (45, 7)], [(-5, -4), (45, -4)]]))
+    area, share = kerbs.measure(net, pieces, np.zeros(len(pieces.line)))
+    assert net["reach"][0] == pytest.approx([7, 4, 7, 4])
+    assert area.bounds[1::2] == pytest.approx((-4, 7))
+    assert share == 1
+
+
+def test_kerbs_at_another_height_are_ignored():
+    net = road_net([((0, 0), (40, 0), 0, 0, 0, 1, "primary")])
+    pieces = kerbs.Pieces(shapely.linestrings([[(-5, 7), (45, 7)]]))
+    kerbs.measure(net, pieces, np.full(len(pieces.line), 6.0))
+    assert net["reach"][0] == pytest.approx([5, 5, 5, 5])
+
+
+def test_side_street_leaves_a_sloping_road_without_a_step():
+    # A main road level at 1 m, and a side street that falls away from its centreline.
+    net = road_net([((-40, 0), (0, 0), 1, 1, 0, 1, "primary"), ((0, 0), (40, 0), 1, 1, 1, 2, "primary"),
+                    ((0, 0), (0, -16), 1, 0, 1, 3, "service")])
+    out = junctions.smooth(net)
+    side = (out["info"][:, 1] == "service")[out["seg"]]
+    at_edge = np.interp(5, -out["pb"][side][:, 1], out["yb"][side])
+    assert at_edge > 1 - 0.15  # it was 0.31 lower
+
+
+def test_place_files_can_be_read():
+    assert places.requests()
+
+
+def test_flattened_ways_stop_at_things_that_stand_on_them(monkeypatch):
+    # The first was a ramp up to a bridge, and the second runs under a roof. A flight of stairs now stands across both.
+    net = road_net([((0, 0), (0, 30), 0, 4, 0, 1, "footway"), ((2, 0), (2, 30), 0, 0, 2, 3, "footway")])
+    net["covered"], net["info"][0, 0] = np.array([False, True]), "aabbccdd"
+    asked = [{"ways": ["aabbccdd"], "do": "flatten"}, {"solid": "stairs"}]
+    monkeypatch.setattr(places, "requests", lambda: asked)
+    monkeypatch.setattr(places, "spot", lambda _: [(-5, 10), (5, 10), (5, 14), (-5, 14)])
+    monkeypatch.setitem(tiles.S, "buildings", [])
+    out = tiles.leave_buildings(places.remove_ways(net))
+    assert out["flat"].all()
+    assert sorted(shapely.length(out["line"])) == pytest.approx([10, 10, 16, 16])
+
+
+def test_only_narrow_gaps_beside_buildings_are_paved():
+    street, building = box(0, 0, 100, 10), box(0, 13, 100, 30)
+    ground = {"road": street, "land": box(0, 10, 100, 60).difference(building)}
+    tiles.pave_gaps(ground, building)
+    assert ground["footpath"].area == pytest.approx(300, rel=0.05)
+    ground = {"road": street, "land": box(0, 10, 100, 40)}
+    tiles.pave_gaps(ground, box(0, 40, 100, 50))
+    assert "footpath" not in ground and "plaza" not in ground
+
+
+def test_courts_between_buildings_are_paved():
+    left, right = box(0, 0, 100, 20), box(0, 45, 100, 65)
+    buildings = left.union(right)
+    ground = {"road": box(-20, -20, -10, 90), "land": box(-10, -20, 120, 90).difference(buildings)}
+    tiles.pave_gaps(ground, buildings)
+    assert ground["plaza"].contains(shapely.Point(50, 32))
+
+
+def test_passages_that_lead_nowhere_are_found():
+    # One passage runs through the building. The other stops inside it.
+    net = road_net([((0, -20), (0, -5), 0, 0, 0, 1, "footway"), ((0, -5), (0, 25), 0, 0, 1, 2, "footway"), ((0, 25), (0, 40), 0, 0, 2, 3, "footway"),
+                    ((30, -20), (30, -5), 0, 0, 4, 5, "footway"), ((30, -5), (30, 10), 0, 0, 5, 6, "footway")])
+    assert tiles.dead_ends(net, np.array([1, 4]), [box(-50, -5, 50, 25)]).tolist() == [4]
+
+
+def test_steps_beside_a_level_path_keep_their_slope():
+    net = road_net([((0, 0), (4, 0), 0, 1.8, 0, 1, "steps"), ((4, 0), (10, 0), 1.8, 1.8, 1, 2, "footway"), ((0, 1.5), (10, 1.5), 0, 0, 3, 4, "footway")])
+    out = junctions.smooth(net)
+    slope = np.abs(out["yb"] - out["ya"]) / shapely.length(out["line"])
+    assert slope.max() < 0.8
+
+
+def test_bus_stops_stand_on_paving():
+    ground = {"road": box(0, 0, 100, 10), "grass": box(0, 10, 100, 40)}
+    tiles.pave_stops(ground, [(50, 11)])
+    assert ground["footpath"].contains(box(42, 10.5, 58, 14))
+    assert ground["grass"].contains(shapely.Point(50, 20))
+
+
+def test_no_kerb_across_a_road_that_starts_to_slope():
+    ground, slope = {"road": box(0, 0, 50, 10), "land": box(50, 0, 100, 10)}, box(50, 0, 100, 10)
+    bare, sloping = Mesh(sharp=True), Mesh(sharp=True)
+    tiles.add_kerbs(bare, ground, [], [], box(0, 0, 100, 10))
+    tiles.add_kerbs(sloping, ground, [], [slope], box(0, 0, 100, 10))
+    assert bare.index and not sloping.index
+
+
+def test_a_deck_drawn_by_another_layer_does_not_lift_the_path_beside_it():
+    net = road_net([((0, 0), (20, 0), 0, 1.5, 0, 1, "footway"), ((0, 1), (20, 1), 0, 0, 2, 3, "footway")])
+    net["elsewhere"] = np.array([True, False])
+    out = junctions.smooth(net)
+    assert np.abs(out["yb"][~out["elsewhere"]]).max() == 0
+
+
+def test_only_the_low_stretch_of_a_ramp_is_open_at_the_side():
+    side = shapely.LineString([(0, 0), (10, 0)])
+    assert tiles.low_part(side, 0, 3.5).length == pytest.approx(1)
+    assert tiles.low_part(side, 0, 0.1).length == pytest.approx(10)
+    assert tiles.low_part(side, 1, 2) is None
+
+
+def test_the_low_space_under_a_ramp_is_closed_once():
+    corners = np.array([[0, 2], [0, -2], [20, -2], [20, 2]], float)
+    line = tiles.low_end(corners, 0.0, 5.2)
+    assert line.length == 4 and line.centroid.x == pytest.approx(10)
+    # Lower down it is closed already, and higher up a bike fits.
+    assert tiles.low_end(corners, 0.0, 2.0) is None and tiles.low_end(corners, 3.0, 5.0) is None
+
+
+def test_teeth_in_a_road_edge_go_but_dividers_stay():
+    road = box(0, 0, 40, 10).difference(box(10, 4, 30, 4.4))
+    rough = road.union(box(5, 9.9, 5.5, 11)).difference(box(20, 9.2, 20.6, 10.1))
+    assert tiles.trim_teeth(rough).symmetric_difference(road).area < 0.2
+
+
+def test_a_paved_lane_stops_at_the_road_it_meets(monkeypatch):
+    net = road_net([((0, 0), (0, 40), 0, 0, 0, 0, "service"), ((-50, 0), (50, 0), 0, 0, 0, 1, "primary")])
+    net["info"][0, 3] = "Lane"
+    monkeypatch.setattr(places, "requests", lambda: [{"along": ["Lane"], "within": 4, "from": ["road"], "to": "plaza"}])
+    area = places.repaint(net)[0][0]
+    assert area.bounds == pytest.approx((-4, 5, 4, 44), abs=0.01)
+
+
+def test_bare_strips_along_a_lawn_become_lawn():
+    ground = {"grass": box(0, 0, 50, 50), "plaza": box(52.5, 0, 60, 50), "land": box(50, 0, 52.5, 50).union(box(0, 50, 60, 90))}
+    tiles.grass_edges(ground)
+    assert ground["grass"].contains(box(51, 5, 52, 40))
+    assert ground["land"].area == pytest.approx(60 * 40, rel=0.03)
+
+
+def test_a_tight_bend_has_one_pivot():
+    net = {"surface": np.array(["road"] * 2), "pa": np.array([[0, 0], [4, 0]], float), "pb": np.array([[4, 0], [4, 1]], float)}
+    corners = {0: np.array([[0, 5], [0, -5], [9, -5], [-1, 5]], float), 1: np.array([[-1, 5], [9, -5], [9, 1], [-1, 1]], float)}
+    heights = tiles.unfold(corners, {0: np.array([1, 1, 1.1, 1.1]), 1: np.array([1.1, 1.1, 1.2, 1.2])}, net)
+    # The left side of each piece ran backwards. Now both meet in one point.
+    assert corners[0][0] == pytest.approx(corners[0][3]) and corners[1][0] == pytest.approx(corners[1][3])
+    assert corners[0][3] == pytest.approx(corners[1][0]) and heights[0][3] == heights[1][0]
+    assert corners[0][1].tolist() == [0, -5]
+
+
+def test_a_side_is_closed_only_where_nobody_fits_underneath():
+    top = tiles.cfg.LAND_Y + tiles.HEADROOM + tiles.SLAB
+    low, high = tiles.split_low((0, 0), (10, 0), top - 1, top + 1)
+    assert low == (((0, 0), (5, 0)), (top - 1, top), True) and high == (((5, 0), (10, 0)), (top, top + 1), False)
+    assert [s[2] for s in tiles.split_low((0, 0), (10, 0), top + 1, top + 2)] == [False]
+
+
+def test_the_foot_of_a_ramp_has_room_for_a_lane():
+    net = {
+        "flat": np.array([False, False, True]), "surface": np.array(["road"] * 3), "level": np.zeros(3), "width": np.full(3, 7.2),
+        "reach": np.array([[1.6, 5.6, 1.6, 5.6]] * 3), "ya": np.array([0.5, 4, 0.0]), "yb": np.array([0.8, 5, 0.0]),
+    }
+    tiles.room_to_keep_left(net)
+    left, right = net["reach"][0, :2]
+    assert left == pytest.approx((left + right) / 4 + tiles.LANE_ROOM) and right == 5.6
+    assert net["width"][0] == pytest.approx(left + right)
+    # High up, and on the ground, the measured width stays.
+    assert net["reach"][1:].tolist() == [[1.6, 5.6, 1.6, 5.6]] * 2
+
+
+def test_homes_that_stand_back_have_turf_by_the_kerb_and_a_garden():
+    def street(front):
+        ground = {"road": box(0, 0, 60, 8), "footpath": box(0, 8, 60, 11), "land": box(0, 11, 60, 60)}
+        verges.lay(ground, box(0, 11, 60, 60), box(10, front, 50, 40), [box(28, 0, 32, 8)], 256, tiles.repaint)
+        return ground
+
+    ground = street(20)
+    turf = ground["grass"].intersection(box(0, 8, 60, 11))
+    assert turf.contains(box(5, 8.1, 20, 9.3)) and turf.intersection(box(0, 9.6, 60, 11)).area < 0.1
+    assert turf.intersection(box(28, 8, 32, 11)).area < 0.1  # the crossing
+    assert ground["grass"].contains(box(5, 12, 55, 18)) and ground["grass"].intersection(box(9, 19, 51, 41)).area < 0.1
+    # A front on the pavement has no turf before it.
+    assert street(11.2)["grass"].intersection(box(11, 8, 49, 11)).area < 0.1

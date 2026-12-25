@@ -1,0 +1,69 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+secrets/
+secrets.*
+credentials.json
+service-account*.json
+.npmrc
+.netrc
+
+# Local tool settings
+.claude/settings.local.json
+CLAUDE.local.md
+.vercel/
+.netlify/
+.wrangler/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+.venv/
+
+# Logs and system files
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Made by npm run tiles:demo
+public/tiles-demo/
+
+# Built from tools/buildings by npm run dev and npm run build
+public/tiles/buildings/
+public/tiles/building-details/
+
+# Built from tools/river in the same way
+public/tiles/river/
+public/tiles/river-details/
+public/tiles/shopfronts/
+public/tiles/shop-goods/
+
+# Built from tools/promenade in the same way
+public/tiles/promenade/
+public/tiles/promenade-details/
+
+# Built from tools/markings by npm run dev and npm run build
+public/tiles/markings/
+
+# Built from the ground tiles by npm run dev and npm run build
+public/screens/map/
+
+# Built from tools/trees by npm run dev and npm run build
+public/tiles/trees/

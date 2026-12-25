@@ -1,0 +1,2487 @@
+{
+  "street": "Hill Street",
+  "notes": [
+    "Six to seven lanes in two halves with a grass strip in the middle: round clipped bushes, a row of spreading trees north of Coleman Street, and green railings at the crossings by High Street. Black and white kerbs on the middle strip.",
+    "South of High Street big drooping trees hide the buildings on the east side. In front of Funan and the office block next to it a clipped hedge about 1 m high runs behind the pavement.",
+    "A covered footbridge with plants along both edges crosses the street at the south end of Funan, 4.5 m above the road.",
+    "Bus shelters have pale ribbed glass roofs on grey posts, one in front of Grand Park City Hall and one at Stamford Court.",
+    "The Armenian Church stands back behind a low white wall with a black railing and large trees. Church, fire station and old police station are landmarks and not in this file.",
+    "Left out: orange and white plastic road barriers and red flags on the office block, put up in July 2023.",
+    "July 2023 was just before the Pullman opened, so its ground floor and planting may look different now. The tops of the towers are cut off in the photos."
+  ],
+  "buildings": {
+    "961bf4a2": {
+      "name": "High Street Centre",
+      "address": "1 North Bridge Road",
+      "front": "A long low block in pale grey ribbed panels, about six storeys, with dark window strips between the bands and an open ground floor. Trees hide most of it from Hill Street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/770/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6394/track-info",
+        "2023-07 https://kartaview.org/details/8334313/772/track-info",
+        "2023-07 https://kartaview.org/details/8334313/776/track-info"
+      ],
+      "height": 24,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#c3c5c3",
+          "trim": "#d2d4d2",
+          "glass": "#3a464e",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "columns",
+              "deep": 3
+            },
+            {
+              "height": 3.9,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      }
+    },
+    "06b8646c": {
+      "front": "A small building of two storeys at the corner of High Street, made of dark red-brown ribbed metal boxes that stand out over a ground floor of tall greenish glass with white frames. Big hanging trees around it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/776/track-info",
+        "2023-07 https://kartaview.org/details/8334313/778/track-info",
+        "2023-07 https://kartaview.org/details/8334313/780/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5224/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6387/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#6d3a33",
+          "trim": "#d6d8d4",
+          "glass": "#5e7f78",
+          "finish": "metal",
+          "bay": 3,
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "lobby",
+                  "panes": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "kind": "blank",
+                  "over": 0.8
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 4.4,
+                  "kind": "lobby",
+                  "panes": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "height": 4.6,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "d03d99bb": {
+      "address": "corner of Hill Street and High Street",
+      "front": "An office block with cut-off corners: pairs of light grey stone piers from the pavement to the top, dark blue glass between them with a bright blue ledge at each storey, a grey attic with small square windows, and glass storeys set back above. Dark glass and shutters at the ground behind a clipped hedge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334313/780/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5224/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6388/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5226/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6387/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6386/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6385/track-info"
+      ],
+      "height": 31,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#c4c3bf",
+          "trim": "#3a78c8",
+          "glass": "#2f5688",
+          "finish": "stone",
+          "bay": 4.2,
+          "ribs": {
+            "wide": 1.1,
+            "out": 0.5,
+            "colour": "#c4c3bf",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "lobby",
+              "wall": "#a9a8a5",
+              "glass": "#30363c"
+            },
+            {
+              "height": 4.2,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.25,
+                "colour": "#3a78c8",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 4.0,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.4,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.5,
+          "colour": "#cfceca"
+        },
+        "parapet": {
+          "high": 1
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.29119,
+              103.84914
+            ],
+            [
+              1.29129,
+              103.84919
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#4d8a3a"
+        }
+      ]
+    },
+    "81d94128": {
+      "front": "A narrow part beside the office block at High Street, in the same grey stone and dark blue glass.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6387/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6386/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6385/track-info"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#c4c3bf",
+          "trim": "#3a78c8",
+          "glass": "#2f5688",
+          "finish": "stone",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "lobby",
+              "glass": "#30363c"
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "9321a0f0": {
+      "name": "Funan",
+      "address": "107 North Bridge Road",
+      "front": "A shopping centre with a base of five storeys. The upper four are wrapped in courses of overlapping terracotta-orange metal panels, some half pale, cut open by slanting windows and by a wide dark mouth with a sloping grey canopy at the entrance on Hill Street (the panels are modelled by hand in landmarks/funan.ts). A dark ground floor of glass and shops. A clipped hedge in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5231/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2977/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5234/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6384/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5236/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6383/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5238/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6382/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Funan+Singapore+exterior"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#4a2c24",
+          "trim": "#59666c",
+          "glass": "#5b7f88",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.3,
+              "kind": "shops",
+              "wall": "#33302f"
+            },
+            {
+              "height": 4.2,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.29145,
+              103.84923
+            ],
+            [
+              1.29158,
+              103.8493
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#4d8a3a"
+        }
+      ]
+    },
+    "b17edcb8": {
+      "name": "Funan, North Bridge Road side",
+      "address": "107 North Bridge Road",
+      "front": "A dark ground floor and two storeys of terracotta panels like a wide belt, then three storeys of blue-grey glass with thin frames leaning out above it, with a rounded end at Coleman Street.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2947/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2944/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2918,103.8512"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#bd6d50",
+          "trim": "#7d8c96",
+          "glass": "#4f6a7c",
+          "finish": "metal",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "shops",
+              "wall": "#33302f"
+            },
+            {
+              "height": 3.9,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 1.5
+              },
+              "over": 0.6,
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 3.7,
+              "kind": "blank"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "wall": "#8d9ba3"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4bcad465": {
+      "name": "Funan, Coleman Street corner",
+      "address": "107 North Bridge Road",
+      "front": "The same belt of terracotta under blue-grey glass at the corner of Coleman Street, with a green planted wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2947/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2944/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5832/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2918,103.8512"
+      ],
+      "height": 23,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#bd6d50",
+          "trim": "#7d8c96",
+          "glass": "#4f6a7c",
+          "finish": "metal",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "shops",
+              "wall": "#33302f"
+            },
+            {
+              "height": 3.9,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 1.5
+              },
+              "over": 0.6,
+              "panes": [
+                4,
+                1
+              ]
+            },
+            {
+              "height": 3.7,
+              "kind": "blank"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "wall": "#8d9ba3"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "aba208d8": {
+      "name": "lyf Funan",
+      "address": "67 Hill Street",
+      "front": "The hotel tower over the base: bands of white-grey panels and dark blue-grey windows that shift a little from storey to storey, on top of the terracotta panels.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5224/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5226/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6387/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6385/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2876/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info"
+      ],
+      "height": 51.9,
+      "floors": 13,
+      "design": [
+        {
+          "wall": "#b9bec1",
+          "trim": "#8f979c",
+          "glass": "#3a4a58",
+          "bay": 3.2,
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 5.3,
+              "kind": "shops",
+              "wall": "#33302f"
+            },
+            {
+              "height": 4.2,
+              "times": 4,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ],
+              "wall": "#4a2c24",
+              "trim": "#59666c",
+              "glass": "#5b7f88",
+              "bay": 4
+            },
+            {
+              "height": 3.7,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "433a0719": {
+      "name": "Funan, second outline of the hotel tower",
+      "front": "The same tower as lyf Funan, mapped twice.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5226/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6387/track-info"
+      ],
+      "hide": true
+    },
+    "5169d4e8": {
+      "name": "Grand Park City Hall, tower",
+      "address": "10 Coleman Street",
+      "front": "White hotel storeys above the arched base, stepped like stairs at the corner, with wide dark blue windows between white bands.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6378/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5246/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2732/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2963/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Coleman+Street+Singapore"
+      ],
+      "height": 47,
+      "floors": 12,
+      "design": [
+        {
+          "wall": "#e6e6e1",
+          "trim": "#f0f0ec",
+          "glass": "#2d3f5c",
+          "bay": 3.8,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "blank"
+            },
+            {
+              "height": 3.84,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 2.9,
+                "high": 2.0,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "a997fc9d": {
+      "name": "Grand Park City Hall",
+      "address": "10 Coleman Street",
+      "front": "The base of the hotel in white stone, three storeys: a row of round arches at the ground, large dark-framed windows in groups above, small windows under the roof edge, square pavilions at the corners and one wide arched driveway on Hill Street. Shrubs grow on its roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6378/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6377/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5246/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4807/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2732/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2963/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2958/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Coleman+Street+Singapore"
+      ],
+      "height": 13.9,
+      "floors": 3,
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#e4e4df",
+          "trim": "#efefeb",
+          "glass": "#38474e",
+          "finish": "stone",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 4.0,
+                "sill": 0.05
+              },
+              "arch": true,
+              "panes": [
+                1,
+                1
+              ],
+              "glass": "#4a4f50",
+              "deep": 0.8
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 3.3,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.5,
+          "colour": "#efefeb"
+        },
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "45ca60b3": {
+      "name": "Grand Park City Hall, north part",
+      "front": "More of the white stone front with round arches at the ground and large windows above, three storeys.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4807/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4816/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6376/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6374/track-info"
+      ],
+      "height": 13.9,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "wall": "#e4e4df",
+          "trim": "#efefeb",
+          "glass": "#38474e",
+          "finish": "stone",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 4.0,
+                "sill": 0.05
+              },
+              "arch": true,
+              "panes": [
+                1,
+                1
+              ],
+              "glass": "#4a4f50",
+              "deep": 0.8
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 3.3,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.5,
+          "colour": "#efefeb"
+        },
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "e71d7a6c": {
+      "name": "Grand Park City Hall, north part",
+      "front": "More of the white stone front with round arches at the ground and large windows above, three storeys.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/4807/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4816/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6376/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6374/track-info"
+      ],
+      "height": 13.9,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "sides": "plain",
+      "design": [
+        {
+          "wall": "#e4e4df",
+          "trim": "#efefeb",
+          "glass": "#38474e",
+          "finish": "stone",
+          "bay": 4.6,
+          "floors": [
+            {
+              "height": 4.9,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 4.0,
+                "sill": 0.05
+              },
+              "arch": true,
+              "panes": [
+                1,
+                1
+              ],
+              "glass": "#4a4f50",
+              "deep": 0.8
+            },
+            {
+              "height": 4.6,
+              "kind": "holes",
+              "window": {
+                "wide": 4.0,
+                "high": 3.3,
+                "sill": 0.7
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "deep": 0.4,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 1.0
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.5,
+          "colour": "#efefeb"
+        },
+        "parapet": {
+          "high": 0.9
+        }
+      }
+    },
+    "228fc11f": {
+      "name": "Grand Park City Hall, corner tower",
+      "address": "10 Coleman Street",
+      "front": "A small white tower part of the hotel with dark blue windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6378/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info"
+      ],
+      "height": 29,
+      "floors": 8,
+      "design": [
+        {
+          "wall": "#e6e6e1",
+          "trim": "#f0f0ec",
+          "glass": "#2d3f5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "76e4cde4": {
+      "name": "Grand Park City Hall, small tower",
+      "address": "10 Coleman Street",
+      "front": "A small white tower part of the hotel with dark blue windows.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6378/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2732/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2963/track-info"
+      ],
+      "height": 29,
+      "floors": 8,
+      "design": [
+        {
+          "wall": "#e6e6e1",
+          "trim": "#f0f0ec",
+          "glass": "#2d3f5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "44d59081": {
+      "name": "Singapore Chinese Chamber of Commerce and Industry",
+      "address": "47 Hill Street",
+      "front": "A clean white block of about ten storeys: wide rows of green glass windows on both sides, one small window beside them, and a stack of white balconies that stands out from the wall in the middle. A wide green tiled Chinese roof edge with red beams on top. The gate and the wall in front are modelled by hand (landmarks/chinese-chamber.ts). In front a wall along the pavement with a relief of dragons in blue-green and gold under green tiles, and a black iron gate between grey stone posts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5340/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5251/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6373/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6371/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:90m,1.2925,103.8498",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2936,103.8506"
+      ],
+      "height": 42,
+      "floors": 10,
+      "design": [
+        {
+          "faces": [
+            "Hill Street",
+            "north-west",
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#e6e5df",
+          "trim": "#f0efea",
+          "glass": "#4d7f73",
+          "bay": 3.4,
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "deep": 2.5,
+                  "wall": "#5a5653",
+                  "glass": "#3c4547",
+                  "back": "wall"
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.4,
+                    "high": 2.0,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    6,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.3,
+                    "high": 0.15,
+                    "at": "top"
+                  },
+                  "bay": 4.4
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "bay": 2.6,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "deep": 2.5,
+                  "wall": "#5a5653",
+                  "glass": "#3c4547",
+                  "back": "wall"
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 1.1,
+                    "sill": 1.4
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 7,
+              "bay": 7,
+              "out": 0.8,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "deep": 2.5,
+                  "wall": "#5a5653",
+                  "glass": "#3c4547",
+                  "back": "wall"
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "balconies",
+                  "trim": "#eceae4",
+                  "window": {
+                    "wide": 6.4,
+                    "high": 2.9
+                  },
+                  "ledge": {
+                    "out": 0.9,
+                    "high": 0.5,
+                    "colour": "#eceae4"
+                  },
+                  "panes": [
+                    4,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 2.6,
+              "bay": 2.6,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "deep": 2.5,
+                  "wall": "#5a5653",
+                  "glass": "#3c4547",
+                  "back": "wall"
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.0,
+                    "high": 1.1,
+                    "sill": 1.4
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "columns",
+                  "deep": 2.5,
+                  "wall": "#5a5653",
+                  "glass": "#3c4547",
+                  "back": "wall"
+                },
+                {
+                  "height": 4.0,
+                  "times": 9,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.4,
+                    "high": 2.0,
+                    "sill": 0.9
+                  },
+                  "panes": [
+                    6,
+                    2
+                  ],
+                  "ledge": {
+                    "out": 0.3,
+                    "high": 0.15,
+                    "at": "top"
+                  },
+                  "bay": 4.4
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 1.6,
+          "high": 0.9,
+          "colour": "#3f7d62"
+        },
+        "band": {
+          "high": 0.9,
+          "colour": "#a8362c"
+        }
+      }
+    },
+    "c582e040": {
+      "name": "Masjid Al-Burhani",
+      "address": "39 Hill Street",
+      "front": "A narrow mosque in cream-white. At the pavement a porch of two storeys with three wide pointed arches on slim columns and black iron gates. Behind it a white tower of about eight storeys with tall strips of pierced screens and small battlements on top; the map has only one outline and 13 m, so the tower is missing here.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6372/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5256/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6371/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2936,103.8506"
+      ],
+      "height": 13,
+      "floors": 3,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#ebe8dc",
+          "trim": "#f3f1e8",
+          "glass": "#4a4238",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 6.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 5.2,
+                "sill": 0.05
+              },
+              "arch": true,
+              "panes": [
+                4,
+                2
+              ],
+              "deep": 1.2
+            },
+            {
+              "height": 3.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "arch": true,
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.4,
+          "colour": "#f3f1e8"
+        },
+        "parapet": {
+          "high": 1.0
+        }
+      }
+    },
+    "6bb544b2": {
+      "name": "Pullman Singapore Hill Street",
+      "address": "Hill Street, corner of Stamford Road",
+      "front": "A new hotel. A base of four storeys behind a screen of upright strips in brick red to orange with a long green slot of plants, over dark glass and round grey columns. A tower of dark blue glass between black upright frames rises over it, set back from Hill Street (how far is a guess). Green planted panels at the south end.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/6372/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5256/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6371/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5258/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6370/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5260/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6369/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6368/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2502/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6367/track-info",
+        "2023-07 https://kartaview.org/details/8343753/507/track-info"
+      ],
+      "height": 72,
+      "floors": 18,
+      "design": [
+        {
+          "faces": [
+            "Hill Street",
+            "Stamford Road",
+            "north-west"
+          ],
+          "wall": "#23282e",
+          "trim": "#2a2f35",
+          "glass": "#40587c",
+          "bay": 3.6,
+          "finish": "metal",
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#2a2c2f",
+                  "glass": "#363f45"
+                },
+                {
+                  "height": 4.0,
+                  "kind": "glass",
+                  "wall": "#a94a2f",
+                  "trim": "#d56a45",
+                  "glass": "#b9512f",
+                  "panes": [
+                    9,
+                    1
+                  ],
+                  "over": 0.5
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank",
+                  "wall": "#4f7a3c"
+                },
+                {
+                  "height": 4.0,
+                  "times": 2,
+                  "kind": "glass",
+                  "wall": "#a94a2f",
+                  "trim": "#d56a45",
+                  "glass": "#b9512f",
+                  "panes": [
+                    9,
+                    1
+                  ]
+                },
+                {
+                  "height": 4.07,
+                  "times": 13,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 6,
+              "floors": [
+                {
+                  "height": 5.4,
+                  "kind": "lobby",
+                  "wall": "#2a2c2f",
+                  "glass": "#363f45"
+                },
+                {
+                  "height": 4.5,
+                  "times": 3,
+                  "kind": "blank",
+                  "wall": "#5d8046"
+                },
+                {
+                  "height": 4.09,
+                  "times": 13,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#23282e",
+          "trim": "#2a2f35",
+          "glass": "#40587c",
+          "bay": 3.6,
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "lobby",
+              "wall": "#2a2c2f"
+            },
+            {
+              "height": 4.5,
+              "times": 3,
+              "kind": "glass",
+              "wall": "#a94a2f",
+              "trim": "#d56a45",
+              "glass": "#b9512f",
+              "panes": [
+                9,
+                1
+              ]
+            },
+            {
+              "height": 4.09,
+              "times": 13,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "tower": {
+        "from": 20.6,
+        "back": {
+          "Hill Street": 8
+        }
+      }
+    },
+    "8c847eed": {
+      "name": "The Capitol Kempinski Hotel (old Stamford House)",
+      "address": "15 Stamford Road",
+      "front": "An ornate old block of three storeys in white plaster with a rounded corner. Wide low arches at the ground, rows of paired windows with round tops and flat tops between pilasters upstairs, heavy mouldings, small triangular gables and a balustrade. A dark red and green hedge and small cone-shaped trees in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5260/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6369/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6368/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2502/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6367/track-info",
+        "2023-07 https://kartaview.org/details/8343753/507/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2936,103.8506"
+      ],
+      "height": 18,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8e8e4",
+          "trim": "#f2f2ee",
+          "glass": "#4c565b",
+          "bay": 3.9,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.25,
+            "colour": "#f2f2ee",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "arcade",
+              "deep": 2.4
+            },
+            {
+              "height": 5.6,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 3.0,
+                "sill": 1.0
+              },
+              "arch": true,
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 5.0,
+              "kind": "holes",
+              "window": {
+                "wide": 2.0,
+                "high": 2.4,
+                "sill": 1.0
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.6,
+          "colour": "#f2f2ee"
+        },
+        "parapet": {
+          "high": 1.2,
+          "colour": "#f2f2ee"
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.2941,
+              103.85054
+            ],
+            [1.294296, 103.850646]
+          ],
+          "high": 0.8,
+          "colour": "#6d4a3e"
+        }
+      ]
+    },
+    "120e3f26": {
+      "address": "30 Hill Street",
+      "front": "An office block of six storeys: tall blue-green glass between pale upright fins the full height, blocks of beige stone at the corners and an open passage at the ground. Grass, flowering red shrubs and a hedge around it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5249/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5340/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5251/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4637/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4635/track-info"
+      ],
+      "height": 28,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#d3cbb8",
+          "trim": "#dfe2e2",
+          "glass": "#78b0b8",
+          "finish": "stone",
+          "bay": 2.6,
+          "sections": [
+            {
+              "wide": 7,
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "openings",
+                  "deep": 3
+                },
+                {
+                  "height": 4.6,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.6,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "ribs": {
+                "wide": 0.25,
+                "out": 0.7,
+                "colour": "#dfe2e2",
+                "every": 1
+              },
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "lobby",
+                  "wall": "#d3cbb8",
+                  "glass": "#5f8f86"
+                },
+                {
+                  "height": 4.6,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": 7,
+              "floors": [
+                {
+                  "height": 5.0,
+                  "kind": "blank"
+                },
+                {
+                  "height": 4.6,
+                  "times": 5,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.6,
+                    "high": 2.6,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [1.293556, 103.849898],
+            [1.293406, 103.849818]
+          ],
+          "high": 0.9,
+          "colour": "#4d8a3a"
+        }
+      ]
+    },
+    "dd1684b2": {
+      "name": "Stamford Court",
+      "address": "61 Stamford Road",
+      "front": "The south part of the pink-tan stone block on Hill Street: five storeys, shops at the ground behind dark red-brown granite piers, wide low-arched windows on the second storey, and tall blue windows in square panes above.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5251/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2495/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5254/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6371/track-info"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#bfa79b",
+          "trim": "#dcc4b0",
+          "glass": "#4d86a6",
+          "finish": "stone",
+          "bay": 4.2,
+          "sections": [
+            {
+              "wide": "1/3",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.5,
+          "colour": "#dcc4b0"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "0e0abd66": {
+      "name": "Stamford Court, Armenian Street side",
+      "address": "61 Stamford Road",
+      "front": "The back of the same pink-tan stone block towards Armenian Street.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5251/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2495/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=Armenian+Street+Singapore"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#bfa79b",
+          "trim": "#dcc4b0",
+          "glass": "#4d86a6",
+          "finish": "stone",
+          "bay": 4.2,
+          "sections": [
+            {
+              "wide": "1/3",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/3",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.5,
+          "colour": "#dcc4b0"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "7421c58c": {
+      "name": "Stamford Court, corner of Stamford Road",
+      "address": "61 Stamford Road",
+      "front": "Five storeys of pink-tan stone with dark red-brown granite piers, tall blue windows in square panes and shops at the ground. At the corner of Stamford Road a square clock tower with a tall glass front rises about two storeys over the roof, with a round clock face and a small dark roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/5258/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6370/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5263/track-info",
+        "2023-07 https://kartaview.org/details/8343753/153/track-info",
+        "2023-07 https://kartaview.org/details/8334265/2502/track-info",
+        "2023-07 https://kartaview.org/details/8334265/6367/track-info",
+        "2023-07 https://kartaview.org/details/8343753/507/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:80m,1.2936,103.8506"
+      ],
+      "height": 22,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#bfa79b",
+          "trim": "#dcc4b0",
+          "glass": "#4d86a6",
+          "finish": "stone",
+          "bay": 4.2,
+          "sections": [
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "faces": "south-east"
+        },
+        {
+          "wall": "#bfa79b",
+          "trim": "#dcc4b0",
+          "glass": "#4d86a6",
+          "finish": "stone",
+          "bay": 4.2,
+          "sections": [
+            {
+              "wide": "1/1",
+              "out": 0.4,
+              "rise": 7,
+              "wall": "#8b5a50",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    3
+                  ],
+                  "wall": "#8b5a50",
+                  "glass": "#5b9cba"
+                }
+              ]
+            }
+          ],
+          "faces": "east"
+        },
+        {
+          "wall": "#bfa79b",
+          "trim": "#dcc4b0",
+          "glass": "#4d86a6",
+          "finish": "stone",
+          "bay": 4.2,
+          "sections": [
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#b39a8c"
+                },
+                {
+                  "height": 4.1,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.0,
+                    "high": 2.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    4,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "bay": 6.5,
+              "floors": [
+                {
+                  "height": 4.8,
+                  "kind": "shops",
+                  "wall": "#8b5a50"
+                },
+                {
+                  "height": 4.1,
+                  "kind": "holes",
+                  "wall": "#8b5a50",
+                  "arch": true,
+                  "window": {
+                    "wide": 5.0,
+                    "high": 2.4,
+                    "sill": 0.8
+                  },
+                  "panes": [
+                    5,
+                    2
+                  ]
+                },
+                {
+                  "height": 4.1,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 4.6,
+                    "high": 2.8,
+                    "sill": 0.6
+                  },
+                  "panes": [
+                    6,
+                    3
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.4,
+          "high": 0.5,
+          "colour": "#dcc4b0"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "5fee98ab": {
+      "name": "Freemasons' Hall",
+      "address": "23A Coleman Street",
+      "front": "A small old hall in pale cream and white plaster, two storeys: round arches at the ground, pairs of columns upstairs with a balcony, a balustrade at the top and light blue details.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334265/2876/track-info",
+        "2023-07 https://kartaview.org/details/8334265/4811/track-info",
+        "2023-07 https://kartaview.org/details/8334265/5244/track-info",
+        "undated https://commons.wikimedia.org/w/index.php?ns6=1&title=Special:MediaSearch&type=image&search=nearcoord:90m,1.2925,103.8498"
+      ],
+      "height": 12,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#ebe7da",
+          "trim": "#f3f1e9",
+          "glass": "#5b6a70",
+          "bay": 3.2,
+          "ribs": {
+            "wide": 0.45,
+            "out": 0.3,
+            "colour": "#f3f1e9",
+            "every": 1
+          },
+          "floors": [
+            {
+              "height": 5.6,
+              "kind": "arcade",
+              "deep": 1.8
+            },
+            {
+              "height": 5.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.9,
+                "sill": 0.9
+              },
+              "arch": true,
+              "panes": [
+                2,
+                3
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.3,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.4,
+          "colour": "#f3f1e9"
+        },
+        "parapet": {
+          "high": 1.0,
+          "colour": "#f3f1e9"
+        }
+      }
+    }
+  }
+}

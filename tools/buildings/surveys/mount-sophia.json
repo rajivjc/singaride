@@ -1,0 +1,929 @@
+{
+  "street": "Mount Sophia",
+  "notes": [
+    "One lane each way down the hill, with yellow humps, a zebra crossing with beacons, a grass verge, young staked trees and a grey pavement on one side. Tall palms and old trees stand close behind the fences, so little can be seen of the buildings.",
+    "West side, from the top: a pale blue-grey metal hoarding with green mesh above it, the entrance of 8 @ Mount Sophia, then a low white wall with white steel railings and a dense hedge behind it.",
+    "East side, from the top: a white hoarding round a building site in July 2023, the dark grey front wall of the flats at the bend, then a dark slate wall with slanting grey steel fins that steps down with the slope, palms behind it.",
+    "Between 1.3020 and 1.3017 a long low blue-grey service building with louvres stands behind the fins on the east side. It is not on the map.",
+    "No photo shows dbf56b4e, f7a5711d and 127880f5 behind the hoarding, or 73875350, 92abc7b0 and 0356c12d lower down the hill.",
+    "Older photos show the road before Sophia Hills was built (2017), so only those from December 2018 on were used."
+  ],
+  "buildings": {
+    "f7a5711d": {
+      "front": "Not seen: trees and a metal hoarding hide it. Only the hoarding along the road is written down.",
+      "known": {
+        "edge": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5277/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5279/track-info"
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30263,
+              103.84607
+            ],
+            [
+              1.30256,
+              103.84608
+            ],
+            [
+              1.30243,
+              103.8461
+            ],
+            [
+              1.30232,
+              103.84612
+            ]
+          ],
+          "high": 2.5,
+          "colour": "#b9c4cb"
+        }
+      ]
+    },
+    "bf190ae0": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "The guard house at the main entrance: a small grey booth under a slim flat canopy on slanting white posts, with car barriers and a brown stone wall with water running down beside it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5281/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5283/track-info"
+      ],
+      "height": 3.2,
+      "wallColour": "#9a9c9b",
+      "roofColour": "#b7babb"
+    },
+    "eb5f51f3": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "Pale grey blocks of flats with dark window frames and balconies. About four storeys show above the hedge.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5283/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5285/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5287/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#d3d4d1",
+          "trim": "#3f4447",
+          "glass": "#4d5a60",
+          "bay": 4.2,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30207,
+              103.84616
+            ],
+            [
+              1.30193,
+              103.84618
+            ]
+          ],
+          "high": 2,
+          "colour": "#e4e5e2"
+        }
+      ]
+    },
+    "34007671": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "One storey: a car park building of grey concrete blocks with a canopy of glass and metal and shrubs in front, at the second entrance.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5291/track-info"
+      ],
+      "height": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "roofColour": "#a9acad",
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#94979a",
+          "trim": "#7f8487",
+          "glass": "#3b4146",
+          "finish": "concrete",
+          "bay": 4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4,
+              "kind": "openings",
+              "window": {
+                "high": 1.6,
+                "sill": 1.6
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.5
+        }
+      }
+    },
+    "c45e6a73": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "Hidden by a high hedge and trees along the road. The blocks are taken to be like those further up: pale grey, with dark window frames and balconies.",
+      "known": {
+        "edge": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5294/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5296/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5298/track-info"
+      ],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#d3d4d1",
+          "trim": "#3f4447",
+          "glass": "#4d5a60",
+          "bay": 4.2,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.6,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.14,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30131,
+              103.84638
+            ],
+            [
+              1.30123,
+              103.84644
+            ],
+            [
+              1.30114,
+              103.8465
+            ],
+            [
+              1.30101,
+              103.8466
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#e4e5e2"
+        }
+      ]
+    },
+    "0356c12d": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "Not seen in any photo: it stands further down the slope behind the other blocks. It follows the blocks beside the road: pale grey, with dark window frames and balconies.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "height": 18.5,
+      "design": [
+        {
+          "wall": "#d3d4d1",
+          "trim": "#3f4447",
+          "glass": "#4d5a60",
+          "bay": 4.2,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.6,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.14,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "73875350": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "Not seen in any photo: it stands further down the slope behind the other blocks. It follows the blocks beside the road: pale grey, with dark window frames and balconies.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "design": [
+        {
+          "wall": "#d3d4d1",
+          "trim": "#3f4447",
+          "glass": "#4d5a60",
+          "bay": 4.2,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "92abc7b0": {
+      "name": "8 @ Mount Sophia",
+      "address": "8 Mount Sophia",
+      "front": "Not seen in any photo: it stands further down the slope behind the other blocks. It follows the blocks beside the road: pale grey, with dark window frames and balconies.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [],
+      "design": [
+        {
+          "wall": "#d3d4d1",
+          "trim": "#3f4447",
+          "glass": "#4d5a60",
+          "bay": 4.2,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2f158898": {
+      "front": "In July 2023 this corner was a building site with a crane behind a white hoarding about 5 m high. What stands here now is not known, so nothing about the building is written down.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5274/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5277/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5279/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5281/track-info"
+      ]
+    },
+    "16b05d6e": {
+      "name": "Equity Heights",
+      "front": "An older slab of flats, eight or nine storeys. The balconies and windows make long bands with rounded corners. The lower half is grey-white and the upper storeys are turquoise. The south side has deep openings running across. A dark slate-grey wall with a steel gate stands along the road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "sides": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5281/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5283/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5285/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5291/track-info"
+      ],
+      "height": 29,
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "wall": "#cfd0cd",
+          "trim": "#cfd0cd",
+          "glass": "#2e3437",
+          "bay": 4.5,
+          "ends": [
+            0.6,
+            0.6
+          ],
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "openings"
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "deep": 0.9
+            },
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "strip",
+              "wall": "#7db3aa",
+              "trim": "#7db3aa",
+              "window": {
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "deep": 0.9
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 1.1,
+          "colour": "#7db3aa"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30223,
+              103.84627
+            ],
+            [
+              1.30202,
+              103.8463
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#4f565c",
+          "gates": [
+            {
+              "at": 16,
+              "wide": 6,
+              "high": 2.2,
+              "posts": "#4f565c"
+            }
+          ]
+        }
+      ]
+    },
+    "7bb1f670": {
+      "name": "Former Trinity Theological College chapel",
+      "front": "A former chapel, now a restaurant. Two white concrete curves sweep in from wide flat eaves and rise side by side as fins, the left one taller. The same shape closes both ends. Between them lies a dark ribbed roof under a white ridge, with coloured glass in the gap over the doors and slanted white brackets along the eaves. Modelled by hand in landmarks/mount-sophia-chapel.ts.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "storeys": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5294/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5298/track-info",
+        "2019-03 https://www.mapillary.com/app/?pKey=483570619424541",
+        "2025 https://commons.wikimedia.org/wiki/File:Mount_Sophia_-_Trinity_Theological_College_Chapel_(2025)_-_img_04.jpg",
+        "2010-08 https://commons.wikimedia.org/wiki/File:Chapel_of_the_former_Trinity_Theological_College,_Singapore_-_20100821-01.JPG"
+      ]
+    },
+    "387ed911": {
+      "name": "Sophia Hills",
+      "address": "Mount Sophia",
+      "front": "Low blocks beside the chapel. From the road two or three storeys show: white walls, orange-brown bands, dark glass, balconies with railings and dark grey pitched roofs with solar panels.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5294/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5298/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5300/track-info"
+      ],
+      "height": 14,
+      "roofColour": "#4b5157",
+      "design": [
+        {
+          "wall": "#e3e2dc",
+          "trim": "#3f474c",
+          "glass": "#43525b",
+          "bay": 4.4,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30128,
+              103.84663
+            ],
+            [
+              1.30126,
+              103.84665
+            ],
+            [
+              1.30119,
+              103.8467
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#4c545b"
+        }
+      ]
+    },
+    "07a85716": {
+      "name": "Sophia Hills",
+      "address": "Mount Sophia",
+      "front": "One of the Sophia Hills blocks: white walls with orange-brown bands, dark glass, balconies with railings and a dark grey pitched roof.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5298/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5300/track-info",
+        "2018-12 https://www.mapillary.com/app/?pKey=217892559799482"
+      ],
+      "height": 17,
+      "roofColour": "#4b5157",
+      "design": [
+        {
+          "wall": "#e3e2dc",
+          "trim": "#3f474c",
+          "glass": "#43525b",
+          "bay": 4.4,
+          "faces": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            },
+            {
+              "height": 0.55,
+              "kind": "blank",
+              "wall": "#b5603a"
+            },
+            {
+              "height": 2.75,
+              "kind": "balconies",
+              "deep": 1.3
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "b8f1a919": {
+      "name": "Sophia Hills",
+      "address": "Mount Sophia",
+      "front": "The long block at the back of Sophia Hills: bands of burnt orange at every floor, dark blue-grey glass and balconies between them, and a dark roof that reaches far out. It follows the same design as its twin on Adis Road. Along Mount Sophia stands a dark slate wall with slanting grey steel fins.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334233/5287/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5288/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5291/track-info",
+        "2023-07 https://kartaview.org/details/8334233/5294/track-info"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "wall": "#b9663c",
+          "trim": "#8f979c",
+          "glass": "#36424f",
+          "bay": 5.4,
+          "sections": [
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            },
+            {
+              "bay": 5.4,
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "glass",
+                  "wall": "#4b5563",
+                  "trim": "#4b5563"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 5.1,
+                    "high": 2.75
+                  },
+                  "deep": 1.2,
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.6,
+                    "colour": "#b9663c"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 5,
+              "wall": "#4b5563",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.5,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    4,
+                    1
+                  ],
+                  "trim": "#b9663c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        },
+        "cornice": {
+          "out": 1.3,
+          "high": 0.45,
+          "colour": "#565f6b"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30198,
+              103.84632
+            ],
+            [
+              1.30192,
+              103.84633
+            ],
+            [
+              1.30185,
+              103.84634
+            ],
+            [
+              1.30176,
+              103.84636
+            ],
+            [
+              1.30164,
+              103.8464
+            ],
+            [
+              1.30157,
+              103.84644
+            ],
+            [
+              1.30155,
+              103.84645
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#4c545b"
+        }
+      ]
+    }
+  }
+}
