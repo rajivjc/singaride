@@ -41,7 +41,7 @@ On a phone, the left thumb rides and the right thumb looks around. Game controll
 
 ## How it was built
 
-By [Rajiv Cheriyan](https://github.com/rajivjc), with a crew of about 38 Claude Opus 5.6 agents. Most had one small job and a name borrowed from local food:
+By [Rajiv Cheriyan](https://github.com/rajivjc), with a crew of about 50 Claude Opus 5.6 agents. Most had one small job and a name borrowed from local food:
 
 - **Prata** lays the roads, **Lapis** stacks the buildings and **Chendol** plants the trees.
 - **Kicap** only criticises. It's a full-time job.
