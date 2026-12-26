@@ -163,7 +163,7 @@ export class Packs implements TileFiles {
       // A pack's name changes with what is in it. So a new version of the app has probably been
       // published during the ride, and the tile is in another one now. If it isn't, the browser
       // may only remember that the pack was missing once.
-      return cutOut(await this.pack(find(await this.readAgain(contents)), { ...options, cache: 'reload' }), name);
+      return cutOut(await this.pack(find(await this.readAgain(contents)), { ...options, cache: 'reload', expected: true }), name);
     }
   }
 

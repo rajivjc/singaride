@@ -3,9 +3,11 @@
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "ride-around-singapore",
   "compatibility_date": "2026-12-17",
+  // Only asked for files that aren't there. All others are sent without running anything.
+  "main": "tools/release/missing.js",
   "assets": {
     "directory": "./dist",
-    // A missing tile must be a 404, not index.html.
+    // A missing tile must be a 404, not index.html. Without run_worker_first, files don't count towards the daily limit.
     "not_found_handling": "none"
   }
 }

@@ -38,6 +38,29 @@ test('a file that is not there fails at once, and a busy server is asked again',
   expect(asked()).toBe(2);
 });
 
+test('a file that must be there is asked for past what the browser remembers, and for half a minute', async () => {
+  const caches: (string | undefined)[] = [];
+  let there = false;
+  const d = new Downloads({
+    fetch: async (_url, init) => {
+      caches.push(init!.cache);
+      return there ? new Response('here') : new Response('', { status: 404 });
+    },
+    now: () => Date.now(),
+  });
+  const file = d.file('/assets/bike-1.model');
+  await vi.advanceTimersByTimeAsync(4000);
+  expect(caches[0]).toBeUndefined();
+  expect(new Set(caches.slice(1))).toEqual(new Set(['reload']));
+  there = true;
+  await vi.advanceTimersByTimeAsync(10_000);
+  expect(text(await file)).toBe('here');
+  there = false;
+  const gone = d.file('packs/a.pack', { cache: 'reload', expected: true }).catch((e: Error) => e.message);
+  await vi.advanceTimersByTimeAsync(40_000);
+  expect(await gone).toBe('404 for packs/a.pack');
+});
+
 test('starts again when nothing has arrived for a while', async () => {
   const silent = (signal: AbortSignal) => new Promise<Response>((_, reject) => signal.addEventListener('abort', () => reject(signal.reason)));
   const { d, asked } = setup((n, signal) => (n === 1 ? silent(signal) : new Response('here')));

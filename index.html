@@ -3,6 +3,71 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>
+      // Plain old JavaScript, for when the app itself can't be read or doesn't arrive.
+      (function () {
+        // While the app itself downloads, nothing else can say so.
+        setTimeout(function () {
+          var words = document.getElementById('boot-words');
+          if (words && words.textContent === 'Loading…') words.textContent = 'Still loading. The first time takes a while on some phones.';
+        }, 6000);
+
+        function giveUp(old) {
+          if (window.app) return;
+          var boot = document.getElementById('boot');
+          if (boot) boot.remove();
+          var notice = document.getElementById('notice');
+          notice.hidden = false;
+          notice.textContent = old
+            ? 'This browser is too old for the ride. Please update it, or try another one.'
+            : 'The ride could not be downloaded. Check your connection, and load the page again.';
+        }
+
+        // Someone who comes in the seconds in which a new version is published can be told that a file
+        // is missing, and some browsers go on believing it. So this asks for the page and its files
+        // again, past what the browser remembers, and loads the page once they are all there.
+        var WAITS = [0, 3000, 6000, 12000];
+        var mending = false;
+        function mend(turn) {
+          var mended = 0;
+          try {
+            mended = Number(sessionStorage.getItem('mended'));
+          } catch (e) {
+            mended = Infinity;
+          }
+          // It was all there a moment ago, and that didn't help.
+          if (!window.fetch || turn === WAITS.length || Date.now() - mended < 60000) return giveUp(false);
+          setTimeout(function () {
+            var get = function (url) {
+              return fetch(url, { cache: 'reload' }).then(function (answer) {
+                if (!answer.ok) throw new Error(answer.status + ' for ' + url);
+                return answer.text();
+              });
+            };
+            get(location.href).then(function (page) {
+              var names = page.match(/(src|href)="[^"]*assets\/[^"]+"/g) || [];
+              return Promise.all(names.map(function (name) {
+                return get(name.split('"')[1]);
+              }));
+            }).then(function () {
+              sessionStorage.setItem('mended', String(Date.now()));
+              location.reload();
+            }).catch(function () {
+              mend(turn + 1);
+            });
+          }, WAITS[turn]);
+        }
+
+        addEventListener('error', function (e) {
+          if (e.error instanceof SyntaxError) return giveUp(true);
+          // Only our own files matter. Ad blockers stop the visitor counter that Cloudflare adds.
+          var file = e.target && (e.target.tagName === 'SCRIPT' ? e.target.src : e.target.tagName === 'LINK' ? e.target.href : '');
+          if (!file || file.indexOf(location.origin + '/') !== 0 || mending) return;
+          mending = true;
+          mend(0);
+        }, true);
+      })();
+    </script>
     <title>Ride Around Singapore</title>
     <meta name="description" content="Ride a bike around Marina Bay, Chinatown and Kampong Glam in your browser. Every street is where it really is." />
     <!-- What a post that links here shows. The build fills in the full addresses: see tools/photo/site.ts. -->
@@ -44,27 +109,6 @@
       <p>The code is open source under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a>, © 2026 Rajiv Cheriyan.</p>
       <form method="dialog"><button>Close</button></form>
     </dialog>
-    <script>
-      // While the app itself downloads, nothing else can say so.
-      setTimeout(function () {
-        var words = document.getElementById('boot-words');
-        if (words && words.textContent === 'Loading…') words.textContent = 'Still loading. The first time takes a while on some phones.';
-      }, 6000);
-      // Plain old JavaScript, for when the app itself can't be read or doesn't arrive.
-      addEventListener('error', function (e) {
-        var old = e.error instanceof SyntaxError;
-        // Only our own scripts matter. Ad blockers stop the visitor counter that Cloudflare adds.
-        var ours = e.target && e.target.tagName === 'SCRIPT' && e.target.src.indexOf(location.origin + '/') === 0;
-        if (window.app || !(old || ours)) return;
-        var boot = document.getElementById('boot');
-        if (boot) boot.remove();
-        var notice = document.getElementById('notice');
-        notice.hidden = false;
-        notice.textContent = old
-          ? 'This browser is too old for the ride. Please update it, or try another one.'
-          : 'The ride could not be downloaded. Check your connection, and load the page again.';
-      }, true);
-    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

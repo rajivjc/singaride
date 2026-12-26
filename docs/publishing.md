@@ -1,6 +1,6 @@
 # Publishing
 
-The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its free plan. Nothing runs on a server.
+The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its free plan. Nothing runs on a server, except for four lines that answer for files that aren't there.
 
 - [`wrangler.jsonc`](../wrangler.jsonc) says what to publish. [`public/_headers`](../public/_headers) says how long browsers may keep each file.
 - The address is <https://singaride.com>. It was added in Cloudflare, on the Worker's Domains tab, and `www` is redirected to it there. The `workers.dev` address serves the same files, for testing.
@@ -12,6 +12,12 @@ The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its
 Ten landmarks have a small page of their own, such as `/merlion-park/`. Posts that link there show a picture of the landmark, and the page leads straight on to the ride. The list is in `src/modules/photo/landmarks.ts`. Never rename one, because posts already link to it.
 
 `index.html`, `packs/index.json` and most other files are checked for changes on every visit, because their names stay the same from one build to the next. Files in `dist/assets/` and the map's packs in `dist/packs/` have a new name whenever they change, so browsers keep them for a year. A page that was open while a new version was published asks for packs that are gone. It then reads `packs/index.json` again and goes on with the new ones.
+
+A new version takes some seconds to reach all of Cloudflare's servers. Someone who opens the page just then may ask a server for a file that it doesn't have yet. Three things keep that from lasting:
+
+- [`tools/release/missing.js`](../tools/release/missing.js) tells browsers not to keep a "not found". Without it, the rules in `public/_headers` would let them keep it for a year.
+- The script at the top of `index.html` notices when a script or style sheet is missing. It asks for all of them again, past what the browser remembers, and then loads the page again, once.
+- `src/core/download.ts` goes on asking for half a minute for files that must be there.
 
 To try it the way Cloudflare serves it, run `npm run build`, then `npx wrangler dev`.
 
@@ -28,7 +34,7 @@ Then undo the change on `main` before anything else is pushed, because the next 
 
 ## Many visitors
 
-Every request is for a plain file, and those are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), on the free plan too. The limit of 100,000 requests a day is only for Workers that run code. This one has none. Adding a Worker script with `run_worker_first` would bring that limit in, so don't.
+Every request is for a plain file, and those are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), on the free plan too. The limit of 100,000 requests a day is only for Workers that run code. This one only runs code for files that aren't there. Never add `run_worker_first`: then every request would count.
 
 ## Visitor numbers
 

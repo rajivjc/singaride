@@ -14,6 +14,10 @@ const LONGEST_WAIT = 30_000;
 const TELL_AFTER = 3000;
 /** A file that fails this often in a row while others arrive has something wrong with it. */
 const CHANCES = 3;
+/** How often to ask again for a file that must be there. With the waits between, that is half a minute. */
+const PATIENCE = 5;
+/** Vite names these after what is in them, so whoever knows the name knows that there is such a file. */
+const NAMED = /(^|\/)assets\//;
 
 /** The file isn't there, or the server won't give it. Trying again won't help. */
 export class Refused extends Error {}
@@ -30,6 +34,11 @@ export interface FileOptions {
   priority?: Priority;
   /** `reload` passes over what the browser remembers, such as that the file wasn't there. */
   cache?: 'reload';
+  /**
+   * The newest version of the app says that this file is there. A server that doesn't have it yet is
+   * still being given that version, which takes some seconds. Files in `assets/` always count as such.
+   */
+  expected?: boolean;
 }
 
 export interface DownloadOptions {
@@ -70,15 +79,28 @@ export class Downloads {
   }
 
   /** The whole file. Rejects if it isn't there, if only this one keeps failing, or if `signal` stops it. */
-  async file(url: string, { signal, priority, cache }: FileOptions = {}): Promise<ArrayBuffer> {
+  async file(url: string, { signal, priority, cache, expected = NAMED.test(url) }: FileOptions = {}): Promise<ArrayBuffer> {
     if (priority === 'last') await this.lastMayCome;
     let chances = CHANCES;
+    let patience = expected ? PATIENCE : 0;
     let last = this.now();
     for (let wait = FIRST_WAIT; ; wait = Math.min(wait * 2, LONGEST_WAIT)) {
       try {
         return await this.once(url, signal, priority, cache);
       } catch (error) {
-        if (signal?.aborted || error instanceof Refused) throw error;
+        if (signal?.aborted) throw error;
+        if (error instanceof Refused) {
+          if (!expected) throw error;
+          // The browser may only remember that it was missing once.
+          if (cache === 'reload') {
+            if (patience-- === 0) throw error;
+            await this.pause(wait, signal);
+          } else {
+            cache = 'reload';
+            wait /= 2;
+          }
+          continue;
+        }
         if (this.succeeded > last && --chances === 0) throw error;
         last = this.now();
         this.failed();
