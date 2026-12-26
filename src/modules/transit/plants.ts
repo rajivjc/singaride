@@ -89,6 +89,52 @@ export function bougainvillea(leaves: number, flowers: number, seed: number): Bu
   return g;
 }
 
+const RED = ['#7a1a36', '#942444', '#5f142a', '#a83350'];
+
+/** One cordyline a metre tall: heads of long pointed leaves on three short stems. */
+export function cordyline(seed: number): BufferGeometry {
+  const roll = dice(seed);
+  const position: number[] = [];
+  const normal: number[] = [];
+  const color: number[] = [];
+  const index: number[] = [];
+  const tint = new Color();
+  for (const [x, y, z, size] of [[-0.22, 0.34, 0.04, 0.62], [0.2, 0.52, -0.06, 0.66], [0.04, 0.12, 0.14, 0.52]] as const) {
+    const leaves = 17;
+    for (let i = 0; i < leaves; i++) {
+      const turn = i * 2.4 + roll() * 0.5;
+      // Young leaves stand up in the middle, and old ones hang at the bottom.
+      const age = i / (leaves - 1);
+      const rise = 1.25 - age * 1.35;
+      const long = size * (0.72 + 0.28 * Math.sin(age * Math.PI)) * (0.9 + roll() * 0.2);
+      const [c, s] = [Math.cos(turn), Math.sin(turn)];
+      const wide = 0.052 + 0.02 * roll();
+      const hex = RED[Math.floor(roll() * RED.length)]!;
+      const first = position.length / 3;
+      // Narrow at the stem, widest at a third, then bending down to the tip.
+      for (const [t, w] of [[0, 0.35], [0.36, 1], [0.72, 0.7], [1, 0]] as const) {
+        const along = Math.cos(rise) * long * t;
+        const up = Math.sin(rise) * long * t - long * 0.42 * t * t * (0.4 + age);
+        for (const e of w ? [-1, 1] : [0]) {
+          position.push(x + c * along - s * wide * w * e, y + up - age * 0.12, z + s * along + c * wide * w * e);
+          const n = [c * 0.5, 0.85, s * 0.5 + 0.25];
+          const l = Math.hypot(...n);
+          normal.push(...n.map((v) => v / l));
+          tint.set(hex).multiplyScalar((0.55 + 0.55 * t) * (1.05 - 0.35 * age));
+          color.push(tint.r, tint.g, tint.b);
+        }
+      }
+      for (const [a, b, d] of [[0, 2, 1], [1, 2, 3], [2, 4, 3], [3, 4, 5], [4, 6, 5]] as const) index.push(first + a, first + b, first + d);
+    }
+  }
+  const g = new BufferGeometry();
+  g.setAttribute('position', new BufferAttribute(new Float32Array(position), 3));
+  g.setAttribute('normal', new BufferAttribute(new Float32Array(normal), 3));
+  g.setAttribute('color', new BufferAttribute(new Float32Array(color), 3));
+  g.setIndex(index);
+  return g;
+}
+
 /** How many leaves and bunches of flowers each kind has. */
 export const PLANTS: Record<string, [leaves: number, flowers: number]> = {
   'transit-plant-full': [120, 40],

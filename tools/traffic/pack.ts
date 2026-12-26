@@ -46,7 +46,7 @@ class Grid {
     }
   }
 
-  /** With `across`, leaves out lines that run the same way as this heading. */
+  /** With `across`, only counts lines that cross this heading. */
   within(x: number, z: number, r: number, across?: number): boolean {
     for (let cx = Math.floor((x - r) / Grid.CELL); cx <= Math.floor((x + r) / Grid.CELL); cx++) {
       for (let cz = Math.floor((z - r) / Grid.CELL); cz <= Math.floor((z + r) / Grid.CELL); cz++) {
@@ -65,6 +65,8 @@ const index = JSON.parse(await readFile(join(GROUND, 'index.json'), 'utf8')) as 
 const ways = new Grid();
 /** Middles of the roads that carry traffic. */
 const roads = new Grid();
+type Piece = [ax: number, ay: number, az: number, bx: number, by: number, bz: number];
+const footpaths: Piece[] = [];
 for (const id of index.tiles) {
   const tile = await unpackTile(new Uint8Array(await readFile(join(GROUND, `${id}.tile`))).buffer);
   ground.add({ ...tile, meshes: [] });
@@ -72,9 +74,25 @@ for (const id of index.tiles) {
   for (const line of (tile.data as { lines?: { kind: string; class: string; points: number[] }[] } | undefined)?.lines ?? []) {
     const into = line.kind === 'road' && RANKS.includes(line.class) ? roads : ways;
     const p = line.points;
-    for (let i = 3; i < p.length; i += 3) into.addLine(p[i - 3]! + o.x, p[i - 1]! + o.z, p[i]! + o.x, p[i + 2]! + o.z);
+    for (let i = 3; i < p.length; i += 3) {
+      const piece: Piece = [p[i - 3]! + o.x, p[i - 2]!, p[i - 1]! + o.z, p[i]! + o.x, p[i + 1]!, p[i + 2]! + o.z];
+      if (line.kind === 'footpath') footpaths.push(piece);
+      else into.addLine(piece[0], piece[2], piece[3], piece[5]);
+    }
   }
 }
+/**
+ * Where the pavement is the covered walkway inside the shophouses, the map draws the footpath
+ * on the road beside them. Nobody needs that line kept clear: riders have the road.
+ */
+function alongInRoad([ax, ay, az, bx, by, bz]: Piece): boolean {
+  const heading = Math.atan2(bx - ax, az - bz);
+  return [0.1, 0.3, 0.5, 0.7, 0.9].every((t) => {
+    const [x, y, z] = [ax + (bx - ax) * t, ay + (by - ay) * t, az + (bz - az) * t];
+    return ground.groundAt(x, z, y + 0.3)?.surface.name === 'road' && roads.within(x, z, 9, heading + Math.PI / 2);
+  });
+}
+for (const piece of footpaths) if (!alongInRoad(piece)) ways.addLine(piece[0], piece[2], piece[3], piece[5]);
 /** The middle of each shophouse's front wall, and the way it faces. */
 const shops: { x: number; z: number; nx: number; nz: number }[] = [];
 const DETAILS = join(ROOT, 'public/tiles/building-details');
@@ -390,7 +408,7 @@ function park(kind: KindName | 'bike', x: number, z: number, y: number, heading:
     const [px, pz] = [x + Math.sin(heading) * length * s, z - Math.cos(heading) * length * s];
     if (solidWithin(px, pz, y, width / 2 + 0.1)) return false;
     if (lanes.within(px, pz, width / 2 + 1.2) || ways.within(px, pz, width / 2 + 0.9, heading)) return false;
-    // Riders follow the map's footpath and road lines too, and some of them run along the kerb. A bike has to fit past.
+    // Riders follow the map's footpath and road lines too. A bike has to fit past.
     if (ways.within(px, pz, width / 2 + 0.6) || roads.within(px, pz, width / 2 + 0.6)) return false;
   }
   if (taken.some((t) => overlap(v, v, t, kind === 'bike' ? 0.1 : 0.4))) return false;

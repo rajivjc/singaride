@@ -33,6 +33,7 @@ STRIP = 5.0  # gaps between a street and a building up to this wide are footpath
 FORECOURT = 15.0  # and up to this wide, plaza
 COURT = 30.0  # bare ground between buildings that are no further apart is plaza too
 STOP_PAD = (11.0, 6.0)  # paving at a bus stop: how far along the road, and how deep behind the kerb
+OFF_KERB = 3.0  # how far into a road a mapped footway may run and still belong on the pavement
 KERB = 0.15
 KERB_TOP = 0.125  # just above a footpath, so that the two do not flicker
 HEADROOM = 2.0
@@ -129,6 +130,7 @@ def prepare(bounds):
         S["town"]["cycling_tree"] = STRtree(S["town"]["cycling"])
     S["repaint"], S["gaps"], S["ponds"] = places.repaint(net), places.gaps(), places.ponds()
     S["shared"] = places.shared(net)
+    S["looks"] = places.looks(net)
     S["net"] = net
     S["net_tree"] = STRtree(net["line"])
 
@@ -166,6 +168,7 @@ def lay_roads(net, bounds):
     # Kerbs and footpaths on a bridge must not become ground across the water under it.
     spanned = under_bridges(net)
     roads, strips = shapely.difference(roads, spanned), shapely.difference(strips, spanned)
+    onto_pavement(net, roads, unary_union([*strips]))
     net["drawn"] = already_paved(net, strips)
 
     # Kerbed islands: small ones are paved, larger ones are planted.
@@ -209,6 +212,122 @@ def under_bridges(net):
     out = unary_union(out)
     banks = [i for i in STRtree(net["line"]).query(out, predicate="intersects") if net["flat"][i]] if not out.is_empty else []
     return out.difference(shapely.union_all(shapely.buffer(net["line"][banks], net["width"][banks] / 2, cap_style="square"))) if banks else out
+
+
+def onto_pavement(net, roads, paving):
+    """Move mapped footways that run just inside a road onto the pavement beside it.
+
+    Many of them were drawn along the kerb line or a step into the road, so
+    people would walk there and no car could park. Crossings, shared lanes, and
+    corners that a road, a stair or a bridge also uses, stay where they are.
+    """
+    cross = np.isin(net["info"][:, 2], ("crosswalk", "cycle_crossing"))[net["seg"]]
+    shared = np.any([places.chosen(net, {"ways": r["along"]}) for r in places.requests() if "along" in r] or [np.zeros(len(cross), bool)], axis=0)
+    stay = np.any([places.chosen(net, r) for r in places.requests() if r.get("do") == "stay"] or [np.zeros(len(cross), bool)], axis=0)
+    path = net["flat"] & (net["surface"] == "footpath")
+    way = net["pb"] - net["pa"]
+    size = np.hypot(*way.T)
+    pick = np.flatnonzero(path & ~cross & ~shared & ~stay & ~net["covered"] & (size > 3))
+    edge = shapely.boundary(roads)
+    if not len(pick) or roads.is_empty or paving.is_empty:
+        return
+    pick = pick[shapely.dwithin(net["line"][pick], edge, OFF_KERB)]
+    if not len(pick):
+        return
+    # Where the kerb is, seen from points along each line.
+    share = (np.arange(8) + 0.5) / 8
+    at = net["pa"][pick][:, None] + way[pick][:, None] * share[:, None]
+    pieces = shapely.get_parts(edge)
+    corners, ring = shapely.get_coordinates(pieces, return_index=True)
+    same = ring[1:] == ring[:-1]
+    sides = STRtree(shapely.linestrings(np.stack([corners[:-1][same], corners[1:][same]], axis=1)))
+    dots = shapely.points(at.reshape(-1, 2))
+    near = sides.geometries[sides.nearest(dots)]
+    foot = shapely.get_coordinates(shapely.line_interpolate_point(near, shapely.line_locate_point(near, dots))).reshape(at.shape)
+    shapely.prepare([roads, paving])
+    within = shapely.contains(roads, dots).reshape(at.shape[:2])
+    left = np.stack([-way[pick][:, 1], way[pick][:, 0]], axis=1) / size[pick][:, None]
+    aside = np.einsum("ijk,ik->ij", foot - at, left)  # to the kerb, left of the line
+    away = np.hypot(*np.moveaxis(foot - at, 2, 0))
+    outward = np.where(within, 1, -1) * np.sign(aside)  # which side the pavement is on
+    turn = np.sign(outward.sum(axis=1))
+    beside = (np.abs(aside) > 0.8 * away) & (outward == turn[:, None]) & (away < OFF_KERB)
+    depth = np.where(within, away, -away)
+    along = beside.mean(axis=1) > 0.6
+    depth = np.ma.median(np.ma.array(depth, mask=~beside), axis=1).filled(-9)
+    step = np.full(len(pick), np.nan)
+    ramps = ~net["flat"] & (np.minimum(net["ya"], net["yb"]) < 3.5) & (np.maximum(net["ya"], net["yb"]) > 0)
+    ramps = shapely.buffer(net["line"][ramps], net["width"][ramps] / 2 + 0.2, cap_style="flat")
+    fences = places.fences()
+    fences = np.r_[shapely.buffer(fences, 0.9), shapely.buffer(fences, 0.3)]  # room to ride past, and the fence itself
+    homes = STRtree([*S["building_tree"].geometries, *places.solid_shapes(), *ramps, *fences])
+    hit = np.zeros(len(pick), bool)
+    hit[homes.query(shapely.buffer(net["line"][pick], 0.3), predicate="intersects")[0]] = True
+    # The widest place that fits wins. Where LTA drew no pavement, the way brings its own.
+    for room, wall, drawn in ((1.0, 0.8, False), (0.5, 0.3, True), (0.7, 0.3, True), (1.0, 0.3, True)):
+        new = at + (left * (turn * (depth + room))[:, None])[:, None]
+        spots = shapely.points(new.reshape(-1, 2))
+        fits = (shapely.contains(paving, spots) if drawn else ~shapely.contains(roads, spots)).reshape(at.shape[:2]).mean(axis=1) > 0.7
+        inner = shapely.buffer(shapely.linestrings(new[:, [0, -1]]), wall)
+        blocked = np.zeros(len(pick), bool)
+        blocked[homes.query(inner, predicate="intersects")[0]] = True
+        step = np.where(along & fits & ~(blocked & ~hit) & (depth > 0.1 - room), depth + room, step)
+    moved = np.isfinite(step)
+    pull = defaultdict(list)
+    for i, n, d in zip(pick[moved], (left * turn[:, None])[moved], step[moved]):
+        for end in ("na", "nb"):
+            pull[net[end][i]].append((n, d))
+    held = ~path | stay
+    fixed = np.isin(np.arange(max(net["na"].max(), net["nb"].max()) + 1), np.r_[net["na"][held], net["nb"][held]])
+    shift = {}
+    for node, rows in pull.items():
+        move = np.linalg.pinv(np.array([n for n, _ in rows]), rcond=0.35) @ np.array([d for _, d in rows])
+        if not fixed[node] and np.hypot(*move) < OFF_KERB + 1:
+            shift[node] = move
+    # Not into a building, a garden wall or a ramp that the line kept clear of before.
+    ends = [np.array([shift.get(k, (0.0, 0.0)) for k in net[end]]) for end in ("na", "nb")]
+    touched = np.flatnonzero(np.any(np.hstack(ends) != 0, axis=1))
+    if len(touched):
+        new = shapely.buffer(shapely.linestrings(np.stack([net["pa"] + ends[0], net["pb"] + ends[1]], axis=1)[touched]), 0.2)
+        before = set(map(tuple, homes.query(shapely.buffer(net["line"][touched], 0.2), predicate="intersects").T))
+        for i, home in homes.query(new, predicate="intersects").T:
+            if (i, home) not in before:
+                shift.pop(net["na"][touched[i]], None), shift.pop(net["nb"][touched[i]], None)
+    # Where an end has to stay, a short piece leads from it to the line in its new place.
+    extra, fresh = [], len(fixed)
+    for i, d, n in zip(pick[moved], step[moved], (left * turn[:, None])[moved]):
+        unit, lead = way[i] / size[i], min(3.0, size[i] / 8)
+        if net["na"][i] not in shift and net["nb"][i] not in shift and size[i] < 8:
+            continue
+        for end, node, ahead in (("pa", "na", 1), ("pb", "nb", -1)):
+            if net[node][i] in shift:
+                continue
+            old = net[end][i].copy(), net[node][i]
+            known = set(homes.query(shapely.buffer(net["line"][i], 0.2), predicate="intersects"))
+            # Further along, if a wall stands where the short piece would run.
+            for ahead_by in (lead, 2 * lead, 3 * lead):
+                spot = old[0] + unit * ahead_by * ahead + n * d
+                if not set(homes.query(shapely.buffer(LineString([old[0], spot]), 0.2), predicate="intersects")) - known:
+                    break
+            else:
+                continue
+            net[end][i] = spot
+            net[node][i] = fresh
+            extra.append((i, end, *old, net[end][i].copy(), fresh))
+            fresh += 1
+    for end, node in (("pa", "na"), ("pb", "nb")):
+        net[end] = net[end] + np.array([shift.get(k, (0.0, 0.0)) for k in net[node]])
+    if extra:
+        first = len(net["na"])
+        source = np.array([e[0] for e in extra])
+        for k in net:
+            if k != "info":
+                net[k] = np.concatenate([net[k], net[k][source]])
+        for j, (_, end, here, node, there, new) in enumerate(extra, first):
+            ends = (("pa", "na", here, node), ("pb", "nb", there, new))
+            for (p, n, _, _), (_, _, spot, name) in zip(ends, ends if end == "pa" else ends[::-1]):
+                net[p][j], net[n][j] = spot, name
+    net["line"] = shapely.linestrings(np.stack([net["pa"], net["pb"]], axis=1))
 
 
 def already_paved(net, strips):
@@ -746,6 +865,7 @@ def draw_tile(tile, coarser):
     slopes_down = [c for c in beaches.cells(height) if c.distance(ground["sand"]) < beaches.WADE] if beach else []
     sloping = unary_union(slopes_down)
 
+    looks = [(look, local(area)) for look, area in S["looks"] if area.intersects(around_svy)]
     meshes = defaultdict(Mesh)
     meshes["wall"], meshes["kerb"] = Mesh(sharp=True), Mesh(sharp=True)
     surface = np.zeros((cfg.TILE, cfg.TILE), np.uint8)
@@ -762,6 +882,12 @@ def draw_tile(tile, coarser):
                 for polygon in parts(shapely.intersection(shape.union(wet), square, grid_size=GRID)):
                     meshes[kind].drape(polygon, lambda x, z: beaches.at(height, x, z) + rise)
             shape = shape.difference(sloping)
+        # Brick is only a look: what lies under it stays footpath or plaza for riding, walking and planting.
+        for look, area in looks if kind in ("footpath", "plaza") else ():
+            for polygon in parts(shapely.intersection(shape, shapely.intersection(area, edge), grid_size=GRID)):
+                if polygon.area > 0.05:
+                    meshes[look].flat(polygon, cfg.LAND_Y + rise)
+            shape = polygonal(shapely.difference(shape, area, grid_size=GRID))
         for polygon in parts(shapely.intersection(shape, edge, grid_size=GRID)):
             if polygon.area > 0.05:
                 meshes[kind].flat(polygon, water_level(polygon) if kind == "water" else cfg.LAND_Y + rise)

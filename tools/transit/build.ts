@@ -10,8 +10,9 @@ import { join } from 'node:path';
 import { TILE_VERSION, packTile, type LayerIndex, type TileInput } from '../../src/world/tilefile.ts';
 import { bridge, type Plan } from './bridges.ts';
 import { entrance, type Entrance } from './entrances.ts';
-import { Ground, ROOT } from './ground.ts';
+import { Ground, ROOT, world } from './ground.ts';
 import { Outlines } from './outlines.ts';
+import { planting, type Planted } from './planting.ts';
 import { Scene } from './scene.ts';
 
 const ground = await new Ground().load();
@@ -28,6 +29,12 @@ console.log(`${plans.length} bridges`);
 const entrances = await read<Entrance[]>('entrances.json');
 for (const e of entrances) entrance(scene, e);
 console.log(`${entrances.length} station entrances`);
+// Planters on bridges that are landmarks. The plants lean to the right of the line, over the edge.
+for (const { line: [from, to], soil, plants } of await read<{ line: [[number, number], [number, number]]; soil: number; plants: Planted }[]>('planters.json')) {
+  const [a, b] = [world(...from), world(...to)];
+  const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  planting(scene, [a[0], soil, a[1]], [b[0], soil, b[1]], [-(b[1] - a[1]) / length, (b[0] - a[0]) / length], plants);
+}
 
 const attribution: LayerIndex['attribution'] = [
   { text: 'Contains information on pedestrian bridges and train stations from LTA DataMall, accessed on 23 December 2026', url: 'https://data.gov.sg/open-data-licence', licence: 'Singapore Open Data Licence 1.0' },

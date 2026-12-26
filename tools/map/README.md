@@ -22,6 +22,7 @@ Add `--solve` after changing `network.py` or `config.py`, so that road heights a
 | 1 | `fetch.py` | Downloads Overture Maps and LTA's road survey for all of Singapore. The releases are pinned in `config.py`. |
 | 2 | `network.py` | Works out a height for every road and path on the island. |
 | 3a | `kerbs.py` | Measures each road out to LTA's kerb lines, and lays footpaths between their surveyed edges. |
+| | `tiles.py`, `onto_pavement` | Moves mapped footways that run just inside a road onto the pavement beside it. |
 | 3b | `junctions.py` | Evens out steps where two sloping roads overlap. |
 | 3c | `verges.py` | Lays turf by the kerb and gardens where homes stand back from the street. |
 | 3d | `estates.py` | In HDB towns, lays lawns, void deck floors, covered walkways and cycling paths. |

@@ -47,6 +47,10 @@ Add it to `data/transit/fixes.json` by its id, which is in `bridges.json`, and s
 
 Station buildings to leave alone are in `SKIP` in `entrances.py`.
 
+## Plants on a bridge that is a landmark
+
+Add its planters to `data/transit/planters.json`: a line in SVY21 with the outside of the bridge on its right, and the height of the soil above the sea. `plants` is `bougainvillea` or `cordyline`.
+
 ## What is real and what is guessed
 
 - **Real (LTA):** where the bridges are and their outlines, which have a roof or a lift, exit letters and numbers, station names and codes.

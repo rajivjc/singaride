@@ -2,7 +2,7 @@ import type { Mesh } from 'three';
 import type { AppModule } from '../../core/module.ts';
 import { tileId } from '../../world/grid.ts';
 import { glassMaterial } from './glass.ts';
-import { PLANTS, bougainvillea, plantMaterial } from './plants.ts';
+import { PLANTS, bougainvillea, cordyline, plantMaterial } from './plants.ts';
 import { Signs } from './signs.ts';
 
 const DETAILS = 'transit-details';
@@ -23,6 +23,7 @@ export default {
     Object.entries(PLANTS).forEach(([name, [count, flowers]], i) => {
       models.register(name, { parts: [{ geometry: bougainvillea(count, flowers, i + 3), material: leaves }] });
     });
+    models.register('transit-plant-red', { parts: [{ geometry: cordyline(11), material: leaves }] });
     const signs = new Signs();
     scene.add(signs.group);
     events.on('tile-loaded', (tile) => {

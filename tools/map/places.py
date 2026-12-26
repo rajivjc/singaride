@@ -20,7 +20,8 @@ import config as cfg
 from geo import project
 
 FOLDER = Path(__file__).parent / "places"
-KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "points", "solid", "level", "why"}
+KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "points", "solid", "level", "look", "why"}
+LOOKS = {"brick"}  # materials of the ground that are not surfaces of their own
 
 
 def requests():
@@ -32,6 +33,8 @@ def requests():
                 raise ValueError(f"{path.name}: {', '.join(sorted(unknown))} is not something a request can say")
             if request.get("to") and request["to"] not in cfg.SURFACES:
                 raise ValueError(f"{path.name}: there is no surface called {request['to']}")
+            if request.get("look", "brick") not in LOOKS:
+                raise ValueError(f"{path.name}: there is no look called {request['look']}")
             out.append(request)
     return out
 
@@ -155,6 +158,13 @@ def solid_shapes():
     return [shapely.make_valid(shapely.Polygon(spot(r["solid"]))) for r in requests() if "solid" in r]
 
 
+def fences():
+    """Walls, railings and hedges round the houses that were surveyed from photos."""
+    folder = cfg.ROOT / "tools" / "buildings" / "surveys"
+    lines = [e["line"] for path in sorted(folder.glob("*.json")) for b in json.loads(path.read_text())["buildings"].values() for e in b.get("edge") or []]
+    return project([shapely.LineString([(lon, lat) for lat, lon in line]) for line in lines if len(line) > 1])
+
+
 def ponds():
     """Water that lies higher than the sea: (area, height)."""
     return [(region(r), r["level"]) for r in requests() if "level" in r]
@@ -175,6 +185,16 @@ def repaint(net):
                 left = shapely.get_parts(area.difference(crossed(net, along, area)))
                 area = shapely.union_all(left[shapely.area(left) > 50])
         out.append((area, set(r.get("from", ["land"])), r["to"], r.get("near"), r.get("within", 0)))
+    return out
+
+
+def looks(net):
+    """Paving that only looks different: (material, where)."""
+    out = []
+    for r in requests():
+        if "look" in r:
+            along = chosen(net, {"ways": r["along"]}) if "along" in r else None
+            out.append((r["look"], region(r) if along is None else shapely.union_all(shapely.buffer(net["line"][along], r["within"], quad_segs=3))))
     return out
 
 

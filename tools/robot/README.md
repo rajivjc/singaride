@@ -12,7 +12,7 @@ Run `npm run dev` or `npm run build` first, so that the building tiles exist. A 
 
 | File | What it does |
 | --- | --- |
-| `ride.ts` | Rides every road and path there, back and keeping left, with the app's own bike physics. It brakes for corners, and backs up and goes round when something is in the way. When keeping left it rides round parked vehicles, which belong at the kerb. Steps are left out. |
+| `ride.ts` | Rides every road and path there, back and keeping left, with the app's own bike physics. It brakes for corners, and backs up and goes round when something is in the way. When keeping left, or on a footpath that the map draws on the road, it rides round parked vehicles, which belong at the kerb. Steps are left out. |
 | `touch.ts` | Spreads out from the streets over all the ground a bike can reach, and compares what stops the bike with what is drawn. |
 | `city.ts` | Reads every layer in `public/tiles`, so a new layer is checked without any change here. |
 | `run.ts` | Shares the work between processor cores, gathers the reports and compares them. |

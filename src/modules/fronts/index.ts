@@ -8,7 +8,7 @@ import { TILE_SIZE, tileId, tileOrigin } from '../../world/grid.ts';
 import { View } from '../../world/view.ts';
 import { composeFront, composeRear, type Piece } from './compose.ts';
 import { unpackFront, unpackRear } from './format.ts';
-import { createParts, type PartName } from './models.ts';
+import { createParts, type Part, type PartName } from './models.ts';
 
 /**
  * Upper floors of shophouses in the round: shutters, frames, pillars and
@@ -21,6 +21,9 @@ const REACH: Record<QualityLevel, readonly [number, number]> = { low: [26, 70], 
 /** Shops are switched by the square, and only after the rider has moved a little. */
 const CELL = 16;
 const MOVE = 6;
+
+/** Seconds in which a fine model goes from looking like the plain one to showing all its detail. */
+const SHARPEN = 0.8;
 
 /** Only what stands well clear of the wall is worth drawing again for its shadow. */
 const SHADOWS = new Set<PartName>(['ledge', 'leaf', 'course', 'hood', 'cooler', 'stair', 'bin']);
@@ -36,14 +39,23 @@ interface Cell {
   x: number;
   z: number;
   parts: Map<PartName, { matrix: Float32Array; colour: Float32Array }>;
+  /** When the fine models took over here. Null while the plain ones are drawn. */
+  fineSince: number | null;
 }
+
+/** Seconds since the start. It begins late enough for models without a time of their own to show all their detail. */
+const clock = { value: SHARPEN * 2 };
 
 /** Rain streaks and faded patches, so that painted walls don't look new. By day the windows mirror the sky and the street. */
 function weather(material: MeshStandardMaterial): void {
   material.onBeforeCompile = (shader) => {
+    shader.uniforms.clock = clock;
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>
         attribute vec4 blend;
+        attribute float since;
+        uniform float clock;
+        varying float vPlain;
         varying vec3 vSpot;
         varying vec4 vBlend;
         varying vec3 vPaint;
@@ -58,6 +70,7 @@ function weather(material: MeshStandardMaterial): void {
       .replace('#include <project_vertex>', `#include <project_vertex>
         vSpot = (modelMatrix * instanceMatrix * vec4(transformed, 1.0)).xyz;
         vBlend = blend;
+        vPlain = 1.0 - smoothstep(0.0, ${SHARPEN.toFixed(2)}, clock - since);
         vPaint = instanceColor;
         vFacing = normalMatrix * instanceMatrix[2].xyz;
         // Far away, 3 cm in front of the wall is too little to stay there.
@@ -79,6 +92,7 @@ function weather(material: MeshStandardMaterial): void {
         varying vec4 vBlend;
         varying vec3 vPaint;
         varying vec3 vFacing;
+        varying float vPlain;
         #if defined( GLASS ) && defined( FOG_EXP2 )
           varying vec3 vRoom;
         #elif defined( GLASS )
@@ -100,7 +114,7 @@ function weather(material: MeshStandardMaterial): void {
       .replace('#include <color_fragment>', `#include <color_fragment>
         // How many metres of wall this pixel covers. Detail finer than that gives way to its average.
         float cover = max(length(dFdx(vSpot)), length(dFdy(vSpot)));
-        float blur = vBlend.w > 0.0 ? smoothstep(0.4, 1.2, cover / vBlend.w) : 0.0;
+        float blur = vBlend.w > 0.0 ? max(vPlain, smoothstep(0.4, 1.2, cover / vBlend.w)) : 0.0;
         diffuseColor.rgb = mix(diffuseColor.rgb, vPaint * vBlend.rgb, blur);
         // Slats: the share of this pixel that falls in the dark gaps, which are the last fifth of every step.
         float slat = step(vBlend.w, -0.5);
@@ -109,7 +123,7 @@ function weather(material: MeshStandardMaterial): void {
           float wide = max(fwidth(vBlend.x), 0.001);
           vec2 ends = vBlend.x + vec2(-0.5, 0.5) * wide;
           vec2 dark = floor(ends) * 0.2 + max(fract(ends) - 0.8, 0.0);
-          gap = clamp((dark.y - dark.x) / wide, 0.0, 1.0);
+          gap = mix(clamp((dark.y - dark.x) / wide, 0.0, 1.0), 0.2, vPlain);
           diffuseColor.rgb = vPaint * mix(0.98, 0.35, gap);
         }
         float along = vSpot.x * 0.83 + vSpot.z * 1.13;
@@ -181,7 +195,7 @@ function makeCells(rows: number[][], rears: number[][], origin: { x: number; z: 
     put(r.x, r.y, r.z, r.yaw, composeRear(r));
   }
   return [...lists.values()].map(({ x, z, parts }) => ({
-    x, z,
+    x, z, fineSince: null,
     parts: new Map([...parts].map(([name, l]) => [name, { matrix: new Float32Array(l.matrix), colour: new Float32Array(l.colour) }])),
   }));
 }
@@ -190,7 +204,9 @@ export default {
   id: 'fronts',
   order: 250,
   init(app) {
-    const parts = createParts();
+    const parts: Record<PartName, Part> = createParts();
+    // Fine models keep a time for every copy, so they can't share a shape with the plain ones.
+    for (const part of Object.values(parts)) if (part.near === part.far) part.near = part.far.clone();
     // Shutters are drawn from both sides: half of them are mirrored copies.
     const material = new MeshStandardMaterial({ name: 'fronts', vertexColors: true, roughness: 0.82, side: DoubleSide });
     weather(material);
@@ -228,6 +244,7 @@ export default {
         const casts = level === 'near' && SHADOWS.has(name);
         const inSight = cells.flatMap((c) => c.parts.get(name) ?? []);
         const lists = casts ? [...inSight, ...unseen.flatMap((c) => c.parts.get(name) ?? [])] : inSight;
+        const from = (casts ? [...cells, ...unseen] : cells).filter((c) => c.parts.has(name));
         const total = (some: typeof lists): number => some.reduce((sum, l) => sum + l.colour.length / 3, 0);
         const count = total(lists);
         const seen = total(inSight);
@@ -238,9 +255,11 @@ export default {
           if (mesh) {
             app.scene.remove(mesh);
             mesh.dispose();
+            geometry.dispose();
           }
           const room = Math.ceil(count * 1.4);
           mesh = new InstancedMesh(geometry, GLAZED.has(name) ? glass : material, room);
+          if (level === 'near') geometry.setAttribute('since', new InstancedBufferAttribute(new Float32Array(room), 1).setUsage(DynamicDrawUsage));
           mesh.name = `fronts ${key}`;
           mesh.instanceMatrix.setUsage(DynamicDrawUsage);
           mesh.instanceColor = new InstancedBufferAttribute(new Float32Array(room * 3), 3).setUsage(DynamicDrawUsage);
@@ -254,8 +273,10 @@ export default {
           meshes.set(key, mesh);
           app.scene.add(mesh);
         }
+        const since = level === 'near' ? (geometry.getAttribute('since') as InstancedBufferAttribute) : null;
         let at = 0;
-        for (const { matrix, colour } of lists) {
+        for (const [i, { matrix, colour }] of lists.entries()) {
+          since?.array.fill(from[i]!.fineSince ?? 0, at, at + colour.length / 3);
           mesh.instanceMatrix.array.set(matrix, at * 16);
           mesh.instanceColor!.array.set(colour, at * 3);
           at += colour.length / 3;
@@ -266,7 +287,7 @@ export default {
         drawn.visible = count > 0;
         drawn.onBeforeShadow = () => void (drawn.count = count);
         drawn.onAfterShadow = () => void (drawn.count = seen);
-        for (const [a, size] of [[mesh.instanceMatrix, 16], [mesh.instanceColor!, 3]] as const) {
+        for (const [a, size] of [[mesh.instanceMatrix, 16], [mesh.instanceColor!, 3], ...(since ? [[since, 1] as const] : [])] as const) {
           a.clearUpdateRanges();
           a.addUpdateRange(0, count * size);
           a.needsUpdate = true;
@@ -279,6 +300,7 @@ export default {
       if (waiting && ++waiting > 2 && [...meshes].every(([key, mesh]) => !key.startsWith('near') || mesh.layers.mask)) {
         waiting = 0;
         stale = true;
+        for (const tile of tiles.values()) for (const cell of tile.cells ?? []) if (cell.fineSince !== null) cell.fineSince = clock.value;
       }
       if (!stale && Math.hypot(x - last.x, z - last.z) < MOVE && !sight.turned(app.camera)) return;
       // Half a square's diagonal more than a move, because a square is in or out as a whole.
@@ -305,6 +327,8 @@ export default {
         for (const cell of tile.cells) {
           const d = Math.hypot(cell.x - x, cell.z - z);
           const seen = sight.has(cell.x, cell.z);
+          if (d >= fine) cell.fineSince = null;
+          else cell.fineSince ??= clock.value;
           if (d < fine) (seen ? near : unseen).push(cell);
           else if (d < plain && seen) far.push(cell);
         }
@@ -314,7 +338,10 @@ export default {
       fill('far', waiting ? [...near, ...far] : far, []);
     };
   },
-  update: () => refresh(),
+  update(dt) {
+    clock.value += dt;
+    refresh();
+  },
 } satisfies AppModule;
 
 let refresh: () => void = () => {};

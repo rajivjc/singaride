@@ -406,3 +406,44 @@ def test_a_quay_without_sand_is_untouched():
     height = np.full((65, 65), cfg.LAND_Y)
     assert not beaches.slope({"grass": box(0, 0, 256, 100), "water": box(0, 100, 256, 256)}, shapely.Polygon(), height)
     assert (height == cfg.LAND_Y).all()
+
+
+def footways(monkeypatch, *ends, sub=None, asked=()):
+    """Flat footways 40 m long beside a road that lies between y = 0 and 8, with a pavement up to 11."""
+    monkeypatch.setattr(places, "requests", lambda: list(asked))
+    monkeypatch.setitem(tiles.S, "building_tree", shapely.STRtree([box(-10, 11, 60, 30)]))
+    a, b = (np.array(v, float) for v in zip(*ends))
+    n = len(a)
+    net = {
+        "pa": a, "pb": b, "ya": np.zeros(n), "yb": np.zeros(n), "na": np.arange(n), "nb": np.arange(n) + n,
+        "width": np.full(n, 2.0), "seg": np.arange(n), "surface": np.array(["footpath"] * n, dtype=object), "flat": np.ones(n, bool), "covered": np.zeros(n, bool),
+        "info": np.array([["aabbccdd", "footway", sub, None, "footpath", None, False]] * n, dtype=object),
+        "line": shapely.linestrings(np.stack([a, b], axis=1)),
+    }
+    tiles.onto_pavement(net, box(-10, 0, 60, 8), box(-10, 8, 60, 11))
+    return net
+
+
+def test_a_footway_inside_the_road_moves_onto_the_pavement(monkeypatch):
+    net = footways(monkeypatch, ((0, 7), (40, 7)), ((0, 4), (40, 4)), ((0, 9.5), (40, 9.5)))
+    assert net["pa"][0] == pytest.approx([0, 9]) and net["pb"][0] == pytest.approx([40, 9])
+    assert net["pa"][1:, 1] == pytest.approx([4, 9.5])  # the middle of the road, and one that is right already
+    assert shapely.get_coordinates(net["line"][0])[:, 1] == pytest.approx([9, 9])
+
+
+def test_a_crossing_stays_on_the_road(monkeypatch):
+    assert footways(monkeypatch, ((0, 7), (40, 7)), sub="crosswalk")["pa"][0] == pytest.approx([0, 7])
+
+
+def test_a_look_has_to_be_a_known_material(monkeypatch, tmp_path):
+    monkeypatch.setattr(places, "FOLDER", tmp_path)
+    (tmp_path / "a.json").write_text('[{"look": "brick", "circle": [1.28, 103.85, 9]}]')
+    [(material, where)] = places.looks({})
+    assert material == "brick" and where.area == pytest.approx(np.pi * 81, rel=0.01)
+    (tmp_path / "a.json").write_text('[{"look": "marble", "circle": [1.28, 103.85, 9]}]')
+    with pytest.raises(ValueError):
+        places.looks({})
+
+
+def test_a_footway_that_is_asked_to_stay_does(monkeypatch):
+    assert footways(monkeypatch, ((0, 7), (40, 7)), asked=[{"ways": ["aabbccdd"], "do": "stay"}])["pa"][0] == pytest.approx([0, 7])

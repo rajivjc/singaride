@@ -145,6 +145,12 @@ export function ride(city: City, route: Route, pass: Pass): { troubles: Trouble[
     const { kind, width } = lineAt(pointAt(route, s).index);
     return kind === 'road' ? -width / 4 : 0;
   };
+  /** Parked cars may stand here: on the left of a road, and where the map draws a footpath on the road itself. */
+  const amongParked = (s: number): boolean => {
+    if (pass === 'keeping left') return true;
+    const { x, y, z, index } = pointAt(route, s);
+    return lineAt(index).kind === 'footpath' && city.world.groundAt(x, z, y + 0.3)?.surface.name === 'road';
+  };
   const note = (what: Trouble['what'], s: number, cause: { cause: string; layer: string }, at = bike.pose): void => {
     const { id, kind, class: cls, name, level } = lineAt(pointAt(route, s).index);
     troubles.push({ what, x: at.x, y: at.y, z: at.z, heading: at.heading, ...cause, line: { id, kind, class: cls, name, level }, pass });
@@ -154,7 +160,7 @@ export function ride(city: City, route: Route, pass: Pass): { troubles: Trouble[
   const place = (s: number): boolean => {
     let p = pointAt(route, s, lane(s));
     // Not in the gap between two parked cars.
-    if (pass === 'keeping left' && blocked(s, p.y, 0, 'traffic')) {
+    if (amongParked(s) && blocked(s, p.y, 0, 'traffic')) {
       p = pointAt(route, s, lane(s) + (LOOK_FOR.find((d) => !blocked(s, p.y, d)) ?? 0));
     }
     if (!bike.spawn(p.x, p.y, p.z, p.heading)) return false;
@@ -212,8 +218,8 @@ export function ride(city: City, route: Route, pass: Pass): { troubles: Trouble[
         tries = 0;
         patience = 2;
       }
-      if (pass === 'keeping left' && tries === 0) {
-        // Parked cars belong at the kerb, so a rider who keeps left goes round them.
+      if (tries === 0 && amongParked(best)) {
+        // Parked cars belong at the kerb, so a rider there goes round them.
         if (best > looked + 0.25) {
           looked = best;
           if (!blocked(best, p.y, 0, 'traffic')) detour = 0;
