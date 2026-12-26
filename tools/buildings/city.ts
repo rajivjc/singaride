@@ -334,10 +334,14 @@ export class City {
     const [a, c] = [worldToTile(x - 128, z - 128), worldToTile(x + 128, z + 128)];
     for (let tx = a.tx; tx <= c.tx; tx++) {
       for (let ty = c.ty; ty <= a.ty; ty++) {
-        for (const b of this.tiles.get(tileId(tx, ty)) ?? []) {
-          if (b === except) continue;
-          const box = bounds(b);
-          if (x >= box[0] && x <= box[2] && z >= box[1] && z <= box[3] && contains(b.ring, x, z) && !b.holes.some((h) => contains(h, x, z))) out.push(b);
+        const blocks = this.tiles.get(tileId(tx, ty));
+        if (!blocks?.length) continue;
+        const [whole, boxes] = boxesOf(blocks);
+        if (x < whole[0] || x > whole[2] || z < whole[1] || z > whole[3]) continue;
+        for (let i = 0, k = 0; i < blocks.length; i++, k += 4) {
+          if (x < boxes[k]! || x > boxes[k + 2]! || z < boxes[k + 1]! || z > boxes[k + 3]!) continue;
+          const b = blocks[i]!;
+          if (b !== except && contains(b.ring, x, z) && !b.holes.some((h) => contains(h, x, z))) out.push(b);
         }
       }
     }
@@ -463,6 +467,18 @@ function bounds(b: Block): [number, number, number, number] {
     boxes.set(b, box);
   }
   return box;
+}
+
+const tileBoxes = new WeakMap<Block[], [Box, Float64Array]>();
+/** The box round all of a tile's buildings, and that round each of them. */
+function boxesOf(blocks: Block[]): [Box, Float64Array] {
+  let known = tileBoxes.get(blocks);
+  if (!known || known[1].length !== blocks.length * 4) {
+    const each = blocks.map(bounds);
+    known = [[Math.min(...each.map((b) => b[0])), Math.min(...each.map((b) => b[1])), Math.max(...each.map((b) => b[2])), Math.max(...each.map((b) => b[3]))], Float64Array.from(each.flat())];
+    tileBoxes.set(blocks, known);
+  }
+  return known;
 }
 
 /** Metres round a building in which streets and neighbours matter to its corners. It moves them by far less. */

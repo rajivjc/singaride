@@ -32,8 +32,8 @@ const features = <T>(folder: string, id: string): T[] => {
   return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T[]) : [];
 };
 
-/** Layers with things that trees must miss. A new one is found by itself. */
-const others = readdirSync(join(root, 'public/tiles')).filter((name) => !['ground', 'trees', 'massing'].includes(name));
+/** Layers with things that trees must miss. A new one is found by itself. Road paint is no obstacle, and may be in the making just now. */
+const others = readdirSync(join(root, 'public/tiles')).filter((name) => !['ground', 'trees', 'massing', 'markings'].includes(name));
 const read = async (path: string): Promise<Tile> => {
   const tile = await unpackTile(new Uint8Array(await readFile(path)).buffer);
   // Only what the planter needs, to keep memory low over a large area.

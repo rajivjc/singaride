@@ -250,7 +250,8 @@
 }
 
 /* One note at a time. */
-.screens-reminder:has(~ .screens-coming:not([hidden])) {
+.screens-reminder:has(~ .screens-coming:not([hidden])),
+.slot.top:has(.screens-now:not([hidden])) .screens-reminder:not(.screens-now, .screens-coming) {
   display: none;
 }
 

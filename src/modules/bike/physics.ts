@@ -93,6 +93,8 @@ export class BikePhysics {
   };
   surface: Surface = ASPHALT;
   airborne = false;
+  /** Faster than this, the bike eases down. Pedalling can't take it higher. */
+  pace = Infinity;
   /** Speed of the hardest knock since the last `takeImpact()`. */
   private impact = 0;
 
@@ -211,7 +213,7 @@ export class BikePhysics {
     }
 
     let force = 0;
-    if (braking === 0 && input.pedal > 0) {
+    if (braking === 0 && input.pedal > 0 && p.speed <= this.pace) {
       const power = (input.sprint ? T.sprintPower : T.cruisePower) * clamp(input.pedal, 0, 1);
       force = Math.min(T.maxAccel, power / Math.max(p.speed, 0.5));
     }
@@ -223,11 +225,12 @@ export class BikePhysics {
       p.speed = 0;
       return;
     }
+    const before = p.speed;
     p.speed += force * dt;
     // Drag slows the bike but never reverses it. Rolling backwards is always braked.
     const resist = (p.speed < 0 ? drag + 4 : drag) * dt;
     p.speed = Math.abs(p.speed) <= resist ? 0 : p.speed - Math.sign(p.speed) * resist;
-    p.speed = Math.min(p.speed, T.maxSpeed);
+    p.speed = Math.min(p.speed, T.maxSpeed, Math.max(this.pace, before - T.walkingDecel * dt));
   }
 
   private updateSteering(dt: number, input: Readonly<BikeInput>): void {

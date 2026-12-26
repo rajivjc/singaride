@@ -73,8 +73,9 @@ export function createTime({ start, environment, camera, arrivals, events, cover
   let ahead: Promise<void> | null = null;
 
   const prepare = async (next: TimeOfDay): Promise<void> => {
-    environment.prepare(next, camera);
+    const clouds = environment.prepare(next, camera);
     await arrivals.prepareFor(environment.haze(next));
+    await clouds;
   };
   const rehearse = (next: TimeOfDay): Promise<void> | null =>
     arrivals.rehearse(environment.haze(next), (mesh) => environment.rehearsals(next, camera, mesh));

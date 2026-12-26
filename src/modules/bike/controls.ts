@@ -6,7 +6,7 @@ export interface ControlActions {
   toggleView(): void;
   reset(): void;
   bell(): void;
-  /** Look around, in pixels dragged. */
+  /** Look around: how far to the right and down, in pixels. */
   look(dx: number, dy: number): void;
   /** Look to the front again. */
   lookAhead(): void;
@@ -178,7 +178,8 @@ export class Controls {
       // On a narrow phone, one sweep across the screen still turns the view half round.
       const { width } = (e.currentTarget as HTMLElement).getBoundingClientRect();
       const gain = e.pointerType === 'touch' ? Math.max(1, Math.PI / LOOK_SPEED / width) : 1;
-      this.actions.look((e.clientX - this.looking.x) * gain, (e.clientY - this.looking.y) * gain);
+      // The city follows the hand, as on a map, so the eyes turn the other way. Photo mode does the same.
+      this.actions.look((this.looking.x - e.clientX) * gain, (this.looking.y - e.clientY) * gain);
       this.looking.x = e.clientX;
       this.looking.y = e.clientY;
     }

@@ -159,10 +159,9 @@ export class Roads {
   static async load(folder: string): Promise<Roads> {
     const roads = new Roads();
     const names = (await readdir(folder)).filter((f) => f.endsWith('.tile')).sort();
-    await Promise.all(names.map(async (name) => {
-      const bytes = await readFile(join(folder, name));
-      roads.add(await unpackTile(new Uint8Array(bytes).buffer));
-    }));
+    const tiles = await Promise.all(names.map(async (name) => unpackTile(new Uint8Array(await readFile(join(folder, name))).buffer)));
+    // Always in the same order, whichever loads first, so that the paint comes out the same every time.
+    for (const tile of tiles) roads.add(tile);
     return roads;
   }
 

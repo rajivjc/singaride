@@ -8,6 +8,8 @@ The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its
 - Cloudflare builds and publishes every push to `main`. Its build command is `npm run build` and its deploy command is `npx wrangler deploy`.
 - `SITE_URL` must be set to the site's address in Cloudflare's build variables. Without it, posts that link to the ride show no picture. Change it when the address changes, then build again.
 
+Ten landmarks have a small page of their own, such as `/merlion-park/`. Posts that link there show a picture of the landmark, and the page leads straight on to the ride. The list is in `src/modules/photo/landmarks.ts`. Never rename one, because posts already link to it.
+
 `index.html`, `packs/index.json` and most other files are checked for changes on every visit, because their names stay the same from one build to the next. Files in `dist/assets/` and the map's packs in `dist/packs/` have a new name whenever they change, so browsers keep them for a year. A page that was open while a new version was published asks for packs that are gone. It then reads `packs/index.json` again and goes on with the new ones.
 
 To try it the way Cloudflare serves it, run `npm run build`, then `npx wrangler dev`.

@@ -73,6 +73,8 @@ export interface Person extends Figure {
   /** Length of their steps compared with most people's, so that friends don't march. */
   steps: number;
   waiting: boolean;
+  /** Seconds left of standing about where the path ends, before going back. */
+  rest: number;
   /** Seconds left of looking at the bike. */
   alarm: number;
   /** Which way they chose to step aside, kept until the bike has passed. */
@@ -90,6 +92,8 @@ export interface Person extends Figure {
   soundX: number;
   soundZ: number;
   held: number;
+  /** How often something has turned them back since they last got on. */
+  baffled: number;
 }
 
 const lerpAngle = (from: number, to: number, t: number): number => {
@@ -108,6 +112,7 @@ function toSegment(x: number, z: number, ax: number, az: number, bx: number, bz:
 }
 
 export class People {
+  private rider: Readonly<Rider> | null = null;
   readonly list: Person[] = [];
   private readonly world: World;
   private readonly network = new PathNetwork();
@@ -279,7 +284,7 @@ export class People {
       look, role, pose: poseBits(look.legs, look.left, look.right, look.pattern), x, y, z, yaw, groundY: y,
       phase: random() * TAU, stride: 0, lean: look.stoop, headTurn: 0, headTilt: 0, sunlit: 1, sun: 1,
       path: null, post: null, sport: null, way: 1, at: 0, lane: 0.15 + random() * 0.75, speed: look.pace, with: null, beside: 0, behind: 0, friend: null, steps: 0.92 + random() * 0.16,
-      waiting: false, alarm: 0, sideX: 0, sideZ: 0, nudgeX: 0, nudgeZ: 0, turnToCheck: Math.floor(random() * 60), gone: false, soundX: NaN, soundZ: NaN, held: 0,
+      waiting: false, alarm: 0, sideX: 0, sideZ: 0, nudgeX: 0, nudgeZ: 0, turnToCheck: Math.floor(random() * 60), gone: false, soundX: NaN, soundZ: NaN, held: 0, baffled: 0, rest: 0,
     };
   }
 
@@ -290,7 +295,9 @@ export class People {
     let role: Role = path.kind === 'cyclepath' && random() < 0.4 ? (random() < 0.2 ? 'courier' : 'cyclist') : weigh(random, path.mix);
     if (role === 'jogger' && path.length < 12 && path.busy > 0.08) role = 'resident';
     const at = clear.from + random() * (clear.to - clear.from);
-    const way = random() < 0.5 ? 1 : -1;
+    let way: 1 | -1 = random() < 0.5 ? 1 : -1;
+    // Few are on their way to where a path just stops.
+    if ((way > 0 ? path.to : path.from).paths.length < 2 && random() < 0.8) way = way > 0 ? -1 : 1;
     const { x, y, z, dx, dz } = pointOn(path, at, this.spot);
     const lead = this.person(role, random, x, y, z, yawTo(dx * way, dz * way));
     Object.assign(lead, { path, at, way });
@@ -700,6 +707,7 @@ export class People {
   /** `clock` is the time the traffic signals go by. */
   update(dt: number, rider: Readonly<Rider>, clock: number): void {
     const { x: rx, z: rz } = rider.position;
+    this.rider = rider;
     this.frame++;
     this.time += dt;
     this.sincePlan += dt;
@@ -769,13 +777,16 @@ export class People {
       const narrow = path !== null && (path.half < 1 || (path.clear !== null && keepWithin(path.clear, path, l.at, path.half) - keepWithin(path.clear, path, l.at, -path.half) < 1.8));
       const side = narrow ? p.beside * 0.3 : p.beside;
       const back = narrow ? 0.9 + Math.abs(p.beside) * (p.beside < 0 ? 1.2 : 0) : p.behind;
-      const tx = l.x + Math.cos(l.yaw) * side + Math.sin(l.yaw) * back;
-      const tz = l.z - Math.sin(l.yaw) * side + Math.cos(l.yaw) * back;
+      let tx = l.x + Math.cos(l.yaw) * side + Math.sin(l.yaw) * back;
+      let tz = l.z - Math.sin(l.yaw) * side + Math.cos(l.yaw) * back;
+      // With a wall between them, round it along the path.
+      if (p.held > 0.5 && path) ({ x: tx, z: tz } = this.besideMe(p, path, l.at));
       const [ex, ez] = [tx - p.x, tz - p.z];
       const e = Math.hypot(ex, ez);
       const v = Math.min(e * 1.6, look.pace * 1.5);
       if (l.speed > 0.1) [vx, vz] = [-Math.sin(l.yaw) * l.speed * 0.85, -Math.cos(l.yaw) * l.speed * 0.85];
       if (e > 0.08) [vx, vz] = [vx + (ex / e) * v, vz + (ez / e) * v];
+      if (p.held > 12) this.goAlone(p, away);
     } else if (p.path) [vx, vz] = this.follow(p, dt, clock, away);
     else if (p.sport) [vx, vz] = this.sports.steer(p, dt);
     else if (p.post) {
@@ -834,7 +845,8 @@ export class People {
         && !parted(this.world.blockersNear((sx + tx) / 2, (sz + tz) / 2, Math.hypot(tx - sx, tz - sz) / 2 + 0.05), p.groundY, sx, sz, tx, tz);
     };
     let [nx, nz] = [x, z];
-    if (sound(nx, nz)) p.held = 0;
+    // It takes a few good steps to be past something.
+    if (sound(nx, nz)) p.held = p.with ? Math.max(0, p.held - dt * 3) : 0;
     else {
       p.held += dt;
       [nx, nz] = [p.soundX, p.soundZ];
@@ -852,7 +864,11 @@ export class People {
       }
       if (p.path && p.held > 5 && p.alarm <= 0) {
         p.held = 0;
+        // From where they are, not from where they would have been by now.
+        p.at = this.nearestOn(p.path, p.x, p.z);
         p.way = p.way > 0 ? -1 : 1;
+        // Neither way leads on.
+        if (++p.baffled > 1 && this.unseen(p)) p.gone = true;
       }
     }
     [p.soundX, p.soundZ] = [nx, nz];
@@ -899,6 +915,53 @@ export class People {
     p.headTilt += (tilt - p.headTilt) * ease;
   }
 
+  /** How far along a path its nearest point is. */
+  private nearestOn(path: Path, x: number, z: number): number {
+    let [best, at] = [Infinity, 0];
+    for (let s = 0; s <= path.length; s += 0.5) {
+      const q = pointOn(path, s, this.spot);
+      const d = Math.hypot(q.x - x, q.z - z);
+      if (d < best) [best, at] = [d, s];
+    }
+    return at;
+  }
+
+  /** Where someone who has lost their company should head: onto the path, then along it to them. */
+  private besideMe(p: Person, path: Path, to: number): { x: number; z: number } {
+    const at = this.nearestOn(path, p.x, p.z);
+    const s = at + clamp(to - at, -1, 1);
+    const { x, z, dx, dz } = pointOn(path, s, this.spot);
+    const right = path.clear ? keepWithin(path.clear, path, s, 0) : 0;
+    return { x: x + dz * right, z: z - dx * right };
+  }
+
+  /** Someone who can't get to their company walks on without them. */
+  private goAlone(p: Person, away: number): void {
+    const lead = p.with!;
+    if (away > 40 || this.unseen(p) || !lead.path) {
+      p.gone = true;
+      return;
+    }
+    if (lead.friend === p) lead.friend = null;
+    Object.assign(p, { with: null, friend: null, path: lead.path, way: lead.way, at: this.nearestOn(lead.path, p.x, p.z), held: 0 });
+  }
+
+  /** Whether someone can leave without being missed: a long way off, or well behind the rider. */
+  private unseen(p: Person): boolean {
+    if (!this.rider) return true;
+    const { position, heading } = this.rider;
+    const [dx, dz] = [p.x - position.x, p.z - position.z];
+    const ahead = dx * Math.sin(heading) - dz * Math.cos(heading);
+    return Math.hypot(dx, dz) > 80 || ahead < -15;
+  }
+
+  /** Where a path just stops, people have arrived. In plain view they stay a while, then go back. */
+  private arrive(p: Person): void {
+    if (this.unseen(p)) p.gone = true;
+    else if (p.look.legs === 'walk') p.rest = 4 + this.random() * 10;
+    p.way = p.way > 0 ? -1 : 1;
+  }
+
   /** Walks towards a point a little further on, which rounds off the corners. */
   private follow(p: Person, dt: number, clock: number, away: number): [number, number] {
     const path = p.path!;
@@ -908,6 +971,10 @@ export class People {
     if (rides && path.kind !== 'cyclepath') pace = Math.min(pace, 3);
     if (path.kind === 'crossing' && !rides) pace = Math.max(pace, 1.35) * (path.signal && walkLight(path.signal.start, path.signal.street, clock) !== 'walk' ? 1.35 : 1);
 
+    if (p.rest > 0) {
+      p.rest -= dt;
+      return [0, 0];
+    }
     if (p.waiting) {
       if (!this.mayCross(path, p.way, clock)) return [0, 0];
       p.waiting = false;
@@ -925,7 +992,7 @@ export class People {
     else if (p.way > 0 ? p.at > clear.to && clear.to < path.length : p.at < clear.from && clear.from > 0) {
       // The path runs into a building, so they have gone inside. Close by, they turn back instead.
       if (away > 40) p.gone = true;
-      p.way = p.way > 0 ? -1 : 1;
+      this.arrive(p);
       p.at = clamp(p.at, clear.from, Math.max(clear.from, clear.to));
     }
     return e > 0.05 ? [(ex / e) * pace, (ez / e) * pace] : [0, 0];
@@ -959,11 +1026,12 @@ export class People {
     let left = this.random() * total;
     const next = options.find((o) => (left -= o.weight) < 0) ?? options[0];
     if (!next) {
-      p.way = p.way > 0 ? -1 : 1;
+      this.arrive(p);
       p.at = clamp(p.at, 0, old.length);
       return;
     }
     p.path = next.path;
+    p.baffled = 0;
     p.way = next.way;
     p.at = next.way > 0 ? 0 : next.path.length;
     p.waiting = next.path.kind === 'crossing' && old.kind !== 'crossing' && !this.mayCross(next.path, next.way, clock);

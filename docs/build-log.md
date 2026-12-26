@@ -199,6 +199,16 @@ A running record of the build, including what went wrong. Newest entries go at t
 - **Smoothness, on a Mac laptop, measured by Otah:** 0.1 to 0.3 ms more a frame by day, and no change at night. Dusk and night are unchanged on purpose, because Boat Quay at night has no time to spare.
 - **Usage:** not measured.
 
+## 2026-12-26: A bluer morning
+
+- **Agent:** Kacang
+- **Found:** a visitor called the daytime sky and colours pale. Next to photos of fine days in Singapore they were: open sky over the Padang was 161, 178, 204 on screen, against about 134, 163, 209 in photos of Orchard Road. Grey-bottomed clouds also covered most of what a rider sees above the roofs.
+- **Changed:** the clear sky is a deeper blue that starts lower, and the haze follows it. The morning has a cloud picture of its own, from the same invented field of cloud as before but with fewer, smaller and softer ones. Soft colours such as leaves, tiles and plaster are richer, while the strongest paint stays about where it was.
+- **Loading:** a morning visit now fetches 230 kB of clouds instead of 390. The evening's picture follows when the evening is being prepared. Both are kept as one number a pixel instead of four, so the two together take less than half the graphics memory the one did.
+- **Dusk and night:** meant to be untouched. In a view at each, no pixel of the sky differed by more than 2 of 256 steps.
+- **Failed:** the deeper blue alone changed little, because the clouds hid it. The first morning picture kept the storm clouds, and one stood alone over the bay as a white block, so the morning has none. The old orange glow round the sun turned the bluer sky mauve, so it is paler now.
+- **Not checked:** speed on a real graphics card. The sums per pixel are the same as before.
+
 ## Template
 
 ### YYYY-MM-DD: Title

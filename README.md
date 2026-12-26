@@ -14,7 +14,7 @@ The first part covers Marina Bay, the Civic District, the Singapore River, China
 
 - **Pick any spot on the map** (`M`) and ride from there.
 - **Change the time of day** (`T`): morning, dusk or night.
-- **Find the stories.** 61 patterned tiles stand beside the paths, each with a small true story about that spot.
+- **Find the stories.** 64 patterned tiles stand beside the paths, each with a small true story about that spot.
 - **Take a photo** (`P`), or copy a link to exactly where you are (`L`).
 - **Make it calmer.** If a swaying view makes you feel sick, or a busy city is too loud, open Comfort settings on the start screen. There is a steady view, and softer sounds.
 

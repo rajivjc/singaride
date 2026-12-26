@@ -33,6 +33,12 @@ describe('look', () => {
     expect(clearSky(new Vector3(0, 0, -1))[0]).toBeGreaterThan(clearSky(new Vector3(0, 1, 0))[0]);
   });
 
+  it('is clearly blue overhead, as on a fine morning', () => {
+    const [red, green, blue] = clearSky(new Vector3(0, 1, 0));
+    expect(green).toBeLessThan(blue * 0.5);
+    expect(red).toBeLessThan(green);
+  });
+
   it('knows when a tower blocks the sun', () => {
     // 40 m towards the sun, 60 m tall. The sun is 27 degrees up.
     const x = SUN_DIRECTION.x * 45;

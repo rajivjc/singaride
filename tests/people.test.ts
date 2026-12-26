@@ -76,7 +76,7 @@ test.each([4, 8, 13])('people step out of the way of a bike at %i m/s', (speed) 
   people.addTile(streets());
   const r = rider(5, 100, Math.PI / 2, 0);
   for (let i = 0; i < 60; i++) people.update(1 / 60, r, 0);
-  expect(people.list.length).toBeGreaterThan(8);
+  expect(people.list.length).toBeGreaterThan(7);
   r.speed = speed;
   let nearest = Infinity;
   let met = 0;
@@ -464,4 +464,45 @@ test('simpler versions of the nearest model keep every piece and use its corners
     expect(pieces(index)).toBe(pieces(model.index!.array));
     before = index.length;
   }
+});
+
+test('where a path just stops, people stay a while in plain view and leave out of sight', () => {
+  for (const [ahead, heading] of [[true, 0], [false, Math.PI]] as const) {
+    const people = new People(flat());
+    people.addTile(streets());
+    // The second path stops 30 m north of the rider.
+    const here = rider(o.x + 120, o.z + 60, heading);
+    for (let k = 0; k < 20; k++) people.update(0.1, here, 0);
+    const p = people.list.find((q) => q.path && q.look.legs === 'walk')!;
+    const path = p.path!.from.paths.concat(p.path!.to.paths).find((q) => Math.min(...[q.from, q.to].map((j) => j.z)) < o.z + 31)!;
+    const way = path.to.z < path.from.z ? 1 : -1;
+    Object.assign(p, { path, way, at: way > 0 ? path.length - 2 : 2, x: o.x + 120, z: o.z + 32, soundX: NaN, rest: 0 });
+    let rested = 0;
+    for (let k = 0; k < 30 * 25; k++) {
+      people.update(1 / 30, here, 0);
+      if (p.rest > 0) rested += 1 / 30;
+    }
+    expect(people.list.includes(p)).toBe(ahead);
+    if (ahead) expect(rested).toBeGreaterThan(3.5);
+    if (ahead) expect(p.z).toBeGreaterThan(o.z + 34);
+  }
+});
+
+test('someone cut off from their company by a wall gets round it or goes on alone', () => {
+  const wall: Blocker = { kind: 'wall', ax: o.x + 60, az: o.z + 101.6, bx: o.x + 90, bz: o.z + 101.6, bottom: 2.8, top: 6 };
+  const people = new People(flat([wall]));
+  people.addTile(streets());
+  const here = rider(o.x + 75, o.z + 130);
+  for (let k = 0; k < 20; k++) people.update(0.1, here, 0);
+  const p = people.list.find((q) => q.with?.path && q.with.look.legs === 'walk')!;
+  const lead = p.with!;
+  const path = [...lead.path!.from.paths, ...lead.path!.to.paths].find((q) => Math.min(q.from.x, q.to.x) < o.x + 1)!;
+  const way = path.to.x > path.from.x ? 1 : -1;
+  Object.assign(lead, { path, way, at: way > 0 ? 70 : path.length - 70, x: o.x + 70, z: o.z + 100, soundX: NaN });
+  Object.assign(p, { x: o.x + 72, z: o.z + 103, soundX: NaN });
+  for (let k = 0; k < 30 * 40; k++) people.update(1 / 30, here, 0);
+  if (p.gone) return;
+  if (p.with) expect(Math.hypot(p.x - lead.x, p.z - lead.z)).toBeLessThan(2.5);
+  else expect(p.path).not.toBeNull();
+  expect(Math.hypot(p.x - o.x - 72, p.z - o.z - 103)).toBeGreaterThan(5);
 });

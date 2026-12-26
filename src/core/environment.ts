@@ -35,8 +35,11 @@ export interface Environment {
   introduce(objects: Object3D[]): void;
   /** The haze for a time of day. Shaders depend on which kind the scene has: see look/evening.ts. */
   haze(time: TimeOfDay): Fog | FogExp2;
-  /** Has the browser start on the shaders for a time of day that nothing in the scene uses yet. */
-  prepare(time: TimeOfDay, camera: PerspectiveCamera): void;
+  /**
+   * Has the browser start on the shaders for a time of day that nothing in the scene uses yet, and
+   * load its clouds. Resolves once they are here, or won't come soon.
+   */
+  prepare(time: TimeOfDay, camera: PerspectiveCamera): Promise<void>;
   /**
    * What to draw once, out of sight, before a time of day begins: `mesh`, or with none the
    * things that aren't in the scene yet. Do one of them a frame, before the frame is drawn.
@@ -82,9 +85,17 @@ export function createEnvironment(
     copies.set(time, copy);
     scene.environment = copy.texture;
   };
-  const sky = createSky(VIEW_DISTANCE * 0.5, () => {
-    const old = [...copies.values()];
-    copies.clear();
+  const sky = createSky(VIEW_DISTANCE * 0.5, time !== 'morning', (evening) => {
+    const old: ReturnType<SkyCopies['make']>[] = [];
+    for (const [at, copy] of copies) {
+      if ((at !== 'morning') !== evening) continue;
+      old.push(copy);
+      copies.delete(at);
+    }
+    if ((time !== 'morning') !== evening) {
+      for (const copy of old) copy.dispose();
+      return;
+    }
     copying = [];
     // On the way from dusk to night, a new copy is made at the end.
     if (dark.shown !== dark.wanted) return;
@@ -165,7 +176,7 @@ export function createEnvironment(
       const { fog } = scene;
       scene.fog = haze(next);
       try {
-        sky.prepare(renderer, camera, evening, scene);
+        return sky.prepare(renderer, camera, evening, scene);
       } finally {
         scene.fog = fog;
       }

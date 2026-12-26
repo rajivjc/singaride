@@ -70,7 +70,70 @@ function clip(shape: V[], by: V[], u: number, v: number): V[] {
 }
 
 const PLAIN = facadeId('plain');
-const NONE: readonly number[] = [];
+
+/** Numbers kept by a key, in the order they came. A Map of lists does the same, but takes most of the build's time. */
+class Cells {
+  /** For each place in the table a key, and where its list starts and ends. */
+  private keys: Int32Array;
+  private starts: Int32Array;
+  private ends: Int32Array;
+  private used = 0;
+  private count = 1;
+  ids: Int32Array;
+  next: Int32Array;
+
+  constructor(expected: number) {
+    const size = 1 << Math.max(8, Math.ceil(Math.log2(expected * 4 + 1)));
+    this.keys = new Int32Array(size).fill(-1);
+    this.starts = new Int32Array(size);
+    this.ends = new Int32Array(size);
+    this.ids = new Int32Array(size);
+    this.next = new Int32Array(size);
+  }
+
+  private slot(key: number): number {
+    const mask = this.keys.length - 1;
+    let at = Math.imul(key, 0x9e3779b1) >>> 7 & mask;
+    while (this.keys[at] !== key && this.keys[at] !== -1) at = (at + 1) & mask;
+    return at;
+  }
+
+  /** The first entry for a key, or 0. `next` leads on from there. */
+  first(key: number): number {
+    return this.starts[this.slot(key)]!;
+  }
+
+  add(key: number, id: number): void {
+    if (this.count === this.ids.length) [this.ids, this.next] = [grown(this.ids), grown(this.next)];
+    const entry = this.count++;
+    this.ids[entry] = id;
+    const at = this.slot(key);
+    if (this.starts[at]) this.next[this.ends[at]!] = entry;
+    else {
+      this.keys[at] = key;
+      this.starts[at] = entry;
+      this.used++;
+    }
+    this.ends[at] = entry;
+    if (this.used * 2 > this.keys.length) this.widen();
+  }
+
+  private widen(): void {
+    const { keys, starts, ends } = this;
+    const size = keys.length * 2;
+    [this.keys, this.starts, this.ends] = [new Int32Array(size).fill(-1), new Int32Array(size), new Int32Array(size)];
+    keys.forEach((key, i) => {
+      if (key === -1) return;
+      const at = this.slot(key);
+      [this.keys[at], this.starts[at], this.ends[at]] = [key, starts[i]!, ends[i]!];
+    });
+  }
+}
+function grown(list: Int32Array): Int32Array<ArrayBuffer> {
+  const out = new Int32Array(list.length * 2);
+  out.set(list);
+  return out;
+}
 
 export interface Pair { a: number; b: number; at: V; area: number; least: number; most: number; big: number }
 
@@ -80,25 +143,38 @@ export interface Pair { a: number; b: number; at: V; area: number; least: number
  * With `among`, only pairs with at least one of those triangles.
  */
 export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: number) => boolean, among?: Set<number>): Pair[] {
-  const cells = new Map<number, number[]>();
+  const cells = new Cells(among ? among.size : all.length);
   const found: Pair[] = [];
   const seen = new Set<number>();
   const key = (x: number, y: number, z: number, way: number): number => ((x & 511) << 20) | ((y & 255) << 12) | ((z & 511) << 3) | way;
   const [nx, ny, nz] = [0, 1, 2].map((c) => Float64Array.from(all, (t) => t.n[c]!)) as [Float64Array, Float64Array, Float64Array];
+  // The box round each triangle. Two whose boxes are further apart than this can't be a pair: the clip below
+  // looks along one axis, which makes a gap longer, but never by more than the square root of three.
+  const apart = reach * 1.75 + 1e-6;
+  const box = new Float64Array(all.length * 6);
+  for (let i = 0; i < all.length; i++) {
+    const [p, q, r] = all[i]!.p;
+    for (let c = 0; c < 3; c++) {
+      box[i * 6 + c] = Math.min(p[c]!, q[c]!, r[c]!);
+      box[i * 6 + 3 + c] = Math.max(p[c]!, q[c]!, r[c]!);
+    }
+  }
   const place = (id: number, stays: boolean): void => {
     const t = all[id]!;
-    const [p, q, r] = t.p;
-    const low = (c: 0 | 1 | 2): number => Math.floor((Math.min(p[c], q[c], r[c]) - reach) / CELL);
-    const high = (c: 0 | 1 | 2): number => Math.floor((Math.max(p[c], q[c], r[c]) + reach) / CELL);
-    const [x1, y1, z1] = [high(0), high(1), high(2)];
-    const level = dot(p, t.n);
+    const [ax, ay, az, bx, by, bz] = [box[id * 6]!, box[id * 6 + 1]!, box[id * 6 + 2]!, box[id * 6 + 3]!, box[id * 6 + 4]!, box[id * 6 + 5]!];
+    const [x0, y0, z0] = [Math.floor((ax - reach) / CELL), Math.floor((ay - reach) / CELL), Math.floor((az - reach) / CELL)];
+    const [x1, y1, z1] = [Math.floor((bx + reach) / CELL), Math.floor((by + reach) / CELL), Math.floor((bz + reach) / CELL)];
+    const level = dot(t.p[0], t.n);
     const [tx, ty, tz] = t.n;
     // Sorted by the way they face, as only surfaces that face the same way can meet.
     const steep = Math.max(Math.abs(tx), Math.abs(ty), Math.abs(tz));
     const ways = [tx, -tx, ty, -ty, tz, -tz].flatMap((v, w) => (v > steep - 0.2 && v > 0 ? [[v, w] as const] : [])).sort((a, b) => b[0] - a[0]).map(([, w]) => w);
-    for (let x = low(0); x <= x1; x++) for (let y = low(1); y <= y1; y++) for (let z = low(2); z <= z1; z++) {
+    for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) for (let z = z0; z <= z1; z++) {
       if (Math.abs(((x + 0.5) * t.n[0] + (y + 0.5) * t.n[1] + (z + 0.5) * t.n[2]) * CELL - level) > CELL) continue;
-      for (const way of ways) for (const other of cells.get(key(x, y, z, way)) ?? NONE) {
+      for (const way of ways) for (let entry = cells.first(key(x, y, z, way)); entry; entry = cells.next[entry]!) {
+        const other = cells.ids[entry]!;
+        const o6 = other * 6;
+        if (box[o6]! > bx + apart || box[o6 + 3]! < ax - apart || box[o6 + 1]! > by + apart || box[o6 + 4]! < ay - apart || box[o6 + 2]! > bz + apart || box[o6 + 5]! < az - apart) continue;
         if (nx[other]! * tx + ny[other]! * ty + nz[other]! * tz < 0.99 || !wanted(other, id)) continue;
         const o = all[other]!;
         const [big, small, bigId] = o.area > t.area ? [o, t, other] : [t, o, id];
@@ -124,10 +200,7 @@ export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: num
         found.push({ a: other, b: id, at, area, least, most, big: bigId });
       }
       if (!stays) continue;
-      const k = key(x, y, z, ways[0]!);
-      const cell = cells.get(k);
-      if (cell) cell.push(id);
-      else cells.set(k, [id]);
+      cells.add(key(x, y, z, ways[0]!), id);
     }
   };
   for (const id of among ?? all.keys()) place(id, true);

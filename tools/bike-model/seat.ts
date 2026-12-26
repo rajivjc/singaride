@@ -37,7 +37,7 @@ const POSES: Record<string, Matrix4[]> = {
 };
 
 /** Parts that bend can't hide themselves for certain, so they only lose what faces well away. */
-const BENDS: Record<string, number> = { arms: 0.45, legs: 0.93 };
+const BENDS: Record<string, number> = { legs: 0.93 };
 
 /** `places` are the hands' two spots on the bar, for example. `nearby` moves with the part and may hide it. */
 export function seenFromSeat(name: string, part: Part, list: ArrayLike<number>, places: Matrix4[], nearby: BufferGeometry | null): number[] {

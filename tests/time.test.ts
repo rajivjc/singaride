@@ -11,7 +11,7 @@ function setup(start: TimeOfDay = 'morning', cover: HTMLElement | null = null) {
   const environment = {
     haze: (time: TimeOfDay) => (time === 'morning' ? day : evening),
     setTime: vi.fn((time: TimeOfDay) => void done.push(`light ${time}`)),
-    prepare: vi.fn(),
+    prepare: vi.fn(async () => {}),
     rehearsals: vi.fn(() => []),
   };
   const arrivals = { prepareFor: vi.fn(async (haze: Fog | FogExp2) => void done.push(haze === day ? 'prepare day' : 'prepare evening')), rehearse: vi.fn((): Promise<void> | null => null), behind: vi.fn(() => true), left: 0 };
@@ -29,6 +29,18 @@ test('the address can ask for a time, and anything else means morning', () => {
   expect(asked('time=dusk')).toBe('dusk');
   expect(asked('time=noon')).toBe('morning');
   expect(asked('')).toBe('morning');
+});
+
+test('the light waits for the clouds of the new time', async () => {
+  const { time, environment } = setup();
+  let arrive!: () => void;
+  environment.prepare.mockReturnValue(new Promise<void>((resolve) => (arrive = resolve)));
+  const change = time.set('dusk');
+  await new Promise((resolve) => setTimeout(resolve));
+  expect(environment.setTime).not.toHaveBeenCalled();
+  arrive();
+  await change;
+  expect(time.now).toBe('dusk');
 });
 
 test('shaders are prepared before the light changes, and the event comes after', async () => {

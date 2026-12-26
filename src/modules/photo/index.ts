@@ -9,6 +9,7 @@ import { arriveAt } from '../screens/arrive.ts';
 import { element, icon } from '../screens/element.ts';
 import { placeNear } from '../screens/places.ts';
 import { TravelCover } from '../screens/travel.ts';
+import { pageFor } from './landmarks.ts';
 import { fovFor, linkTo, shotIn, type Shot } from './link.ts';
 import { Overlay, type OverlayActions } from './overlay.ts';
 import { CameraRig, type Push } from './rig.ts';
@@ -108,7 +109,7 @@ function createPhotoMode(app: AppContext): () => void {
     const { position: { x, y, z }, heading } = app.rider;
     const { width, height } = box();
     const shot = release ? rig.shot(pictureFov(), width / height) : undefined;
-    const link = linkTo(location.href, { x, y, z, heading, time: app.time.now }, shot);
+    const link = linkTo(pageFor(location.href, { x, z }), { x, y, z, heading, time: app.time.now }, shot);
     const done = await copy(link);
     if (shot) overlay.showCopied(done);
     if (done) toast(shot ? 'Link copied. It opens this view.' : 'Link copied. It opens the ride right here.');

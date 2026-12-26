@@ -1,12 +1,16 @@
-"""Paints the morning clouds once, so the app only has to look them up.
+"""Paints the clouds once, so the app only has to look them up.
 
-Marches rays through a made-up field of tropical cumulus, with a few tall
-storm clouds far out, and saves what the sky shader needs as one grey image.
+Marches rays through a made-up field of tropical cumulus, in the evening with a
+few tall storm clouds far out, and saves what the sky shader needs as one grey image.
 Everything is computed here: there is no photo or outside asset in it.
 
     pip install -r tools/sky/requirements.txt
-    python tools/sky/clouds.py                 # about a minute on four cores
-    python tools/sky/clouds.py --width 1024    # quick look
+    python tools/sky/clouds.py morning                 # about a minute on four cores
+    python tools/sky/clouds.py evening
+    python tools/sky/clouds.py morning --width 1024    # quick look
+
+There are two skies from the same field of cloud. The morning's has fewer and smaller
+ones, with blue between them, and no storm clouds. The evening's, for dusk and night, is fuller.
 
 The image holds three panels, top to bottom: light from the sun, light from the
 sky, and how solid the cloud is. Each covers the full circle left to right,
@@ -27,7 +31,14 @@ SUN = np.array([np.sin(AZIMUTH) * np.cos(ELEVATION), np.sin(ELEVATION), np.cos(A
 CURVE = 1.7  # more of the image goes to the sky near the horizon
 N = 96
 FINER = 3  # noise is redrawn this much finer with smooth curves, or its grid shows as steps
-OUT = Path(__file__).parents[2] / "public/look/clouds.webp"
+LOOK = Path(__file__).parents[2] / "public/look"
+# Where in the noise, from 0 to 1, a cumulus and a storm cloud begin: higher leaves out more
+# of them, and at 1 there are none. Steep clouds are solid right up to their edges. The
+# width is in pixels.
+SKIES = {
+    "morning": dict(cumulus=0.80, storm=1.0, steep=2.0, width=3072, out=LOOK / "clouds-morning.webp"),
+    "evening": dict(cumulus=0.70, storm=0.80, steep=3.2, width=4096, out=LOOK / "clouds.webp"),
+}
 
 
 def worley(points: int, rng) -> np.ndarray:
@@ -81,7 +92,7 @@ BASE, TOP, TOWER_TOP = 1100.0, 3400.0, 9500.0
 
 
 @njit(fastmath=True)
-def density(x, y, z, billow, cover, towers, fine):
+def density(x, y, z, billow, cover, towers, fine, cumulus, storm, steep):
     """How thick the cloud is here, per metre times 1000."""
     if y < BASE or y > TOWER_TOP:
         return 0.0
@@ -91,7 +102,7 @@ def density(x, y, z, billow, cover, towers, fine):
     push = (look3(billow, x / 29.0 + 11, y / 29.0 + 60, z / 29.0) - 0.45) * (700 + 0.6 * (y - BASE))
     puff = look2(cover, (x + lean) / 95.0, (z + push) / 95.0)
     # Fair-weather cumulus: flat base, height follows how strong the updraught is.
-    strength = (puff - 0.70) / 0.30
+    strength = (puff - cumulus) / (1 - cumulus)
     # Kept small overhead, where a big one would be a grey ceiling.
     strength *= min(1.0, 0.25 + away / 9000.0)
     shape = 0.0
@@ -99,10 +110,10 @@ def density(x, y, z, billow, cover, towers, fine):
         # Nothing at the rim and steep just inside it, so each cloud is a dome and not a box.
         h = (y - BASE) / ((TOP - BASE) * np.sqrt(strength))
         if h < 1:
-            shape = min(1.0, strength * 3.2) * min(1.0, h * 14) * (1 - h * h)
+            shape = min(1.0, strength * steep) * min(1.0, h * 14) * (1 - h * h)
     # Storm clouds, only far out, where they stand above the skyline.
-    if away > 15000:
-        t = (look2(towers, (x + lean) / 300.0, (z + push) / 300.0) - 0.80) / 0.20
+    if away > 15000 and storm < 1:
+        t = (look2(towers, (x + lean) / 300.0, (z + push) / 300.0) - storm) / (1 - storm)
         if t > 0:
             h = (y - BASE) / ((TOWER_TOP - BASE) * np.sqrt(t))
             if h < 1:
@@ -124,7 +135,7 @@ def density(x, y, z, billow, cover, towers, fine):
 
 
 @njit(parallel=True, fastmath=True)
-def paint(width, height, sun, billow, cover, towers, fine):
+def paint(width, height, sun, billow, cover, towers, fine, cumulus, storm, steep):
     out = np.zeros((3, height, width), np.float32)
     for row in prange(height):
         elevation = ((height - row - 0.5) / height) ** CURVE * np.pi / 2
@@ -142,14 +153,14 @@ def paint(width, height, sun, billow, cover, towers, fine):
             through, lit, sky = 1.0, 0.0, 0.0
             while t < far and through > 0.01:
                 x, y, z = dx * t, up * t, dz * t
-                d = density(x, y, z, billow, cover, towers, fine)
+                d = density(x, y, z, billow, cover, towers, fine, cumulus, storm, steep)
                 step = max(38.0, t * 0.0065)
                 if d <= 0:
                     t += step * 1.6
                     continue
                 shade, s = 0.0, 45.0
                 for _ in range(7):
-                    shade += density(x + sun[0] * s, y + sun[1] * s, z + sun[2] * s, billow, cover, towers, fine) * s * 0.62
+                    shade += density(x + sun[0] * s, y + sun[1] * s, z + sun[2] * s, billow, cover, towers, fine, cumulus, storm, steep) * s * 0.62
                     s *= 1.62
                 # Light bounces about inside a cloud, so thick parts never go black.
                 beam = 0.62 * np.exp(-shade * 0.00045) + 0.38 * np.exp(-shade * 0.00009)
@@ -187,10 +198,13 @@ def spread(panels: np.ndarray) -> np.ndarray:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--width", type=int, default=4096)
+    parser.add_argument("sky", choices=SKIES)
+    parser.add_argument("--width", type=int)
     parser.add_argument("--seed", type=int, default=7)
-    parser.add_argument("--out", type=Path, default=OUT)
+    parser.add_argument("--out", type=Path)
     args = parser.parse_args()
+    sky = SKIES[args.sky]
+    width, out = args.width or sky["width"], args.out or sky["out"]
     rng = np.random.default_rng(args.seed)
     billow = sum(w * worley(p, rng) for p, w in ((40, 0.5), (320, 0.32), (2400, 0.18)))
     billow = (billow - billow.min()) / np.ptp(billow)
@@ -198,17 +212,17 @@ def main() -> None:
     cover = smooth_noise(5, 26, rng, (512, 512))
     towers = smooth_noise(4, 14, rng, (512, 512))
     billow, fine, cover, towers = (finer(f) for f in (billow, fine, cover, towers))
-    panels = paint(args.width, args.width * 3 // 16, SUN, billow, cover, towers, fine)
+    panels = paint(width, width * 3 // 16, SUN, billow, cover, towers, fine, sky["cumulus"], sky["storm"], sky["steep"])
     panels = spread(panels)
     print("brightest sun and sky light:", panels[0].max(), panels[1].max(), "covered:", panels[2].mean())
     panels[0] = np.clip(panels[0] / 1.6, 0, 1)
     panels[1] = np.clip(panels[1] / 1.35, 0, 1)
     # Square roots give dark clouds more of the 256 greys, or they break up into blocks.
     panels[:2] = np.sqrt(np.clip(panels[:2], 0, 1))
-    grey = (np.clip(panels, 0, 1).reshape(-1, args.width) * 255 + 0.5).astype(np.uint8)
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(grey).save(args.out, quality=85, method=6)
-    print(args.out, args.out.stat().st_size // 1024, "KB", grey.shape[::-1])
+    grey = (np.clip(panels, 0, 1).reshape(-1, width) * 255 + 0.5).astype(np.uint8)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(grey).save(out, quality=85, method=6)
+    print(out, out.stat().st_size // 1024, "KB", grey.shape[::-1])
 
 
 if __name__ == "__main__":

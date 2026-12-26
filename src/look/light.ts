@@ -50,7 +50,7 @@ export function skyLight(): SphericalHarmonics3 {
     const flat = Math.sqrt(1 - y * y);
     dir.set(Math.cos(angle) * flat, y, Math.sin(angle) * flat);
     const colour = y > 0 ? clearSky(dir) : ground;
-    // More than half the sky is bright cloud.
+    // Bright cloud, counted as more of the sky than it covers, or shade would turn blue.
     const white = y > 0 ? 0.6 : 0;
     SphericalHarmonics3.getBasisAt(dir, basis);
     sh.coefficients.forEach((c, k) => {

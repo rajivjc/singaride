@@ -76,6 +76,12 @@ export class BikeModel {
   private readonly shadow: SkinnedMesh;
 
   private readonly bones = Object.fromEntries(BONES.map((name) => [name, new Bone()])) as Record<BoneName, Bone>;
+  /**
+   * The upper arms as they are drawn. The camera sits between the real ones, so in the rider's
+   * own view they carry straight on from the forearms and leave the picture at the sides.
+   * The shadow keeps the real pose.
+   */
+  private readonly drawnArms = [new Bone(), new Bone()] as const;
   private readonly pedals = [this.bones.pedalL, this.bones.pedalR];
   private readonly legs: Limb[];
   private readonly arms: Limb[];
@@ -97,6 +103,7 @@ export class BikeModel {
   private readonly end = new Vector3();
   private readonly hint = new Vector3();
   private readonly ground = new Vector3();
+  private readonly turn = new Quaternion();
 
   static async load(file: Promise<ArrayBuffer>, renderer: WebGLRenderer): Promise<BikeModel> {
     return new BikeModel(await unpackModel(new Uint8Array(await file)), renderer);
@@ -139,7 +146,10 @@ export class BikeModel {
     const skeleton = new Skeleton(all, all.map((bone, i) => (
       // The rest pose is the group's own frame, wherever the group is.
       i < BENDING ? new Matrix4().makeTranslation(bone.position).invert() : new Matrix4())));
-    this.group.add(...all);
+    const drawn = all.slice();
+    drawn[joint('upperArmL')] = this.drawnArms[0];
+    drawn[joint('upperArmR')] = this.drawnArms[1];
+    this.group.add(...all, ...this.drawnArms);
     steering.add(frontWheel, kopi, bones.handL, bones.handR, this.speedometer.mesh);
 
     this.shapes = joinParts(parts, PLACED, ['seat', 'full']);
@@ -151,7 +161,7 @@ export class BikeModel {
     this.shadow.name = 'shadow';
     castOnly(this.shadow, 'near');
     for (const mesh of [this.body, this.shadow]) {
-      mesh.bind(skeleton, new Matrix4());
+      mesh.bind(mesh === this.body ? new Skeleton(drawn, skeleton.boneInverses) : skeleton, new Matrix4());
       // The camera is always on the rider, so there is nothing to gain from bounds that follow every joint.
       mesh.frustumCulled = false;
       mesh.boundingSphere = new Sphere(new Vector3(0, 0.85, -0.5), 1.4);
@@ -175,8 +185,8 @@ export class BikeModel {
   }
 
   /**
-   * Looking ahead, only what shows from the saddle is drawn, with the arms cut off beside the
-   * camera. Looking round, the eyes are higher up, and see the rider's own shoulders and back.
+   * Looking ahead, only what shows from the saddle is drawn, with the arms stretched out past
+   * the camera. Looking round, the eyes are higher up, and see the rider's own shoulders and back.
    */
   private chooseShape(): void {
     const { seat, full } = this.shapes;
@@ -340,6 +350,12 @@ export class BikeModel {
       const shoulder = fromHips(this.hip.set(side * SHOULDER.x, SHOULDER.y, SHOULDER.z));
       const wrist = gripToSteering(this.end.copy(WRIST), side).applyMatrix4(this.bones.steering.matrix);
       reach(arm, shoulder, wrist, UPPER_ARM, FOREARM, this.hint.set(side * ELBOW_HINT.x, ELBOW_HINT.y, ELBOW_HINT.z), this.joint);
+      const upper = this.drawnArms[i]!;
+      upper.position.copy(arm.a.position);
+      upper.quaternion.copy(arm.a.quaternion);
+      if (this.body.geometry !== this.shapes.seat) return;
+      upper.position.copy(this.joint).addScaledVector(this.hint.copy(wrist).sub(this.joint).normalize(), -UPPER_ARM);
+      upper.quaternion.copy(arm.b.quaternion).multiply(this.turn.copy(arm.restB).invert()).multiply(arm.restA);
     });
   }
 

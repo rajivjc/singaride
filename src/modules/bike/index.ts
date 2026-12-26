@@ -9,6 +9,10 @@ import { littleMemory } from '../../core/device.ts';
 import photoUrl from './photo.model?url';
 import { BikeModel } from './model.ts';
 import { BikePhysics, NO_INPUT } from './physics.ts';
+import { TUNING } from './tuning.ts';
+import { RiderNote, SteeringHint, WalkingNote } from './notes.ts';
+import { WalkingPlaces } from './walking.ts';
+import walking from './walking.json' with { type: 'json' };
 
 /** Asked for before anything else, because the ride can't start without it and it is the largest file. */
 const modelFile = downloads.file(modelUrl);
@@ -45,6 +49,12 @@ async function createBike(app: AppContext) {
     standing: () => Math.abs(physics.pose.speed) < STANDING,
   });
 
+  const walkingPlaces = new WalkingPlaces(walking);
+  const note = new RiderNote();
+  const walkingNote = new WalkingNote(note);
+  const steeringHint = new SteeringHint(note);
+  app.slot('top').append(note.element);
+
   const settle = (): void => {
     view.snap(physics.pose);
     model.motion.settle();
@@ -78,6 +88,10 @@ async function createBike(app: AppContext) {
     // Before the camera goes back to the rider below.
     showPhoto();
     const input = app.controlsHeld ? NO_INPUT : controls.read();
+    const noCycling = walkingPlaces.at(physics.pose.x, physics.pose.z);
+    note.update(dt);
+    walkingNote.update(noCycling, dt);
+    physics.pace = noCycling ? TUNING.walkingPace : Infinity;
     physics.update(dt, input);
 
     const pose = physics.renderPose();
@@ -86,7 +100,8 @@ async function createBike(app: AppContext) {
     app.rider.speed = pose.speed;
 
     const braking = input.brake > 0 || input.back;
-    const effort = braking ? 0 : input.pedal * (input.sprint ? 2 : 1);
+    const effort = braking ? 0 : input.pedal * (input.sprint && !noCycling ? 2 : 1);
+    steeringHint.update(input.steer !== 0 && effort === 0 && !braking, Math.abs(pose.speed) < STANDING, dt);
     model.reflect(app.scene);
     model.steady = steadyView.on;
     view.turnHead(dt, pose, effort > 0);

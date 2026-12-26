@@ -6,7 +6,7 @@ import { AREAS, type Area } from './list.ts';
  * of them makes a pattern of its own.
  */
 export const CELL = 256;
-/** Tiles across and down the sheet. */
+/** Tiles across and down the sheet. `--stories-sheet` has the same numbers in the styles, here and in the passport. */
 export const SHEET = { across: 4, down: 3 } as const;
 
 const ORDER = Object.keys(AREAS) as Area[];

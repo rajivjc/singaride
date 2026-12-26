@@ -274,6 +274,9 @@ const gap = (a: Plant, b: Plant): number => {
   return Math.max(4, 0.59 * (p.crown * a.scale + q.crown * b.scale));
 };
 
+/** Metres, well over the largest gap between two plants. */
+const WIDEST = 60;
+
 /** How far along the kerb a street tree may move to miss a sign or a bus stop. */
 const SHIFTS = [0, 2, -2, 4, -4];
 
@@ -526,7 +529,9 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
     if (noise(wx, wz, 38) * 0.7 + noise(wx, wz, 15) * 0.3 > 0.25 + plan.cover * 0.55 && plan.cover < 1) return;
     plantFrom(plan.trees, hash(wx * 8, wz * 8, 23), x, z, site.room(cell), 3);
   });
-  return out.filter((p) => p.rank === ASKED || asked.every((q) => Math.hypot(p.x - q.x, p.z - q.z) >= gap(p, q)));
+  // No two crowns are as wide as this together, so what was asked for further away can't be in the way.
+  const near = asked.filter((q) => q.x > origin.x - WIDEST && q.x < origin.x + TILE_SIZE + WIDEST && q.z > origin.z - WIDEST && q.z < origin.z + TILE_SIZE + WIDEST);
+  return out.filter((p) => p.rank === ASKED || near.every((q) => Math.hypot(p.x - q.x, p.z - q.z) >= gap(p, q)));
 }
 
 /** True when there is a wide stretch of water nearby. */

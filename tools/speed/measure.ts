@@ -119,7 +119,7 @@ async function start(connection: keyof typeof CONNECTIONS): Promise<{ kB: number
       .filter((r) => (r as PerformanceResourceTiming).responseEnd <= until)
       // Other packs come in at the same time, some runs more than others, but the ride doesn't wait for them.
       // The same goes for the clouds and sounds, which are half a megabyte each.
-      .filter((r) => !/\/packs\/(?!ground\/).*\.pack$|\/look\/clouds\.|\/sound\//.test(r.name))
+      .filter((r) => !/\/packs\/(?!ground\/).*\.pack$|\/look\/clouds[.-]|\/sound\//.test(r.name))
       .map((r) => (r as PerformanceResourceTiming).encodedBodySize);
   });
   const out = { kB: needed.reduce((a, b) => a + b, 0) / 1000, requests: needed.length, seconds };

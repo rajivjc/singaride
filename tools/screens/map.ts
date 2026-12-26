@@ -88,25 +88,28 @@ const WEIGHTS = Array.from({ length: FINE * FINE }, (_, p) => {
 /** Blows the 1 m cells up, rounding off their corners. */
 function drawGround(cells: Uint8Array, out: Uint8Array): void {
   const votes = new Float32Array(SURFACES.length);
+  /** From a cell to each of those around it, in the order of the weights. */
+  const around = Int32Array.from({ length: REACH * REACH }, (_, n) => (Math.floor(n / REACH) - EDGE) * CELLS + (n % REACH) - EDGE);
   for (let cy = 0; cy < TILE_SIZE; cy++) {
     for (let cx = 0; cx < TILE_SIZE; cx++) {
       const middle = (cy + EDGE) * CELLS + cx + EDGE;
       const own = cells[middle]!;
       let same = true;
-      for (let j = -EDGE; j <= EDGE && same; j++) {
-        for (let i = -EDGE; i <= EDGE; i++) if (cells[middle + j * CELLS + i] !== own) { same = false; break; }
+      for (let n = 0; n < around.length && same; n++) same = cells[middle + around[n]!] === own;
+      if (same) {
+        for (let py = 0; py < FINE; py++) {
+          const start = (cy * FINE + py) * SIDE + cx * FINE;
+          for (let px = 0; px < FINE; px++) out[start + px] = own;
+        }
+        continue;
       }
       for (let py = 0; py < FINE; py++) {
         for (let px = 0; px < FINE; px++) {
           let id = own;
-          if (!same) {
-            votes.fill(0);
-            const weights = WEIGHTS[py * FINE + px]!;
-            for (let n = 0; n < weights.length; n++) {
-              votes[cells[middle + (Math.floor(n / REACH) - EDGE) * CELLS + (n % REACH) - EDGE]!]! += weights[n]!;
-            }
-            for (let k = 0; k < votes.length; k++) if (votes[k]! > votes[id]!) id = k;
-          }
+          for (let k = 0; k < votes.length; k++) votes[k] = 0;
+          const weights = WEIGHTS[py * FINE + px]!;
+          for (let n = 0; n < around.length; n++) votes[cells[middle + around[n]!]!]! += weights[n]!;
+          for (let k = 0; k < votes.length; k++) if (votes[k]! > votes[id]!) id = k;
           out[(cy * FINE + py) * SIDE + cx * FINE + px] = id;
         }
       }
@@ -222,14 +225,19 @@ for (const id of ids) {
     const side = SIDE / by;
     for (let y = 0; y < side; y++) {
       for (let x = 0; x < side; x++) {
-        const sum = [0, 0, 0];
+        let [red, green, blue] = [0, 0, 0];
         for (let j = 0; j < by; j++) {
           for (let i = 0; i < by; i++) {
             const colour = PALETTE[fine[(y * by + j) * SIDE + x * by + i]!]!;
-            for (let c = 0; c < 3; c++) sum[c]! += colour[c]!;
+            red += colour[0];
+            green += colour[1];
+            blue += colour[2];
           }
         }
-        for (let c = 0; c < 3; c++) into[((top + y) * width + left + x) * 3 + c] = Math.min(255, average(by * by, sum[c]!));
+        const at = ((top + y) * width + left + x) * 3;
+        into[at] = Math.min(255, average(by * by, red));
+        into[at + 1] = Math.min(255, average(by * by, green));
+        into[at + 2] = Math.min(255, average(by * by, blue));
       }
     }
   };

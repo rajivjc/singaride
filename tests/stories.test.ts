@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import { marks } from '../src/modules/screens/marks.ts';
 import { readingTime } from '../src/modules/stories/card.ts';
@@ -89,4 +90,8 @@ test('maps notice when the marks change', () => {
   marks.set([{ x: 1, z: 2, kind: 'diamond' }]);
   expect(marks.version).toBe(before + 1);
   expect(marks.list).toHaveLength(1);
+});
+
+test('the README has the right number of stories', () => {
+  expect(readFileSync('README.md', 'utf8')).toContain(`${STORIES.length} patterned tiles`);
 });

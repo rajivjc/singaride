@@ -120,7 +120,7 @@ export class CameraRig {
     return { east: p.x - home.x, up: p.y - home.y, south: p.z - home.z, heading: this.heading, pitch: this.pitch, fov, aspect };
   }
 
-  /** In pixels dragged. A long lens turns more slowly. */
+  /** To the right and down, in pixels. A long lens turns more slowly. */
   look(dx: number, dy: number): void {
     const turn = (TURN * this.fov) / USUAL_FOV;
     this.heading += dx * turn;

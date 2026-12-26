@@ -1,7 +1,7 @@
 import { freePicture } from './free.ts';
 import { littleMemory } from '../core/device.ts';
 import {
-  BackSide, ClampToEdgeWrapping, Color, HalfFloatType, LinearFilter, LinearSRGBColorSpace, Mesh, NoColorSpace, RepeatWrapping, Scene, ShaderMaterial, SphereGeometry,
+  BackSide, ClampToEdgeWrapping, Color, HalfFloatType, LinearFilter, LinearSRGBColorSpace, Mesh, NoColorSpace, RedFormat, RepeatWrapping, Scene, ShaderMaterial, SphereGeometry,
   Texture, TextureLoader, Vector3, WebGLRenderTarget, type Camera, type WebGLRenderer,
 } from 'three';
 import { EVENING_SKY_GLSL, MOON_COLOUR, facts } from './evening.ts';
@@ -25,9 +25,9 @@ export const SUN_STRENGTH = 5.4;
 const CLOUD_CURVE = 1.7;
 
 type Rgb = readonly [number, number, number];
-const ZENITH: Rgb = [0.1, 0.225, 0.47];
-const HORIZON: Rgb = [0.6, 0.7, 0.78];
-const GLOW: Rgb = [1, 0.7, 0.4];
+const ZENITH: Rgb = [0.035, 0.15, 0.5];
+const HORIZON: Rgb = [0.37, 0.58, 0.82];
+const GLOW: Rgb = [1, 0.88, 0.7];
 
 const vec3 = (v: Rgb | Vector3): string =>
   `vec3(${(v instanceof Vector3 ? v.toArray() : v).map((n) => n.toFixed(5)).join(', ')})`;
@@ -43,7 +43,7 @@ export const SKY_GLSL = /* glsl */ `
   vec3 clearSky(vec3 dir) {
     float up = max(dir.y, 0.0);
     float toSun = max(dot(dir, SUN_DIRECTION), 0.0);
-    float low = exp(-up * 3.4);
+    float low = exp(-up * 4.2);
     float halo = toSun * toSun;
     vec3 colour = mix(${vec3(ZENITH)}, ${vec3(HORIZON)}, low);
     return colour + ${vec3(GLOW)} * halo * (0.06 + 0.12 * low + 0.3 * pow(toSun, 14.0));
@@ -55,7 +55,7 @@ export const SKY_GLSL = /* glsl */ `
 export function clearSky(dir: Vector3): Rgb {
   const up = Math.max(dir.y, 0);
   const toSun = Math.max(dir.dot(SUN_DIRECTION), 0);
-  const low = Math.exp(-up * 3.4);
+  const low = Math.exp(-up * 4.2);
   const glow = toSun * toSun * (0.06 + 0.12 * low + 0.3 * toSun ** 14);
   const at = (i: 0 | 1 | 2): number => ZENITH[i] + (HORIZON[i] - ZENITH[i]) * low + GLOW[i] * glow;
   return [at(0), at(1), at(2)];
@@ -71,8 +71,11 @@ function halved(picture: HTMLImageElement): HTMLCanvasElement {
   return canvas;
 }
 
-function loadClouds(onLoad: () => void, onError: () => void): Texture {
-  const texture = new TextureLoader().load('look/clouds.webp', () => {
+/** The morning's clouds leave more blue between them. Both are made by tools/sky/clouds.py. */
+const CLOUDS = { morning: 'look/clouds-morning.webp', evening: 'look/clouds.webp' };
+
+function loadClouds(evening: boolean, onLoad: () => void, onError: () => void): Texture {
+  const texture = new TextureLoader().load(evening ? CLOUDS.evening : CLOUDS.morning, () => {
     if (littleMemory()) texture.source.data = halved(texture.image) as unknown as HTMLImageElement;
     freePicture(texture);
     onLoad();
@@ -81,6 +84,8 @@ function loadClouds(onLoad: () => void, onError: () => void): Texture {
     onError();
   });
   texture.colorSpace = NoColorSpace;
+  // The picture is grey, so one number a pixel is enough.
+  texture.format = RedFormat;
   texture.wrapS = RepeatWrapping;
   texture.wrapT = ClampToEdgeWrapping;
   // It is always magnified, and mipmaps would draw a seam at due north.
@@ -124,20 +129,37 @@ const EVENING_GLSL = /* glsl */ `
 
 export interface Sky {
   mesh: Mesh<SphereGeometry, ShaderMaterial>;
-  /** Has the browser start on the shaders of the evening's sky or the morning's, for a scene with that time's haze. */
-  prepare(renderer: WebGLRenderer, camera: Camera, evening: boolean, scene: Scene): void;
+  /**
+   * Has the browser start on the shaders of the evening's sky or the morning's, for a scene with that
+   * time's haze. Resolves once its clouds are here, or won't come soon.
+   */
+  prepare(renderer: WebGLRenderer, camera: Camera, evening: boolean, scene: Scene): Promise<void>;
   /** Draws the evening's sky rather than the morning's. */
   setEvening(evening: boolean): void;
 }
 
-/** The dome. `onChange` is called once the clouds have arrived, or failed to. */
-export function createSky(radius: number, onChange: () => void): Sky {
-  const ready = { value: 0 };
-  const clouds = loadClouds(() => {
-    ready.value = 1;
-    onChange();
-  }, onChange);
-  const create = (evening: boolean): ShaderMaterial => {
+/** Seconds a change of time waits for its clouds on a bad connection. They can still come later. */
+const CLOUD_WAIT = 6;
+
+interface Painted {
+  material: ShaderMaterial;
+  clouds: Promise<void>;
+}
+
+/** The dome. `onChange` is called once the clouds of the evening or the morning have arrived, or failed to. */
+export function createSky(radius: number, evening: boolean, onChange: (evening: boolean) => void): Sky {
+  const create = (evening: boolean): Painted => {
+    const ready = { value: 0 };
+    let settle!: () => void;
+    const arrived = new Promise<void>((resolve) => (settle = resolve));
+    const settled = (): void => {
+      onChange(evening);
+      settle();
+    };
+    const clouds = loadClouds(evening, () => {
+      ready.value = 1;
+      settled();
+    }, settled);
     const material = new ShaderMaterial({
       ...(evening && { defines: { FOG_EXP2: '' } }),
       name: 'sky',
@@ -204,7 +226,7 @@ export function createSky(radius: number, onChange: () => void): Sky {
           // The two light panels are stored as square roots.
           float lit = pow2(panel(at, 0.0));
           float shade = pow2(panel(at, 1.0));
-          vec3 cloud = sunColour * lit * 1.35 + vec3(0.52, 0.62, 0.74) * shade;
+          vec3 cloud = sunColour * lit * 1.45 + vec3(0.72, 0.8, 0.9) * shade;
           // Far clouds sink into the haze.
           float clear = smoothstep(0.0, 0.2, up);
           cloud = mix(colour, cloud, 0.25 + 0.75 * clear);
@@ -218,11 +240,13 @@ export function createSky(radius: number, onChange: () => void): Sky {
         }`,
     });
     material.dithering = true;
-    return material;
+    return { material, clouds: arrived };
   };
-  const day = create(false);
-  let night: ShaderMaterial | null = null;
-  const sky = new Mesh(new SphereGeometry(radius, 32, 16), day);
+  let day: Painted | null = null;
+  let night: Painted | null = null;
+  // Each has a picture of its own to load, so neither is made before it is needed.
+  const painted = (evening: boolean): Painted => (evening ? (night ??= create(true)) : (day ??= create(false)));
+  const sky = new Mesh(new SphereGeometry(radius, 32, 16), painted(evening).material);
   sky.name = 'sky';
   sky.frustumCulled = false;
   // After everything solid, so hidden sky costs nothing.
@@ -230,7 +254,8 @@ export function createSky(radius: number, onChange: () => void): Sky {
   return {
     mesh: sky,
     prepare(renderer, camera, evening, scene) {
-      const other = new Mesh(sky.geometry, evening ? (night ??= create(true)) : day);
+      const { material, clouds } = painted(evening);
+      const other = new Mesh(sky.geometry, material);
       // three.js tells shaders apart by the scene's haze, even for a sky that has none.
       renderer.compile(other, camera, scene);
       // What water mirrors and what shiny things reflect are kept in another format, so they
@@ -241,9 +266,10 @@ export function createSky(radius: number, onChange: () => void): Sky {
       renderer.compile(other, camera);
       renderer.setRenderTarget(null);
       target.dispose();
+      return Promise.race([clouds, new Promise<void>((resolve) => setTimeout(resolve, CLOUD_WAIT * 1000))]);
     },
     setEvening(evening) {
-      sky.material = evening ? (night ??= create(true)) : day;
+      sky.material = painted(evening).material;
     },
   };
 }

@@ -7,7 +7,8 @@ import { fovFor, linkTo, shotIn, type Shot } from '../src/modules/photo/link.ts'
 import { CameraRig } from '../src/modules/photo/rig.ts';
 import { fileName, savesByHolding, smallerAfterEnd } from '../src/modules/photo/save.ts';
 import { boxFov, boxIn, pictureSize } from '../src/modules/photo/shapes.ts';
-import { withSite } from '../tools/photo/site.ts';
+import { LANDMARKS, pageFor } from '../src/modules/photo/landmarks.ts';
+import { landmarkPage, withSite } from '../tools/photo/site.ts';
 import { svy21ToWorld, wgs84ToSvy21 } from '../src/world/grid.ts';
 import { SURFACES } from '../src/world/surfaces.ts';
 
@@ -147,6 +148,43 @@ test('the build puts full addresses in the tags for social sites', () => {
     expect(out).toContain('<meta property="og:url" content="https://example.org/ride/" />');
   }
   expect(existsSync('public/photo/card.jpg')).toBe(true);
+});
+
+test('every landmark has a page with its own picture, which leads to the ride', () => {
+  expect(new Set(LANDMARKS.map((l) => l.slug)).size).toBe(LANDMARKS.length);
+  for (const landmark of LANDMARKS) {
+    const { slug, place } = landmark;
+    // Folders of the build, so a page can't have these names.
+    expect(['assets', 'packs', 'photo', 'tiles', 'screens', 'sound', 'music', 'look', 'shopfronts', 'map-data']).not.toContain(slug);
+    expect(existsSync(`public/photo/places/${slug}.jpg`), slug).toBe(true);
+    const out = landmarkPage(landmark, 'example.org/ride');
+    expect(out).toContain(`<meta property="og:image" content="https://example.org/ride/photo/places/${slug}.jpg" />`);
+    expect(out).toContain(`<meta property="og:url" content="https://example.org/ride/${slug}/" />`);
+
+    const script = out.match(/<script>([^]*?)<\/script>/)![1]!;
+    const goes = (search: string): URL => {
+      let to = '';
+      new Function('location', script)({ search, replace: (url: string) => (to = url) });
+      return new URL(to, `https://example.org/ride/${slug}/`);
+    };
+    // Also when a social site has added something to the link.
+    for (const url of [goes(''), goes('?fbclid=1')]) {
+      expect(url.pathname).toBe('/ride/');
+      const [lat, lon] = url.searchParams.get('at')!.split(',').map(Number);
+      const { e, n } = wgs84ToSvy21(lat!, lon!);
+      const { x, z } = svy21ToWorld(e, n);
+      expect(Math.hypot(x - place.x, z - place.z)).toBeLessThan(0.2);
+      expect(url.searchParams.has('fbclid')).toBe(false);
+    }
+    expect(goes('?at=1.3,103.8&heading=9').search).toBe('?at=1.3,103.8&heading=9');
+  }
+});
+
+test('a link made near a landmark shows its picture, and others the usual one', () => {
+  const { x, z } = LANDMARKS.find((l) => l.slug === 'merlion-park')!.place;
+  const page = 'https://example.org/ride/?at=1,2';
+  expect(linkTo(pageFor(page, { x: x + 50, z }), spot)).toMatch(/^https:\/\/example\.org\/ride\/merlion-park\/\?at=/);
+  expect(pageFor(page, { x: x + 5000, z: z + 9000 })).toBe('https://example.org/ride/');
 });
 
 test('the pieces of a picture join up without gaps, and none keeps its own edge', () => {

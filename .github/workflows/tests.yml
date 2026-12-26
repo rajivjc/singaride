@@ -1,0 +1,59 @@
+name: Tests
+
+on:
+  pull_request:
+    paths-ignore: ['docs/**']
+  # A pull request can only use tiles that were kept by itself or by main.
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**']
+
+# A new push to a pull request stops the run for the old one.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      # The tiles that tools/fresh.ts makes, and its notes on what they were made from. It rebuilds
+      # only the layers whose sources have changed since, so an older copy still saves time.
+      - uses: actions/cache/restore@v4
+        id: tiles
+        with:
+          path: &tiles |
+            node_modules/.cache/tiles
+            public/screens/map
+            public/tiles/sports
+            public/tiles/buildings
+            public/tiles/building-details
+            public/tiles/shopfronts
+            public/tiles/shop-goods
+            public/tiles/river
+            public/tiles/river-details
+            public/tiles/promenade
+            public/tiles/promenade-details
+            public/tiles/markings
+            public/tiles/trees
+          key: tiles-${{ hashFiles('tools/**', 'data/**', 'src/**', 'public/tiles/**', 'package-lock.json') }}
+          restore-keys: tiles-
+      - run: node tools/fresh.ts
+      # Also kept when a test fails, so that the next run is quick.
+      - uses: actions/cache/save@v4
+        if: steps.tiles.outputs.cache-hit != 'true'
+        with:
+          path: *tiles
+          key: ${{ steps.tiles.outputs.cache-primary-key }}
+      - run: npm test

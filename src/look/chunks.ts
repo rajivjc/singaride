@@ -122,10 +122,11 @@ export function installChunks(viewDistance: number): void {
       #ifdef FOG_EXP2
         return saturate( mix( grey, color, 1.14 ) );
       #else
-        // Paint and cloth never look as strong in a photo as pure colours do on a screen.
+        // Richer leaves, tiles and plaster. Paint and cloth never look as strong in a photo as
+        // pure colours do on a screen, so they get little of it.
         float most = max( color.r, max( color.g, color.b ) );
         float strong = ( most - min( color.r, min( color.g, color.b ) ) ) / max( most, 0.001 );
-        return saturate( mix( grey, color, 1.1 - 0.2 * strong * strong ) );
+        return saturate( mix( grey, color, 1.26 - 0.3 * strong * strong ) );
       #endif
     }`,
   );

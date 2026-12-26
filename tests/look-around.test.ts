@@ -65,13 +65,14 @@ it('looks half way round with one sweep on either side of a bike that stands sti
   const taken: number[] = [];
   canvas.addEventListener(LOOKS_INSTEAD, (e) => taken.push((e as CustomEvent<number>).detail));
   drag(1, [20, 400], [WIDTH - 20, 410]);
-  expect(view.looking.yaw).toBeGreaterThan(2.4);
+  // The city follows the finger, so a sweep to the right looks left.
+  expect(view.looking.yaw).toBeLessThan(-2.4);
   expect(controls.read()).toMatchObject({ steer: 0, pedal: 0, back: false });
   // The drawing of the thumb stick is told to go away.
   expect(taken).toEqual([1]);
   const before = view.looking.yaw;
   drag(2, [380, 400], [200, 400]);
-  expect(view.looking.yaw).toBeLessThan(before - 1.3);
+  expect(view.looking.yaw).toBeGreaterThan(before + 1.3);
 });
 
 it('keeps the view where it was left, until a tap', () => {
@@ -88,7 +89,7 @@ it('keeps the view where it was left, until a tap', () => {
 it('rides off when the thumb pushes up, and looks ahead again', () => {
   const { controls, view, drag, wait } = phone();
   drag(1, [300, 400], [120, 400]);
-  expect(view.looking.yaw).toBeLessThan(-1);
+  expect(view.looking.yaw).toBeGreaterThan(1);
   drag(2, [100, 600], [110, 540], false);
   expect(controls.read().pedal).toBeGreaterThan(0.9);
   wait(2);

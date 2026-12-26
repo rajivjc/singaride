@@ -44,7 +44,7 @@ const RECIPES: Record<string, Recipe> = {
   hand: { build: () => { const part = new Part(); addHand(part, new Matrix4()); return part; }, triangles: [28000, 3600, 260, 5000], near: ['hand', 'steering', 'arms'] },
   kopi: { build: buildKopi, triangles: [12000, 2500, 80, 3500], near: ['kopi'] },
   upper: { build: buildUpper, triangles: [24000, 10000, 700, 0], near: [...RIDER, 'frame'] },
-  arms: { build: buildArms, triangles: [22000, 5000, 260, 4000], near: [...RIDER, 'hand'] },
+  arms: { build: buildArms, triangles: [22000, 5000, 260, 4600], near: [...RIDER, 'hand'] },
   legs: { build: buildLegs, triangles: [24000, 10000, 700, 10000], near: [...RIDER, 'frame'] },
   head: { build: buildHead, triangles: [20000, 7000, 280, 0], near: ['head', 'upper'] },
 };
@@ -123,17 +123,6 @@ function surroundings(names: string[], raws: Record<string, Raw>): BufferGeometr
   return mergeGeometries(pieces);
 }
 
-/** In the rider's own view the camera sits between the upper arms, so close up they are left out. */
-function forearmsOnly({ index, skin, skinWeight }: Part): number[] {
-  const forearms = [BONES.indexOf('forearmL'), BONES.indexOf('forearmR')];
-  const kept: number[] = [];
-  for (let i = 0; i < index.length; i += 3) {
-    const corners = index.slice(i, i + 3);
-    if (corners.every((v) => [0, 1, 2, 3].some((k) => forearms.includes(skin[v * 4 + k]!) && skinWeight[v * 4 + k]! > 10))) kept.push(...corners);
-  }
-  return kept;
-}
-
 /** One coarse copy of a part for each place it goes, tied to the joints that move it. */
 interface Coarse { position: number[]; skin: number[]; skinWeight: number[]; index: number[] }
 interface Lit { data: PartData; photo: PartData; shade: Coarse; seen: number }
@@ -204,10 +193,11 @@ async function work(job: Job): Promise<Raw | Lit> {
   const raw = job.raws[job.name]!;
   const part = Part.from(raw);
   const shade = coarse(job.name, part, recipe.triangles[2]);
-  const seen = recipe.triangles[3] === 0 ? null : seenFromSeat(
-    job.name, part, job.name === 'arms' ? forearmsOnly(part) : part.index, place(job.name), null,
-  );
+  // The arms are stretched out in the rider's own view, so the pose they are sculpted in says little about what shows.
+  const seen = recipe.triangles[3] === 0 ? null : job.name === 'arms' ? part.index : seenFromSeat(job.name, part, part.index, place(job.name), null);
   part.open = openness(raw, place(job.name)[0]!, surroundings(recipe.near, job.raws));
+  // Without the sleeves around them in the rider's own view, dark upper arms would look scorched.
+  if (job.name === 'arms') part.open = part.open.map((v) => Math.max(v, 0.6));
   if (job.name === 'head') {
     // It turns about its own middle. Its shadow keeps the rest pose, like the neck.
     for (let i = 0; i < part.position.length; i += 3) {

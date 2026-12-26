@@ -2,7 +2,7 @@
  * Rebuilds generated tiles whose sources have changed. Runs before `npm run dev`
  * and `npm run build`, so these files never need to be committed.
  */
-import { spawnSync } from 'node:child_process';
+import { spawn, type ChildProcess } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -13,12 +13,14 @@ interface Layer {
   name: string;
   command: string;
   sources: string[];
-  /** Also rebuild when any other tile layer changes, apart from these. Such a layer goes after the ones it reads. */
+  /** Layers that must be ready first, because this one reads them. */
+  after?: string[];
+  /** Also rebuild when any other tile layer changes, apart from these. */
   allLayersBut?: string[];
   outputs: string[];
 }
 
-/** Built in this order. */
+/** The buildings use the whole machine and go before everything else. After them, layers that don't read each other are built side by side. */
 const LAYERS: Layer[] = [
   {
     name: 'sports tiles',
@@ -28,6 +30,7 @@ const LAYERS: Layer[] = [
   },
   {
     name: 'building tiles',
+    after: ['sports tiles'],
     command: 'tools/buildings/build.ts',
     sources: [
       'tools/buildings', 'data/map/buildings', 'data/heights', 'tools/hdb', 'tools/hawker', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
@@ -40,6 +43,7 @@ const LAYERS: Layer[] = [
   },
   {
     name: 'river tiles',
+    after: ['building tiles'],
     command: 'tools/river/build.ts',
     sources: [
       'tools/river', 'tools/buildings/landmarks/river-quays.ts', 'src/modules/river', 'data/map/buildings',
@@ -49,6 +53,7 @@ const LAYERS: Layer[] = [
   },
   {
     name: 'promenade tiles',
+    after: ['building tiles'],
     command: 'tools/promenade/build.ts',
     sources: [
       'tools/promenade', 'src/modules/promenade/paving.ts', 'src/modules/river/pen.ts', 'src/modules/river/paint.ts', 'public/tiles/ground',
@@ -58,12 +63,14 @@ const LAYERS: Layer[] = [
   },
   {
     name: 'road markings',
+    after: ['building tiles'],
     command: 'tools/markings/build.ts',
     sources: ['tools/markings', 'data/markings', 'public/tiles/ground', 'src/world/grid.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts'],
     outputs: ['public/tiles/markings/index.json'],
   },
   {
     name: 'picture map',
+    after: ['building tiles'],
     command: 'tools/screens/map.ts',
     sources: [
       'tools/screens', 'tools/map/land.json', 'data/map/buildings', 'data/transit/entrances.json', 'public/tiles/ground',
@@ -73,6 +80,7 @@ const LAYERS: Layer[] = [
   },
   {
     name: 'tree tiles',
+    after: ['river tiles', 'promenade tiles'],
     command: 'tools/trees/build.ts',
     sources: [
       'tools/trees', 'data/trees', 'data/map/buildings', 'data/map/trees', 'src/modules/trees/catalogue.ts', 'src/modules/trees/random.ts',
@@ -103,14 +111,36 @@ const exists = (path: string): Promise<boolean> => stat(join(ROOT, path)).then((
 
 const stamps = join(ROOT, 'node_modules/.cache/tiles');
 await mkdir(stamps, { recursive: true });
-for (const { name, command, sources, allLayersBut, outputs } of LAYERS) {
+const running = new Set<ChildProcess>();
+
+/** Runs one of the tools. When it fails, everything stops. */
+const run = (command: string): Promise<void> => new Promise((resolve) => {
+  const child = spawn(process.execPath, [join(ROOT, command)], { cwd: ROOT, stdio: 'inherit' });
+  running.add(child);
+  child.on('exit', (code) => {
+    running.delete(child);
+    if (code === 0) return resolve();
+    for (const other of running) other.kill();
+    process.exit(code ?? 1);
+  });
+});
+
+async function refresh({ name, command, sources, allLayersBut, outputs }: Layer): Promise<void> {
   const stamp = join(stamps, name);
   const layers = allLayersBut ? (await readdir(join(ROOT, 'public/tiles'))).filter((l) => !allLayersBut.includes(l)).sort() : [];
   const wanted = await fingerprint([...sources, ...layers.map((l) => `public/tiles/${l}`)]);
   const built = await readFile(stamp, 'utf8').catch(() => '');
-  if (built === wanted && (await Promise.all(outputs.map(exists))).every(Boolean)) continue;
-  console.log(`Building the ${name}. This takes about 20 seconds, and only happens when something has changed.`);
-  const { status } = spawnSync(process.execPath, [join(ROOT, command)], { cwd: ROOT, stdio: 'inherit' });
-  if (status !== 0) process.exit(status ?? 1);
+  if (built === wanted && (await Promise.all(outputs.map(exists))).every(Boolean)) return;
+  console.log(`Building the ${name}. This takes a while, and only happens when something has changed.`);
+  const started = Date.now();
+  await run(command);
   await writeFile(stamp, wanted);
+  console.log(`The ${name} took ${Math.round((Date.now() - started) / 1000)} s.`);
 }
+
+const done = new Map<string, Promise<void>>();
+for (const layer of LAYERS) {
+  const before = (layer.after ?? []).map((name) => done.get(name)!);
+  done.set(layer.name, Promise.all(before).then(() => refresh(layer)));
+}
+await Promise.all(done.values());

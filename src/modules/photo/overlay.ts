@@ -235,7 +235,8 @@ export class Overlay {
       const before = spread();
       const [dx, dy] = [e.clientX - finger.x, e.clientY - finger.y];
       Object.assign(finger, { x: e.clientX, y: e.clientY });
-      if (fingers.size === 1) this.actions.look(dx, dy);
+      // What is in the picture follows the hand, as it does while riding.
+      if (fingers.size === 1) this.actions.look(-dx, -dy);
       else if (before > 0) this.actions.zoom(spread() / before);
     });
     for (const type of ['pointerup', 'pointercancel'] as const) catcher.addEventListener(type, (e) => fingers.delete(e.pointerId));

@@ -13,6 +13,11 @@ export const TUNING = {
   rollingDrag: 0.12,
   maxSpeed: 16,
 
+  /** About 5 km/h, where cycling isn't allowed. See walking.ts. */
+  walkingPace: 1.4,
+  /** How gently the bike eases down to it. From cruising that takes about 11 m. */
+  walkingDecel: 2.5,
+
   brakeDecel: 6.5,
   reverseSpeed: 1.4,
   /** How long to hold "back" at a standstill before walking the bike backwards. */

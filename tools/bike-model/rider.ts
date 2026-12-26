@@ -211,9 +211,17 @@ const armWeights: Weights = (x, y, z) => {
   return { torso: 1 - shoulder, [`upperArm${s}`]: shoulder * (1 - elbow), [`forearm${s}`]: elbow } as Partial<Record<BoneName, number>>;
 };
 
+/** Only the sleeves follow the arms. The sides of the shirt lie just as far down, so what counts is how near the arm they are. */
+const clothWeights: Weights = (x, y, z) => {
+  const side = x < 0 ? -1 : 1;
+  const down = smoothstep(-0.025, 0.075, JOINTS[side].shoulder(x, y, z)) * smoothstep(0.1, 0.17, Math.abs(x));
+  const shoulder = down * smoothstep(0.075, 0.035, UPPER_CORE(Math.abs(x), y, z));
+  return { torso: 1 - shoulder, [side < 0 ? 'upperArmL' : 'upperArmR']: shoulder };
+};
+
 /** Shirt and backpack. */
 export function buildUpper(): Part {
-  const part = new Part(armWeights);
+  const part = new Part(clothWeights);
   const throat: Sdf = (x, y, z) => smax(neck(x, y, z), y - HEAD.y + 0.045, 0.002);
   part.sculpt([{ shape: shirt, paint: F.shirt }], [-0.36, 0.93, -0.72], [0.36, 1.53, -0.02], 0.0042, 19000);
   // Contrast bands on the sleeves, just proud of the shirt.
