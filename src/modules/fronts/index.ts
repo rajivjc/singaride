@@ -203,6 +203,11 @@ export default {
     const last = new Vector3(Infinity, 0, 0);
     const sight = new View();
     let stale = false;
+    /**
+     * A fine model of a new kind stays out of the picture until its shaders are ready: see core/arrivals.ts.
+     * Until then the plain ones stand in for it. Counts the frames since it came.
+     */
+    let waiting = 0;
     app.quality.onChange(() => (stale = true));
 
     app.events.on('tile-loaded', (tile) => {
@@ -245,6 +250,7 @@ export default {
           mesh.layers.set(NO_FAR_SHADOW);
           mesh.castShadow = casts;
           mesh.receiveShadow = true;
+          if (level === 'near' && !meshes.has(key)) waiting = 1;
           meshes.set(key, mesh);
           app.scene.add(mesh);
         }
@@ -270,6 +276,10 @@ export default {
 
     refresh = (): void => {
       const { x, z } = app.rider.position;
+      if (waiting && ++waiting > 2 && [...meshes].every(([key, mesh]) => !key.startsWith('near') || mesh.layers.mask)) {
+        waiting = 0;
+        stale = true;
+      }
       if (!stale && Math.hypot(x - last.x, z - last.z) < MOVE && !sight.turned(app.camera)) return;
       // Half a square's diagonal more than a move, because a square is in or out as a whole.
       sight.aim(app.camera, MOVE + CELL * 0.75);
@@ -301,7 +311,7 @@ export default {
       }
       last.set(x, 0, z);
       fill('near', near, unseen);
-      fill('far', far, []);
+      fill('far', waiting ? [...near, ...far] : far, []);
     };
   },
   update: () => refresh(),

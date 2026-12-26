@@ -26,6 +26,14 @@ SKIP = {
     "cfa8e273": "3 m wide, a shelter",
     "44383bfd": "4 m wide, a shelter",
     "13c52c50": "The map has a road running through it",
+    "1594468f": "Botanic Gardens station, from photos in the building surveys",
+    "498a213a": "Botanic Gardens station, from photos in the building surveys",
+    "9c1ce307": "Farrer Road station, from photos in the building surveys",
+    "fc111cf9": "Farrer Road station, from photos in the building surveys",
+    "96dbabaa": "Stevens station, from photos in the building surveys",
+    "f052bb7b": "Stevens station, from photos in the building surveys",
+    "addd5dea": "Stevens station: the open side found here faces away from the road",
+    "d467c8ff": "Tan Kah Kee, one long building across two roads and the canal",
 }
 #: Metres. The stairs go down this steeply, and to this depth when there is room.
 SLOPE = 0.56

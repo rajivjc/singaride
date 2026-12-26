@@ -5,7 +5,7 @@
  *     node tools/today/routes.ts          plans, rides and writes src/modules/today/routes.json
  *     node tools/today/routes.ts --check  rides the ones that are written already
  *
- * Run it after changing a ride or a story, and with --check after the streets or buildings change.
+ * Planning takes about five minutes, a check about one. Plan after changing a ride or a story, and use --check after the streets or buildings change.
  */
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -35,11 +35,14 @@ const FEEL: Record<string, number> = {
   secondary: 1.5, primary: 1.7, unknown: 1.5, track: 1.5, trunk: 4,
 };
 const AGAINST_TRAFFIC = 1.5;
-/** Metres to the nearest post or wall that leave room to steer badly, and how much longer a metre feels with none of it. */
+/** Metres to the nearest post or wall that leave room to steer badly. */
 const ROOMY = 1.8;
-const TIGHT = 1;
+/** How much longer a metre feels with none of that room. Each ride is planned with all of these, and the way that is easiest to steer is kept. */
+const TIGHT = [1, 0.3, 3, 8];
+/** Metres that a way may be longer for one time less against something. */
+const WORTH = 40;
 
-interface Node { x: number; y: number; z: number; to: { node: number; metres: number; cost: number; line: Line }[] }
+interface Node { x: number; y: number; z: number; to: { node: number; metres: number; cost: number; squeeze: number; line: Line }[] }
 
 const city = await readCity(undefined, { pictures: false });
 const nodes: Node[] = [];
@@ -87,10 +90,10 @@ for (const line of city.lines) {
       const metres = Math.hypot(b.x - a.x, b.z - a.z);
       const free = [0, 0.25, 0.5, 0.75, 1].every((s) => fits(a.x + (b.x - a.x) * s, a.y + (b.y - a.y) * s, a.z + (b.z - a.z) * s));
       const squeeze = 1 - Math.max(0, Math.min(room(a.x, a.y, a.z), room((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2), room(b.x, b.y, b.z))) / ROOMY;
-      const cost = metres * feel * (free ? 1 + TIGHT * squeeze : 12);
+      const cost = metres * feel * (free ? 1 : 12);
       const oneway = (line as Line & { oneway?: boolean }).oneway;
-      a.to.push({ node: next, metres, cost, line });
-      b.to.push({ node: last, metres, cost: cost * (oneway ? AGAINST_TRAFFIC : 1), line });
+      a.to.push({ node: next, metres, cost, squeeze, line });
+      b.to.push({ node: last, metres, cost: cost * (oneway ? AGAINST_TRAFFIC : 1), squeeze, line });
       last = next;
     }
   }
@@ -99,7 +102,7 @@ for (const line of city.lines) {
 interface Reach { cost: Float64Array; metres: Float64Array; from: Int32Array }
 
 /** The easiest way from one node to all others. */
-function reach(start: number): Reach {
+function reach(start: number, tight = TIGHT[0]!): Reach {
   const cost = new Float64Array(nodes.length).fill(Infinity);
   const metres = new Float64Array(nodes.length).fill(Infinity);
   const from = new Int32Array(nodes.length).fill(-1);
@@ -121,8 +124,8 @@ function reach(start: number): Reach {
       heap[i] = end;
     }
     if (c > cost[id]!) continue;
-    for (const { node, metres: m, cost: more } of nodes[id]!.to) {
-      const total = c + more;
+    for (const { node, metres: m, cost: more, squeeze } of nodes[id]!.to) {
+      const total = c + more * (1 + tight * squeeze);
       if (total >= cost[node]!) continue;
       cost[node] = total;
       metres[node] = metres[id]! + m;
@@ -187,8 +190,8 @@ const spots = new Map(STORIES.map((s) => {
       const metres = Math.hypot(p.x - spot.x, p.z - spot.z);
       if (metres > reach || !joined.has(i) || !openBetween(spot.x, spot.y, spot.z, p)) continue;
       const line: Line = { id: 'open', kind: 'open', class: 'open', level: 0, width: 2, points: [] };
-      spot.to.push({ node: i, metres, cost: metres * 1.6, line });
-      p.to.push({ node, metres, cost: metres * 1.6, line });
+      spot.to.push({ node: i, metres, cost: metres * 1.6, squeeze: 0, line });
+      p.to.push({ node, metres, cost: metres * 1.6, squeeze: 0, line });
     }
   };
   link(OPEN);
@@ -205,9 +208,15 @@ const spots = new Map(STORIES.map((s) => {
     }
   }
   if (!nodes[node]!.to.length) throw new Error(`${s.id} is not beside a way`);
-  return [s.id, { x, y, z, node, reach: null as Reach | null }] as [string, { x: number; y: number; z: number; node: number; reach: Reach | null }];
+  return [s.id, { x, y, z, node}] as [string, { x: number; y: number; z: number; node: number }];
 }));
-const reachOf = (id: string): Reach => (spots.get(id)!.reach ??= reach(spots.get(id)!.node));
+const reached = new Map<string, Reach>();
+function reachOf(id: string, tight: number): Reach {
+  const key = `${id} ${tight}`;
+  const r = reached.get(key) ?? reach(spots.get(id)!.node, tight);
+  reached.set(key, r);
+  return r;
+}
 
 /** Leaves out points that a straight line passes close by. */
 function plainer(p: Node[]): Node[] {
@@ -273,9 +282,9 @@ function legOf(way: Node[]): Leg {
   return { metres: Math.round(metres), way: plainer(way).flatMap((p) => [tidy(p.x), tidy(p.z)]) };
 }
 
-function plan(id: string, finds: readonly string[]): { route: DayRoute; faults: string[] } {
+function plan(id: string, finds: readonly string[], tight: number): { route: DayRoute; faults: string[] } {
   const [first, second, third] = finds.map((f) => spots.get(f)!) as [typeof spots extends Map<string, infer S> ? S : never, never, never];
-  const back = reachOf(finds[0]!);
+  const back = reachOf(finds[0]!, tight);
   const straight = (second as typeof first);
   // Starts that lead on: the first spot lies between them and the second.
   const starts: { node: number; score: number }[] = [];
@@ -289,7 +298,7 @@ function plan(id: string, finds: readonly string[]): { route: DayRoute; faults: 
   starts.sort((a, b) => b.score - a.score);
   const faults: string[] = [];
   const between = [[finds[0]!, second as typeof first], [finds[1]!, third as typeof first]] as const;
-  const later = between.map(([from, to]) => roomier(wayTo(reachOf(from), to.node).map((i) => nodes[i]!)));
+  const later = between.map(([from, to]) => roomier(wayTo(reachOf(from, tight), to.node).map((i) => nodes[i]!)));
   later.forEach((way, i) => faults.push(...tryOut(way).map((f) => `leg ${i + 2}, ${f}`)));
   let tried = 0;
   for (const { node } of starts) {
@@ -412,9 +421,18 @@ if (process.argv.includes('--check')) {
 } else {
   const routes: Record<string, DayRoute> = {};
   for (const { id, finds } of RIDES) {
-    const { route, faults } = plan(id, finds);
+    const plans = TIGHT.map((tight) => {
+      const { route, faults } = plan(id, finds, tight);
+      const bumps = Object.values(RIDERS).map((rider) => {
+        const stuck: string[] = [];
+        followArrow(route, rider, stuck);
+        return Math.min(stuck.length, 25);
+      });
+      faults.push(...followArrow(route).faults);
+      return { route, faults, bumps, tight, score: (faults.length ? 1e6 : 0) + bumps.reduce((a, b) => a + b, 0) * WORTH + route.legs.reduce((sum, l) => sum + l.metres, 0) };
+    }).sort((a, b) => a.score - b.score);
+    const { route, faults } = plans[0]!;
     routes[id] = route;
-    faults.push(...followArrow(route).faults);
     if (faults.length) wrong++;
     console.log(`${id}: ${route.legs.map((l) => l.metres).join(' + ')} m from ${where(route.start.x, route.start.z)}`, ...faults.map((f) => `\n    ${f}`));
   }

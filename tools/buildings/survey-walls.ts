@@ -1032,9 +1032,16 @@ export function fence(site: Site, edge: Omit<PlotEdge, 'line'>, points: P[]): vo
     let from = 0;
     for (const g of gates) { spans.push([from, Math.max(from, g.at - along)]); from = Math.min(length, g.at + g.wide - along); }
     spans.push([from, length]);
+    // A hedge is thick, so at a bend its lengths reach on until their outer corners meet.
+    const lap = (k: number): number => {
+      const [p, q, r] = [line[k - 1], line[k], line[k + 1]];
+      if (edge.kind !== 'hedge' || !p || !q || !r) return 0;
+      const turn = Math.abs(Math.atan2((q[0] - p[0]) * (r[1] - q[1]) - (q[1] - p[1]) * (r[0] - q[0]), (q[0] - p[0]) * (r[0] - q[0]) + (q[1] - p[1]) * (r[1] - q[1])));
+      return Math.min(0.4, 0.4 * Math.tan(turn / 2));
+    };
     // Short lengths, so that they follow the ground.
     for (const [s, e] of spans) for (let u = s, k = Math.max(1, Math.ceil((e - s) / 12)), size = (e - s) / k; size > 0.2 && u < e - 0.01; u += size) {
-      const [a, b] = [whole.spot(u), whole.spot(u + size)];
+      const [a, b] = [whole.spot(u - (u === 0 ? lap(i) : 0)), whole.spot(u + size + (u + size > length - 0.01 ? lap(i + 1) : 0))];
       const y = Math.min(paving(a), paving(b));
       const face = new Face(mesh, a, b);
       barrier(face, face.on(details), edge, y, along + u);

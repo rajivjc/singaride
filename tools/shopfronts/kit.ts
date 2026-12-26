@@ -133,11 +133,25 @@ export function quarterAt(x: number, z: number): Quarter {
 /** Metres within which a name or a trade isn't used again, as long as there are others. */
 const APART = { name: 320, trade: 24 };
 type Placed = ShopSite['placed'];
+/** The shops of a list by squares of `APART.name` metres. The list only ever grows. */
+const squares = new WeakMap<Placed, { count: number; cells: Map<number, Placed[number][]> }>();
+const square = (x: number, z: number): number => Math.floor(x / APART.name) * 65536 + Math.floor(z / APART.name);
+function* shopsAround(placed: Placed, x: number, z: number): Generator<Placed[number]> {
+  let known = squares.get(placed);
+  if (!known || known.count > placed.length) squares.set(placed, (known = { count: 0, cells: new Map() }));
+  for (; known.count < placed.length; known.count++) {
+    const p = placed[known.count]!;
+    const list = known.cells.get(square(p.x, p.z));
+    if (list) list.push(p);
+    else known.cells.set(square(p.x, p.z), [p]);
+  }
+  for (const dx of [-1, 0, 1]) for (const dz of [-1, 0, 1]) yield* known.cells.get(square(x + dx * APART.name, z + dz * APART.name)) ?? [];
+}
 /** A trade that suits the place, and the name that was used least close by. */
 export function choose(quarter: Quarter, roll: (n: number) => number, x: number, z: number, placed: Placed, wanted?: string): Shop {
   const near = new Map<string, number>();
-  for (const p of placed) {
-    // Nearly all are too far away, and this tells sooner than the distance does.
+  for (const p of shopsAround(placed, x, z)) {
+    // Many are too far away, and this tells sooner than the distance does.
     if (Math.abs(p.x - x) > APART.name || Math.abs(p.z - z) > APART.name) continue;
     const away = Math.hypot(p.x - x, p.z - z);
     if (away > APART.name) continue;

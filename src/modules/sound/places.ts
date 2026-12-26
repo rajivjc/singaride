@@ -1,7 +1,7 @@
 import { tileId, tileOrigin, worldToTile } from '../../world/grid.ts';
 import type { World } from '../../core/module.ts';
 import type { Tile } from '../../world/tilefile.ts';
-import { ARCHING_NAME, KINDS } from '../trees/catalogue.ts';
+import { KINDS, KIND_IDS, modelNames } from '../trees/catalogue.ts';
 import type { StreetData } from '../street/catalogue.ts';
 
 export interface Spot { x: number; y: number; z: number }
@@ -36,7 +36,7 @@ export const FOUNTAIN_REACH = 60;
 const BUSY: Record<string, number> = {
   motorway: 1, trunk: 1, primary: 0.85, secondary: 0.7, tertiary: 0.5, unclassified: 0.3, residential: 0.25,
 };
-const TALL = new Map(Object.values(KINDS).filter((k) => k.height > 4).map((k) => [k.name, k.height]));
+const TALL = new Map(KIND_IDS.filter((k) => KINDS[k].height > 4).flatMap((k) => modelNames(k).map((name) => [name, KINDS[k].height])));
 const EATING = new Set(['kopitiam', 'eatery', 'cafe', 'bar']);
 
 /** Rows of `data.shops` in `shopfronts` tiles: x, y, z of the door, room and front. */
@@ -75,7 +75,7 @@ export class Places {
     if (tile.layer === 'trees') {
       places.trees = [];
       for (const { model, transform: t } of tile.instances ?? []) {
-        const height = TALL.get(model.replace(ARCHING_NAME, ''));
+        const height = TALL.get(model);
         if (!height) continue;
         // Birds and cicadas sit well up in the crown.
         for (let i = 0; i < t.length; i += 5) places.trees.push({ x: t[i]! + o.x, y: t[i + 1]! + height * t[i + 4]! * 0.7, z: t[i + 2]! + o.z });

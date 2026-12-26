@@ -43,11 +43,17 @@ For anything else, add a JSON file for your place. Positions are SVY21 metres, e
 ]
 ```
 
-**A tree exactly here:** `data/trees/placed/<place>.json`. `kind` is a name from `src/modules/trees/catalogue.ts`, and `scale` is 1 if left out. These are planted without any checks, and other trees make room for them. For a raised bed, add `"lift": 0.64`, the metres from the ground up to the soil. For a `kerbBed` along a wall, add `"heading": 131`, the compass direction its long side runs in. A tree on paving without a lift gets an opening with soil around its trunk.
+**A hedge taller than a car:** place `tallHedge` pieces every 2 m, as `cluny-road.json` does.
+
+**A tree exactly here:** `data/trees/placed/<place>.json`. `kind` is a name from `src/modules/trees/catalogue.ts`, and `scale` is 1 if left out. These are planted without any checks, and other trees make room for them. For a raised bed, add `"lift": 0.64`, the metres from the ground up to the soil. For a `kerbBed`, `hedge` or `tallHedge`, add `"heading": 131`, the compass direction its long side runs in. For the yellow-green leaves of some rain trees, add `"yellow": true`, which costs nothing extra to draw. A tree on paving without a lift gets an opening with soil around its trunk.
 
 ```json
 [{ "name": "Bussorah Street", "kind": "royalPalm", "scale": 1.1, "at": [[30898.9, 31584.8], [30904.3, 31577.6]] }]
 ```
+
+For an old forest, give the place `tall`, which makes its trees larger, and `undergrowth`, which fills the space under them where riders can see it.
+
+Some kinds are only for places like the Botanic Gardens and are planted by chance only where `plan.ts` names them: `fanPalm` and `lowFanPalm` (Livistona), `waxPalm` (clumps with red stems), `palmClump` (tall palms out of a mound of lower ones) and `tembusu`. Each kind in view takes up to three more draws, and as many again for its shadows, so use few kinds together. A `palmClump` has 5,000 triangles close up: plant single ones, not rows.
 
 ## Where each tree comes from
 

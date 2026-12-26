@@ -1,6 +1,6 @@
 import { BoxGeometry, InstancedMesh, Layers, Matrix4, MeshBasicMaterial, PerspectiveCamera, Vector3 } from 'three';
 import { expect, test } from 'vitest';
-import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, isShrub, overhang, ranges, type KindId } from '../src/modules/trees/catalogue.ts';
+import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, YELLOW_NAME, isShrub, modelNames, overhang, ranges, type KindId } from '../src/modules/trees/catalogue.ts';
 import { SUN_DIRECTION } from '../src/look/sky.ts';
 import { Forest, castsInto, readPlants } from '../src/modules/trees/forest.ts';
 import { growModels, plainShape } from '../src/modules/trees/species.ts';
@@ -73,6 +73,21 @@ test('a tile comes out the same whichever area is built, and trees keep apart ac
   });
   // Plants about 50 tiles, which takes a few seconds when the computer is busy.
 }, 30_000);
+
+test('the old forest has taller trees, and growth under them where riders can see it', () => {
+  const [forest, wood] = [planter(whole('wood', 'Rain Forest')), planter(whole('wood'))].map((p) => p.plants(117, 117).filter((q) => q.rank > 1)) as [Plant[], Plant[]];
+  const tallest = (plants: Plant[]): number => Math.max(...plants.map((p) => KINDS[p.kind].height * p.scale));
+  expect(tallest(forest)).toBeGreaterThan(tallest(wood) * 1.2);
+  const low = forest.filter((p) => p.rank === 4);
+  expect(low.length).toBeGreaterThan(150);
+  for (const p of low) {
+    const fromRoad = Math.abs(local(p, 117, 117).z - 128) - 5;
+    expect(fromRoad).toBeLessThan(11);
+    expect(fromRoad).toBeGreaterThanOrEqual(KINDS[p.kind].crown * p.scale - 0.5);
+  }
+  expect(wood.some((p) => p.rank === 4 && Math.abs(local(p, 117, 117).z - 128) > 12)).toBe(false);
+  // Plants two sets of tiles, which can near the usual 5 seconds on a busy machine.
+}, 20_000);
 
 test('pitches and places kept clear by name have only the street trees', () => {
   for (const areas of [whole('open'), whole('park', 'Padang')]) {
@@ -280,6 +295,21 @@ test('an arching tree is drawn with the usual model, wider and leaning the way i
   expect(lean.x).toBeCloseTo(0);
   expect(lean.y).toBeCloseTo(0);
   expect(at(1, 1, 0, 0).distanceTo(at(1, 0, 0, 0))).toBeCloseTo(ARCHING.rain!.wide);
+});
+
+test('a tree asked for with yellow leaves is the usual model in another colour', () => {
+  const [plain, yellow] = [undefined, true].map((y) => readPlaced({ name: 'Lawn', kind: 'rain', yellow: y, at: [[30000, 30000]] })[0]!);
+  expect(plain!.yellow).toBeUndefined();
+  expect(yellow!.yellow).toBe(true);
+  const transform = new Float32Array([10, 3, 20, 0, 1]);
+  const tile: Tile = { layer: 'trees', tx: 118, ty: 116, instances: [{ model: 'rain-tree', transform }, { model: `rain-tree${YELLOW_NAME}`, transform }] };
+  // The rest of the app has to know the name too.
+  for (const { model } of tile.instances!) expect(modelNames('rain')).toContain(model);
+  const { matrices, tints } = readPlants(tile).get('rain')!;
+  expect([...matrices.slice(16)]).toEqual([...matrices.slice(0, 16)]);
+  // More red than green and hardly any blue, where the usual tree has about the same of each.
+  expect(tints[3]! / tints[0]!).toBeGreaterThan(1.5);
+  expect(tints[5]! / tints[2]!).toBeLessThan(0.7);
 });
 
 test('the small shadow maps have only the plants whose shadow reaches them', () => {

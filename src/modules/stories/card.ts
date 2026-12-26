@@ -1,4 +1,5 @@
 import { element, icon } from '../screens/element.ts';
+import type { Next } from './again.ts';
 import { DISTRICTS, type Story } from './list.ts';
 import { tilePicture } from './picture.ts';
 
@@ -12,6 +13,7 @@ export class StoryCard {
   private readonly title = element('h3', 'screens-sign screens-brown');
   private readonly text = element('p', '');
   private readonly more: HTMLButtonElement;
+  private readonly next = element('button', 'stories-next', { type: 'button', hidden: true });
   private left = 0;
   /** After a tap a phone goes on as if a pointer were there, and the card would never leave. */
   private readonly pointer = matchMedia('(hover: hover)').matches;
@@ -22,7 +24,7 @@ export class StoryCard {
     close.setAttribute('aria-label', 'Close the story');
     this.element = element(
       'section', 'stories-card', { hidden: true },
-      this.tile, element('div', 'stories-words', {}, this.title, this.text, this.more), close,
+      this.tile, element('div', 'stories-words', {}, this.title, this.text, this.next, this.more), close,
     );
     this.element.setAttribute('role', 'status');
   }
@@ -32,6 +34,7 @@ export class StoryCard {
     this.title.textContent = story.title;
     this.text.textContent = story.text;
     this.more.replaceChildren(element('span', '', { textContent: DISTRICTS[story.district] }), element('span', '', { textContent: `${count} of ${of} found` }));
+    this.next.hidden = true;
     this.left = readingTime(story.text);
     this.element.hidden = false;
     this.element.classList.remove('stories-leaving');
@@ -40,6 +43,16 @@ export class StoryCard {
       animation.cancel();
       animation.play();
     }
+  }
+
+  /** A button on the card that is showing, for what comes after this story. */
+  offer({ words, onclick }: Next): void {
+    this.next.textContent = words;
+    this.next.onclick = () => {
+      this.hide();
+      onclick();
+    };
+    this.next.hidden = false;
   }
 
   hide(): void {

@@ -59,5 +59,20 @@
   "28164_29909": { "skip": true, "why": "The east end stands beside the road, with no stairs. The ground tiles draw the mapped bridge instead" },
   "28584_29326": { "skip": true, "why": "The north stairs are inside a building. The ground tiles draw the mapped bridge instead" },
   "27766_29280": { "skip": true, "why": "A long ramp that the survey joins to the deck. The ground tiles draw the mapped bridge instead" },
-  "28544_29822": { "skip": true, "why": "It crosses a road that is itself on a ramp. The ground tiles draw the mapped bridge instead" }
+  "28544_29822": { "skip": true, "why": "It crosses a road that is itself on a ramp. The ground tiles draw the mapped bridge instead" },
+  "25116_33280": {"stairs": [{"path": [[25102.9, 33298.9], [25095.8, 33309.1]], "width": 2.2}, {"path": [[25125.5, 33265.3], [25112, 33251.5]], "width": 2.0}], "why": "The stairs as the map has them"},
+  "25188_34236": {"skip": true, "why": "The link between the two sides of Tan Kah Kee station, which is a building in the map"},
+  "25431_34071": {"stairs": [{"path": [[25444.5, 34099], [25435.3, 34105]], "width": 2.7}, {"path": [[25410, 34036.6], [25420.5, 34029.2]], "width": 2.6}], "why": "The stairs as the map has them"},
+  "25509_32212": {"stairs": [{"path": [[25520.9, 32231.4], [25509.3, 32238]], "width": 2.8}, {"path": [[25504.5, 32202.8], [25494, 32208.6]], "width": 2.0}], "why": "The stairs as the map has them"},
+  "25512_32215": {"skip": true, "why": "The same bridge as 25509_32212, surveyed twice"},
+  "25823_34245": {"skip": true, "why": "The map has no bridge here, and no way down from it is known"},
+  "25985_33900": {"skip": true, "why": "It ends in a spiral ramp by the station gate. The ground tiles draw the mapped bridge instead"},
+  "27168_33823": {"stairs": [{"path": [[27150.5, 33830.5], [27153.6, 33834], [27149, 33835.2], [27145.8, 33822.5]], "width": 2.0}, {"path": [[27189.5, 33815.5], [27194.5, 33816], [27192.5, 33810.3], [27186.8, 33812]], "width": 2.0}], "why": "The stairs as the map has them"},
+  "27172_33823": {"skip": true, "why": "The same bridge as 27168_33823, surveyed twice"},
+  "27187_33236": {"stairs": [{"path": [[27167, 33239.5], [27167.9, 33220.5]], "width": 3.2}, {"path": [[27193, 33243.3], [27199.4, 33241], [27200, 33238], [27195.5, 33237.3], [27196.4, 33230.4]], "width": 2.9}], "why": "The stairs as the map has them"},
+  "27227_33955": {"stairs": [{"path": [[27215.8, 33961], [27217.2, 33964.4], [27214, 33965.8], [27208.2, 33952]], "width": 2.0}, {"path": [[27237.5, 33948.3], [27241.8, 33946.2], [27247, 33956.2]], "width": 2.0}], "why": "The stairs as the map has them"},
+  "27313_32914": {"stairs": [{"path": [[27306, 32906], [27296.5, 32911.2]], "width": 2.0}, {"path": [[27321, 32926], [27331, 32919.4]], "width": 2.0}], "why": "The stairs as the map has them"},
+  "27557_33541": {"skip": true, "why": "The same bridge as 27556_33541, surveyed twice"},
+  "28151_33363": {"stairs": [{"path": [[28129.82, 33299.43], [28146.13, 33293.98]], "width": 2.4}, {"path": [[28155.79, 33381.05], [28161.27, 33379.22], [28162.18, 33381.97], [28156.71, 33383.8]], "width": 2.8}], "why": "A third flight would run across the service road"},
+  "27556_33541": {"stairs": [{"path": [[27536.83, 33489.05], [27524.92, 33492.82]], "width": 3.2}, {"path": [[27570.61, 33574.34], [27581.86, 33570.79]], "width": 3.2}], "why": "One flight at each end, as the map has them"}
 }

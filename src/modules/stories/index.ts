@@ -47,9 +47,10 @@ export default {
 
     let last = '';
     app.events.on('spawn', () => { last = ''; });
-    again.show = (id) => {
+    again.show = (id, next) => {
       const i = STORIES.findIndex((s) => s.id === id);
-      if (i < 0 || (id === last && !card.element.hidden)) return;
+      if (i < 0) return;
+      if (id === last && !card.element.hidden) return next && card.offer(next);
       last = id;
       if (!found.has(id)) {
         tiles.find(i);
@@ -57,6 +58,7 @@ export default {
         show();
       }
       card.show(STORIES[i]!, found.count, STORIES.length);
+      if (next) card.offer(next);
       chime();
     };
 

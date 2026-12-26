@@ -7,7 +7,7 @@
  * another one is marked, and the building material draws it a little nearer to the eye.
  */
 import { COLOUR_STEP, ON_TOP } from '../../src/modules/buildings/facades.ts';
-import { crossed, dot, pairs, paintOf, sub, type Triangle, type V } from './flicker.ts';
+import { Outlines, crossed, dot, pairs, paintOf, sub, type Triangle, type V } from './flicker.ts';
 
 /** The least two surfaces should be apart once rounded, in metres. */
 const APART = 0.012;
@@ -65,6 +65,7 @@ export function settle(meshes: Raw[]): void {
     return { p, n: [n[0] / l, n[1] / l, n[2] / l], area: l / 2, paint: paints[i]!, layer: '', piece };
   };
   const all = faces.map((_, i) => read(i, true));
+  const outlines = new Outlines(all);
   faces.forEach((face, i) => {
     const t = read(i, false);
     if (!(t.area > 0)) return;
@@ -80,7 +81,7 @@ export function settle(meshes: Raw[]): void {
   let moved: Set<number> | undefined;
   const differ = (a: number, b: number): boolean => all[a]!.piece !== all[b]!.piece && all[a]!.paint !== all[b]!.paint;
   const on: [front: number, back: number][] = [];
-  for (const { a, b, least, most, big } of pairs(all, REACH, (c, d) => all[c]!.area > SEEN && all[d]!.area > SEEN && differ(c, d))) {
+  for (const { a, b, least, most, big } of pairs(all, REACH, (c, d) => all[c]!.area > SEEN && all[d]!.area > SEEN && differ(c, d), undefined, SEEN, outlines)) {
     const [bigger, smaller] = big === a ? [all[a]!.piece, all[b]!.piece] : [all[b]!.piece, all[a]!.piece];
     const gap = (least + most) / 2;
     const front = Math.abs(gap) > 0.04 ? (gap > 0 ? smaller : bigger) : inFront(Math.min(bigger, smaller), Math.max(bigger, smaller));
@@ -90,7 +91,7 @@ export function settle(meshes: Raw[]): void {
     for (const [front, back] of on) pieces[front]!.layer = Math.max(pieces[front]!.layer, Math.min(LAYERS, pieces[back]!.layer + 1));
   }
   for (let round = 0; round < ROUNDS; round++) {
-    const close = pairs(all, APART, differ, moved);
+    const close = pairs(all, APART, differ, moved, 0, outlines);
     const step = new Map<number, number>();
     for (const { a, b, least, most, big } of close) {
       const [p, q] = [all[a]!.piece, all[b]!.piece];
@@ -116,7 +117,7 @@ export function settle(meshes: Raw[]): void {
       const { position } = piece.mesh;
       for (const c of piece.corners) for (let k = 0; k < 3; k++) position[c * 3 + k]! += piece.n[k]! * go;
       for (const i of piece.faces) {
-        all[i] = read(i, true);
+        outlines.set(i, (all[i] = read(i, true)));
         moved.add(i);
       }
     }

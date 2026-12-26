@@ -5,7 +5,7 @@ import { TILE_SIZE, tileId, tileOrigin } from '../../src/world/grid.ts';
 import { HEIGHT_SAMPLES } from '../../src/world/ground.ts';
 import { SURFACES, surfaceId } from '../../src/world/surfaces.ts';
 import type { Tile } from '../../src/world/tilefile.ts';
-import { AREAS, AREA_CHANGES, FRONTS, STREETS, STREET_CHANGES, WATERFRONT, type AreaPlan, type Mix, type StreetPlan } from './plan.ts';
+import { AREAS, AREA_CHANGES, DEEP_IN_WOODS, FRONTS, STREETS, STREET_CHANGES, WATERFRONT, type AreaPlan, type Mix, type StreetPlan } from './plan.ts';
 import type { Around, Obstacles } from './obstacles.ts';
 import { MARGIN, SIZE, cellAt, distances, fillCircle, fillPolygon, fillWall } from './raster.ts';
 import type { Requests } from './requests.ts';
@@ -57,6 +57,8 @@ export interface Plant {
   arching?: boolean;
   /** Stands in paving, so its trunk needs an opening with soil. */
   paved?: boolean;
+  /** Has yellow-green leaves. */
+  yellow?: boolean;
 }
 
 const ROAD = surfaceId('road');
@@ -115,6 +117,8 @@ class Site {
   /** Places that were asked to be kept clear, of guessed trees and of all trees. */
   readonly clearing: Float32Array;
   readonly bare: Float32Array;
+  /** How far it is to the outside of a wood. */
+  readonly outside: Float32Array;
   /** Land that belongs to homes. */
   private homes = new Uint8Array(SIZE * SIZE);
   private ground: Tile;
@@ -164,7 +168,9 @@ class Site {
         for (const a of [...s.areas].sort((p, q) => last(p) - last(q))) {
           const change = a.name === undefined ? undefined : AREA_CHANGES[a.name];
           const base = AREAS[a.kind] ?? null;
-          this.plans.push(change === null || !base ? null : { ...base, ...change });
+          // A few trees on a traffic island can be a wood on the map, and bushes there would hide the road.
+          const small = a.polygons.reduce((sum, [ring]) => sum + ringArea(ring!), 0) < THICKET;
+          this.plans.push(change === null || !base ? null : { ...base, ...(small ? { undergrowth: undefined } : {}), ...change });
           for (const p of a.polygons) {
             fillPolygon(this.area, p, this.plans.length - 1, dx, dz);
             fillPolygon(this.homes, p, Number(a.class === 'residential'), dx, dz);
@@ -189,6 +195,7 @@ class Site {
     this.things = distances((c) => things[c] === 1);
     this.clearing = distances((c) => clear[c] === 1);
     this.bare = distances((c) => bare[c] === 1);
+    this.outside = distances((c) => (this.plan(c)?.cover ?? 0) < 1);
   }
 
   plan(cell: number): AreaPlan | null {
@@ -204,6 +211,11 @@ class Site {
     const north = h[i]! + (h[i + 1]! - h[i]!) * fx;
     const south = h[i + HEIGHT_SAMPLES]! + (h[i + HEIGHT_SAMPLES + 1]! - h[i + HEIGHT_SAMPLES]!) * fx;
     return north + (south - north) * fz + (SURFACES[this.surface[cellAt(x, z)]!]?.rise ?? 0);
+  }
+
+  /** How far into a wood this is, from its outside and from any way through it. */
+  depth(cell: number): number {
+    return Math.min(this.path[cell]!, this.paved[cell]!, this.way[cell]!, this.road[cell]!, this.outside[cell]!);
   }
 
   /** Whether a trunk can stand here without being in anyone's way. */
@@ -263,8 +275,20 @@ function stamp(out: Uint8Array, { areas, walls, posts }: Obstacles, dx: number, 
   for (let i = 0; i < posts.length; i += 3) fillCircle(out, posts[i]! + dx, posts[i + 1]! + dz, posts[i + 2]!);
 }
 
+/** A wood with fewer square metres than this in a tile has no undergrowth. */
+const THICKET = 2500;
+
+function ringArea(ring: number[]): number {
+  let twice = 0;
+  for (let i = 0; i < ring.length; i += 2) {
+    const j = (i + 2) % ring.length;
+    twice += ring[i]! * ring[j + 1]! - ring[j]! * ring[i + 1]!;
+  }
+  return Math.abs(twice) / 2;
+}
+
 /** Two metres of planting each, laid end to end. */
-const BEDS = new Set<KindId>(['kerbBed', 'hedge', 'doubleHedge', 'deepBed']);
+const BEDS = new Set<KindId>(['kerbBed', 'hedge', 'tallHedge', 'doubleHedge', 'deepBed']);
 
 /** Gap kept between two trunks. Crowns of neighbours may meet, as they do over real roads. */
 const gap = (a: Plant, b: Plant): number => {
@@ -312,21 +336,21 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
   const out: Plant[] = [];
   const inside = (x: number, z: number): boolean => x >= 0 && z >= 0 && x < TILE_SIZE && z < TILE_SIZE;
 
-  const plant = (kind: KindId, x: number, z: number, room: number, rank: number, yaw?: number): void => {
+  const plant = (kind: KindId, x: number, z: number, room: number, rank: number, yaw?: number, tall = 1): void => {
     const [wx, wz] = [origin.x + x, origin.z + z];
     const { crown, scale } = KINDS[kind];
-    const large = Math.min(scale[1], room / crown);
-    const small = Math.min(scale[0], large);
+    const large = Math.min(scale[1] * tall, room / crown);
+    const small = Math.min(scale[0] * tall, large);
     out.push({
       kind, x: wx, y: site.height(x, z), z: wz, rank, paved: KINDS[kind].trunk > 0 && site.isPaved(x, z),
       yaw: yaw ?? hash(wx * 8, wz * 8, 3) * Math.PI * 2, scale: small + (large - small) * hash(wx * 8, wz * 8, 4),
     });
   };
   /** Plants whichever of `mix` fits, and tells whether any did. `choice` from 0 to 1 decides between those that do. */
-  const plantFrom = (mix: Mix, choice: number, x: number, z: number, room: number, rank: number): boolean => {
+  const plantFrom = (mix: Mix, choice: number, x: number, z: number, room: number, rank: number, tall = 1): boolean => {
     const cell = cellAt(x, z);
     const fits = fitting(mix, room, Math.min(site.path[cell]!, site.road[cell]!, site.way[cell]!, site.things[cell]!));
-    if (fits) plant(pick(fits, choice), x, z, room, rank);
+    if (fits) plant(pick(fits, choice), x, z, room, rank, undefined, tall);
     return fits !== null;
   };
 
@@ -526,9 +550,23 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
     if (!plan || !site.canStand(cell, 0.4)) return;
     // Thin the grid out to the area's own spacing, and leave glades open.
     if (hash(wx * 8, wz * 8, 22) > ((closest * 0.8) / plan.spacing) ** 2 * 1.6) return;
+    // Nobody sees far into a wood, so it is thinner there.
+    if (plan.cover === 1 && site.depth(cell) > DEEP_IN_WOODS.from && hash(wx * 8, wz * 8, 24) > DEEP_IN_WOODS.share) return;
     if (noise(wx, wz, 38) * 0.7 + noise(wx, wz, 15) * 0.3 > 0.25 + plan.cover * 0.55 && plan.cover < 1) return;
-    plantFrom(plan.trees, hash(wx * 8, wz * 8, 23), x, z, site.room(cell), 3);
+    plantFrom(plan.trees, hash(wx * 8, wz * 8, 23), x, z, site.room(cell), 3, plan.tall);
   });
+  // Last, so that it fills what the trees leave.
+  const thickest = Math.min(...Object.values({ ...AREAS, ...AREA_CHANGES }).map((p) => p?.undergrowth?.spacing ?? Infinity));
+  if (Number.isFinite(thickest)) {
+    scatter(thickest, 40, (x, z, cell, wx, wz) => {
+      const under = site.plan(cell)?.undergrowth;
+      if (!under || !site.canStand(cell, 0) || hash(wx * 8, wz * 8, 42) > (thickest / under.spacing) ** 2) return;
+      if (site.depth(cell) > under.deep) return;
+      // Leaves stay off the path.
+      const room = Math.min(site.room(cell), site.path[cell]! - EDGE, site.way[cell]! - 1.5, site.road[cell]! - EDGE);
+      plantFrom(under.plants, hash(wx * 8, wz * 8, 43), x, z, room, 4, under.tall);
+    });
+  }
   // No two crowns are as wide as this together, so what was asked for further away can't be in the way.
   const near = asked.filter((q) => q.x > origin.x - WIDEST && q.x < origin.x + TILE_SIZE + WIDEST && q.z > origin.z - WIDEST && q.z < origin.z + TILE_SIZE + WIDEST);
   return out.filter((p) => p.rank === ASKED || near.every((q) => Math.hypot(p.x - q.x, p.z - q.z) >= gap(p, q)));

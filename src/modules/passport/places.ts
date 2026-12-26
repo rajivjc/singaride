@@ -128,6 +128,15 @@ const PAGES: Record<Area, Entry[]> = {
     ['tb-plaza', 'Tiong Bahru Plaza', 1.28640, 103.82733, 100, 'A shopping centre with a curved corner of upright slats.'],
     ['tan-boon-liat', 'Tan Boon Liat Building', 1.28753, 103.83409, 90, 'A long white and blue block beside the canal, with towers that stand up past its roof.'],
   ],
+  botanic: [
+    ['tanglin-gate', 'Tanglin Gate', 1.30715, 103.81860, 70, 'White gate posts at the south end of the Gardens, with tall old trees behind them.'],
+    ['swan-lake', 'Swan Lake', 1.30775, 103.81590, 110, 'A lake with a small island of palms, bronze swans on the water and an iron gazebo beside it.'],
+    ['bandstand', 'Bandstand', 1.31038, 103.81635, 80, 'A white pavilion with eight sides, on a low mound with hedges in rings.'],
+    ['orchid-garden', 'National Orchid Garden', 1.31172, 103.81475, 80, 'A garden full of orchids, on the hill in the middle of the Gardens.'],
+    ['burkill', 'Burkill Hall', 1.31233, 103.81369, 100, 'An old house of two storeys on the hill, with deep verandas all round.'],
+    ['symphony-lake', 'Symphony Lake', 1.31375, 103.81504, 90, 'A stage on an island in a lake, under a curved white roof.'],
+    ['bukit-timah-gate', 'Bukit Timah Gate', 1.32244, 103.81510, 70, 'The gate at the north end of the Gardens, right beside the train station.'],
+  ],
 };
 
 export const PAGE_IDS = Object.keys(AREAS) as Area[];

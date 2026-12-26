@@ -43,8 +43,22 @@ export const KINDS = {
   royalPalm: kind('royal-palm', 14, 3.5, 8, 0.3, [0.8, 1.15]),
   /** Cocos nucifera. Leaning trunk. */
   coconut: kind('coconut-palm', 11, 5.1, 6, 0.2, [0.8, 1.2]),
+  /** Phoenix. Low and stout, with a full round head of stiff grey-green fronds. */
+  datePalm: kind('date-palm', 5.9, 2.8, 2.5, 0.35, [0.8, 1.2]),
+  /** Bambusa. A dense clump of thin stems that arch outwards under feathery leaves. */
+  bamboo: kind('bamboo', 8.9, 3.5, 1.5, 0.75, [0.7, 1.2]),
   /** Ravenala madagascariensis. A flat fan. */
   travellers: kind('travellers-palm', 6.5, 4.1, 1.5, 0.3, [0.8, 1.15]),
+  /** Livistona. Round pleated leaves on a slim trunk, dead ones hanging below. */
+  fanPalm: kind('fan-palm', 11, 2.3, 7, 0.2, [0.7, 1.4]),
+  /** The same while young, with leaves nearly down to the lawn. */
+  lowFanPalm: kind('low-fan-palm', 3.1, 2.4, 0.8, 0.25, [0.7, 1.3]),
+  /** Cyrtostachys renda, the sealing-wax palm. A clump of thin stems with red sleeves. */
+  waxPalm: kind('sealing-wax-palm', 5.5, 2.65, 1, 0.6, [0.6, 1.2]),
+  /** A few tall slim palms out of a mound of lower ones, as on the islands in the Botanic Gardens. */
+  palmClump: kind('palm-clump', 13.6, 5.3, 0.5, 1.9, [0.7, 1.15]),
+  /** Cyrtophyllum fragrans. Tall, with a thick furrowed trunk that forks low into upright limbs. */
+  tembusu: kind('tembusu', 23, 7.6, 6, 0.8, [0.75, 1.2]),
   shrub: kind('shrub', 1, 1.05, 0, 0, [0.7, 1.3]),
   bougainvillea: kind('bougainvillea', 1.1, 1.1, 0, 0, [0.7, 1.2]),
   /** Two metres of a stone-edged bed of clipped shrubs. The long side is along x. */
@@ -55,6 +69,8 @@ export const KINDS = {
   doubleHedge: kind('double-hedge', 0.95, 1.4, 0, 0, [1, 1]),
   /** Two metres of deep planting: dark shrubs with some red leaves, lower on the +z side. The long side is along x. */
   deepBed: kind('deep-bed', 1.45, 1.45, 0, 0, [1, 1]),
+  /** Two metres of dense clipped hedge, higher than a car. The long side is along x. */
+  tallHedge: kind('tall-hedge', 3.2, 1.55, 0, 0, [1, 1]),
   /** Soil with a stone edge, where a trunk comes up through paving. */
   treePit: kind('tree-pit', 0.1, 0.85, 0, 0, [1, 1]),
 } satisfies Record<string, Kind>;
@@ -81,6 +97,10 @@ export const ARCHING: Partial<Record<KindId, Arching>> = {
 };
 /** Arching trees have their own model name in tile files, and their yaw points at the road. */
 export const ARCHING_NAME = '-over-road';
+/** Any kind can be planted with yellow-green leaves, as some rain trees have. The model name in tile files then ends in this. */
+export const YELLOW_NAME = '-yellow';
+/** Every model name in tile files that means this kind. */
+export const modelNames = (id: KindId): string[] => ['', ARCHING_NAME].flatMap((a) => ['', YELLOW_NAME].map((y) => KINDS[id].name + a + y));
 /** How high the middle of a crown is, as a share of the tree's height. */
 const CROWN_AT = 0.72;
 /** How far the middle of an arching crown is from its trunk. */
@@ -90,7 +110,7 @@ export const overhang = (id: KindId, scale: number): number => ARCHING[id]!.lean
  * A plant nearer than the first number of metres uses its first model, then its
  * second and so on, and beyond the last number its last. On slower computers all are nearer.
  */
-const TREE_RANGES = [55, 190] as const;
+const TREE_RANGES = [55, 140] as const;
 const SHRUB_RANGES = [28, 80] as const;
 /** Most trees in view are further away than this. There they have a fourth model, if there are enough of them to be worth one more draw. */
 const FAR_OFF = 400;

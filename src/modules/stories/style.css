@@ -5,7 +5,7 @@
   padding: 0;
   border: 0;
   border-radius: 2px;
-  background: var(--stories-sheet, none) 0 0 / 400% 300% #f3ead6;
+  background: var(--stories-sheet, none) 0 0 / 400% 400% #f3ead6;
   /* The shine of the glaze. */
   box-shadow: inset 1px 1px 0 #ffffff8c, inset -1px -1px 0 #0000002e;
 }
@@ -94,6 +94,23 @@
   cursor: pointer;
 }
 
+.stories-next {
+  display: block;
+  min-height: 2.75rem;
+  margin: 0.5rem 0 0.2rem;
+  padding: 0.15rem 1.1rem 0;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 800 1rem/1 var(--screens-font);
+  cursor: pointer;
+}
+
+.stories-next[hidden] {
+  display: none;
+}
+
 .stories-more:hover {
   color: var(--screens-green);
   text-decoration: underline;
@@ -124,7 +141,7 @@
   background: #1d2b2618;
 }
 
-:is(.stories-close, .stories-more, button.stories-tile):focus-visible {
+:is(.stories-close, .stories-more, .stories-next, button.stories-tile):focus-visible {
   outline: 3px solid var(--screens-gold);
   outline-offset: 2px;
 }

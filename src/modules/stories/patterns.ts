@@ -7,7 +7,7 @@ import { AREAS, type Area } from './list.ts';
  */
 export const CELL = 256;
 /** Tiles across and down the sheet. `--stories-sheet` has the same numbers in the styles, here and in the passport. */
-export const SHEET = { across: 4, down: 3 } as const;
+export const SHEET = { across: 4, down: 4 } as const;
 
 const ORDER = Object.keys(AREAS) as Area[];
 /** Where a district's tile is on the sheet, counted from the top left. */
@@ -215,13 +215,24 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     disc(c, '#8a3b32', 17);
     disc(c, CREAM, 8);
   },
+  /** Orchids, for the garden that breeds them. */
+  botanic(c) {
+    corners(c, () => ['#5b7f3a', CREAM, '#8fae4b', CREAM, '#e3b94a'].forEach((colour, i) => disc(c, colour, 80 - i * 15)));
+    round(c, 4, () => petal(c, '#5b7f3a', 60, 127, 15, 0.45));
+    round(c, 5, () => petal(c, '#8d4aa6', 6, 92, 25, 0.6));
+    round(c, 5, () => petal(c, '#c58ad0', 14, 80, 13, 0.6));
+    for (const side of [0.2, 0.8]) round(c, 1, () => petal(c, '#b03a84', 4, 88, 36, 0.62), side);
+    round(c, 3, () => petal(c, '#e6a3c4', 4, 46, 14, 0.6), 0.5);
+    disc(c, '#e0a52e', 15);
+    disc(c, '#7a2352', 7);
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320',
+  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63',
 };
 const BAND_WIDE = 17;
 

@@ -1,0 +1,927 @@
+{
+  "street": "Napier Road",
+  "notes": [
+    "Two wide carriageways with black and white kerbs. Big trees stand on both sides and on the grass strip between.",
+    "On the strip between: clipped hedges behind green railings, low shrubs and ferns at the foot of the trees.",
+    "South side: a grass slope behind a tall fence, a covered walkway to the bus stop, and trees that hide the buildings on the hill.",
+    "North side: trees in front of all buildings. A covered footbridge with pink flowers along its sides crosses near 1.3060, 103.8213."
+  ],
+  "buildings": {
+    "37052805": {
+      "name": "8 Napier",
+      "front": "White flats of nine storeys. Deep white balconies lie one above another in the middle, with closed white screens on both sides.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5080/track-info",
+        "2023-07 https://kartaview.org/details/8333913/5081/track-info"
+      ],
+      "height": 32.3,
+      "floors": 9,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9dbd8",
+          "trim": "#e2e3e0",
+          "glass": "#5f6b72",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.4,
+              "times": 8,
+              "kind": "balconies",
+              "deep": 1.4,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.45
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "956b5359": {
+      "name": "Flats beside Interpol",
+      "front": "A slab of ten storeys in grey and white. White ledges run along every floor, with panels in turquoise and grey between dark windows. The narrow west end is dark grey with a blue strip.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5081/track-info",
+        "2023-07 https://kartaview.org/details/8333913/5082/track-info",
+        "2023-07 https://kartaview.org/details/8334185/1323/track-info"
+      ],
+      "height": 36.8,
+      "floors": 10,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "west",
+            "north-west"
+          ],
+          "wall": "#565b60",
+          "trim": "#4a7f9c",
+          "glass": "#35586c",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 9,
+              "kind": "louvres"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#a9afae",
+          "trim": "#cfd3d1",
+          "glass": "#3d4a50",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "openings",
+              "window": {
+                "high": 2.8,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 9,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.75
+              },
+              "ledge": {
+                "out": 0.45,
+                "high": 0.3,
+                "colour": "#cfd3d1"
+              },
+              "mix": [
+                "#3d4a50",
+                "#46565b",
+                "#3f8c8f",
+                "#d3d6d4"
+              ]
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.30642,
+              103.820636
+            ],
+            [
+              1.306411,
+              103.820653
+            ]
+          ],
+          "high": 2.0,
+          "low": 0.7,
+          "colour": "#9a9d9a",
+          "metal": "#2f7f6f",
+          "posts": {
+            "every": 4,
+            "wide": 0.25,
+            "high": 2.05,
+            "colour": "#9a9d9a"
+          }
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.306388,
+              103.820697
+            ],
+            [
+              1.30635,
+              103.820769
+            ],
+            [
+              1.306282,
+              103.820896
+            ]
+          ],
+          "high": 2.0,
+          "low": 0.7,
+          "colour": "#9a9d9a",
+          "metal": "#2f7f6f",
+          "posts": {
+            "every": 4,
+            "wide": 0.25,
+            "high": 2.05,
+            "colour": "#9a9d9a"
+          }
+        }
+      ]
+    },
+    "b51dc9dc": {
+      "name": "Interpol",
+      "front": "White floors stacked a little askew, with long dark windows between them. The lower floors are blue and pale violet glass on a grey base.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3010/track-info",
+        "2023-07 https://kartaview.org/details/8334185/1327/track-info",
+        "2023-07 https://kartaview.org/details/8334185/1325/track-info"
+      ],
+      "height": 31.9,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d5d8d9",
+          "trim": "#dcdfdf",
+          "glass": "#2f3c4c",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "louvres",
+              "wall": "#b9bbbb",
+              "trim": "#a3a7a8"
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "glass",
+              "glass": "#4a62a0",
+              "trim": "#7f86ad",
+              "mix": [
+                "#3f5aa3",
+                "#5a6db0",
+                "#8d86ae",
+                "#4b6fae"
+              ]
+            },
+            {
+              "height": 4.4,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1.5
+              },
+              "ledge": {
+                "out": 1.1,
+                "high": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305919,
+              103.82121
+            ],
+            [
+              1.305881,
+              103.821271
+            ],
+            [
+              1.305833,
+              103.821368
+            ],
+            [
+              1.305785,
+              103.821465
+            ],
+            [
+              1.305736,
+              103.82156
+            ],
+            [
+              1.305687,
+              103.821656
+            ],
+            [
+              1.30564,
+              103.821754
+            ],
+            [
+              1.305591,
+              103.82185
+            ],
+            [
+              1.305538,
+              103.821944
+            ],
+            [
+              1.305483,
+              103.822034
+            ],
+            [
+              1.305465,
+              103.822064
+            ]
+          ],
+          "high": 1.15,
+          "colour": "#4a7a35"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.305925,
+              103.821213
+            ],
+            [
+              1.305888,
+              103.821274
+            ],
+            [
+              1.30584,
+              103.821371
+            ],
+            [
+              1.305792,
+              103.821468
+            ],
+            [
+              1.305742,
+              103.821563
+            ],
+            [
+              1.305693,
+              103.821659
+            ],
+            [
+              1.305647,
+              103.821757
+            ],
+            [
+              1.305597,
+              103.821853
+            ],
+            [
+              1.305544,
+              103.821947
+            ],
+            [
+              1.305489,
+              103.822038
+            ],
+            [
+              1.305472,
+              103.822067
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.305422,
+              103.822159
+            ],
+            [
+              1.305378,
+              103.822237
+            ],
+            [
+              1.30532,
+              103.822339
+            ],
+            [
+              1.305247,
+              103.822455
+            ],
+            [
+              1.305185,
+              103.822553
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30613,
+              103.821193
+            ],
+            [
+              1.306098,
+              103.821257
+            ],
+            [
+              1.306037,
+              103.821347
+            ],
+            [
+              1.305983,
+              103.82144
+            ],
+            [
+              1.30595,
+              103.821525
+            ],
+            [
+              1.305944,
+              103.821542
+            ]
+          ],
+          "high": 0.8,
+          "colour": "#4a7a35"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305881,
+              103.821711
+            ],
+            [
+              1.305859,
+              103.82176
+            ],
+            [
+              1.305852,
+              103.821777
+            ]
+          ],
+          "high": 0.8,
+          "colour": "#4a7a35"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305528,
+              103.822306
+            ],
+            [
+              1.30549,
+              103.822371
+            ],
+            [
+              1.305435,
+              103.822468
+            ],
+            [
+              1.305383,
+              103.822564
+            ],
+            [
+              1.305365,
+              103.822596
+            ]
+          ],
+          "high": 0.6,
+          "colour": "#4a7a35"
+        }
+      ]
+    },
+    "2bacb514": {
+      "name": "Hospital",
+      "front": "A white hospital of seven storeys with deep curved ledges and plants on them.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5080/track-info"
+      ],
+      "height": 29.3,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d4d6d2",
+          "trim": "#dfe0dc",
+          "glass": "#5c6a70",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.9,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 1.3,
+                "high": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "f5cda84c": {
+      "name": "Hospital, wing on Napier Road",
+      "front": "A white wing with deep ledges, behind trees.",
+      "known": {
+        "storeys": "text",
+        "colours": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5080/track-info"
+      ],
+      "height": 29.3,
+      "floors": 7,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d4d6d2",
+          "trim": "#dfe0dc",
+          "glass": "#5c6a70",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.9,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 1.3,
+                "high": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "213ef411": {
+      "name": "Offices behind the trees",
+      "front": "White offices of three storeys on a grass slope, with long black windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/1323/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7584/track-info"
+      ],
+      "height": 12.3,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dadbd7",
+          "trim": "#e4e4e0",
+          "glass": "#2b3034",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.8,
+                "sill": 0.9
+              }
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.306027,
+              103.820524
+            ],
+            [
+              1.305994,
+              103.820588
+            ],
+            [
+              1.305944,
+              103.820683
+            ],
+            [
+              1.30589,
+              103.820779
+            ],
+            [
+              1.305834,
+              103.820873
+            ],
+            [
+              1.305779,
+              103.820969
+            ],
+            [
+              1.305732,
+              103.821066
+            ],
+            [
+              1.305686,
+              103.821164
+            ],
+            [
+              1.305646,
+              103.821264
+            ],
+            [
+              1.305591,
+              103.821374
+            ],
+            [
+              1.305571,
+              103.821411
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305996,
+              103.820507
+            ],
+            [
+              1.30596,
+              103.820569
+            ],
+            [
+              1.305903,
+              103.820662
+            ],
+            [
+              1.305849,
+              103.820759
+            ],
+            [
+              1.305793,
+              103.820854
+            ],
+            [
+              1.305737,
+              103.82095
+            ],
+            [
+              1.305688,
+              103.821047
+            ],
+            [
+              1.305642,
+              103.821145
+            ],
+            [
+              1.305597,
+              103.821243
+            ],
+            [
+              1.305547,
+              103.821355
+            ],
+            [
+              1.305529,
+              103.821403
+            ]
+          ],
+          "high": 0.8,
+          "colour": "#4a7a35"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.305977,
+              103.820497
+            ],
+            [
+              1.305941,
+              103.820559
+            ],
+            [
+              1.305884,
+              103.820652
+            ],
+            [
+              1.305829,
+              103.820749
+            ],
+            [
+              1.305773,
+              103.820844
+            ],
+            [
+              1.305718,
+              103.820941
+            ],
+            [
+              1.305668,
+              103.821038
+            ],
+            [
+              1.305622,
+              103.821136
+            ],
+            [
+              1.305577,
+              103.821234
+            ],
+            [
+              1.305527,
+              103.821347
+            ],
+            [
+              1.305507,
+              103.8214
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#3b4140",
+          "metal": "#3b4140"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.305871,
+              103.821166
+            ],
+            [
+              1.305838,
+              103.821231
+            ],
+            [
+              1.30579,
+              103.821328
+            ],
+            [
+              1.305748,
+              103.821427
+            ],
+            [
+              1.30571,
+              103.821526
+            ],
+            [
+              1.305672,
+              103.821627
+            ],
+            [
+              1.305633,
+              103.821727
+            ],
+            [
+              1.305597,
+              103.82181
+            ],
+            [
+              1.305589,
+              103.821826
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        }
+      ]
+    },
+    "a623b636": {
+      "name": "House beside the junction",
+      "front": "A plain slab in pale grey, half hidden by trees.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5080/track-info"
+      ],
+      "height": 15.4,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#b9b7af",
+          "trim": "#c8c6be",
+          "glass": "#4a5257",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "louvres"
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

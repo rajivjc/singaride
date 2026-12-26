@@ -468,6 +468,12 @@ function bounds(b: Block): [number, number, number, number] {
   }
   return box;
 }
+const ringBoxes = new WeakMap<Ring, Box>();
+function ringBox(ring: Ring): Box {
+  let box = ringBoxes.get(ring);
+  if (!box) ringBoxes.set(ring, box = around(ring.map(([x, z]) => [x, 0, z]), 0));
+  return box;
+}
 
 const tileBoxes = new WeakMap<Block[], [Box, Float64Array]>();
 /** The box round all of a tile's buildings, and that round each of them. */
@@ -513,6 +519,9 @@ const CLEAR = 0.3;
  */
 export function behindKerb(ring: Ring, isRoad: (x: number, z: number) => boolean, buildings: Ring[]): Ring {
   const n = ring.length;
+  // Only points up to two metres from this outline are looked up in the others.
+  const own = around(ring.map(([x, z]) => [x, 0, z]), 3);
+  const close = buildings.filter((other) => meet(own, ringBox(other)));
   /** How far past (x, z) the road reaches in a direction, averaged along the kerb because the map of it is in steps of 1 m. */
   const reach = (x: number, z: number, ux: number, uz: number): number => {
     let sum = 0;
@@ -531,7 +540,7 @@ export function behindKerb(ring: Ring, isRoad: (x: number, z: number) => boolean
     const [mx, mz] = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
     // Inwards is to the right of the way the outline runs.
     const [ix, iz] = [uz, -ux];
-    const free = long > 2.5 && [0.5, 2].every((d) => !buildings.some((other) => contains(other, mx - ix * d, mz - iz * d)));
+    const free = long > 2.5 && [0.5, 2].every((d) => !close.some((other) => contains(other, mx - ix * d, mz - iz * d)));
     return { long, ux, uz, ix, iz, back: free && isRoad(mx - ix * 1.5, mz - iz * 1.5) ? reach(mx, mz, ix, iz) : 0 };
   });
   const slide = (): Ring => ring.map(([x, z], i): P => {
@@ -596,16 +605,20 @@ const cross = (a: P, b: P, c: P, d: P): boolean => {
 };
 
 export function nearestOn(street: Pick<Street, 'points'>, x: number, z: number): { x: number; y: number; z: number; distance: number } {
-  let best = { x: 0, y: 0, z: 0, distance: Infinity };
-  for (let i = 0; i + 1 < street.points.length; i++) {
-    const [ax, ay, az] = street.points[i]!;
-    const [bx, by, bz] = street.points[i + 1]!;
-    const l = (bx - ax) ** 2 + (bz - az) ** 2 || 1;
-    const t = Math.max(0, Math.min(1, ((x - ax) * (bx - ax) + (z - az) * (bz - az)) / l));
-    const px = ax + (bx - ax) * t;
-    const pz = az + (bz - az) * t;
+  let [bestX, bestY, bestZ, least] = [0, 0, 0, Infinity];
+  const { points } = street;
+  for (let i = 0; i + 1 < points.length; i++) {
+    const a = points[i]!;
+    const b = points[i + 1]!;
+    const [dx, dz] = [b[0] - a[0], b[2] - a[2]];
+    const l = dx ** 2 + dz ** 2 || 1;
+    const t = Math.max(0, Math.min(1, ((x - a[0]) * dx + (z - a[2]) * dz) / l));
+    const px = a[0] + dx * t;
+    const pz = a[2] + dz * t;
+    // The distance is at least this, and most pieces are further away than the best one.
+    if (Math.abs(px - x) > least || Math.abs(pz - z) > least) continue;
     const distance = Math.hypot(px - x, pz - z);
-    if (distance < best.distance) best = { x: px, y: ay + (by - ay) * t, z: pz, distance };
+    if (distance < least) [bestX, bestY, bestZ, least] = [px, a[1] + (b[1] - a[1]) * t, pz, distance];
   }
-  return best;
+  return { x: bestX, y: bestY, z: bestZ, distance: least };
 }

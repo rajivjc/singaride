@@ -12,7 +12,7 @@ import type { Landmark } from './index.ts';
 import { paint } from './kit.ts';
 
 /** West, south, east and north tile. Add a box for a new area. */
-const AREAS: [number, number, number, number][] = [[112, 109, 129, 125], [112, 126, 123, 130], [102, 120, 111, 127], [104, 112, 111, 119], [109, 128, 111, 130], [108, 131, 129, 145]];
+const AREAS: [number, number, number, number][] = [[112, 109, 129, 125], [112, 126, 123, 130], [102, 120, 111, 127], [104, 112, 111, 119], [97, 128, 111, 130], [97, 124, 101, 127], [97, 131, 107, 134], [108, 131, 129, 145]];
 
 const EVERY = 34;
 /** Half of a column, along the road and across it. */

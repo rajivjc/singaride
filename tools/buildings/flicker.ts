@@ -135,43 +135,88 @@ function grown(list: Int32Array): Int32Array<ArrayBuffer> {
   return out;
 }
 
+/** What `pairs` needs to know of each triangle over and over: the box round it, and which ways it faces. */
+export class Outlines {
+  /** Least x, y and z, then the most. */
+  readonly box: Float64Array;
+  readonly nx: Float64Array;
+  readonly ny: Float64Array;
+  readonly nz: Float64Array;
+  /** The sides of a cube it faces, the closest one last, as digits of a number: each side plus one, in base eight. */
+  readonly ways: Int32Array;
+
+  constructor(all: Triangle[]) {
+    this.box = new Float64Array(all.length * 6);
+    [this.nx, this.ny, this.nz] = [new Float64Array(all.length), new Float64Array(all.length), new Float64Array(all.length)];
+    this.ways = new Int32Array(all.length);
+    for (let i = 0; i < all.length; i++) this.set(i, all[i]!);
+  }
+
+  /** Call this when a triangle has moved. */
+  set(i: number, { p: [p, q, r], n }: Triangle): void {
+    for (let c = 0; c < 3; c++) {
+      this.box[i * 6 + c] = Math.min(p[c]!, q[c]!, r[c]!);
+      this.box[i * 6 + 3 + c] = Math.max(p[c]!, q[c]!, r[c]!);
+    }
+    [this.nx[i], this.ny[i], this.nz[i]] = n;
+    const steep = Math.max(Math.abs(n[0]), Math.abs(n[1]), Math.abs(n[2]));
+    // From the side it faces least to the one it faces most. Of two alike, the first one counts as closer.
+    let [ways, below, last] = [0, -Infinity, -1];
+    for (let done = 0; done < 3; done++) {
+      let [value, way] = [Infinity, -1];
+      for (let w = 5; w >= 0; w--) {
+        const v = w & 1 ? -n[w >> 1]! : n[w >> 1]!;
+        if (v <= steep - 0.2 || v <= 0 || v < below || (v === below && w >= last) || v >= value) continue;
+        [value, way] = [v, w];
+      }
+      if (way < 0) break;
+      [below, last] = [value, way];
+      ways = ways * 8 + way + 1;
+    }
+    this.ways[i] = ways;
+  }
+}
+
 export interface Pair { a: number; b: number; at: V; area: number; least: number; most: number; big: number }
 
 /**
  * Pairs of triangles that face the same way and overlap, no further apart than `reach`.
  * `least` and `most` say how far the smaller one stands in front of the bigger one.
- * With `among`, only pairs with at least one of those triangles.
+ * With `among`, only pairs with at least one of those triangles. `smallest` is the area that both
+ * triangles of a wanted pair have at least, so that smaller ones needn't be looked at.
  */
-export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: number) => boolean, among?: Set<number>): Pair[] {
+export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: number) => boolean, among?: Set<number>, smallest = 0, outlines = new Outlines(all)): Pair[] {
+  // Two that face within eight degrees of each other never share more than 1.25 times the area of the smaller one.
+  const least = Math.max(smallest, SMALLEST * 0.75);
   const cells = new Cells(among ? among.size : all.length);
   const found: Pair[] = [];
   const seen = new Set<number>();
   const key = (x: number, y: number, z: number, way: number): number => ((x & 511) << 20) | ((y & 255) << 12) | ((z & 511) << 3) | way;
-  const [nx, ny, nz] = [0, 1, 2].map((c) => Float64Array.from(all, (t) => t.n[c]!)) as [Float64Array, Float64Array, Float64Array];
-  // The box round each triangle. Two whose boxes are further apart than this can't be a pair: the clip below
-  // looks along one axis, which makes a gap longer, but never by more than the square root of three.
+  const { box, nx, ny, nz, ways } = outlines;
+  // Two whose boxes are further apart than this can't be a pair: the clip below looks along one axis,
+  // which makes a gap longer, but never by more than the square root of three.
   const apart = reach * 1.75 + 1e-6;
-  const box = new Float64Array(all.length * 6);
-  for (let i = 0; i < all.length; i++) {
-    const [p, q, r] = all[i]!.p;
-    for (let c = 0; c < 3; c++) {
-      box[i * 6 + c] = Math.min(p[c]!, q[c]!, r[c]!);
-      box[i * 6 + 3 + c] = Math.max(p[c]!, q[c]!, r[c]!);
-    }
-  }
+  /** Which columns of cells have anything in them. Most triangles are nowhere near one that has moved. */
+  const columns = new Uint8Array(1 << 18);
+  const column = (x: number, z: number): number => ((x & 511) << 9) | (z & 511);
   const place = (id: number, stays: boolean): void => {
     const t = all[id]!;
+    if (t.area < least) return;
     const [ax, ay, az, bx, by, bz] = [box[id * 6]!, box[id * 6 + 1]!, box[id * 6 + 2]!, box[id * 6 + 3]!, box[id * 6 + 4]!, box[id * 6 + 5]!];
     const [x0, y0, z0] = [Math.floor((ax - reach) / CELL), Math.floor((ay - reach) / CELL), Math.floor((az - reach) / CELL)];
     const [x1, y1, z1] = [Math.floor((bx + reach) / CELL), Math.floor((by + reach) / CELL), Math.floor((bz + reach) / CELL)];
     const level = dot(t.p[0], t.n);
     const [tx, ty, tz] = t.n;
-    // Sorted by the way they face, as only surfaces that face the same way can meet.
-    const steep = Math.max(Math.abs(tx), Math.abs(ty), Math.abs(tz));
-    const ways = [tx, -tx, ty, -ty, tz, -tz].flatMap((v, w) => (v > steep - 0.2 && v > 0 ? [[v, w] as const] : [])).sort((a, b) => b[0] - a[0]).map(([, w]) => w);
+    if (!stays) {
+      let any = 0;
+      for (let x = x0; x <= x1 && !any; x++) for (let z = z0; z <= z1; z++) any |= columns[column(x, z)]!;
+      if (!any) return;
+    }
     for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) for (let z = z0; z <= z1; z++) {
-      if (Math.abs(((x + 0.5) * t.n[0] + (y + 0.5) * t.n[1] + (z + 0.5) * t.n[2]) * CELL - level) > CELL) continue;
-      for (const way of ways) for (let entry = cells.first(key(x, y, z, way)); entry; entry = cells.next[entry]!) {
+      if (!stays && !columns[column(x, z)]) continue;
+      if (Math.abs(((x + 0.5) * tx + (y + 0.5) * ty + (z + 0.5) * tz) * CELL - level) > CELL) continue;
+      // Sorted by the way they face, as only surfaces that face the same way can meet.
+      for (let way = ways[id]!; way; way >>= 3) for (let entry = cells.first(key(x, y, z, (way & 7) - 1)); entry; entry = cells.next[entry]!) {
         const other = cells.ids[entry]!;
         const o6 = other * 6;
         if (box[o6]! > bx + apart || box[o6 + 3]! < ax - apart || box[o6 + 1]! > by + apart || box[o6 + 4]! < ay - apart || box[o6 + 2]! > bz + apart || box[o6 + 5]! < az - apart) continue;
@@ -200,7 +245,8 @@ export function pairs(all: Triangle[], reach: number, wanted: (a: number, b: num
         found.push({ a: other, b: id, at, area, least, most, big: bigId });
       }
       if (!stays) continue;
-      cells.add(key(x, y, z, ways[0]!), id);
+      cells.add(key(x, y, z, (ways[id]! & 7) - 1), id);
+      columns[column(x, z)] = 1;
     }
   };
   for (const id of among ?? all.keys()) place(id, true);

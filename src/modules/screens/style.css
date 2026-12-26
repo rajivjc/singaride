@@ -978,7 +978,21 @@ body.screens-own-credits #credits-open {
 }
 
 .screens-atlas-extras:not(:empty) {
-  padding: 0.2rem 1rem 1.2rem;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.2rem 1rem 0.8rem;
+}
+
+.screens-atlas-extras > .screens-quiet.screens-quiet {
+  flex: 1 1 auto;
+  width: auto;
+  margin: 0;
+}
+
+.screens-finding .screens-atlas-extras {
+  display: none;
 }
 
 .screens-map {
@@ -1361,6 +1375,17 @@ body.screens-own-credits #credits-open {
     padding-top: 0.5rem;
   }
 
+  /* In one row that slides sideways, so that the list keeps its room. */
+  .screens-atlas-extras:not(:empty) {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .screens-atlas-extras > .screens-quiet.screens-quiet {
+    flex: none;
+  }
+
   .screens-finding .screens-map {
     display: none;
   }
@@ -1517,6 +1542,12 @@ body.screens-own-credits #credits-open {
 
   .screens-touch .screens-round[title^='Map'] {
     display: none;
+  }
+
+  /* Beside the second row of round buttons, not under it. */
+  .screens-touch .screens-minimap {
+    width: 5.2rem;
+    height: 5.2rem;
   }
 }
 

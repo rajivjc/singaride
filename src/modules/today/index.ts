@@ -61,7 +61,8 @@ function start(app: AppContext): (dt: number) => void {
       strip.hide();
     },
   });
-  if (matchMedia('(pointer: coarse)').matches) app.hud.append(strip.element);
+  const touch = matchMedia('(pointer: coarse)').matches;
+  if (touch) app.hud.append(strip.element);
   else app.slot('top').append(strip.element);
 
   const showClue = (): void => {
@@ -116,7 +117,7 @@ function start(app: AppContext): (dt: number) => void {
   }
 
   extras.start.append(createEntry(ride.title, pips(districts(), over() ? 3 : progress.found), open));
-  extras.atlas.append(element('button', 'screens-quiet', { type: 'button', textContent: 'Ride of the day', onclick: open }));
+  extras.atlas.prepend(element('button', 'screens-quiet', { type: 'button', textContent: 'Ride of the day', onclick: open }));
   if (progress.riding) showClue();
   if (app.params.has('today') && !resume.from) open();
 
@@ -127,8 +128,10 @@ function start(app: AppContext): (dt: number) => void {
     progress.track.add(x, z);
     const spot = route.finds[progress.found]!;
     if (Math.hypot(spot.x - x, spot.z - z) <= FOUND && Math.abs(spot.y - y) <= LEVEL) {
-      again.show(stories[progress.found]!.id);
+      const { id } = stories[progress.found]!;
       progress.found++;
+      // On a phone the story covers the clue, and with it the way to the card.
+      again.show(id, over() && touch ? { words: 'See your card', onclick: open } : undefined);
       if (over()) progress.done++;
       progress.save();
       showClue();

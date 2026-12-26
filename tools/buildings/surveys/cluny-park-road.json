@@ -1,0 +1,742 @@
+{
+  "street": "Cluny Park Road",
+  "notes": [
+    "A quiet road with a grass verge, a footpath and a green railing on the west side. Ferns and pale yellow shrubs grow behind the railing.",
+    "East side, along the Gardens: a low clipped hedge at the kerb, with tall trees and a green wall of creepers behind it.",
+    "The part north of the bend has no photos yet."
+  ],
+  "buildings": {
+    "9e940b10": {
+      "name": "Timber-screen house",
+      "front": "A long low house wrapped in upright strips of weathered timber, under a thin brown roof that reaches far out. Creepers hang from it, and dense planting hides the ground floor.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3096/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3094/track-info"
+      ],
+      "height": 6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#5d574a",
+          "trim": "#756d5b",
+          "glass": "#33342f",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "louvres",
+              "wall": "#5d574a",
+              "trim": "#756d5b"
+            },
+            {
+              "height": 3,
+              "kind": "louvres",
+              "ledge": {
+                "out": 0.15,
+                "high": 0.12,
+                "colour": "#4f4a3f"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1.8,
+          "high": 0.25,
+          "colour": "#6b5038"
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.316572,
+              103.815132
+            ],
+            [
+              1.316645,
+              103.81516
+            ],
+            [
+              1.316718,
+              103.815188
+            ],
+            [
+              1.316791,
+              103.815215
+            ],
+            [
+              1.316864,
+              103.815243
+            ],
+            [
+              1.316932,
+              103.815267
+            ],
+            [
+              1.317006,
+              103.815282
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.316576,
+              103.81512
+            ],
+            [
+              1.316649,
+              103.815148
+            ],
+            [
+              1.316722,
+              103.815176
+            ],
+            [
+              1.316796,
+              103.815204
+            ],
+            [
+              1.316869,
+              103.815232
+            ],
+            [
+              1.316936,
+              103.815255
+            ],
+            [
+              1.317008,
+              103.81527
+            ]
+          ],
+          "high": 2.4
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.316561,
+              103.815248
+            ],
+            [
+              1.316635,
+              103.815277
+            ],
+            [
+              1.316635,
+              103.815277
+            ],
+            [
+              1.316709,
+              103.815305
+            ],
+            [
+              1.316783,
+              103.815333
+            ],
+            [
+              1.316858,
+              103.815362
+            ],
+            [
+              1.316859,
+              103.815363
+            ],
+            [
+              1.316941,
+              103.815385
+            ],
+            [
+              1.316941,
+              103.815385
+            ],
+            [
+              1.317018,
+              103.815401
+            ],
+            [
+              1.317019,
+              103.815401
+            ],
+            [
+              1.317104,
+              103.815413
+            ],
+            [
+              1.317105,
+              103.815413
+            ],
+            [
+              1.317185,
+              103.815417
+            ],
+            [
+              1.317185,
+              103.815417
+            ],
+            [
+              1.317268,
+              103.81542
+            ],
+            [
+              1.317269,
+              103.81542
+            ],
+            [
+              1.31735,
+              103.815413
+            ],
+            [
+              1.31735,
+              103.815413
+            ],
+            [
+              1.317429,
+              103.815406
+            ],
+            [
+              1.317508,
+              103.8154
+            ],
+            [
+              1.317508,
+              103.8154
+            ],
+            [
+              1.317587,
+              103.815393
+            ],
+            [
+              1.317666,
+              103.815386
+            ],
+            [
+              1.317745,
+              103.81538
+            ],
+            [
+              1.317745,
+              103.81538
+            ],
+            [
+              1.317824,
+              103.815373
+            ],
+            [
+              1.317903,
+              103.815367
+            ]
+          ],
+          "high": 0.9
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.316551,
+              103.815274
+            ],
+            [
+              1.316628,
+              103.815303
+            ],
+            [
+              1.316705,
+              103.815333
+            ],
+            [
+              1.316783,
+              103.815362
+            ],
+            [
+              1.316864,
+              103.815393
+            ],
+            [
+              1.316953,
+              103.815415
+            ],
+            [
+              1.317036,
+              103.815432
+            ],
+            [
+              1.317128,
+              103.815441
+            ],
+            [
+              1.317212,
+              103.815445
+            ],
+            [
+              1.317304,
+              103.815444
+            ],
+            [
+              1.317387,
+              103.815437
+            ],
+            [
+              1.31747,
+              103.81543
+            ],
+            [
+              1.317552,
+              103.815423
+            ],
+            [
+              1.317635,
+              103.815416
+            ]
+          ],
+          "high": 3.8
+        }
+      ]
+    },
+    "469787d2": {
+      "name": "White house with a tilted roof",
+      "front": "A new white house with rounded window boxes and a tall bay of glass, under a thin grey roof that tilts up.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3103/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3100/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3098/track-info"
+      ],
+      "height": 6.6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e7e6",
+          "trim": "#f0f0ee",
+          "glass": "#4c6a72",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "ledge": {
+                "out": 0.35,
+                "high": 0.3,
+                "colour": "#f0f0ee"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1.3,
+          "high": 0.2,
+          "colour": "#5f6664"
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.31706,
+              103.815279
+            ],
+            [
+              1.317128,
+              103.815286
+            ],
+            [
+              1.317206,
+              103.81529
+            ],
+            [
+              1.317276,
+              103.815291
+            ],
+            [
+              1.317352,
+              103.815285
+            ],
+            [
+              1.31743,
+              103.815278
+            ],
+            [
+              1.317508,
+              103.815272
+            ],
+            [
+              1.317586,
+              103.815265
+            ],
+            [
+              1.317664,
+              103.815259
+            ],
+            [
+              1.317742,
+              103.815252
+            ],
+            [
+              1.31782,
+              103.815245
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.317064,
+              103.815258
+            ],
+            [
+              1.317129,
+              103.815265
+            ],
+            [
+              1.317207,
+              103.815269
+            ],
+            [
+              1.317275,
+              103.815269
+            ],
+            [
+              1.31735,
+              103.815263
+            ],
+            [
+              1.317428,
+              103.815257
+            ],
+            [
+              1.317506,
+              103.81525
+            ],
+            [
+              1.317584,
+              103.815244
+            ],
+            [
+              1.317662,
+              103.815237
+            ],
+            [
+              1.31774,
+              103.81523
+            ],
+            [
+              1.317818,
+              103.815224
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#5f675f",
+          "metal": "#5f675f"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.317065,
+              103.815249
+            ],
+            [
+              1.317129,
+              103.815256
+            ],
+            [
+              1.317207,
+              103.81526
+            ],
+            [
+              1.317275,
+              103.815261
+            ],
+            [
+              1.317349,
+              103.815254
+            ],
+            [
+              1.317427,
+              103.815248
+            ],
+            [
+              1.317505,
+              103.815241
+            ],
+            [
+              1.317583,
+              103.815235
+            ],
+            [
+              1.317661,
+              103.815228
+            ],
+            [
+              1.317739,
+              103.815222
+            ],
+            [
+              1.317817,
+              103.815215
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    },
+    "40c61c9c": {
+      "name": "Low pavilion",
+      "front": "A low pavilion in dark grey metal with a wide front of blue-green glass, on a lawn with low shrubs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3113/track-info"
+      ],
+      "height": 6.5,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#6d7371",
+          "trim": "#50575a",
+          "glass": "#23474f",
+          "bay": 3.2,
+          "finish": "metal",
+          "floors": [
+            {
+              "height": 5.2,
+              "kind": "glass",
+              "glass": "#23474f",
+              "trim": "#50575a"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 1.3,
+          "colour": "#6d7371"
+        }
+      }
+    },
+    "a279db93": {
+      "name": "Old house with a dark tiled roof",
+      "front": "A low house of grey stone with a dark tiled roof, behind a wall covered with creepers and a grey sliding gate.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3116/track-info"
+      ],
+      "height": 11.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#5b4641"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#9a968b",
+          "trim": "#4d463f",
+          "glass": "#363b3c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.8,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 2.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.3,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.318715,
+              103.815036
+            ],
+            [
+              1.318784,
+              103.815004
+            ],
+            [
+              1.318854,
+              103.814971
+            ],
+            [
+              1.318921,
+              103.814939
+            ]
+          ],
+          "high": 2.4,
+          "low": 1.4,
+          "colour": "#8e8a7c",
+          "gates": [
+            {
+              "at": 11,
+              "wide": 5,
+              "high": 1.9,
+              "leaf": "sliding",
+              "colour": "#6d7a86"
+            }
+          ]
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.318711,
+              103.815175
+            ],
+            [
+              1.31879,
+              103.815137
+            ],
+            [
+              1.31887,
+              103.815099
+            ],
+            [
+              1.31895,
+              103.815062
+            ],
+            [
+              1.31903,
+              103.81502
+            ],
+            [
+              1.319107,
+              103.814979
+            ],
+            [
+              1.319185,
+              103.814938
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        }
+      ]
+    }
+  }
+}

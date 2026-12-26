@@ -154,27 +154,27 @@ export class ShopMesh {
    * app can leave out the ones behind the rider or too far off to matter.
    */
   out(size: number): NonNullable<TileInput['meshes']> {
-    const squares = new Map<string, ShopMesh>();
-    const moved = new Map<string, number>();
+    const squares = new Map<number, { mesh: ShopMesh; moved: Map<number, number> }>();
     for (let i = 0; i < this.index.length; i += 3) {
-      const corners = this.index.slice(i, i + 3);
-      const first = corners[0]! * 3;
-      const key = `${Math.floor(this.position[first]! / size)},${Math.floor(this.position[first + 2]! / size)}`;
+      const first = this.index[i]! * 3;
+      const key = Math.floor(this.position[first]! / size) * 65536 + Math.floor(this.position[first + 2]! / size);
       let square = squares.get(key);
-      if (!square) squares.set(key, (square = new ShopMesh()));
-      for (const c of corners) {
-        let to = moved.get(`${key}:${c}`);
+      if (!square) squares.set(key, (square = { mesh: new ShopMesh(), moved: new Map() }));
+      const { mesh, moved } = square;
+      for (let k = i; k < i + 3; k++) {
+        const c = this.index[k]!;
+        let to = moved.get(c);
         if (to === undefined) {
-          to = square.position.length / 3;
-          square.position.push(...this.position.slice(c * 3, c * 3 + 3));
-          square.uv.push(...this.uv.slice(c * 2, c * 2 + 2));
-          square.colour.push(...this.colour.slice(c * 3, c * 3 + 3));
-          moved.set(`${key}:${c}`, to);
+          to = mesh.position.length / 3;
+          mesh.position.push(this.position[c * 3]!, this.position[c * 3 + 1]!, this.position[c * 3 + 2]!);
+          mesh.uv.push(this.uv[c * 2]!, this.uv[c * 2 + 1]!);
+          mesh.colour.push(this.colour[c * 3]!, this.colour[c * 3 + 1]!, this.colour[c * 3 + 2]!);
+          moved.set(c, to);
         }
-        square.index.push(to);
+        mesh.index.push(to);
       }
     }
-    return [...squares.values()].map((s) => s.whole());
+    return [...squares.values()].map(({ mesh }) => mesh.whole());
   }
 
   private whole(): NonNullable<TileInput['meshes']>[number] {

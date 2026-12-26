@@ -6,6 +6,7 @@ The app is a folder of plain files, `dist/`, served by Cloudflare Workers on its
 - The address is <https://singaride.com>. It was added in Cloudflare, on the Worker's Domains tab, and `www` is redirected to it there. The `workers.dev` address serves the same files, for testing.
 - Search engines may list `singaride.com`. `public/_headers` keeps the `workers.dev` address out of their results.
 - Cloudflare builds and publishes every push to `main`. Its build command is `npm run build` and its deploy command is `npx wrangler deploy`.
+- Cloudflare stops a build after 20 minutes, and making all the map's layers takes nearly that long there. So before merging, run `node tools/fresh.ts && node tools/release/shared.ts` on the version to be merged. It puts the finished layers on the branch `claude/built-tiles`, and the build takes those that it would have made in exactly the same way. It makes the others itself.
 - `SITE_URL` must be set to the site's address in Cloudflare's build variables. Without it, posts that link to the ride show no picture. Change it when the address changes, then build again.
 
 Ten landmarks have a small page of their own, such as `/merlion-park/`. Posts that link there show a picture of the landmark, and the page leads straight on to the ride. The list is in `src/modules/photo/landmarks.ts`. Never rename one, because posts already link to it.

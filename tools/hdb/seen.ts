@@ -54,6 +54,10 @@ export const SEEN: { street: string; blocks?: string[]; scheme: Scheme; podium?:
   { street: 'KLANG LANE', blocks: ['672A', '672B'], scheme: { wall: '#e4d8b6', soft: '#a9ced2', second: '#7db3c2', accent: 'blue' }, design: 'ends' },
   // By Telok Blangah Road, April 2023: white, with dusty pink on some corridors and for the number.
   { street: 'TELOK BLANGAH DR', blocks: ['44', '45'], scheme: { wall: '#e6e7e6', soft: '#e6e7e6', second: '#c79a9e', accent: 'coral' }, design: 'ends' },
+  // Round Farrer Road station, March 2023: white with dusky pink, and white with pale grey across the road.
+  { street: 'QUEEN\'S RD', blocks: ['2', '3', '4'], scheme: { wall: '#e1e3e6', soft: '#c98a98', second: '#b9697b', accent: 'coral' }, design: 'towers' },
+  { street: 'FARRER RD', blocks: ['5', '6'], scheme: { wall: '#e4e6e8', soft: '#c3c9d0', second: '#9aa4ae', accent: 'charcoal' }, design: 'set-back' },
+  { street: 'FARRER RD', blocks: ['6A'], scheme: { wall: '#dddcd5', soft: '#d0cfc8', second: '#c2c1b9', accent: 'charcoal' }, design: 'ends' },
   // Toa Payoh, January to July 2023.
   { street: 'LOR 1 TOA PAYOH', blocks: ['157'], scheme: { wall: '#dfe2e2', soft: '#86a9c4', second: '#4f7fa5', accent: 'blue' }, design: 'towers' },
   { street: 'LOR 1 TOA PAYOH', blocks: ['158', '159', '160', '163', '168', '169', '170'], scheme: { wall: '#dfe1dd', soft: '#5fb5b0', second: '#c3d08a', accent: 'turquoise' }, design: 'ends' },

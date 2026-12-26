@@ -92,6 +92,23 @@ export const STREET_CHANGES: Record<string, Partial<StreetPlan>> = {
   'Raffles Avenue': { trees: { rain: 2, mahogany: 3 }, beds: 0.5, shrubs: 0.9 },
   "Saint Andrew's Road": { trees: { rain: 1 }, spacing: 16 },
   'East Coast Parkway': { trees: { rain: 1 } },
+  // Dense dark green on both sides. The tall hedges and rows are in data/trees/placed.
+  'Cluny Road': { trees: { angsana: 2, seaApple: 3, mahogany: 1 }, narrow: { seaApple: 1 }, spacing: 9, shrubs: 0.15, beds: 0 },
+  // Old broadleaf trees and young slim ones, also on the middle strip. Rows from photos are in placed/napier-road.json.
+  'Napier Road': { trees: { angsana: 2, rain: 1, mahogany: 1 }, narrow: { mahogany: 1 }, spacing: 14, shrubs: 0.15, beds: 0 },
+  // Rows from photos are in placed/holland-road.json.
+  'Holland Road': { trees: { rain: 2, angsana: 2 }, narrow: { angsana: 1 }, spacing: 15, shrubs: 0.2, beds: 0 },
+  // Quiet roads between old gardens, with upright green trees and none in flower. The woods, banks,
+  // palms and bamboo along them are in data/trees/placed.
+  'Nassim Hill': { trees: { angsana: 2, seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
+  'Nassim Road': { trees: { rain: 1, angsana: 2 }, narrow: { seaApple: 1 }, spacing: 13 },
+  'Dalvey Road': { trees: { angsana: 2, mahogany: 1 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
+  'Dalvey Estate': { trees: { angsana: 2, mahogany: 2 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
+  'Peirce Road': { trees: { mahogany: 2, angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
+  'Cluny Hill': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 10, minWidth: 4 },
+  'Tyersall Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
+  'Kheam Hock Road': { trees: { angsana: 2, mahogany: 1 }, narrow: { seaApple: 1 }, spacing: 10, minWidth: 4 },
+  'Lermit Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11, minWidth: 4 },
   // Plain green crowns of about 10 m, none in flower. On Adis Road young trees stand close together.
   'Sophia Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11 },
   'Wilkie Road': { trees: { seaApple: 2, angsana: 1 }, narrow: { seaApple: 1 }, spacing: 10 },
@@ -106,10 +123,30 @@ export interface AreaPlan {
   trees: Mix;
   /** For a named place: plant its nameless lawns like the rest of it, instead of as open lawn. */
   lawnsToo?: boolean;
+  /** How much larger its trees are than the usual ones of their kind. */
+  tall?: number;
+  /** What fills the space under the trees near paths and along the outside, where riders can see it. */
+  undergrowth?: Undergrowth;
 }
 
+export interface Undergrowth {
+  plants: Mix;
+  /** Metres from a path or from the outside that it reaches. */
+  deep: number;
+  /** Metres between plants. */
+  spacing: number;
+  /** How much larger the plants are than the usual ones of their kind. */
+  tall: number;
+}
+
+/** Metres into a wood from where it is thinner, and the share of trees left there. */
+export const DEEP_IN_WOODS = { from: 16, share: 0.07 };
+
 export const AREAS: Record<string, AreaPlan | null> = {
-  wood: { spacing: 6.5, cover: 1, trees: { angsana: 3, seaApple: 4, mahogany: 3, rain: 1 } },
+  wood: {
+    spacing: 6.5, cover: 1, trees: { angsana: 3, seaApple: 4, mahogany: 3, rain: 1 },
+    undergrowth: { plants: { shrub: 14, travellers: 0.4 }, deep: 6, spacing: 2, tall: 2 },
+  },
   park: { spacing: 9, cover: 0.55, trees: { rain: 4, angsana: 2, yellowFlame: 2, trumpet: 2, frangipani: 2, seaApple: 1, travellers: 0.5, mahogany: 1, coconut: 0.5 } },
   lawn: { spacing: 13, cover: 0.3, trees: { angsana: 2, yellowFlame: 2, trumpet: 1, rain: 1, seaApple: 1 } },
   field: { spacing: 16, cover: 0.12, trees: { angsana: 2, rain: 1, seaApple: 1 } },
@@ -120,6 +157,10 @@ export const AREAS: Record<string, AreaPlan | null> = {
   other: { spacing: 15, cover: 0.2, trees: { seaApple: 2, frangipani: 2, trumpet: 1, yellowFlame: 1 } },
 };
 
+const GARDENS: Partial<AreaPlan> = {
+  cover: 0.62, trees: { rain: 5, angsana: 4, mahogany: 3, seaApple: 2, tembusu: 1, yellowFlame: 1, frangipani: 0.5, travellers: 0.5, trumpet: 0.3 },
+};
+
 /** Changes for single parks, by their name on the map. Null keeps one clear. */
 export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   Padang: null,
@@ -127,6 +168,14 @@ export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   'Fort Canning Park': { spacing: 8, cover: 0.8, trees: { rain: 3, angsana: 3, mahogany: 3, seaApple: 2, frangipani: 1 } },
   // Photos show big, wide trees close around it on every side.
   "Saint Andrew's Cathedral": { spacing: 11, cover: 0.8, trees: { rain: 5, angsana: 3, yellowFlame: 1, seaApple: 1 }, lawnsToo: true },
+  // Photos show old, broad green trees round open lawns, and few in flower.
+  'Singapore Botanic Gardens': GARDENS,
+  'Singapore Botanic Gardens Gallop Extension': GARDENS,
+  // Never cleared: trees up to 50 m stand high over a closed roof of leaves, dark and thick with growth below.
+  'Rain Forest': {
+    spacing: 7.5, tall: 1.35, trees: { mahogany: 5, tembusu: 2, angsana: 3, seaApple: 3 },
+    undergrowth: { plants: { shrub: 14, lowFanPalm: 1.5, travellers: 0.7 }, deep: 10, spacing: 2, tall: 2.2 },
+  },
   // As it was before 2024: dark trees around the ponds and the tower, and young ones on open lawn.
   'Toa Payoh Town Park': { spacing: 10, cover: 0.4, trees: { seaApple: 4, angsana: 3, trumpet: 2, yellowFlame: 2, frangipani: 1, rain: 1 }, lawnsToo: true },
   'East Coast Park': { trees: { coconut: 4, rain: 3, angsana: 2, seaApple: 1 } },

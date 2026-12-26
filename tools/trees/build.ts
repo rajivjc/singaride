@@ -10,7 +10,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, TRUNK_STOP } from '../../src/modules/trees/catalogue.ts';
+import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, TRUNK_STOP, YELLOW_NAME } from '../../src/modules/trees/catalogue.ts';
 import { parseTileId, tileId, tileOrigin } from '../../src/world/grid.ts';
 import { TILE_VERSION, packTile, unpackTile, type LayerIndex, type Tile, type TileInput } from '../../src/world/tilefile.ts';
 import { obstacles } from './obstacles.ts';
@@ -61,7 +61,7 @@ for (const id of ground.tiles.filter((t) => within(t, 0))) {
   const { tx, ty } = parseTileId(id);
   const origin = tileOrigin(tx, ty);
   const trees = planter.plants(tx, ty);
-  const plants = [...trees, ...trees.filter((p) => p.paved).map((p) => ({ ...p, kind: 'treePit' as const, scale: 1 }))];
+  const plants = [...trees, ...trees.filter((p) => p.paved).map((p) => ({ ...p, kind: 'treePit' as const, scale: 1, yellow: false }))];
   const path = layer('trees', `${id}.tile`);
   if (!plants.length) {
     await rm(path, { force: true });
@@ -74,11 +74,14 @@ for (const id of ground.tiles.filter((t) => within(t, 0))) {
     const copies = plants.filter((p) => p.kind === kind);
     if (!copies.length) continue;
     totals.set(kind, (totals.get(kind) ?? 0) + copies.length);
-    for (const arching of [false, true]) {
-      const some = copies.filter((p) => (p.arching ?? false) === arching);
-      if (!some.length) continue;
+    const looks = new Map<string, typeof copies>();
+    for (const p of copies) {
+      const model = name + (p.arching ? ARCHING_NAME : '') + (p.yellow ? YELLOW_NAME : '');
+      looks.set(model, [...(looks.get(model) ?? []), p]);
+    }
+    for (const [model, some] of [...looks].sort(([a], [b]) => a.length - b.length)) {
       tile.instances!.push({
-        model: arching ? name + ARCHING_NAME : name,
+        model,
         transform: { values: some.flatMap((p) => [p.x - origin.x, p.y, p.z - origin.z, p.yaw, p.scale]), type: 'i16', scale: 1 / 64 },
       });
     }

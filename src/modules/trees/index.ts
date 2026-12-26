@@ -1,7 +1,7 @@
 import { DirectionalLight, type Object3D } from 'three';
 import type { AppModule } from '../../core/module.ts';
 import { tileId } from '../../world/grid.ts';
-import { ARCHING_NAME, KINDS } from './catalogue.ts';
+import { KIND_IDS, modelNames } from './catalogue.ts';
 import { Forest } from './forest.ts';
 import { createPlantMaterial, type PlantMaterial } from './material.ts';
 import { growModels } from './species.ts';
@@ -36,9 +36,7 @@ export default {
     suit();
     // The forest draws these itself, to use simpler models far away and one draw
     // for each. An empty model keeps the app from drawing them a second time.
-    for (const { name } of Object.values(KINDS)) {
-      for (const model of [name, name + ARCHING_NAME]) models.register(model, { parts: [] });
-    }
+    for (const model of KIND_IDS.flatMap(modelNames)) models.register(model, { parts: [] });
     events.on('tile-loaded', (tile) => {
       if (tile.layer === LAYER) trees.add(tileId(tile.tx, tile.ty), tile);
     });

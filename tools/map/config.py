@@ -32,9 +32,11 @@ AREAS = {
     "novena": (110, 128, 112, 132),
     # From the Singapore River to Bukit Merah and the edge of Queenstown.
     "tiong-bahru": (105, 112, 112, 119),
+    # The Botanic Gardens and the roads round them, over to Orchard and Novena.
+    "botanic-gardens": (98, 124, 109, 133),
 }
 # The ones with HDB estates, where estates.py lays the ground between blocks.
-TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru"}
+TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru", "botanic-gardens"}
 # Of those, the ones where flats stand among shophouses, malls and houses. Only the ground round flats is lawn.
 MIXED = TOWNS - {"toa-payoh"}
 

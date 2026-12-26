@@ -138,18 +138,58 @@ function egg(r: Random, count: number, radius: number, low: number, high: number
   return clumps;
 }
 
-interface PalmShape {
-  bark: string;
-  height: number;
-  /** Trunk radius at the ground, middle and top. */
-  girth: [number, number, number];
-  lean: number;
+interface FrondStyle {
   fronds: number;
   length: number;
   width: number;
   /** How far tips hang below the crown, as a share of the length. */
   hang: number;
   colour: string;
+  /** 'fan' for round leaves on stalks. */
+  sprite?: 'palm' | 'fan';
+  /** From a frond that stands up in the middle to the lowest one. 1 brings that level. */
+  open?: number;
+  /** Fronds from far off. */
+  few?: number;
+  /** Fewer bends in each, for clumps that have very many. */
+  plain?: boolean;
+  /** How much wider they are from far off, to make up for those left out. */
+  fill?: number;
+}
+
+/** The leaves on top of one palm stem. `last` means that the next model doesn't have this stem. */
+function fronds(b: PlantBuilder, r: Random, detail: Detail, heart: Vector3, s: FrondStyle, last = false): void {
+  const levels = thinned(s.fronds, Math.ceil(s.fronds * 0.7), s.few ?? 7);
+  const colour = new Color(s.colour);
+  const sprite = s.sprite ?? 'palm';
+  for (let i = 0; i < s.fronds; i++) {
+    // Young fronds stand up in the middle and old ones hang at the outside.
+    const age = (i + 0.5) / s.fronds;
+    const a = i * 2.39996 + r() * 0.3;
+    const rise = 0.95 - age * (s.open ?? 1);
+    const l = s.length * (0.85 + r() * 0.25) * (0.8 + 0.2 * Math.sin(age * Math.PI));
+    const flat = Math.sqrt(1 - Math.min(0.95, Math.abs(rise)) ** 2);
+    if (!levels[detail]!.includes(i)) continue;
+    const curve = (segments: number): Vector3[] => Array.from({ length: segments + 1 }, (_, k) => {
+      const t = k / segments;
+      const outwards = l * flat * t * (1 - 0.12 * t);
+      const y = l * (rise * t - s.hang * (0.45 + age * 0.55) * t * t);
+      return heart.clone().add(v(Math.cos(a) * outwards, y, Math.sin(a) * outwards));
+    });
+    const [segments, less] = (s.plain ? [[3, 2], [2, 1], [1]] : [[6, 3], [3, 2], [2]])[detail]! as [number, number?];
+    const path = curve(segments);
+    const wide = (level: number): number => s.width * (level === 2 ? s.fill ?? 1.35 : 1);
+    const next = less && (!last && levels[detail + 1]!.includes(i) ? coarser(curve(less), [wide(detail + 1), wide(detail + 1)], path.length) : furl(path));
+    b.frond(path, wide(detail), sprite, colour, 1.15 - age * 0.35, 0.16, undefined, next || undefined);
+  }
+}
+
+interface PalmShape extends FrondStyle {
+  bark: string;
+  height: number;
+  /** Trunk radius at the ground, middle and top. */
+  girth: [number, number, number];
+  lean: number;
   /** Smooth green sleeve under the crown. */
   shaft?: number;
 }
@@ -171,27 +211,54 @@ const palm = (s: PalmShape): Grow => (b, r, detail) => {
     heart.y += s.shaft;
     b.limb([top, top.clone().lerp(heart, 0.5), heart], [high * 1.15, high * 0.95, high * 0.5], SIDES[detail], new Color('#7fa052'), 0.9);
   }
-  const levels = thinned(s.fronds, Math.ceil(s.fronds * 0.7), 7);
-  const colour = new Color(s.colour);
-  for (let i = 0; i < s.fronds; i++) {
-    // Young fronds stand up in the middle and old ones hang at the outside.
-    const age = (i + 0.5) / s.fronds;
-    const a = i * 2.39996 + r() * 0.3;
-    const rise = 0.95 - age * 1.0;
-    const l = s.length * (0.85 + r() * 0.25) * (0.8 + 0.2 * Math.sin(age * Math.PI));
-    const flat = Math.sqrt(1 - Math.min(0.95, Math.abs(rise)) ** 2);
-    if (!levels[detail]!.includes(i)) continue;
-    const curve = (segments: number): Vector3[] => Array.from({ length: segments + 1 }, (_, k) => {
-      const t = k / segments;
-      const outwards = l * flat * t * (1 - 0.12 * t);
-      const y = l * (rise * t - s.hang * (0.45 + age * 0.55) * t * t);
-      return heart.clone().add(v(Math.cos(a) * outwards, y, Math.sin(a) * outwards));
-    });
-    const [segments, less] = [[6, 3], [3, 2], [2]][detail]! as [number, number?];
-    const path = curve(segments);
-    const wide = (level: number): number => s.width * (level === 2 ? 1.35 : 1);
-    const next = less && (levels[detail + 1]!.includes(i) ? coarser(curve(less), [wide(detail + 1), wide(detail + 1)], path.length) : furl(path));
-    b.frond(path, wide(detail), 'palm', colour, 1.15 - age * 0.35, 0.16, undefined, next || undefined);
+  fronds(b, r, detail, heart, s);
+};
+
+/** Some of the stems of a clump, which share their looks. */
+interface Stems extends FrondStyle {
+  count: number;
+  /** How many are left in the two simpler models. */
+  left: [number, number];
+  /** Heights of the lowest and highest, up to the leaves. */
+  height: [number, number];
+  /** Radius of the ground they come up from, and how far out each has leant at its top. */
+  foot: number;
+  lean: number;
+  girth: number;
+  bark: string;
+  /** Length and colour of the sleeve under the leaves. */
+  shaft: number;
+  sleeve: string;
+}
+
+/** Many slim palms from one root. */
+const clump = (...groups: Stems[]): Grow => (b, r, detail) => {
+  for (const s of groups) {
+    const levels = thinned(s.count, ...s.left);
+    const [bark, sleeve] = [new Color(s.bark), new Color(s.sleeve)];
+    for (let i = 0; i < s.count; i++) {
+      // Its own numbers, so that a stem doesn't depend on which others there are.
+      const own = random(Math.floor(r() * 2 ** 31));
+      if (!levels[detail]!.includes(i)) continue;
+      const last = detail < 2 && !levels[detail + 1]!.includes(i);
+      const a = i * 2.39996 + own() * 0.5;
+      const out = Math.sqrt((i + 0.5) / s.count);
+      const [x, z] = [Math.cos(a) * out, Math.sin(a) * out];
+      // The outer ones are lower.
+      const high = s.height[1] - (s.height[1] - s.height[0]) * (0.75 * out + 0.25 * own());
+      const base = v(x * s.foot, -0.2, z * s.foot);
+      const neck = v(x * (s.foot + s.lean), high, z * (s.foot + s.lean));
+      const heart = neck.clone().addScaledVector(neck.clone().sub(base).normalize(), s.shaft);
+      const sides = [5, 4, 3][detail]!;
+      const stem = [base, base.clone().lerp(neck, 0.5).add(v(-x * s.lean * 0.2, 0, -z * s.lean * 0.2)), neck];
+      const same = (points: Vector3[], size: number[]): Next => (last ? wither(points) : { points, size });
+      const girth = [s.girth * 1.15, s.girth, s.girth * 0.9];
+      b.limb(stem, girth, sides, bark, 0.9, same(stem, girth));
+      const sheath = [neck, neck.clone().lerp(heart, 0.4), heart];
+      const round = [s.girth * 1.1, s.girth * 1.35, s.girth * 0.5];
+      b.limb(sheath, round, sides, sleeve, 1, same(sheath, round));
+      fronds(b, own, detail, heart, s, last);
+    }
   }
 };
 
@@ -226,6 +293,33 @@ const willow: Grow = (b, r, detail) => {
     const next = fewer && (levels[detail + 1]!.includes(i) ? coarser(curve(fewer), [width[detail + 1]!, width[detail + 1]!], path.length) : furl(path));
     b.frond(path, width[detail]!, 'palm', colour, shade, 0.1, v(Math.cos(a), 0.2, Math.sin(a)), next || undefined);
   }
+};
+
+/** Many thin stems from one root, close together at the ground, that arch outwards and carry their leaves in the upper half. */
+const bamboo: Grow = (b, r, detail) => {
+  const green = new Color('#747f42');
+  const count = 22;
+  const levels = thinned(count, 13, 7);
+  for (let i = 0; i < count; i++) {
+    const own = random(Math.floor(r() * 2 ** 31));
+    if (!levels[detail]!.includes(i)) continue;
+    const a = i * 2.39996 + own() * 0.6;
+    const out = Math.sqrt((i + 0.5) / count);
+    const [x, z] = [Math.cos(a) * out, Math.sin(a) * out];
+    const high = 8.2 - 1.6 * out - own() * 0.8;
+    const curve = (steps: number): Vector3[] => bend(v(x * 0.75, -0.2, z * 0.75), v(x * 2.3, high, z * 2.3), v(x * 0.12, 1, z * 0.12).normalize(), steps);
+    const girth = (points: number, level: number): number[] => taper(level === 2 ? 0.06 : 0.045, 0.012, points);
+    const [steps, fewer] = [[4, 2], [2, 2], [2]][detail]! as [number, number?];
+    const path = curve(steps);
+    const last = detail < 2 && !levels[detail + 1]!.includes(i);
+    const next = last ? wither(path) : fewer && coarser(curve(fewer), girth(fewer + 1, detail + 1), path.length);
+    b.limb(path, girth(path.length, detail), detail === 0 ? 4 : 3, green, 0.75 + own() * 0.35, next || undefined);
+  }
+  addCrown(b, r, [
+    ...spread(r, 11, 3.3, [1.05, 1.5], (d) => 7.1 - 1.7 * d ** 2),
+    ...spread(r, 7, 2.3, [0.9, 1.3], (d) => 4.6 - 0.9 * d),
+    ...spread(r, 3, 1.4, [0.7, 0.8], () => 2.8),
+  ], { sprite: 'feather', colour: '#a8c27a', leaf: 0.42, cards: 470, droop: 0.9 }, detail);
 };
 
 const fan: Grow = (b, r, detail) => {
@@ -273,6 +367,12 @@ const BED = { long: 1, deep: 0.45 };
 const hedge: Grow = (b, r, detail) => {
   const clumps = [-0.78, -0.47, -0.16, 0.16, 0.47, 0.78].map((x, i) => ({ at: v(x, 0.44, i % 2 ? 0.05 : -0.05), radius: 0.37, height: 0.42 }));
   addCrown(b, r, clumps, { sprite: 'broad', colour: '#b4d488', leaf: 0.21, cards: 120 }, detail);
+};
+
+const tallHedge: Grow = (b, r, detail) => {
+  const clumps = [0.42, 1.08, 1.74, 2.4].flatMap((y, k) =>
+    [-0.68, 0, 0.68].map((x, i) => ({ at: v(x + (k % 2 ? 0.1 : -0.1), y, (i + k) % 2 ? 0.05 : -0.05), radius: 0.6, height: 0.72 })));
+  addCrown(b, r, clumps, { sprite: 'broad', colour: '#93b978', leaf: 0.34, cards: 250 }, detail);
 };
 
 const doubleHedge: Grow = (b, r, detail) => {
@@ -351,11 +451,41 @@ const GROW: Record<KindId, Grow> = {
     bark: '#94866f', height: 9, girth: [0.24, 0.15, 0.13], lean: 1.6, fronds: 22, length: 4.3, width: 1.35, hang: 0.95,
     colour: '#e6efb0',
   }),
+  datePalm: palm({
+    bark: '#8f7650', height: 4.2, girth: [0.27, 0.25, 0.3], lean: 0, fronds: 40, length: 3, width: 0.95, hang: 0.5,
+    colour: '#d6dfc6', open: 1.2, few: 13,
+  }),
   travellers: fan,
+  bamboo,
+  fanPalm: palm({
+    bark: '#8d8475', height: 9.6, girth: [0.21, 0.15, 0.14], lean: 0.3, fronds: 34, length: 2.1, width: 1.75, hang: 0.4,
+    colour: '#cfe3a8', sprite: 'fan', open: 1.75, few: 13,
+  }),
+  lowFanPalm: palm({
+    bark: '#6f614e', height: 1.5, girth: [0.2, 0.19, 0.07], lean: 0, fronds: 18, length: 2.65, width: 1.65, hang: 0.4,
+    colour: '#d9ecb0', sprite: 'fan', open: 1.45, few: 11,
+  }),
+  waxPalm: clump({
+    count: 14, left: [9, 6], height: [1.2, 4.1], foot: 0.6, lean: 0.5, girth: 0.042, bark: '#87906a', shaft: 1.15, sleeve: '#ee3218',
+    fronds: 7, few: 4, length: 1.9, width: 0.66, hang: 0.5, colour: '#d6eda2', open: 0.45, plain: true, fill: 1.8,
+  }),
+  palmClump: clump({
+    count: 7, left: [6, 5], height: [8.5, 13], foot: 1, lean: 1.5, girth: 0.085, bark: '#a9a48f', shaft: 0.9, sleeve: '#93ad63',
+    fronds: 11, few: 6, length: 2.6, width: 1.3, hang: 0.75, colour: '#c0dc9a', plain: true,
+  }, {
+    count: 26, left: [17, 11], height: [0.3, 8], foot: 2.3, lean: 0.5, girth: 0.07, bark: '#6f7354', shaft: 0.5, sleeve: '#7f9a54',
+    fronds: 9, few: 5, length: 2.7, width: 1.6, hang: 0.95, colour: '#a9c98a', plain: true, fill: 2,
+  }),
+  tembusu: tree({
+    bark: '#6a5d50', girth: 0.78, fork: 2.6, limbs: 7,
+    clumps: (r) => egg(r, 30, 7.2, 7.5, 23, 0.4, [2.3, 1.8]),
+    crown: { sprite: 'broad', colour: '#d3e6a4', leaf: 0.78, cards: 900 },
+  }),
   shrub: bush({ sprite: 'broad', colour: '#cfe6a2', leaf: 0.27, cards: 90 }),
   bougainvillea: bush({ sprite: 'broad', colour: '#cbe3a5', leaf: 0.27, cards: 90, bloom: { sprite: 'pink', share: 0.75, colour: '#f59adf' } }),
   kerbBed,
   hedge,
+  tallHedge,
   doubleHedge,
   deepBed,
   treePit,
@@ -378,7 +508,7 @@ export function growModels(id: KindId): BufferGeometry[] {
 /** Share of a crown's width that its shadow has, since light gets between the leaves and fronds at the edge. */
 const SOLID = 0.9;
 const SOLID_PALM = 0.7;
-const PALMS = new Set<KindId>(['royalPalm', 'coconut', 'travellers']);
+const PALMS = new Set<KindId>(['royalPalm', 'coconut', 'datePalm', 'travellers', 'fanPalm', 'lowFanPalm', 'waxPalm', 'palmClump']);
 
 /**
  * A plain crown on a stem, as wide and high as `model`. The widest shadow map has

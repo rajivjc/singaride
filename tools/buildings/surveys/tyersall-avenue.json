@@ -1,0 +1,419 @@
+{
+  "street": "Tyersall Avenue",
+  "notes": [
+    "A narrow road through the forest of the Gardens. West side: a wide pale concrete path, then a low concrete wall with a green railing on it, and forest above.",
+    "East side: black and white kerbs with forest behind. Towards Holland Road a clipped hedge stands right behind the kerb.",
+    "A curved footbridge of the Gardens crosses high above, near 1.3110, 103.8126."
+  ],
+  "buildings": {
+    "ef93ecb8": {
+      "name": "White and grey house",
+      "front": "A house in white over grey boards under a dark roof, in tall trees behind a long white wall with a red-brown gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3047/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3045/track-info"
+      ],
+      "height": 9.0,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#4d4a48"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcdcd8",
+          "trim": "#4c4a48",
+          "glass": "#3c4246",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.6
+              },
+              "wall": "#6f7378"
+            },
+            {
+              "height": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.3,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "0bfa7a2b": {
+      "name": "Plant building",
+      "front": "A low building with a white roof slab and white columns. Between them are screens of brown louvres, and creepers grow on the corners.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3037/track-info",
+        "2023-03 https://kartaview.org/details/8329913/2990/track-info"
+      ],
+      "height": 6.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "wall": "#b79a7c",
+          "trim": "#a3876b",
+          "glass": "#4a4038",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.3,
+            "colour": "#d9d9d3"
+          },
+          "floors": [
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#d9d9d3"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9d9d3"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312114,
+              103.81244
+            ],
+            [
+              1.312185,
+              103.812427
+            ],
+            [
+              1.312292,
+              103.812407
+            ],
+            [
+              1.312377,
+              103.812392
+            ],
+            [
+              1.312394,
+              103.812388
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#8a7f70"
+        }
+      ]
+    },
+    "fbd8abcd": {
+      "name": "Plant building",
+      "front": "A low building with a white roof slab and white columns. Between them are screens of brown louvres, and creepers grow on the corners.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3037/track-info",
+        "2023-03 https://kartaview.org/details/8329913/2990/track-info"
+      ],
+      "height": 6.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "wall": "#b79a7c",
+          "trim": "#a3876b",
+          "glass": "#4a4038",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.3,
+            "colour": "#d9d9d3"
+          },
+          "floors": [
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#d9d9d3"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9d9d3"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.309666,
+              103.812817
+            ],
+            [
+              1.309732,
+              103.812778
+            ],
+            [
+              1.309835,
+              103.812728
+            ],
+            [
+              1.309943,
+              103.812683
+            ],
+            [
+              1.310052,
+              103.812649
+            ],
+            [
+              1.310163,
+              103.812627
+            ],
+            [
+              1.310272,
+              103.812612
+            ],
+            [
+              1.310326,
+              103.812606
+            ]
+          ],
+          "high": 2,
+          "low": 1,
+          "colour": "#b9b6ac",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.310376,
+              103.8126
+            ],
+            [
+              1.31038,
+              103.812599
+            ],
+            [
+              1.310488,
+              103.812582
+            ],
+            [
+              1.310595,
+              103.812568
+            ],
+            [
+              1.310703,
+              103.812555
+            ],
+            [
+              1.31081,
+              103.812541
+            ],
+            [
+              1.310918,
+              103.812524
+            ],
+            [
+              1.311025,
+              103.812506
+            ],
+            [
+              1.311112,
+              103.812487
+            ],
+            [
+              1.31113,
+              103.812483
+            ]
+          ],
+          "high": 2,
+          "low": 1,
+          "colour": "#b9b6ac",
+          "metal": "#2c7a4c"
+        }
+      ]
+    },
+    "581a607d": {
+      "name": "Plant building",
+      "front": "A low building with a white roof slab and white columns. Between them are screens of brown louvres, and creepers grow on the corners.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3037/track-info",
+        "2023-03 https://kartaview.org/details/8329913/2990/track-info"
+      ],
+      "height": 6.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "wall": "#b79a7c",
+          "trim": "#a3876b",
+          "glass": "#4a4038",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.3,
+            "colour": "#d9d9d3"
+          },
+          "floors": [
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#d9d9d3"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9d9d3"
+        }
+      }
+    },
+    "32029c5c": {
+      "name": "Plant building",
+      "front": "A low building with a white roof slab and white columns. Between them are screens of brown louvres, and creepers grow on the corners.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3037/track-info",
+        "2023-03 https://kartaview.org/details/8329913/2990/track-info"
+      ],
+      "height": 6.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "wall": "#b79a7c",
+          "trim": "#a3876b",
+          "glass": "#4a4038",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.3,
+            "colour": "#d9d9d3"
+          },
+          "floors": [
+            {
+              "height": 0.8,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.9,
+          "colour": "#d9d9d3"
+        },
+        "cornice": {
+          "out": 0.5,
+          "high": 0.3,
+          "colour": "#d9d9d3"
+        }
+      }
+    }
+  }
+}

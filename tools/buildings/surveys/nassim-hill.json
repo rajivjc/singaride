@@ -1,0 +1,2678 @@
+{
+  "street": "Nassim Hill",
+  "notes": [
+    "A short road that curves down from Nassim Road to Tanglin Road.",
+    "The upper end has jungle behind a wire fence on one side and white flats behind a pierced brick wall on the other. Lower down come long fences of slanted grey slats, flats behind slate walls and hedges, and green banks above rubble stone."
+  ],
+  "buildings": {
+    "8548e2d6": {
+      "name": "White flats with small balconies",
+      "front": "White flats of ten storeys. Small balconies with red-brown sides lie between pairs of dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3116/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3114/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3111/track-info"
+      ],
+      "height": 31.9,
+      "floors": 10,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#b06a55",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.8
+              },
+              "times": 8
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#dcdedc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#dcdedc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308338,
+              103.820421
+            ],
+            [
+              1.308285,
+              103.820427
+            ],
+            [
+              1.308234,
+              103.820425
+            ],
+            [
+              1.308183,
+              103.82042
+            ],
+            [
+              1.308147,
+              103.820414
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#a5553f"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.308112,
+              103.820402
+            ],
+            [
+              1.308041,
+              103.820389
+            ],
+            [
+              1.307978,
+              103.820388
+            ],
+            [
+              1.307921,
+              103.820397
+            ],
+            [
+              1.307904,
+              103.820404
+            ]
+          ],
+          "high": 1.5
+        }
+      ]
+    },
+    "bb133d2a": {
+      "name": "White flats at the back",
+      "front": "A second block of the same white flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info"
+      ],
+      "height": 28.8,
+      "floors": 9,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#b06a55",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.8
+              },
+              "times": 8
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#dcdedc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#dcdedc"
+        }
+      }
+    },
+    "92d3507c": {
+      "name": "Low wing of the white flats",
+      "front": "A low white wing between the blocks.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3114/track-info"
+      ],
+      "height": 3.9,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.6,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "3e8a6859": {
+      "name": "White hut at the corner",
+      "front": "A low white building with small dark windows, red-leaved plants and a wall of pierced orange brick.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#d5d7d5",
+          "glass": "#3a3f42",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1,
+                "sill": 1.2
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d7d5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d5d7d5"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308615,
+              103.820258
+            ],
+            [
+              1.308572,
+              103.820292
+            ],
+            [
+              1.308532,
+              103.820326
+            ],
+            [
+              1.308489,
+              103.820356
+            ],
+            [
+              1.308481,
+              103.820361
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#a5553f"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308438,
+              103.820387
+            ],
+            [
+              1.308403,
+              103.820404
+            ],
+            [
+              1.308367,
+              103.820419
+            ],
+            [
+              1.308379,
+              103.820416
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#a5553f"
+        }
+      ]
+    },
+    "b86e2b84": {
+      "name": "Small shelter",
+      "front": "A small white shelter beside the flats.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#d5d7d5",
+          "glass": "#3a3f42",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d7d5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d5d7d5"
+        }
+      }
+    },
+    "1f2412f7": {
+      "name": "Small shelter",
+      "front": "A small white shelter beside the flats.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#d5d7d5",
+          "glass": "#3a3f42",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d7d5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d5d7d5"
+        }
+      }
+    },
+    "edc163d9": {
+      "name": "Small shelter",
+      "front": "A small white shelter beside the flats.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#d5d7d5",
+          "glass": "#3a3f42",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d7d5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d5d7d5"
+        }
+      }
+    },
+    "1a9ff5db": {
+      "name": "House behind the jungle",
+      "front": "A house on the far side of thick jungle. A green wire fence on a low mossy wall runs along the road.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info",
+        "2023-03 https://kartaview.org/details/8329913/3842/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3116/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3111/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3108/track-info"
+      ],
+      "height": 13.2,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedbd1",
+          "trim": "#c4bfb2",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "times": 2
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.308143,
+              103.82054
+            ],
+            [
+              1.308092,
+              103.820531
+            ],
+            [
+              1.308048,
+              103.82053
+            ],
+            [
+              1.308002,
+              103.820535
+            ],
+            [
+              1.307954,
+              103.820548
+            ],
+            [
+              1.307907,
+              103.820563
+            ],
+            [
+              1.307861,
+              103.820582
+            ],
+            [
+              1.307814,
+              103.8206
+            ],
+            [
+              1.307764,
+              103.820622
+            ],
+            [
+              1.307715,
+              103.820645
+            ],
+            [
+              1.307667,
+              103.820668
+            ],
+            [
+              1.307619,
+              103.820692
+            ],
+            [
+              1.307572,
+              103.820716
+            ],
+            [
+              1.307525,
+              103.820739
+            ],
+            [
+              1.307482,
+              103.820765
+            ],
+            [
+              1.307441,
+              103.820793
+            ],
+            [
+              1.307398,
+              103.820826
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.4,
+          "colour": "#7a7468",
+          "metal": "#2f6f5a"
+        }
+      ]
+    },
+    "eed618cb": {
+      "name": "Villa in a garden",
+      "front": "A villa behind trees and garden walls.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3839/track-info"
+      ],
+      "height": 8.3,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedbd1",
+          "trim": "#c4bfb2",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "61030565": {
+      "name": "Low roof of the flats",
+      "front": "A low white wall and roof at the back of the flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3101/track-info"
+      ],
+      "height": 4.0,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "5f5c9d90": {
+      "name": "Low roof of the flats",
+      "front": "A low white wall and roof at the back of the flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3101/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3098/track-info"
+      ],
+      "height": 4.0,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "08361d8f": {
+      "name": "Low roof of the flats",
+      "front": "A low white wall and roof at the back of the flats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3098/track-info"
+      ],
+      "height": 4.0,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "548cee56": {
+      "name": "Terrace of the flats",
+      "front": "A white terrace at the back of the tall flats, behind a wall of climbers three metres high.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3098/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3080/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3078/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.307459,
+              103.820612
+            ],
+            [
+              1.307406,
+              103.82064
+            ],
+            [
+              1.307358,
+              103.820671
+            ],
+            [
+              1.307312,
+              103.820706
+            ],
+            [
+              1.307265,
+              103.820742
+            ],
+            [
+              1.307217,
+              103.820788
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#e3e4e2"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307209,
+              103.820827
+            ],
+            [
+              1.307175,
+              103.82087
+            ],
+            [
+              1.30714,
+              103.820913
+            ],
+            [
+              1.307107,
+              103.820958
+            ],
+            [
+              1.307075,
+              103.821005
+            ],
+            [
+              1.307046,
+              103.821053
+            ],
+            [
+              1.307019,
+              103.8211
+            ],
+            [
+              1.306992,
+              103.821148
+            ]
+          ],
+          "high": 3
+        }
+      ]
+    },
+    "4a60064f": {
+      "name": "Side gate of the flats",
+      "front": "A pale side gate between the climbers and the drive.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3078/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3076/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfd0ce",
+          "trim": "#8d9192",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#8d9192"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#8d9192"
+        }
+      }
+    },
+    "e2324517": {
+      "name": "White flats behind the slope",
+      "front": "Low white flats seen between dense dark trees on a bank.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3098/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3080/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3078/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3076/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3074/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3072/track-info"
+      ],
+      "height": 10.3,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e7e4",
+          "trim": "#cfd1cf",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "times": 2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "575542d3": {
+      "name": "Grey ribbed building",
+      "front": "A plain building in grey ribbed metal beside a wall of pale concrete.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3070/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3068/track-info"
+      ],
+      "height": 6.0,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8f9394",
+          "trim": "#777b7c",
+          "glass": "#5a6266",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#777b7c"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#777b7c"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306817,
+              103.821401
+            ],
+            [
+              1.306791,
+              103.821447
+            ],
+            [
+              1.306765,
+              103.821493
+            ],
+            [
+              1.306738,
+              103.821537
+            ]
+          ],
+          "high": 3,
+          "colour": "#c3bfb6"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306615,
+              103.82177
+            ],
+            [
+              1.306608,
+              103.821779
+            ],
+            [
+              1.306565,
+              103.821819
+            ]
+          ],
+          "high": 2,
+          "colour": "#a9acad"
+        }
+      ]
+    },
+    "c2c0dad9": {
+      "name": "Flats behind slate walls",
+      "front": "Long off-white flats of four storeys with recessed balconies and square dark windows. A low wall of dark grey slate runs above a grass slope.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3070/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3068/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3066/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3064/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3062/track-info"
+      ],
+      "height": 13.5,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e0d5",
+          "trim": "#d2cdc0",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.7
+              },
+              "times": 3
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d2cdc0"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d2cdc0"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306791,
+              103.821838
+            ],
+            [
+              1.306766,
+              103.821883
+            ],
+            [
+              1.306741,
+              103.821931
+            ],
+            [
+              1.306716,
+              103.821979
+            ],
+            [
+              1.30669,
+              103.822027
+            ],
+            [
+              1.306663,
+              103.822076
+            ],
+            [
+              1.306653,
+              103.822103
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#55585b"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306648,
+              103.822151
+            ],
+            [
+              1.306654,
+              103.822181
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#55585b"
+        }
+      ]
+    },
+    "b2dea55c": {
+      "name": "Gate of the flats",
+      "front": "A small pale hut by the ramp.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3072/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3070/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9d6cc",
+          "trim": "#c4c0b4",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c4c0b4"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#c4c0b4"
+        }
+      }
+    },
+    "f180354a": {
+      "name": "End block of the flats",
+      "front": "An off-white block of five storeys behind the slate wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3066/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3064/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3062/track-info"
+      ],
+      "height": 16.7,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e0d5",
+          "trim": "#d2cdc0",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 0.7
+              },
+              "times": 4
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d2cdc0"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d2cdc0"
+        }
+      }
+    },
+    "69080008": {
+      "name": "Second end block",
+      "front": "An off-white block of five storeys with deep balconies, with fan palms and ferns before the slate wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3062/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3060/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3057/track-info"
+      ],
+      "height": 16.7,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e0d5",
+          "trim": "#d2cdc0",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 0.7
+              },
+              "times": 4
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d2cdc0"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#d2cdc0"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306526,
+              103.82238
+            ],
+            [
+              1.306468,
+              103.822408
+            ],
+            [
+              1.306463,
+              103.822413
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#55585b"
+        }
+      ]
+    },
+    "4a5551c3": {
+      "name": "Bin house",
+      "front": "A small dark hut.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3057/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#4a4440",
+          "trim": "#3a3633",
+          "glass": "#3a3f42",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#3a3633"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#3a3633"
+        }
+      }
+    },
+    "fc27dc92": {
+      "name": "White gabled terrace",
+      "front": "White houses with steep gables and tall windows, high above planted terraces with dark timber.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3057/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3054/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3052/track-info"
+      ],
+      "height": 19.4,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "banners": false,
+        "roofColour": "#8a9094"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e8",
+          "trim": "#8f999d",
+          "glass": "#4a6a7a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "times": 3
+            }
+          ]
+        }
+      ]
+    },
+    "c4f5f5e4": {
+      "name": "Dark entrance roof",
+      "front": "A wide, flat, dark brown roof over the drive, with pale stone at its left and timber strips below hanging plants.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3057/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3054/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3052/track-info"
+      ],
+      "height": 4.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#4a3a34",
+          "trim": "#3a2d29",
+          "glass": "#33393d",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#4f3a33"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#4f3a33"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306206,
+              103.822692
+            ],
+            [
+              1.306198,
+              103.822729
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#5a5048"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306148,
+              103.822819
+            ],
+            [
+              1.306132,
+              103.822843
+            ],
+            [
+              1.306098,
+              103.822887
+            ],
+            [
+              1.306063,
+              103.822928
+            ],
+            [
+              1.306023,
+              103.822965
+            ],
+            [
+              1.306018,
+              103.822969
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#5a5048"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306211,
+              103.822695
+            ],
+            [
+              1.306205,
+              103.822723
+            ]
+          ],
+          "high": 2.5
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306167,
+              103.822798
+            ],
+            [
+              1.306167,
+              103.822799
+            ],
+            [
+              1.306136,
+              103.822846
+            ],
+            [
+              1.306102,
+              103.82289
+            ],
+            [
+              1.306067,
+              103.822931
+            ],
+            [
+              1.306028,
+              103.822968
+            ],
+            [
+              1.305999,
+              103.822993
+            ]
+          ],
+          "high": 2.5
+        }
+      ]
+    },
+    "02a1384d": {
+      "name": "Pale flats among trees",
+      "front": "Pale flats of five storeys behind tall trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3052/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3049/track-info"
+      ],
+      "height": 16.4,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2ddd3",
+          "trim": "#cfc9bd",
+          "glass": "#46525a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.8
+              },
+              "times": 4
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfc9bd"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfc9bd"
+        }
+      }
+    },
+    "c72b7361": {
+      "name": "Gatehouse",
+      "front": "A plain pale grey gatehouse with a round flat roof, beside a drive with grey gates. A long fence of slanted grey slats on a low white wall runs up the road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3057/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3054/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3049/track-info"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d5d9db",
+          "trim": "#bfc4c6",
+          "glass": "#5a666c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#bfc4c6"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#bfc4c6"
+        }
+      },
+      "edge": [
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.306547,
+              103.82195
+            ],
+            [
+              1.306521,
+              103.821997
+            ],
+            [
+              1.306495,
+              103.822042
+            ],
+            [
+              1.306467,
+              103.822087
+            ],
+            [
+              1.306438,
+              103.822133
+            ],
+            [
+              1.306409,
+              103.822178
+            ],
+            [
+              1.306379,
+              103.822223
+            ],
+            [
+              1.306347,
+              103.822266
+            ],
+            [
+              1.306315,
+              103.822309
+            ],
+            [
+              1.306282,
+              103.822353
+            ],
+            [
+              1.306275,
+              103.822369
+            ]
+          ],
+          "high": 2.1,
+          "low": 0.5,
+          "colour": "#e6e8e8",
+          "metal": "#a9aeb2"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.306234,
+              103.822447
+            ],
+            [
+              1.306213,
+              103.822477
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#d5d9db"
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.306192,
+              103.822507
+            ],
+            [
+              1.306157,
+              103.822548
+            ],
+            [
+              1.306128,
+              103.822594
+            ],
+            [
+              1.306099,
+              103.82264
+            ],
+            [
+              1.306068,
+              103.822682
+            ],
+            [
+              1.306033,
+              103.822722
+            ],
+            [
+              1.305998,
+              103.822761
+            ],
+            [
+              1.305984,
+              103.822795
+            ]
+          ],
+          "high": 2.2,
+          "low": 0.5,
+          "colour": "#e6e8e8",
+          "metal": "#a9aeb2"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30596,
+              103.822824
+            ],
+            [
+              1.305927,
+              103.822866
+            ],
+            [
+              1.305889,
+              103.822905
+            ],
+            [
+              1.305857,
+              103.822937
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#dadde0"
+        }
+      ]
+    },
+    "7983c7bc": {
+      "name": "White flats at the stone gate",
+      "front": "White flats of six storeys with grey-framed windows above a beige stone gate and a planted bank.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3049/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3046/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3044/track-info"
+      ],
+      "height": 19.5,
+      "floors": 6,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e7e6",
+          "trim": "#a9b0b3",
+          "glass": "#4f626c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.4,
+                "sill": 0.8
+              },
+              "times": 5
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#a9b0b3"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#a9b0b3"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.305944,
+              103.823062
+            ],
+            [
+              1.305909,
+              103.823104
+            ],
+            [
+              1.30588,
+              103.823128
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#cfc3ad"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305807,
+              103.823253
+            ],
+            [
+              1.305775,
+              103.823298
+            ],
+            [
+              1.305743,
+              103.823341
+            ],
+            [
+              1.305735,
+              103.823355
+            ]
+          ],
+          "high": 2.8
+        }
+      ]
+    },
+    "af164a14": {
+      "name": "Stone gate",
+      "front": "A tall square gateway of beige stone with white gates.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3046/track-info"
+      ],
+      "height": 5.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d5cbb8",
+          "trim": "#c4b9a5",
+          "glass": "#5a5f60",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c4b9a5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#c4b9a5"
+        }
+      }
+    },
+    "0276c9b3": {
+      "name": "Guard post",
+      "front": "A small post by the stone gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3049/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d5cbb8",
+          "trim": "#c4b9a5",
+          "glass": "#5a5f60",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.6,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c4b9a5"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#c4b9a5"
+        }
+      }
+    },
+    "faa09405": {
+      "name": "Pavilion of the flats",
+      "front": "A small white building between the flats.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3046/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3044/track-info"
+      ],
+      "height": 3.9,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.6,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "e021d472": {
+      "name": "Small house on the bank",
+      "front": "A small white building on the bank.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3044/track-info"
+      ],
+      "height": 3.9,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e9e7",
+          "trim": "#cfd1cf",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.6,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#cfd1cf"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfd1cf"
+        }
+      }
+    },
+    "cf14cfc9": {
+      "name": "White carport",
+      "front": "A long white canopy over a deep, dark garage at the foot of the bank.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3044/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3041/track-info"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ececea",
+          "trim": "#dfdfdb",
+          "glass": "#33393d",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#dfdfdb"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#dfdfdb"
+        }
+      }
+    },
+    "bf69a975": {
+      "name": "White stairs",
+      "front": "White stairs climb the green bank above a wall of rubble stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3041/track-info",
+        "2023-07 https://kartaview.org/details/8333913/3038/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ececea",
+          "trim": "#dfdfdb",
+          "glass": "#4a565c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#dfdfdb"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#dfdfdb"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.305679,
+              103.8234
+            ],
+            [
+              1.305644,
+              103.823445
+            ],
+            [
+              1.305601,
+              103.823498
+            ],
+            [
+              1.305551,
+              103.823539
+            ],
+            [
+              1.305498,
+              103.823566
+            ],
+            [
+              1.305483,
+              103.823576
+            ]
+          ],
+          "high": 1,
+          "colour": "#7d766a"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.305687,
+              103.823406
+            ],
+            [
+              1.305652,
+              103.823451
+            ],
+            [
+              1.305607,
+              103.823505
+            ],
+            [
+              1.305555,
+              103.823556
+            ],
+            [
+              1.305519,
+              103.823565
+            ]
+          ],
+          "high": 2.4
+        }
+      ]
+    }
+  }
+}

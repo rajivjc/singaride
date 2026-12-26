@@ -1,7 +1,7 @@
 /**
  * Every plant side by side, to judge looks without riding around to find them.
- * Run `npm run dev` and open /tools/tree-nursery/. Options: ?kind=rain for one
- * kind, ?detail=0, 1 or 2 for its distant models.
+ * Run `npm run dev` and open /tools/tree-nursery/. Options: ?kind=rain,coconut for some
+ * kinds, ?detail=0, 1 or 2 for its distant models.
  */
 import {
   Color, DirectionalLight, HemisphereLight, InstancedMesh, Matrix4, Mesh, MeshLambertMaterial,
@@ -13,9 +13,9 @@ import { createPlantMaterial } from '../../src/modules/trees/material.ts';
 import { growModels } from '../../src/modules/trees/species.ts';
 
 const params = new URLSearchParams(location.search);
-const only = params.get('kind') as KindId | null;
+const only = params.get('kind')?.split(',') as KindId[] | undefined;
 const detail = Number(params.get('detail') ?? 0);
-const kinds = only ? [only] : KIND_IDS;
+const kinds = only ?? KIND_IDS;
 
 const renderer = new WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setSize(innerWidth, innerHeight);

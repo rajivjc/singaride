@@ -40,7 +40,7 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
     app, 'screens-atlas', 'Where to?',
     element('div', 'screens-find', {}, icon('search'), search),
     view.element,
-    element('div', 'screens-atlas-side', {}, note, list, extras.atlas),
+    element('div', 'screens-atlas-side', {}, note, extras.atlas, list),
   );
 
   // Over the map: what to do, and once something is chosen, the button that goes there.

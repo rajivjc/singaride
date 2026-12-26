@@ -1,0 +1,2306 @@
+{
+  "street": "Holland Road",
+  "notes": [
+    "Two wide carriageways with black and white kerbs and old trees on the strip between. A low clipped hedge runs along much of the strip.",
+    "Both sides near the Gardens: tall clipped hedges behind the footpath, higher than a rider. On the north side a green railing stands in front.",
+    "North side west of Tyersall Avenue: forest right behind the footpath. South side: red-roofed trellises with creepers over the footpath near the bus stops."
+  ],
+  "buildings": {
+    "81f65727": {
+      "name": "Flats with timber screens",
+      "front": "Flats of four storeys. Slim white frames carry screens of red-brown timber and blue-green glass. Tall bamboo and a fence the colour of pale timber hide the lower part.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3327/track-info",
+        "2023-03 https://kartaview.org/details/8328409/3589/track-info"
+      ],
+      "height": 13.6,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8b5a3c",
+          "trim": "#dcdcd7",
+          "glass": "#5e7f80",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "mix": [
+                "#8b5a3c",
+                "#5e7f80",
+                "#6f8c8b",
+                "#7d5138"
+              ],
+              "ledge": {
+                "out": 0.7,
+                "high": 0.2,
+                "colour": "#d9d9d4"
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "edge": [
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.309294,
+              103.808613
+            ],
+            [
+              1.309332,
+              103.808552
+            ],
+            [
+              1.309384,
+              103.808486
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.3,
+          "colour": "#a58f66",
+          "metal": "#b49c6f"
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.309408,
+              103.808442
+            ],
+            [
+              1.309436,
+              103.808352
+            ],
+            [
+              1.309489,
+              103.808251
+            ],
+            [
+              1.309532,
+              103.808152
+            ],
+            [
+              1.309571,
+              103.808051
+            ],
+            [
+              1.309592,
+              103.808015
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.3,
+          "colour": "#a58f66",
+          "metal": "#b49c6f"
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.309617,
+              103.807972
+            ],
+            [
+              1.309626,
+              103.807957
+            ],
+            [
+              1.309662,
+              103.807855
+            ],
+            [
+              1.309695,
+              103.807752
+            ],
+            [
+              1.309706,
+              103.80771
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.3,
+          "colour": "#a58f66",
+          "metal": "#b49c6f"
+        },
+        {
+          "kind": "slats",
+          "line": [
+            [
+              1.309719,
+              103.807661
+            ],
+            [
+              1.309723,
+              103.807646
+            ],
+            [
+              1.309753,
+              103.807543
+            ],
+            [
+              1.309764,
+              103.807508
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.3,
+          "colour": "#a58f66",
+          "metal": "#b49c6f"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309285,
+              103.808608
+            ],
+            [
+              1.309323,
+              103.808547
+            ],
+            [
+              1.309375,
+              103.808481
+            ]
+          ],
+          "high": 1.1
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309399,
+              103.808437
+            ],
+            [
+              1.309427,
+              103.808348
+            ],
+            [
+              1.30948,
+              103.808248
+            ],
+            [
+              1.309523,
+              103.808148
+            ],
+            [
+              1.309562,
+              103.808048
+            ],
+            [
+              1.309583,
+              103.808012
+            ]
+          ],
+          "high": 1.1
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309608,
+              103.807969
+            ],
+            [
+              1.309617,
+              103.807953
+            ],
+            [
+              1.309653,
+              103.807851
+            ],
+            [
+              1.309686,
+              103.807748
+            ],
+            [
+              1.309697,
+              103.807706
+            ]
+          ],
+          "high": 1.1
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309709,
+              103.807657
+            ],
+            [
+              1.309713,
+              103.807643
+            ],
+            [
+              1.309744,
+              103.807539
+            ],
+            [
+              1.309754,
+              103.807505
+            ]
+          ],
+          "high": 1.1
+        }
+      ]
+    },
+    "fb740688": {
+      "name": "Low wing of the flats",
+      "front": "A low wing in red-brown timber and glass behind the fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3327/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8b5a3c",
+          "trim": "#dcdcd7",
+          "glass": "#5e7f80",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "glass"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      }
+    },
+    "d1466080": {
+      "name": "Grey flats with curved roofs",
+      "front": "Flats of four storeys in pale grey with deep balconies, dark grey panels and low curved roofs. A wall of grey stone slabs in two shades stands in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328361/3674/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3672/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3669/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1786/track-info"
+      ],
+      "height": 12.9,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#b4babd",
+          "trim": "#d5d8d9",
+          "glass": "#4c6266",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "balconies",
+              "deep": 1.3,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.3,
+                "colour": "#d5d8d9"
+              },
+              "panels": "#7b858b"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#8c949a"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "high": 1.9,
+          "colour": "#8b949c",
+          "line": [
+            [
+              1.309208,
+              103.808029
+            ],
+            [
+              1.309234,
+              103.807962
+            ],
+            [
+              1.30927,
+              103.80786
+            ],
+            [
+              1.309302,
+              103.807756
+            ],
+            [
+              1.309331,
+              103.807652
+            ],
+            [
+              1.309371,
+              103.807561
+            ]
+          ]
+        },
+        {
+          "kind": "wall",
+          "high": 1.9,
+          "colour": "#8b949c",
+          "line": [
+            [
+              1.30916,
+              103.808204
+            ],
+            [
+              1.309093,
+              103.80817
+            ],
+            [
+              1.309027,
+              103.808135
+            ],
+            [
+              1.308986,
+              103.808114
+            ]
+          ]
+        },
+        {
+          "kind": "wall",
+          "high": 1.9,
+          "colour": "#8b949c",
+          "line": [
+            [
+              1.308943,
+              103.808092
+            ],
+            [
+              1.308893,
+              103.808066
+            ],
+            [
+              1.308826,
+              103.808032
+            ],
+            [
+              1.308776,
+              103.807999
+            ]
+          ]
+        },
+        {
+          "kind": "wall",
+          "high": 1.7,
+          "colour": "#8b949c",
+          "line": [
+            [
+              1.308689,
+              103.807913
+            ],
+            [
+              1.308676,
+              103.807847
+            ]
+          ]
+        }
+      ]
+    },
+    "bc173796": {
+      "name": "Grey flats, rear block",
+      "front": "The same flats seen from the lane: white and grey, with slatted walls and curved roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1836/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1839/track-info"
+      ],
+      "height": 12.9,
+      "floors": 4,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#c5cacc",
+          "trim": "#d9dcdd",
+          "glass": "#4c6266",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "openings"
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "balconies",
+              "deep": 1.3,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.3,
+                "colour": "#d5d8d9"
+              },
+              "panels": "#7b858b"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.25,
+          "colour": "#8c949a"
+        }
+      }
+    },
+    "3b932600": {
+      "name": "White flats with turquoise bays",
+      "front": "White flats of five storeys. Tall bays of turquoise glass stand between white walls, with a slot of grey balconies in the middle.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328361/3676/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "wall": "#e0e3e2",
+          "trim": "#e9ebea",
+          "glass": "#4f9a9c",
+          "bay": 2.6,
+          "sections": [
+            {
+              "wide": "1/4",
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "glass"
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "floors": [
+                {
+                  "height": 17.2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "balconies",
+                  "deep": 1.2
+                }
+              ],
+              "wall": "#a9adae"
+            },
+            {
+              "wide": 3,
+              "floors": [
+                {
+                  "height": 17.2,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.3,
+                  "times": 4,
+                  "kind": "glass"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      }
+    },
+    "922fe28b": {
+      "name": "Cream house with red roofs",
+      "front": "A cream house of two storeys under red tiled roofs that step down, with brown windows and a white fence with dark bars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1834/track-info"
+      ],
+      "height": 11.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a04a38"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e3dcc9",
+          "trim": "#cfc6b0",
+          "glass": "#4a3a30",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.4,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.308668,
+              103.80783
+            ],
+            [
+              1.30865,
+              103.807751
+            ],
+            [
+              1.308641,
+              103.807681
+            ],
+            [
+              1.308638,
+              103.807601
+            ],
+            [
+              1.308635,
+              103.80752
+            ],
+            [
+              1.308632,
+              103.80744
+            ]
+          ],
+          "high": 1.9,
+          "low": 0.6,
+          "colour": "#dcdad2",
+          "metal": "#2b2c2e",
+          "posts": {
+            "every": 4.2,
+            "wide": 0.4,
+            "high": 2,
+            "colour": "#dcdad2"
+          }
+        }
+      ]
+    },
+    "03c2f4d0": {
+      "name": "House on the lane",
+      "front": "A house of two storeys under a red tiled roof, behind the same kind of fence.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1834/track-info"
+      ],
+      "height": 11.6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#984835"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddd6c6",
+          "trim": "#cfc6b0",
+          "glass": "#4a3a30",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2,
+                "sill": 0.3
+              }
+            },
+            {
+              "height": 3.1,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.4,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "4451e2b2": {
+      "name": "Kindergarten",
+      "front": "A long low white building with a band of dark windows, vent blocks and a wide low roof of red-brown tiles. A red brick wall with black bars runs along the lane.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1841/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1789/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1786/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3664/track-info"
+      ],
+      "height": 4.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddddd8",
+          "trim": "#c9c9c3",
+          "glass": "#33383a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1.3,
+          "high": 0.3,
+          "colour": "#5d4a40"
+        },
+        "parapet": {
+          "high": 0.9,
+          "colour": "#7e4a3c"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "high": 1.9,
+          "low": 0.8,
+          "colour": "#9c4a36",
+          "metal": "#2d2b2a",
+          "posts": {
+            "every": 4,
+            "wide": 0.5,
+            "high": 2,
+            "colour": "#9c4a36"
+          },
+          "line": [
+            [
+              1.309082,
+              103.808311
+            ],
+            [
+              1.309042,
+              103.80829
+            ],
+            [
+              1.308968,
+              103.808252
+            ],
+            [
+              1.308894,
+              103.808214
+            ],
+            [
+              1.308821,
+              103.808176
+            ],
+            [
+              1.308743,
+              103.808136
+            ]
+          ]
+        },
+        {
+          "kind": "wall and railing",
+          "high": 1.9,
+          "low": 0.8,
+          "colour": "#9c4a36",
+          "metal": "#2d2b2a",
+          "posts": {
+            "every": 4,
+            "wide": 0.5,
+            "high": 2,
+            "colour": "#9c4a36"
+          },
+          "line": [
+            [
+              1.308663,
+              103.808072
+            ],
+            [
+              1.308594,
+              103.808007
+            ],
+            [
+              1.308575,
+              103.807951
+            ]
+          ]
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.308693,
+              103.808948
+            ],
+            [
+              1.308725,
+              103.808883
+            ],
+            [
+              1.308789,
+              103.808795
+            ],
+            [
+              1.308838,
+              103.808698
+            ],
+            [
+              1.308896,
+              103.808607
+            ],
+            [
+              1.308964,
+              103.808522
+            ],
+            [
+              1.309024,
+              103.808432
+            ],
+            [
+              1.309058,
+              103.808348
+            ],
+            [
+              1.309063,
+              103.80833
+            ]
+          ],
+          "high": 2.0
+        }
+      ]
+    },
+    "823ff3f7": {
+      "name": "Kindergarten",
+      "front": "A long low white building with a band of dark windows, vent blocks and a wide low roof of red-brown tiles. A red brick wall with black bars runs along the lane.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1841/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1789/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1786/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3664/track-info"
+      ],
+      "height": 4.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddddd8",
+          "trim": "#c9c9c3",
+          "glass": "#33383a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1.3,
+          "high": 0.3,
+          "colour": "#5d4a40"
+        },
+        "parapet": {
+          "high": 0.9,
+          "colour": "#7e4a3c"
+        }
+      }
+    },
+    "1a8faef2": {
+      "name": "Kindergarten",
+      "front": "A long low white building with a band of dark windows, vent blocks and a wide low roof of red-brown tiles. A red brick wall with black bars runs along the lane.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328281/1841/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1789/track-info",
+        "2023-03 https://kartaview.org/details/8328281/1786/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3664/track-info"
+      ],
+      "height": 4.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddddd8",
+          "trim": "#c9c9c3",
+          "glass": "#33383a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.5,
+              "kind": "strip",
+              "window": {
+                "high": 1.4,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1.3,
+          "high": 0.3,
+          "colour": "#5d4a40"
+        },
+        "parapet": {
+          "high": 0.9,
+          "colour": "#7e4a3c"
+        }
+      }
+    },
+    "bd92ce20": {
+      "name": "White villa on the slope",
+      "front": "A white villa of two storeys with round arches, dark window frames and roofs of red tiles, at the top of a grass slope.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3346/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3650/track-info"
+      ],
+      "height": 12.6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a04c38"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e1d8",
+          "trim": "#d2cec3",
+          "glass": "#3d3a37",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "arch": true
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.5,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "9dd0e805": {
+      "name": "White villa on the slope",
+      "front": "A white villa of two storeys with round arches, dark window frames and roofs of red tiles, at the top of a grass slope.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3346/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3650/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a04c38"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e1d8",
+          "trim": "#d2cec3",
+          "glass": "#3d3a37",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "arch": true
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.5,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "8154e287": {
+      "name": "White villa on the slope",
+      "front": "A white villa of two storeys with round arches, dark window frames and roofs of red tiles, at the top of a grass slope.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3346/track-info",
+        "2023-03 https://kartaview.org/details/8328361/3650/track-info"
+      ],
+      "height": 9.6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a04c38"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e1d8",
+          "trim": "#d2cec3",
+          "glass": "#3d3a37",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "arch": true
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.5,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "a6825326": {
+      "name": "Trellis by the footpath",
+      "front": "A small shelter beside the footpath.",
+      "known": {
+        "storeys": "guess",
+        "colours": "guess",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/3385/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#a9a49a",
+          "trim": "#8d3b34",
+          "glass": "#33383a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "openings"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306489,
+              103.81256
+            ],
+            [
+              1.306533,
+              103.812504
+            ],
+            [
+              1.306592,
+              103.812415
+            ],
+            [
+              1.306648,
+              103.812323
+            ],
+            [
+              1.306695,
+              103.812234
+            ],
+            [
+              1.306734,
+              103.812146
+            ],
+            [
+              1.306776,
+              103.812048
+            ],
+            [
+              1.306777,
+              103.812046
+            ],
+            [
+              1.306779,
+              103.812044
+            ],
+            [
+              1.30678,
+              103.812042
+            ],
+            [
+              1.306855,
+              103.81196
+            ],
+            [
+              1.306856,
+              103.811959
+            ],
+            [
+              1.30693,
+              103.811883
+            ],
+            [
+              1.306965,
+              103.811786
+            ],
+            [
+              1.30699,
+              103.811677
+            ],
+            [
+              1.306991,
+              103.811675
+            ],
+            [
+              1.306992,
+              103.811672
+            ],
+            [
+              1.30704,
+              103.811575
+            ],
+            [
+              1.307041,
+              103.811573
+            ],
+            [
+              1.307042,
+              103.811572
+            ],
+            [
+              1.30708,
+              103.81152
+            ]
+          ],
+          "high": 2.3
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307128,
+              103.811492
+            ],
+            [
+              1.30718,
+              103.811424
+            ],
+            [
+              1.307193,
+              103.811409
+            ]
+          ],
+          "high": 2.3
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306334,
+              103.812998
+            ],
+            [
+              1.306358,
+              103.812925
+            ],
+            [
+              1.306402,
+              103.812824
+            ],
+            [
+              1.306418,
+              103.812791
+            ]
+          ],
+          "high": 2.3
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306308,
+              103.814056
+            ],
+            [
+              1.306304,
+              103.813984
+            ],
+            [
+              1.306295,
+              103.813877
+            ],
+            [
+              1.306282,
+              103.81377
+            ],
+            [
+              1.306274,
+              103.813659
+            ],
+            [
+              1.306253,
+              103.813548
+            ],
+            [
+              1.306236,
+              103.813433
+            ],
+            [
+              1.306241,
+              103.813317
+            ],
+            [
+              1.306258,
+              103.813246
+            ]
+          ],
+          "high": 2.3
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306426,
+              103.814802
+            ],
+            [
+              1.306415,
+              103.814731
+            ],
+            [
+              1.306397,
+              103.814624
+            ],
+            [
+              1.306376,
+              103.814519
+            ],
+            [
+              1.306331,
+              103.814417
+            ],
+            [
+              1.306281,
+              103.814351
+            ]
+          ],
+          "high": 2.0
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306347,
+              103.816998
+            ],
+            [
+              1.306354,
+              103.816927
+            ],
+            [
+              1.306366,
+              103.81682
+            ],
+            [
+              1.306376,
+              103.816712
+            ],
+            [
+              1.306388,
+              103.816605
+            ],
+            [
+              1.306403,
+              103.816498
+            ],
+            [
+              1.306416,
+              103.816391
+            ],
+            [
+              1.30643,
+              103.816284
+            ],
+            [
+              1.306443,
+              103.816177
+            ],
+            [
+              1.306457,
+              103.81607
+            ],
+            [
+              1.306467,
+              103.815963
+            ],
+            [
+              1.306477,
+              103.815856
+            ],
+            [
+              1.306488,
+              103.815748
+            ],
+            [
+              1.306496,
+              103.815641
+            ],
+            [
+              1.306497,
+              103.815538
+            ],
+            [
+              1.306495,
+              103.81544
+            ],
+            [
+              1.306492,
+              103.815333
+            ],
+            [
+              1.306483,
+              103.815225
+            ],
+            [
+              1.306473,
+              103.815118
+            ],
+            [
+              1.306469,
+              103.815083
+            ]
+          ],
+          "high": 2.3
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306994,
+              103.818553
+            ],
+            [
+              1.307005,
+              103.81848
+            ],
+            [
+              1.306993,
+              103.818372
+            ],
+            [
+              1.306966,
+              103.818266
+            ],
+            [
+              1.306936,
+              103.818156
+            ],
+            [
+              1.306907,
+              103.818039
+            ],
+            [
+              1.306879,
+              103.817932
+            ],
+            [
+              1.306846,
+              103.817828
+            ],
+            [
+              1.306825,
+              103.817722
+            ],
+            [
+              1.306793,
+              103.817619
+            ],
+            [
+              1.306771,
+              103.817513
+            ],
+            [
+              1.306761,
+              103.817417
+            ],
+            [
+              1.306752,
+              103.81732
+            ],
+            [
+              1.306745,
+              103.817212
+            ],
+            [
+              1.306739,
+              103.817104
+            ],
+            [
+              1.306741,
+              103.816997
+            ],
+            [
+              1.306744,
+              103.816899
+            ],
+            [
+              1.306752,
+              103.816799
+            ],
+            [
+              1.306761,
+              103.816692
+            ],
+            [
+              1.30677,
+              103.816585
+            ],
+            [
+              1.306779,
+              103.816477
+            ],
+            [
+              1.306787,
+              103.81637
+            ],
+            [
+              1.306795,
+              103.816262
+            ],
+            [
+              1.306804,
+              103.816154
+            ],
+            [
+              1.306818,
+              103.816047
+            ],
+            [
+              1.306811,
+              103.815939
+            ],
+            [
+              1.306812,
+              103.815931
+            ]
+          ],
+          "high": 2.7
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306831,
+              103.815811
+            ],
+            [
+              1.306834,
+              103.815779
+            ]
+          ],
+          "high": 2.7
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306839,
+              103.815722
+            ],
+            [
+              1.306844,
+              103.815617
+            ],
+            [
+              1.306838,
+              103.815499
+            ],
+            [
+              1.306833,
+              103.815379
+            ],
+            [
+              1.30683,
+              103.815306
+            ]
+          ],
+          "high": 2.7
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.306972,
+              103.818555
+            ],
+            [
+              1.306983,
+              103.818482
+            ],
+            [
+              1.306971,
+              103.818373
+            ],
+            [
+              1.306944,
+              103.818268
+            ],
+            [
+              1.306915,
+              103.818158
+            ],
+            [
+              1.306886,
+              103.818043
+            ],
+            [
+              1.306857,
+              103.817936
+            ],
+            [
+              1.306825,
+              103.817833
+            ],
+            [
+              1.306804,
+              103.817727
+            ],
+            [
+              1.306771,
+              103.817624
+            ],
+            [
+              1.30675,
+              103.817518
+            ],
+            [
+              1.30674,
+              103.817419
+            ],
+            [
+              1.30673,
+              103.817321
+            ],
+            [
+              1.306723,
+              103.817213
+            ],
+            [
+              1.306717,
+              103.817105
+            ],
+            [
+              1.306719,
+              103.816998
+            ],
+            [
+              1.306721,
+              103.816914
+            ],
+            [
+              1.306723,
+              103.816898
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.306814,
+              103.81538
+            ],
+            [
+              1.30681,
+              103.815308
+            ],
+            [
+              1.306802,
+              103.815201
+            ],
+            [
+              1.306788,
+              103.815093
+            ],
+            [
+              1.306782,
+              103.815058
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.308418,
+              103.809639
+            ],
+            [
+              1.308456,
+              103.809578
+            ],
+            [
+              1.308514,
+              103.809487
+            ],
+            [
+              1.308579,
+              103.809401
+            ],
+            [
+              1.308645,
+              103.809314
+            ],
+            [
+              1.308706,
+              103.809225
+            ],
+            [
+              1.308748,
+              103.809165
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307871,
+              103.810572
+            ],
+            [
+              1.307907,
+              103.81051
+            ],
+            [
+              1.307966,
+              103.810419
+            ],
+            [
+              1.308019,
+              103.810325
+            ],
+            [
+              1.30807,
+              103.81023
+            ],
+            [
+              1.308126,
+              103.810137
+            ],
+            [
+              1.308174,
+              103.810061
+            ],
+            [
+              1.308184,
+              103.810046
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307468,
+              103.811212
+            ],
+            [
+              1.307508,
+              103.811152
+            ],
+            [
+              1.307573,
+              103.811065
+            ],
+            [
+              1.307605,
+              103.811019
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307634,
+              103.810977
+            ],
+            [
+              1.307635,
+              103.810976
+            ],
+            [
+              1.307689,
+              103.810882
+            ],
+            [
+              1.307706,
+              103.810851
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30659,
+              103.814755
+            ],
+            [
+              1.306581,
+              103.814684
+            ],
+            [
+              1.306565,
+              103.814577
+            ],
+            [
+              1.306552,
+              103.81447
+            ],
+            [
+              1.306536,
+              103.814364
+            ],
+            [
+              1.306522,
+              103.814257
+            ],
+            [
+              1.306509,
+              103.81415
+            ],
+            [
+              1.306509,
+              103.814149
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306501,
+              103.8141
+            ],
+            [
+              1.306493,
+              103.814043
+            ],
+            [
+              1.306478,
+              103.813936
+            ],
+            [
+              1.306462,
+              103.813829
+            ],
+            [
+              1.306443,
+              103.813698
+            ],
+            [
+              1.306426,
+              103.813571
+            ],
+            [
+              1.306424,
+              103.813462
+            ],
+            [
+              1.306425,
+              103.813354
+            ],
+            [
+              1.306435,
+              103.813246
+            ],
+            [
+              1.306456,
+              103.813139
+            ],
+            [
+              1.306487,
+              103.813027
+            ],
+            [
+              1.306528,
+              103.812921
+            ],
+            [
+              1.306574,
+              103.81282
+            ],
+            [
+              1.306626,
+              103.812721
+            ],
+            [
+              1.306678,
+              103.812626
+            ],
+            [
+              1.306697,
+              103.812595
+            ]
+          ],
+          "high": 0.8
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.306599,
+              103.814791
+            ],
+            [
+              1.306592,
+              103.814719
+            ],
+            [
+              1.306577,
+              103.814612
+            ],
+            [
+              1.306563,
+              103.814505
+            ],
+            [
+              1.306549,
+              103.814398
+            ],
+            [
+              1.306532,
+              103.814292
+            ],
+            [
+              1.306527,
+              103.814256
+            ]
+          ],
+          "high": 0.9,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.306916,
+              103.814679
+            ],
+            [
+              1.30698,
+              103.814653
+            ],
+            [
+              1.307078,
+              103.814607
+            ],
+            [
+              1.307176,
+              103.814561
+            ],
+            [
+              1.307274,
+              103.814515
+            ],
+            [
+              1.307372,
+              103.814469
+            ],
+            [
+              1.307471,
+              103.814425
+            ],
+            [
+              1.307569,
+              103.814379
+            ],
+            [
+              1.30767,
+              103.814337
+            ],
+            [
+              1.307768,
+              103.814291
+            ],
+            [
+              1.307851,
+              103.814254
+            ],
+            [
+              1.307867,
+              103.814247
+            ]
+          ],
+          "high": 2,
+          "low": 1,
+          "colour": "#b9b6ac",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30699,
+              103.814833
+            ],
+            [
+              1.307053,
+              103.814797
+            ],
+            [
+              1.307151,
+              103.814749
+            ],
+            [
+              1.307247,
+              103.8147
+            ],
+            [
+              1.307344,
+              103.81465
+            ],
+            [
+              1.307441,
+              103.814601
+            ],
+            [
+              1.307652,
+              103.814491
+            ],
+            [
+              1.307889,
+              103.814368
+            ]
+          ],
+          "high": 1.5
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.306998,
+              103.814852
+            ],
+            [
+              1.307063,
+              103.814815
+            ],
+            [
+              1.30716,
+              103.814767
+            ],
+            [
+              1.307257,
+              103.814718
+            ],
+            [
+              1.307353,
+              103.814669
+            ],
+            [
+              1.30745,
+              103.814619
+            ],
+            [
+              1.307661,
+              103.814509
+            ],
+            [
+              1.307898,
+              103.814386
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    }
+  }
+}

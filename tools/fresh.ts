@@ -4,8 +4,9 @@
  */
 import { spawn, type ChildProcess } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { sharedTiles, takeShared } from './release/shared.ts';
 
 const ROOT = join(import.meta.dirname, '..');
 
@@ -131,12 +132,24 @@ async function refresh({ name, command, sources, allLayersBut, outputs }: Layer)
   const wanted = await fingerprint([...sources, ...layers.map((l) => `public/tiles/${l}`)]);
   const built = await readFile(stamp, 'utf8').catch(() => '');
   if (built === wanted && (await Promise.all(outputs.map(exists))).every(Boolean)) return;
+  const folders = outputs.map((o) => dirname(o));
+  if (shared[name] === wanted) {
+    for (const folder of folders) await rm(join(ROOT, folder), { recursive: true, force: true });
+    if (await takeShared(folders)) {
+      await writeFile(stamp, wanted);
+      console.log(`The ${name}: already made, taken from the shared ones.`);
+      return;
+    }
+  }
   console.log(`Building the ${name}. This takes a while, and only happens when something has changed.`);
   const started = Date.now();
   await run(command);
   await writeFile(stamp, wanted);
   console.log(`The ${name} took ${Math.round((Date.now() - started) / 1000)} s.`);
 }
+
+/** On a build machine, the layers someone has made and shared already. */
+const shared = process.env.CI || process.env.WORKERS_CI ? sharedTiles() : {};
 
 const done = new Map<string, Promise<void>>();
 for (const layer of LAYERS) {

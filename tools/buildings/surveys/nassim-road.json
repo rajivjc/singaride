@@ -1,0 +1,7056 @@
+{
+  "street": "Nassim Road",
+  "notes": [
+    "A quiet, winding road of large villas and embassies under tall trees, with wide grass edges.",
+    "Nearly every plot has its own wall: white, dark slate, brown slats, or a clipped hedge behind a railing. The lower half of the south side is an open grass slope with trees.",
+    "Toward the shops the south side has low flats of five storeys behind stone and glass walls."
+  ],
+  "buildings": {
+    "bbe106cf": {
+      "name": "Gatehouse in stone",
+      "front": "A small square gatehouse of pale stone under a dark pointed roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7345/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7347/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#4a4543"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#b9ab98",
+          "trim": "#5a534c",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 2.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.315445,
+              103.817941
+            ],
+            [
+              1.315389,
+              103.81796
+            ],
+            [
+              1.315336,
+              103.817976
+            ],
+            [
+              1.315285,
+              103.817996
+            ],
+            [
+              1.315236,
+              103.818019
+            ],
+            [
+              1.315189,
+              103.818035
+            ],
+            [
+              1.315184,
+              103.818035
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#e3e4e2"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.315448,
+              103.817949
+            ],
+            [
+              1.315392,
+              103.817968
+            ],
+            [
+              1.315338,
+              103.817985
+            ],
+            [
+              1.315288,
+              103.818005
+            ],
+            [
+              1.315239,
+              103.818027
+            ],
+            [
+              1.315192,
+              103.818043
+            ],
+            [
+              1.315189,
+              103.818043
+            ]
+          ],
+          "high": 2.6
+        }
+      ]
+    },
+    "8b1a2675": {
+      "name": "Brick-red villa with curved roofs",
+      "front": "A wide modern villa in brick red and glass under shallow curved roofs of green copper, set back in a garden of clipped pines behind a dark slate wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7350/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7352/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7353/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8f4a3a",
+          "trim": "#5f7f70",
+          "glass": "#4f6a72",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.6,
+              "kind": "glass"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#7f9a8c"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#7f9a8c"
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.314943,
+              103.818107
+            ],
+            [
+              1.314897,
+              103.818134
+            ],
+            [
+              1.31485,
+              103.818161
+            ],
+            [
+              1.314804,
+              103.818188
+            ],
+            [
+              1.314787,
+              103.818198
+            ]
+          ],
+          "high": 2.8
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.314756,
+              103.818229
+            ],
+            [
+              1.314712,
+              103.818262
+            ],
+            [
+              1.314672,
+              103.818299
+            ],
+            [
+              1.314658,
+              103.818307
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#4a4b4d"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.314507,
+              103.818406
+            ],
+            [
+              1.314473,
+              103.818449
+            ],
+            [
+              1.314429,
+              103.818481
+            ],
+            [
+              1.31438,
+              103.818506
+            ],
+            [
+              1.314337,
+              103.818539
+            ],
+            [
+              1.314322,
+              103.818552
+            ]
+          ],
+          "high": 1.7
+        }
+      ]
+    },
+    "c5d5532b": {
+      "name": "Garden house",
+      "front": "A low building in the same garden.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7353/track-info"
+      ],
+      "height": 4.0,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8f4a3a",
+          "trim": "#5f7f70",
+          "glass": "#4f6a72",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#7f9a8c"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#7f9a8c"
+        }
+      }
+    },
+    "9aa29600": {
+      "name": "Villa behind brown slats",
+      "front": "A villa hidden by trees behind a fence of level red-brown boards on a low stone wall.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7357/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1459/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1453/track-info"
+      ],
+      "height": 9.9,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd8cc",
+          "trim": "#6b4a3c",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.314266,
+              103.818595
+            ],
+            [
+              1.314224,
+              103.818628
+            ],
+            [
+              1.314182,
+              103.818662
+            ],
+            [
+              1.314139,
+              103.818696
+            ],
+            [
+              1.314097,
+              103.81873
+            ],
+            [
+              1.314054,
+              103.818763
+            ],
+            [
+              1.314009,
+              103.818797
+            ],
+            [
+              1.313961,
+              103.818831
+            ],
+            [
+              1.313913,
+              103.818868
+            ],
+            [
+              1.313893,
+              103.818903
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#5f352c"
+        }
+      ]
+    },
+    "4e7ec0e4": {
+      "name": "Low house in a tropical garden",
+      "front": "A low white house with red tiled roofs among banana plants and palms.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7345/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7347/track-info"
+      ],
+      "height": 7.4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a5533f"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dfdcd2",
+          "trim": "#a5503f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.5,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "d442c8ab": {
+      "name": "Mission behind a tall hedge",
+      "front": "A cream building of two storeys in a garden. A pale green railing runs in front of a dense hedge three metres high, with a small gate under a flat roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7349/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7352/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7353/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7357/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1459/track-info"
+      ],
+      "height": 11.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9cbb0",
+          "trim": "#bfae92",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.314813,
+              103.817953
+            ],
+            [
+              1.314772,
+              103.817992
+            ],
+            [
+              1.314726,
+              103.818024
+            ],
+            [
+              1.314672,
+              103.818048
+            ],
+            [
+              1.314665,
+              103.818052
+            ]
+          ],
+          "high": 2,
+          "colour": "#6f8c7d",
+          "metal": "#6f8c7d"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.314808,
+              103.817944
+            ],
+            [
+              1.314766,
+              103.817983
+            ],
+            [
+              1.314721,
+              103.818015
+            ],
+            [
+              1.314666,
+              103.818039
+            ],
+            [
+              1.314635,
+              103.818059
+            ]
+          ],
+          "high": 3
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.313919,
+              103.818631
+            ],
+            [
+              1.313897,
+              103.818648
+            ],
+            [
+              1.313859,
+              103.818677
+            ],
+            [
+              1.313822,
+              103.818708
+            ],
+            [
+              1.313777,
+              103.818741
+            ],
+            [
+              1.31374,
+              103.818773
+            ]
+          ],
+          "high": 2,
+          "colour": "#6f8c7d",
+          "metal": "#6f8c7d"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.314268,
+              103.818339
+            ],
+            [
+              1.314226,
+              103.81837
+            ],
+            [
+              1.314183,
+              103.818403
+            ],
+            [
+              1.314141,
+              103.818438
+            ],
+            [
+              1.314098,
+              103.818472
+            ],
+            [
+              1.314055,
+              103.818505
+            ],
+            [
+              1.314015,
+              103.818542
+            ],
+            [
+              1.313973,
+              103.818575
+            ],
+            [
+              1.313931,
+              103.818608
+            ],
+            [
+              1.313891,
+              103.818639
+            ],
+            [
+              1.313853,
+              103.818668
+            ],
+            [
+              1.313816,
+              103.818699
+            ],
+            [
+              1.313772,
+              103.818732
+            ],
+            [
+              1.313734,
+              103.818764
+            ]
+          ],
+          "high": 3
+        }
+      ]
+    },
+    "5a803659": {
+      "name": "Building behind the hedge",
+      "front": "Part of the same grounds, hidden by the hedge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7357/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd6c6",
+          "trim": "#bfae92",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "2255973e": {
+      "name": "Building behind the hedge",
+      "front": "Part of the same grounds, hidden by the hedge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7357/track-info"
+      ],
+      "height": 9.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd6c6",
+          "trim": "#bfae92",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "22b90a42": {
+      "name": "Building behind the hedge",
+      "front": "Part of the same grounds, hidden by the hedge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7357/track-info"
+      ],
+      "height": 15.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd6c6",
+          "trim": "#bfae92",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "20a0157c": {
+      "name": "Pale grey modern villa",
+      "front": "A modern villa of pale grey boxes with dark window openings, above a smooth grey-white wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/1459/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1453/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1456/track-info"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#c9cbcc",
+          "trim": "#4a4d50",
+          "glass": "#3b4347",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2.2,
+                "sill": 0.5
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#b9bbbc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#b9bbbc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313693,
+              103.81918
+            ],
+            [
+              1.313717,
+              103.819191
+            ],
+            [
+              1.313739,
+              103.819206
+            ],
+            [
+              1.313777,
+              103.819238
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#d9dbdc"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.313798,
+              103.819269
+            ],
+            [
+              1.313837,
+              103.819314
+            ],
+            [
+              1.313876,
+              103.819355
+            ],
+            [
+              1.313886,
+              103.81937
+            ]
+          ],
+          "high": 3
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313923,
+              103.819396
+            ],
+            [
+              1.313955,
+              103.819457
+            ],
+            [
+              1.313978,
+              103.819509
+            ],
+            [
+              1.313995,
+              103.81954
+            ]
+          ],
+          "high": 2.7,
+          "colour": "#dcdcda"
+        }
+      ]
+    },
+    "55681fa7": {
+      "name": "Villa in the trees",
+      "front": "A villa hidden behind dense trees; at the corner a very high wall covered with creepers.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7364/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7370/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7372/track-info"
+      ],
+      "height": 13.6,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddd9cc",
+          "trim": "#c6c1b2",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.313421,
+              103.818997
+            ],
+            [
+              1.313383,
+              103.819034
+            ],
+            [
+              1.313376,
+              103.819085
+            ]
+          ],
+          "high": 4.2
+        }
+      ]
+    },
+    "ed314c05": {
+      "name": "Villa above a brick wall",
+      "front": "A villa being rebuilt in the photos, drawn finished. Its high wall is of stone below and red brick above, half covered with creepers.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7364/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1433/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1431/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1435/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7367/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedcd4",
+          "trim": "#8f4a3c",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#cfccc2"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#cfccc2"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313522,
+              103.819182
+            ],
+            [
+              1.313502,
+              103.819197
+            ],
+            [
+              1.313456,
+              103.819227
+            ],
+            [
+              1.313412,
+              103.819259
+            ],
+            [
+              1.313381,
+              103.819279
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#8a4a3d"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313585,
+              103.819344
+            ],
+            [
+              1.313619,
+              103.819386
+            ],
+            [
+              1.313652,
+              103.819426
+            ],
+            [
+              1.313686,
+              103.819463
+            ],
+            [
+              1.313722,
+              103.819498
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#7d4a3e"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31379,
+              103.819556
+            ],
+            [
+              1.313802,
+              103.819581
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#c9c5b8"
+        }
+      ]
+    },
+    "cb0812fa": {
+      "name": "Beige villa with dark tiles",
+      "front": "A beige villa on several levels with wide dark tiled roofs, up a steep drive with an iron gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/1428/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1425/track-info"
+      ],
+      "height": 11.3,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#6a4a40"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9cdb6",
+          "trim": "#6b5a4c",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313916,
+              103.819784
+            ],
+            [
+              1.313961,
+              103.819834
+            ],
+            [
+              1.314013,
+              103.81988
+            ],
+            [
+              1.314068,
+              103.819919
+            ],
+            [
+              1.314084,
+              103.819928
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#d6cab4",
+          "gates": [
+            {
+              "at": 6,
+              "wide": 5,
+              "high": 1.8,
+              "leaf": "iron",
+              "colour": "#2f3133"
+            }
+          ]
+        }
+      ]
+    },
+    "26f1a902": {
+      "name": "Villa on the rise",
+      "front": "A large villa above the bend, seen between trees.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8328361/940/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1423/track-info"
+      ],
+      "height": 13.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedacd",
+          "trim": "#c6c0b0",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "7bee9096": {
+      "name": "Villa behind ferns",
+      "front": "A villa hidden by a bank of ferns and trees.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/1428/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1423/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1425/track-info"
+      ],
+      "height": 12.9,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#ddd9ce",
+          "trim": "#c5c0b2",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "d610947f": {
+      "name": "Stone and timber villa",
+      "front": "A modern villa of travertine, with thin dark roofs that slope up and an upper box lined with brown timber. In front pale stone, a white slab and a gate of upright timber slats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7372/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7448/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7446/track-info"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d3cabb",
+          "trim": "#7a4f38",
+          "glass": "#5a4438",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings",
+              "wall": "#b9a98f"
+            },
+            {
+              "height": 3.4,
+              "kind": "balconies",
+              "deep": 1.4
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#3d3a38"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#3d3a38"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.312884,
+              103.819631
+            ],
+            [
+              1.31292,
+              103.819673
+            ],
+            [
+              1.312958,
+              103.81972
+            ],
+            [
+              1.312995,
+              103.819769
+            ],
+            [
+              1.313007,
+              103.819783
+            ]
+          ],
+          "high": 3.3,
+          "low": 1.2,
+          "colour": "#dfe0df"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.313009,
+              103.819823
+            ],
+            [
+              1.313036,
+              103.819889
+            ],
+            [
+              1.313046,
+              103.819934
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#beb19c",
+          "gates": [
+            {
+              "at": 9,
+              "wide": 4.4,
+              "high": 1.8,
+              "leaf": "slats",
+              "colour": "#9a7a5c"
+            }
+          ]
+        }
+      ]
+    },
+    "3432802d": {
+      "name": "Brick and white villa",
+      "front": "A villa of two storeys with red-brown brick below, white above, and wide brown tiled roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7451/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7448/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7446/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7453/track-info"
+      ],
+      "height": 10.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7f5446"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2dfd8",
+          "trim": "#6b4636",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.9,
+                "sill": 0.4
+              },
+              "wall": "#a5654c"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312765,
+              103.819756
+            ],
+            [
+              1.312801,
+              103.819791
+            ],
+            [
+              1.312823,
+              103.819825
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#b98a70"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312842,
+              103.819858
+            ],
+            [
+              1.312863,
+              103.8199
+            ],
+            [
+              1.31288,
+              103.819934
+            ],
+            [
+              1.312896,
+              103.819971
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#7d6a55"
+        }
+      ]
+    },
+    "53ee21fe": {
+      "name": "Brick and white villa",
+      "front": "A villa of two storeys with red-brown brick below, white above, and wide brown tiled roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7446/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7444/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7442/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7439/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7f5446"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2dfd8",
+          "trim": "#6b4636",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.9,
+                "sill": 0.4
+              },
+              "wall": "#a5654c"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.312891,
+              103.820008
+            ],
+            [
+              1.312873,
+              103.820035
+            ],
+            [
+              1.312873,
+              103.820073
+            ],
+            [
+              1.312878,
+              103.820113
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#35705a",
+          "metal": "#35705a"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.312863,
+              103.820163
+            ],
+            [
+              1.312847,
+              103.820179
+            ],
+            [
+              1.312823,
+              103.82021
+            ],
+            [
+              1.312812,
+              103.820224
+            ]
+          ],
+          "high": 1.8
+        }
+      ]
+    },
+    "e1bf548f": {
+      "name": "Brick and white villa",
+      "front": "A villa of two storeys with red-brown brick below, white above, and wide brown tiled roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7437/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7435/track-info"
+      ],
+      "height": 9.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7f5446"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2dfd8",
+          "trim": "#6b4636",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.9,
+                "sill": 0.4
+              },
+              "wall": "#a5654c"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.312638,
+              103.820319
+            ],
+            [
+              1.312588,
+              103.820347
+            ],
+            [
+              1.312541,
+              103.820382
+            ],
+            [
+              1.312494,
+              103.820417
+            ],
+            [
+              1.312439,
+              103.820447
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    },
+    "29bb2f06": {
+      "name": "Brick and white villa",
+      "front": "A villa of two storeys with red-brown brick below, white above, and wide brown tiled roofs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7432/track-info"
+      ],
+      "height": 8.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7f5446"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2dfd8",
+          "trim": "#6b4636",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.9,
+                "sill": 0.4
+              },
+              "wall": "#a5654c"
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "6cc9ab0b": {
+      "name": "Glass-fronted villa",
+      "front": "A modern villa of two storeys with a wide front of blue-tinted glass above a beige wall and a sliding steel gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7430/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7428/track-info"
+      ],
+      "height": 7.3,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfd3d2",
+          "trim": "#8d9698",
+          "glass": "#5f8086",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "glass"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#b9c0c2"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#b9c0c2"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312247,
+              103.820666
+            ],
+            [
+              1.312219,
+              103.820759
+            ],
+            [
+              1.312198,
+              103.820824
+            ],
+            [
+              1.312198,
+              103.820844
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#c9b9a2",
+          "gates": [
+            {
+              "at": 5,
+              "wide": 5,
+              "high": 1.8,
+              "leaf": "sliding",
+              "colour": "#8d9496"
+            }
+          ]
+        }
+      ]
+    },
+    "d916b899": {
+      "name": "Grey-lilac house with curved eaves",
+      "front": "A house of three storeys in pale lilac grey with small windows and a curved roof edge.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7428/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7425/track-info"
+      ],
+      "height": 10.4,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#c4bdc6",
+          "trim": "#a59ba6",
+          "glass": "#6f7f8c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "times": 2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#8f8790"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#8f8790"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312235,
+              103.820876
+            ],
+            [
+              1.312243,
+              103.820939
+            ],
+            [
+              1.312258,
+              103.820997
+            ],
+            [
+              1.312271,
+              103.821052
+            ],
+            [
+              1.312268,
+              103.82109
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#cdbda6",
+          "gates": [
+            {
+              "at": 6,
+              "wide": 1.2,
+              "high": 1.8,
+              "leaf": "slats",
+              "colour": "#b9896f"
+            }
+          ]
+        }
+      ]
+    },
+    "81ec06a7": {
+      "name": "House on the grass hill",
+      "front": "A white house with red tiled roofs up a drive, on a grass hill above a stained concrete wall and a green railing.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7444/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7442/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7439/track-info"
+      ],
+      "height": 12.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#ab5a45"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e3e1da",
+          "trim": "#b0573f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31305,
+              103.81997
+            ],
+            [
+              1.313053,
+              103.820037
+            ],
+            [
+              1.313045,
+              103.8201
+            ],
+            [
+              1.313031,
+              103.820157
+            ],
+            [
+              1.313015,
+              103.820192
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#a9a69c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.313038,
+              103.819971
+            ],
+            [
+              1.313041,
+              103.820036
+            ],
+            [
+              1.313033,
+              103.820097
+            ],
+            [
+              1.313019,
+              103.820154
+            ],
+            [
+              1.313003,
+              103.820188
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312934,
+              103.82031
+            ],
+            [
+              1.312903,
+              103.820355
+            ],
+            [
+              1.312851,
+              103.820382
+            ],
+            [
+              1.312835,
+              103.820395
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#a9a69c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.312925,
+              103.8203
+            ],
+            [
+              1.312894,
+              103.820346
+            ],
+            [
+              1.312843,
+              103.820372
+            ],
+            [
+              1.312827,
+              103.820385
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.312703,
+              103.820442
+            ],
+            [
+              1.312658,
+              103.820467
+            ],
+            [
+              1.312613,
+              103.820494
+            ],
+            [
+              1.312571,
+              103.820522
+            ],
+            [
+              1.31253,
+              103.820554
+            ],
+            [
+              1.31249,
+              103.820587
+            ],
+            [
+              1.312453,
+              103.820621
+            ],
+            [
+              1.312425,
+              103.820659
+            ],
+            [
+              1.312403,
+              103.820701
+            ],
+            [
+              1.31239,
+              103.820738
+            ],
+            [
+              1.312383,
+              103.820777
+            ],
+            [
+              1.312383,
+              103.820818
+            ],
+            [
+              1.312383,
+              103.820835
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        }
+      ]
+    },
+    "5452d9f0": {
+      "name": "Villa behind the hill",
+      "front": "A villa seen only by its red roof.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7444/track-info"
+      ],
+      "height": 11.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#ab5a45"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e0ddd4",
+          "trim": "#b0573f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "85771f85": {
+      "name": "Villa behind the hill",
+      "front": "A villa seen only by its red roof.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7444/track-info"
+      ],
+      "height": 16.8,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#ab5a45"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e0ddd4",
+          "trim": "#b0573f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "aa0c6b20": {
+      "name": "Low building in the trees",
+      "front": "A low building behind dense trees.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/1391/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1389/track-info"
+      ],
+      "height": 11.9,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#c4c0b4",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "1ca0a5f1": {
+      "name": "Low building in the trees",
+      "front": "A low building behind dense trees.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-03 https://kartaview.org/details/8329913/1391/track-info",
+        "2023-03 https://kartaview.org/details/8329913/1389/track-info"
+      ],
+      "height": 9.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#c4c0b4",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "4108893c": {
+      "name": "White flats above the bend",
+      "front": "A white block of flats with grey window bands and square bays, above a long wall of grey and white panels on a base of rough stone.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7460/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2910/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2908/track-info"
+      ],
+      "height": 25.7,
+      "floors": 8,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e8",
+          "trim": "#b9bdbf",
+          "glass": "#5a6a72",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.1,
+              "times": 7,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.6
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312036,
+              103.819572
+            ],
+            [
+              1.311966,
+              103.819593
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#a29d9b"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311886,
+              103.819613
+            ],
+            [
+              1.31187,
+              103.819617
+            ],
+            [
+              1.311812,
+              103.81963
+            ],
+            [
+              1.311759,
+              103.819647
+            ],
+            [
+              1.311709,
+              103.81967
+            ],
+            [
+              1.311693,
+              103.819678
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#a29d9b"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311244,
+              103.819998
+            ],
+            [
+              1.311199,
+              103.820026
+            ],
+            [
+              1.311151,
+              103.820052
+            ],
+            [
+              1.311104,
+              103.82008
+            ],
+            [
+              1.311057,
+              103.820108
+            ],
+            [
+              1.311013,
+              103.820139
+            ],
+            [
+              1.310969,
+              103.820168
+            ],
+            [
+              1.310955,
+              103.82018
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#a29d9b"
+        }
+      ]
+    },
+    "f20ec6a5": {
+      "name": "Villa in a garden of old trees",
+      "front": "A villa behind tall trees and a black iron fence on a low white wall.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2905/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2903/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2902/track-info"
+      ],
+      "height": 11.0,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dfddd4",
+          "trim": "#c6c2b6",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.311635,
+              103.819979
+            ],
+            [
+              1.311589,
+              103.819988
+            ]
+          ],
+          "high": 1.8,
+          "low": 0.4,
+          "colour": "#dcdcd8",
+          "metal": "#2f3234"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.311517,
+              103.820035
+            ],
+            [
+              1.311494,
+              103.820054
+            ],
+            [
+              1.311453,
+              103.820089
+            ],
+            [
+              1.311407,
+              103.820117
+            ],
+            [
+              1.311361,
+              103.820146
+            ],
+            [
+              1.311315,
+              103.820175
+            ],
+            [
+              1.311269,
+              103.820205
+            ],
+            [
+              1.311224,
+              103.820234
+            ],
+            [
+              1.311178,
+              103.820261
+            ],
+            [
+              1.311131,
+              103.82029
+            ],
+            [
+              1.311085,
+              103.820318
+            ],
+            [
+              1.31107,
+              103.820331
+            ]
+          ],
+          "high": 1.8,
+          "low": 0.4,
+          "colour": "#dcdcd8",
+          "metal": "#2f3234"
+        }
+      ]
+    },
+    "cf612fb1": {
+      "name": "White modern villa",
+      "front": "A white modern villa with a wide dark opening under a floating upper floor, at the end of a drive with a grey gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2900/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7559/track-info"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e2e4e4",
+          "trim": "#4a4d50",
+          "glass": "#3b4347",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 2.2,
+                "sill": 0.2
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#c9cccc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#c9cccc"
+        }
+      }
+    },
+    "98c1f363": {
+      "name": "White colonial house",
+      "front": "A grand white house of two storeys with tiled roofs, seen across its lawn. A green mesh fence with orange-tipped creepers runs along the road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2899/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7562/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2897/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7559/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2896/track-info"
+      ],
+      "height": 10.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a5654c"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#eceae2",
+          "trim": "#cfcabd",
+          "glass": "#4f5a5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 0.5
+              },
+              "arch": true
+            },
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.9,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.310898,
+              103.820426
+            ],
+            [
+              1.310853,
+              103.820459
+            ],
+            [
+              1.310808,
+              103.82049
+            ],
+            [
+              1.310764,
+              103.820521
+            ],
+            [
+              1.310713,
+              103.820543
+            ],
+            [
+              1.310679,
+              103.820558
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#3f6a55",
+          "metal": "#3f6a55"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.310602,
+              103.820603
+            ],
+            [
+              1.310578,
+              103.820634
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#3f6a55",
+          "metal": "#3f6a55"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.310902,
+              103.820432
+            ],
+            [
+              1.310856,
+              103.820464
+            ],
+            [
+              1.310811,
+              103.820495
+            ],
+            [
+              1.310767,
+              103.820526
+            ],
+            [
+              1.310717,
+              103.820548
+            ],
+            [
+              1.310678,
+              103.820565
+            ]
+          ],
+          "high": 1.9
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.310606,
+              103.820608
+            ],
+            [
+              1.310582,
+              103.82064
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    },
+    "6926249d": {
+      "name": "White villa with a grey roof",
+      "front": "A large white villa of two storeys behind a dark fence, tall shrubs and slim trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2895/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2894/track-info"
+      ],
+      "height": 12.9,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#8d8f8e"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e4e5e3",
+          "trim": "#c6c9c8",
+          "glass": "#4f5a5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.31044,
+              103.820719
+            ],
+            [
+              1.310396,
+              103.820746
+            ],
+            [
+              1.310353,
+              103.820774
+            ],
+            [
+              1.310311,
+              103.820803
+            ],
+            [
+              1.31027,
+              103.820832
+            ],
+            [
+              1.31023,
+              103.820863
+            ],
+            [
+              1.31019,
+              103.820896
+            ],
+            [
+              1.310151,
+              103.820933
+            ],
+            [
+              1.310106,
+              103.820963
+            ],
+            [
+              1.310082,
+              103.820969
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#3a403d",
+          "metal": "#3a403d"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.310445,
+              103.820727
+            ],
+            [
+              1.310401,
+              103.820754
+            ],
+            [
+              1.310358,
+              103.820781
+            ],
+            [
+              1.310317,
+              103.82081
+            ],
+            [
+              1.310275,
+              103.820839
+            ],
+            [
+              1.310235,
+              103.82087
+            ],
+            [
+              1.310196,
+              103.820903
+            ],
+            [
+              1.310157,
+              103.82094
+            ],
+            [
+              1.310117,
+              103.820967
+            ]
+          ],
+          "high": 2.2
+        }
+      ]
+    },
+    "50135f22": {
+      "name": "White gate with old posts",
+      "front": "A small house by a white ornamental gate with round-topped posts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2886/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2884/track-info"
+      ],
+      "height": 3.7,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#6f6258"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dddad0",
+          "trim": "#c6c2b6",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.3,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.309761,
+              103.821468
+            ],
+            [
+              1.309756,
+              103.821495
+            ]
+          ],
+          "high": 1.2,
+          "colour": "#e6e6e2"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.309699,
+              103.821535
+            ],
+            [
+              1.309694,
+              103.821574
+            ],
+            [
+              1.309683,
+              103.821588
+            ]
+          ],
+          "high": 1.2,
+          "colour": "#e6e6e2"
+        }
+      ]
+    },
+    "698b5150": {
+      "name": "Villa behind a double hedge",
+      "front": "A villa hidden by conifers behind two clipped hedges, one above the other, and a dark fence.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2884/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2882/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2880/track-info"
+      ],
+      "height": 13.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9d5c9",
+          "trim": "#c2bdaf",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30965,
+              103.821668
+            ],
+            [
+              1.30963,
+              103.82172
+            ],
+            [
+              1.309604,
+              103.821768
+            ],
+            [
+              1.30957,
+              103.821811
+            ],
+            [
+              1.309555,
+              103.821838
+            ]
+          ],
+          "high": 1.2
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309537,
+              103.821877
+            ],
+            [
+              1.309526,
+              103.821911
+            ],
+            [
+              1.309505,
+              103.821942
+            ]
+          ],
+          "high": 1.2
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309661,
+              103.821674
+            ],
+            [
+              1.309641,
+              103.821726
+            ],
+            [
+              1.309616,
+              103.821774
+            ],
+            [
+              1.309581,
+              103.821817
+            ],
+            [
+              1.309564,
+              103.821847
+            ]
+          ],
+          "high": 2.2
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309548,
+              103.821883
+            ],
+            [
+              1.309537,
+              103.821917
+            ],
+            [
+              1.309516,
+              103.821948
+            ]
+          ],
+          "high": 2.2
+        }
+      ]
+    },
+    "89b1c517": {
+      "name": "Grand white villa",
+      "front": "A white villa of two storeys in an old European style, with tall windows, pale mouldings and brown tiles. White posts, clipped hedges and an iron gate stand along the road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2880/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2878/track-info"
+      ],
+      "height": 11.8,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a58f7c"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#eceae4",
+          "trim": "#f2f1ec",
+          "glass": "#56666a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#f0efea"
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309448,
+              103.82205
+            ],
+            [
+              1.309423,
+              103.822099
+            ],
+            [
+              1.309398,
+              103.82215
+            ],
+            [
+              1.309365,
+              103.822195
+            ],
+            [
+              1.309342,
+              103.822225
+            ]
+          ],
+          "high": 1.2,
+          "posts": {
+            "every": 5,
+            "wide": 0.5,
+            "high": 1.7,
+            "colour": "#e9e8e2"
+          },
+          "gates": [
+            {
+              "at": 14,
+              "wide": 5,
+              "high": 1.8,
+              "leaf": "iron",
+              "colour": "#2f3133"
+            }
+          ]
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.309297,
+              103.822319
+            ],
+            [
+              1.309292,
+              103.822343
+            ],
+            [
+              1.309277,
+              103.822355
+            ]
+          ],
+          "high": 1.2,
+          "posts": {
+            "every": 5,
+            "wide": 0.5,
+            "high": 1.7,
+            "colour": "#e9e8e2"
+          }
+        }
+      ]
+    },
+    "0a1acde1": {
+      "name": "White villa with tall palms",
+      "front": "A second grand white villa with tall windows and a pale tiled roof, among king palms behind low white walls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2876/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2874/track-info"
+      ],
+      "height": 14.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#c9c2b4"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#eeede8",
+          "trim": "#f3f2ee",
+          "glass": "#56666a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#f0efea"
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30921,
+              103.822449
+            ],
+            [
+              1.309178,
+              103.822495
+            ],
+            [
+              1.309144,
+              103.822538
+            ],
+            [
+              1.309105,
+              103.822579
+            ],
+            [
+              1.309066,
+              103.82262
+            ],
+            [
+              1.309027,
+              103.82266
+            ],
+            [
+              1.309003,
+              103.822684
+            ]
+          ],
+          "high": 1.2,
+          "colour": "#e9e9e5",
+          "gates": [
+            {
+              "at": 17,
+              "wide": 6,
+              "high": 1.5,
+              "leaf": "iron",
+              "colour": "#e0e0dc"
+            }
+          ]
+        }
+      ]
+    },
+    "ccc0cc31": {
+      "name": "Villa behind a high hedge",
+      "front": "A villa behind a dense hedge more than three metres high; toward the lane a smooth grey wall with a black railing on it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2872/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2870/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7903/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7906/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcdfdf",
+          "trim": "#a5abad",
+          "glass": "#4f6266",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#b5babb"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#b5babb"
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.308946,
+              103.822738
+            ],
+            [
+              1.30891,
+              103.822784
+            ],
+            [
+              1.308874,
+              103.822824
+            ],
+            [
+              1.308838,
+              103.822862
+            ],
+            [
+              1.308802,
+              103.822901
+            ],
+            [
+              1.30877,
+              103.822948
+            ]
+          ],
+          "high": 3.3
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.308909,
+              103.823021
+            ],
+            [
+              1.308956,
+              103.823053
+            ],
+            [
+              1.309004,
+              103.823083
+            ],
+            [
+              1.309051,
+              103.823114
+            ],
+            [
+              1.309097,
+              103.823144
+            ],
+            [
+              1.309112,
+              103.823154
+            ]
+          ],
+          "high": 2.3,
+          "low": 1.7,
+          "colour": "#aab3b8",
+          "metal": "#3a3d40"
+        }
+      ]
+    },
+    "e128ccf8": {
+      "name": "White villa with green glass",
+      "front": "A white villa with long windows of green glass under dark grey roofs, behind a wall of dark slate and white plaster.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7896/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7898/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7901/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7903/track-info"
+      ],
+      "height": 13.3,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#6f7478"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e3e6e6",
+          "trim": "#5f666a",
+          "glass": "#3f8076",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.309188,
+              103.823199
+            ],
+            [
+              1.309234,
+              103.823227
+            ],
+            [
+              1.309282,
+              103.823252
+            ],
+            [
+              1.309298,
+              103.823265
+            ]
+          ],
+          "high": 2,
+          "colour": "#dfe1e1"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.309329,
+              103.823285
+            ],
+            [
+              1.309374,
+              103.823315
+            ],
+            [
+              1.309425,
+              103.823341
+            ],
+            [
+              1.309475,
+              103.823365
+            ],
+            [
+              1.309527,
+              103.823389
+            ],
+            [
+              1.30954,
+              103.823406
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#4f5254",
+          "gates": [
+            {
+              "at": 4,
+              "wide": 5.5,
+              "high": 1.8,
+              "leaf": "slats",
+              "colour": "#2f3234"
+            }
+          ]
+        }
+      ]
+    },
+    "0957ef2b": {
+      "name": "White villa with green glass, garden side",
+      "front": "The part of the villa nearer the lane.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7898/track-info"
+      ],
+      "height": 13.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#6f7478"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e3e6e6",
+          "trim": "#5f666a",
+          "glass": "#3f8076",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "50ccb0d9": {
+      "name": "White residence",
+      "front": "A white residence with low tiled roofs behind white walls with open bays. A small gatehouse with a tiled roof stands at the drive.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7896/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7903/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2859/track-info"
+      ],
+      "height": 15.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#b5a48f"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e7e2",
+          "trim": "#cfccc2",
+          "glass": "#4f5a5c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308669,
+              103.823158
+            ],
+            [
+              1.308652,
+              103.823208
+            ],
+            [
+              1.308622,
+              103.823256
+            ],
+            [
+              1.30861,
+              103.823296
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#e9e9e6"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308599,
+              103.823345
+            ],
+            [
+              1.308595,
+              103.823361
+            ],
+            [
+              1.308585,
+              103.823396
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#e9e9e6"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308572,
+              103.823501
+            ],
+            [
+              1.308549,
+              103.823553
+            ],
+            [
+              1.308535,
+              103.823603
+            ],
+            [
+              1.308519,
+              103.823654
+            ],
+            [
+              1.308504,
+              103.823704
+            ],
+            [
+              1.30849,
+              103.823755
+            ],
+            [
+              1.308477,
+              103.823807
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#e9e9e6"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308963,
+              103.823251
+            ],
+            [
+              1.30901,
+              103.82328
+            ],
+            [
+              1.309057,
+              103.823309
+            ],
+            [
+              1.309103,
+              103.823337
+            ],
+            [
+              1.309149,
+              103.823365
+            ],
+            [
+              1.309195,
+              103.823393
+            ],
+            [
+              1.30924,
+              103.823421
+            ],
+            [
+              1.309286,
+              103.82345
+            ],
+            [
+              1.309331,
+              103.82348
+            ],
+            [
+              1.30936,
+              103.823499
+            ]
+          ],
+          "high": 2.9,
+          "colour": "#dfe1e3"
+        }
+      ]
+    },
+    "d4cc2f1a": {
+      "name": "Gatehouse with a tiled roof",
+      "front": "A small white gatehouse with a wide window under a tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2863/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2859/track-info"
+      ],
+      "height": 4.3,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#b09a84"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e4d9",
+          "trim": "#cfc8b8",
+          "glass": "#4f7f78",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.3,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "47dd1bed": {
+      "name": "Grey flats with blue glass",
+      "front": "Flats of five storeys in dark grey slabs with bands of blue-green glass and a white frame over the entrance, behind low walls of rough grey stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2853/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2849/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8b8f91",
+          "trim": "#d5d8d8",
+          "glass": "#5f8f9a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d8d8"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308345,
+              103.824221
+            ],
+            [
+              1.30833,
+              103.824277
+            ],
+            [
+              1.308314,
+              103.824329
+            ],
+            [
+              1.308299,
+              103.82438
+            ],
+            [
+              1.308281,
+              103.824431
+            ],
+            [
+              1.308269,
+              103.824484
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#77797a"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308201,
+              103.824601
+            ],
+            [
+              1.308208,
+              103.824632
+            ],
+            [
+              1.308199,
+              103.824686
+            ],
+            [
+              1.308174,
+              103.824735
+            ],
+            [
+              1.308169,
+              103.824743
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#77797a",
+          "gates": [
+            {
+              "at": 1.0,
+              "wide": 6.3,
+              "leaf": "open"
+            }
+          ]
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308145,
+              103.824785
+            ],
+            [
+              1.308161,
+              103.824804
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#77797a"
+        }
+      ]
+    },
+    "04b65116": {
+      "name": "Grey flats with blue glass",
+      "front": "Flats of five storeys in dark grey slabs with bands of blue-green glass and a white frame over the entrance, behind low walls of rough grey stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2853/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2849/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8b8f91",
+          "trim": "#d5d8d8",
+          "glass": "#5f8f9a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d8d8"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "3947a674": {
+      "name": "Grey flats with blue glass",
+      "front": "Flats of five storeys in dark grey slabs with bands of blue-green glass and a white frame over the entrance, behind low walls of rough grey stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2853/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2849/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8b8f91",
+          "trim": "#d5d8d8",
+          "glass": "#5f8f9a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "balconies",
+              "deep": 1.2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#d5d8d8"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "91094bd6": {
+      "name": "New flats in grey slats",
+      "front": "Flats of five storeys wrapped in grey level slats. A building site in the photos, drawn finished.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2855/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#7f868b",
+          "trim": "#b5babd",
+          "glass": "#4f6068",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#b5babd"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "c2987774": {
+      "name": "Old low house",
+      "front": "An old low house with pale roofs deep in a garden, behind a low white wall stained by rain.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2847/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2845/track-info"
+      ],
+      "height": 9.5,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a8aa9c"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedacd",
+          "trim": "#8b8f7c",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.9,
+                "sill": 0.5
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308143,
+              103.824896
+            ],
+            [
+              1.308124,
+              103.824948
+            ],
+            [
+              1.308106,
+              103.825
+            ],
+            [
+              1.308089,
+              103.825052
+            ],
+            [
+              1.308072,
+              103.825105
+            ],
+            [
+              1.308053,
+              103.825157
+            ],
+            [
+              1.308032,
+              103.825209
+            ],
+            [
+              1.308011,
+              103.825261
+            ],
+            [
+              1.307994,
+              103.825299
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#c9c7bc"
+        }
+      ]
+    },
+    "60f21e9c": {
+      "name": "House behind a dark gate",
+      "front": "A small house behind thick bushes and a dark sliding gate.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2840/track-info"
+      ],
+      "height": 5.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#7a6a60"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9d6ca",
+          "trim": "#c0bcae",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.6,
+                "sill": 0.6
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.307978,
+              103.825354
+            ],
+            [
+              1.307951,
+              103.825399
+            ],
+            [
+              1.30792,
+              103.825445
+            ],
+            [
+              1.30789,
+              103.825492
+            ]
+          ],
+          "high": 2.4
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.307874,
+              103.82555
+            ],
+            [
+              1.307836,
+              103.825591
+            ],
+            [
+              1.307798,
+              103.82563
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#3a3d40"
+        }
+      ]
+    },
+    "36bf95c7": {
+      "name": "White residences with louvres",
+      "front": "Flats of five storeys in white with long bands of glass and stacks of white level louvres. A long wall of split grey stone slabs stands behind the hedges.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2865/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2863/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2855/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e8",
+          "trim": "#c9cdce",
+          "glass": "#56696f",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "wall": "#8d9193"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c9cdce"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30842,
+              103.823099
+            ],
+            [
+              1.308411,
+              103.823154
+            ],
+            [
+              1.308397,
+              103.823206
+            ],
+            [
+              1.308382,
+              103.823257
+            ],
+            [
+              1.308365,
+              103.823308
+            ],
+            [
+              1.308351,
+              103.823361
+            ],
+            [
+              1.308334,
+              103.823413
+            ],
+            [
+              1.30832,
+              103.823465
+            ],
+            [
+              1.308303,
+              103.823517
+            ],
+            [
+              1.308286,
+              103.82357
+            ],
+            [
+              1.308271,
+              103.823623
+            ],
+            [
+              1.308255,
+              103.823676
+            ],
+            [
+              1.308252,
+              103.823731
+            ],
+            [
+              1.308237,
+              103.823781
+            ],
+            [
+              1.308222,
+              103.823832
+            ],
+            [
+              1.308194,
+              103.823879
+            ],
+            [
+              1.308178,
+              103.82393
+            ],
+            [
+              1.308168,
+              103.823983
+            ],
+            [
+              1.308157,
+              103.824035
+            ],
+            [
+              1.308146,
+              103.824088
+            ],
+            [
+              1.30813,
+              103.824141
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#5d6164",
+          "slots": {
+            "every": 2.2,
+            "wide": 0.12
+          },
+          "low": 0.3
+        }
+      ]
+    },
+    "58c66ad7": {
+      "name": "White residences, second block",
+      "front": "The same white flats further down the hill.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2867/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2865/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e8",
+          "trim": "#c9cdce",
+          "glass": "#56696f",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings",
+              "wall": "#8d9193"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c9cdce"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      }
+    },
+    "fc74695b": {
+      "name": "Stone and glass flats",
+      "front": "Flats of five storeys. The upper floors, a box of pale stone and blue glass, stand out over the drive.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2853/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2849/track-info"
+      ],
+      "height": 18.2,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#c9c0b4",
+          "trim": "#9a9c9c",
+          "glass": "#5f8494",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.5
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#9a9c9c"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.308066,
+              103.824306
+            ],
+            [
+              1.308054,
+              103.824359
+            ],
+            [
+              1.308041,
+              103.824412
+            ],
+            [
+              1.308027,
+              103.824466
+            ],
+            [
+              1.308012,
+              103.824518
+            ],
+            [
+              1.308005,
+              103.824533
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#8f7868"
+        }
+      ]
+    },
+    "35560ba9": {
+      "name": "Flats with orange roofs and blue glass",
+      "front": "White flats of five storeys with curved bays of blue-green glass under orange tiled roofs, behind a cream wall, a sliding gate and a small guardhouse.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2847/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2845/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2843/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e5e3da",
+          "trim": "#d5d1c4",
+          "glass": "#4f8f96",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.6
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c07a55"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.307851,
+              103.824876
+            ],
+            [
+              1.307881,
+              103.824943
+            ],
+            [
+              1.307883,
+              103.825
+            ],
+            [
+              1.30787,
+              103.825051
+            ],
+            [
+              1.307853,
+              103.8251
+            ],
+            [
+              1.307845,
+              103.825155
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#e3d9c6",
+          "gates": [
+            {
+              "at": 17,
+              "wide": 6,
+              "high": 1.8,
+              "leaf": "iron",
+              "colour": "#b9b5a8"
+            }
+          ]
+        }
+      ]
+    },
+    "9ffd7fa3": {
+      "name": "White flats with a glass wall",
+      "front": "White flats of five storeys with sharp corners and dark square windows, behind a long wall of pale green glass.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2843/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2840/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2837/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8eaea",
+          "trim": "#c6cacb",
+          "glass": "#46535a",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.7,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#c6cacb"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.307796,
+              103.82527
+            ],
+            [
+              1.307773,
+              103.825294
+            ],
+            [
+              1.30775,
+              103.82534
+            ]
+          ],
+          "high": 2,
+          "colour": "#9fc0b6"
+        }
+      ]
+    },
+    "28aee4fd": {
+      "name": "Cream flats with green glass",
+      "front": "Cream flats of five storeys with deep square bays and green glass, behind a cream wall with red flowers and a sliding gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2834/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2832/track-info"
+      ],
+      "height": 17.8,
+      "floors": 5,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6dcc4",
+          "trim": "#efe8d6",
+          "glass": "#3f7f72",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "openings"
+            },
+            {
+              "height": 3.3,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.8,
+                "sill": 0.6
+              },
+              "ledge": {
+                "out": 0.5,
+                "high": 0.3
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.3,
+          "colour": "#efe8d6"
+        },
+        "parapet": {
+          "high": 0.8
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30757,
+              103.825561
+            ],
+            [
+              1.307514,
+              103.825579
+            ],
+            [
+              1.307508,
+              103.825625
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e2d6bd"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.307493,
+              103.825673
+            ],
+            [
+              1.307483,
+              103.825697
+            ],
+            [
+              1.307465,
+              103.825755
+            ],
+            [
+              1.307429,
+              103.825796
+            ],
+            [
+              1.307376,
+              103.825824
+            ],
+            [
+              1.307331,
+              103.825843
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e2d6bd"
+        }
+      ]
+    },
+    "4ab499ea": {
+      "name": "White villa behind black gates",
+      "front": "A white villa in a classical style behind a high hedge, with tall black gates between white posts and a small guardhouse.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7557/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7555/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7553/track-info"
+      ],
+      "height": 19.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#8d8a86"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e8e8e4",
+          "trim": "#d2d2cc",
+          "glass": "#4a5458",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "ledge": {
+                "out": 0.25,
+                "high": 0.25,
+                "colour": "#f0efea"
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.310775,
+              103.820899
+            ],
+            [
+              1.310808,
+              103.820942
+            ],
+            [
+              1.310839,
+              103.820985
+            ],
+            [
+              1.31087,
+              103.821029
+            ],
+            [
+              1.310901,
+              103.821072
+            ],
+            [
+              1.31093,
+              103.821117
+            ],
+            [
+              1.31096,
+              103.821163
+            ],
+            [
+              1.310989,
+              103.821208
+            ],
+            [
+              1.311007,
+              103.821217
+            ]
+          ],
+          "high": 0.8,
+          "colour": "#dcdcd8"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31077,
+              103.820903
+            ],
+            [
+              1.310804,
+              103.820945
+            ],
+            [
+              1.310835,
+              103.820989
+            ],
+            [
+              1.310866,
+              103.821032
+            ],
+            [
+              1.310897,
+              103.821075
+            ],
+            [
+              1.310925,
+              103.821121
+            ],
+            [
+              1.310955,
+              103.821166
+            ],
+            [
+              1.310985,
+              103.821211
+            ],
+            [
+              1.311003,
+              103.82122
+            ]
+          ],
+          "high": 2.6
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311021,
+              103.821251
+            ],
+            [
+              1.311045,
+              103.821288
+            ],
+            [
+              1.311066,
+              103.821314
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#e6e6e2",
+          "gates": [
+            {
+              "at": 5,
+              "wide": 5.5,
+              "high": 2.6,
+              "leaf": "iron",
+              "colour": "#26262a"
+            }
+          ]
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.311091,
+              103.821342
+            ],
+            [
+              1.311123,
+              103.821394
+            ],
+            [
+              1.311154,
+              103.821441
+            ],
+            [
+              1.311183,
+              103.821488
+            ],
+            [
+              1.311202,
+              103.821541
+            ]
+          ],
+          "high": 2.8
+        }
+      ]
+    },
+    "411ce3b2": {
+      "name": "Small old house with red tiles",
+      "front": "A small old wooden house, painted white, under a roof of red tiles.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7555/track-info"
+      ],
+      "height": 5.1,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#b0523f"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dfdfda",
+          "trim": "#a5503f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.2,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "31744e45": {
+      "name": "House behind a dark wall",
+      "front": "A low house behind a dark wall, with clipped shrubs in front and flowers along its top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7555/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7553/track-info"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#5b5d5e",
+          "trim": "#3f4142",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.7
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#3f4142"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#3f4142"
+        }
+      },
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.310963,
+              103.820894
+            ],
+            [
+              1.310999,
+              103.820935
+            ],
+            [
+              1.311031,
+              103.82098
+            ],
+            [
+              1.311059,
+              103.821026
+            ],
+            [
+              1.311091,
+              103.82107
+            ],
+            [
+              1.311122,
+              103.821113
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#2f3336",
+          "metal": "#2f3336"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31097,
+              103.820889
+            ],
+            [
+              1.311006,
+              103.820929
+            ],
+            [
+              1.311038,
+              103.820974
+            ],
+            [
+              1.311067,
+              103.821021
+            ],
+            [
+              1.311098,
+              103.821065
+            ],
+            [
+              1.311129,
+              103.821108
+            ]
+          ],
+          "high": 2
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31122,
+              103.821258
+            ],
+            [
+              1.311248,
+              103.821296
+            ],
+            [
+              1.311284,
+              103.821332
+            ],
+            [
+              1.311318,
+              103.821371
+            ],
+            [
+              1.311324,
+              103.821382
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#46484a"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311349,
+              103.821426
+            ],
+            [
+              1.311361,
+              103.821452
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#46484a"
+        }
+      ]
+    },
+    "3e49f28e": {
+      "name": "Modern villa with grey bands",
+      "front": "A modern villa of two storeys with heavy grey-brown roof bands, above a tall curved white wall with a half-round opening.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7544/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7547/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7534/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7532/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7529/track-info"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9d5cd",
+          "trim": "#8f857a",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#93887c"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#93887c"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311446,
+              103.82159
+            ],
+            [
+              1.311473,
+              103.821636
+            ],
+            [
+              1.311501,
+              103.821675
+            ],
+            [
+              1.311535,
+              103.821711
+            ],
+            [
+              1.31158,
+              103.821741
+            ],
+            [
+              1.311629,
+              103.821745
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#e6e8ea"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.311436,
+              103.821597
+            ],
+            [
+              1.311462,
+              103.821643
+            ],
+            [
+              1.311492,
+              103.821683
+            ],
+            [
+              1.311525,
+              103.82172
+            ],
+            [
+              1.311571,
+              103.82175
+            ],
+            [
+              1.31162,
+              103.821753
+            ]
+          ],
+          "high": 1.0,
+          "colour": "#2c7a4c",
+          "metal": "#2c7a4c"
+        }
+      ]
+    },
+    "b8eb0180": {
+      "name": "White villa above a stone wall",
+      "front": "A white villa of three storeys with long windows, high above a wall of grey rubble stone topped with black slats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7513/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7515/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7517/track-info"
+      ],
+      "height": 10.6,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e8",
+          "trim": "#b5babb",
+          "glass": "#46555c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.5
+              }
+            },
+            {
+              "height": 3.3,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "times": 2
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#c9cccc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#c9cccc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311807,
+              103.821917
+            ],
+            [
+              1.311855,
+              103.821944
+            ],
+            [
+              1.311901,
+              103.821974
+            ],
+            [
+              1.311952,
+              103.821998
+            ],
+            [
+              1.311997,
+              103.822029
+            ],
+            [
+              1.312039,
+              103.822064
+            ],
+            [
+              1.312054,
+              103.822075
+            ]
+          ],
+          "high": 2,
+          "colour": "#85837c"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.311809,
+              103.821914
+            ],
+            [
+              1.311857,
+              103.821941
+            ],
+            [
+              1.311903,
+              103.821971
+            ],
+            [
+              1.311954,
+              103.821995
+            ],
+            [
+              1.311999,
+              103.822026
+            ],
+            [
+              1.312041,
+              103.822061
+            ],
+            [
+              1.312056,
+              103.822072
+            ]
+          ],
+          "high": 2.9,
+          "colour": "#2f3234",
+          "metal": "#2f3234"
+        }
+      ]
+    },
+    "2a970b6c": {
+      "name": "White house with a balcony",
+      "front": "A white house with grey roof edges close to the lane.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7513/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7515/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e3e5e5",
+          "trim": "#a9aeb0",
+          "glass": "#46555c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#a9aeb0"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#a9aeb0"
+        }
+      }
+    },
+    "fe692f6b": {
+      "name": "White house with a glass gable",
+      "front": "A small white house with tall glass under its gable.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7511/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7513/track-info"
+      ],
+      "height": 7.8,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "banners": false,
+        "roofColour": "#8d9294"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e8e9",
+          "trim": "#9fa6a9",
+          "glass": "#5f7f8a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "fca4e33c": {
+      "name": "Timber box above a stone wall",
+      "front": "A modern villa. A box lined with orange-brown timber slats looks out over grey ribbed walls and a wall of dark rubble stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7511/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7513/track-info"
+      ],
+      "height": 7.4,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#8d8d8b",
+          "trim": "#b0683f",
+          "glass": "#4a5a60",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.9,
+                "sill": 0.5
+              },
+              "wall": "#8d8d8b"
+            },
+            {
+              "height": 3.4,
+              "kind": "balconies",
+              "deep": 1.4
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#a5623f"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#a5623f"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312111,
+              103.822114
+            ],
+            [
+              1.312155,
+              103.822143
+            ],
+            [
+              1.3122,
+              103.822172
+            ],
+            [
+              1.312215,
+              103.822181
+            ]
+          ],
+          "high": 2.8,
+          "colour": "#8a8986"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31226,
+              103.822177
+            ],
+            [
+              1.312299,
+              103.822217
+            ],
+            [
+              1.312341,
+              103.822252
+            ],
+            [
+              1.312368,
+              103.822275
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#6a675f"
+        }
+      ]
+    },
+    "737f5cf0": {
+      "name": "Low white house with brown tiles",
+      "front": "A low white house under long brown tiled roofs. Its white wall steps down the slope and has rows of small holes along the top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7503/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7506/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7508/track-info"
+      ],
+      "height": 8.8,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#6f5648"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#e6e7e4",
+          "trim": "#6b5144",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.4,
+                "sill": 1.2
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31239,
+              103.82231
+            ],
+            [
+              1.31244,
+              103.822332
+            ],
+            [
+              1.31249,
+              103.822351
+            ],
+            [
+              1.312536,
+              103.822375
+            ],
+            [
+              1.312582,
+              103.822399
+            ],
+            [
+              1.312632,
+              103.822418
+            ],
+            [
+              1.312652,
+              103.822418
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#e4e6e6"
+        }
+      ]
+    },
+    "4500f4bd": {
+      "name": "Large house with dark roofs",
+      "front": "A large house of two storeys with wide dark roofs lined with timber, next to a tennis court behind a low white wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7503/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7506/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7508/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc8ba",
+          "trim": "#6b4f3e",
+          "glass": "#3f4648",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#5a4a40"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#5a4a40"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.312287,
+              103.822437
+            ],
+            [
+              1.312347,
+              103.822447
+            ],
+            [
+              1.312399,
+              103.822466
+            ],
+            [
+              1.312449,
+              103.822493
+            ],
+            [
+              1.312497,
+              103.82252
+            ],
+            [
+              1.312546,
+              103.822545
+            ],
+            [
+              1.312579,
+              103.822562
+            ]
+          ],
+          "high": 1,
+          "colour": "#e0e0dc"
+        }
+      ]
+    },
+    "ab548b47": {
+      "name": "Villa behind a clipped hedge",
+      "front": "A villa behind a dark clipped hedge.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7511/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7513/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7515/track-info"
+      ],
+      "height": 12.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "hip",
+        "banners": false,
+        "roofColour": "#a5533f"
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedbd0",
+          "trim": "#a5503f",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.311984,
+              103.822202
+            ],
+            [
+              1.312029,
+              103.822237
+            ],
+            [
+              1.312071,
+              103.822272
+            ],
+            [
+              1.312117,
+              103.822302
+            ],
+            [
+              1.312164,
+              103.822328
+            ],
+            [
+              1.312211,
+              103.822356
+            ],
+            [
+              1.312246,
+              103.82237
+            ]
+          ],
+          "high": 2.6
+        }
+      ]
+    },
+    "e5d5c742": {
+      "name": "Villa above a rubble wall",
+      "front": "A villa above a high wall of pale rubble stone and grey slabs.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7517/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7529/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#d9d9d5",
+          "trim": "#9a9c9c",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#a5a8a8"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#a5a8a8"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.311572,
+              103.82198
+            ],
+            [
+              1.311623,
+              103.822002
+            ],
+            [
+              1.31167,
+              103.822029
+            ],
+            [
+              1.311718,
+              103.822053
+            ],
+            [
+              1.311766,
+              103.822078
+            ],
+            [
+              1.311814,
+              103.822102
+            ],
+            [
+              1.311862,
+              103.822127
+            ],
+            [
+              1.311876,
+              103.822136
+            ]
+          ],
+          "high": 2,
+          "colour": "#94928a"
+        }
+      ]
+    },
+    "0fd00159": {
+      "name": "Villa on the corner of the lane",
+      "front": "A building site behind white boards in the photos, drawn as a finished villa with a white wall.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/7534/track-info",
+        "2023-07 https://kartaview.org/details/8352009/7532/track-info"
+      ],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dedfdc",
+          "trim": "#b9bcbc",
+          "glass": "#41494c",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2,
+                "sill": 0.4
+              }
+            },
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.6,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.3,
+          "colour": "#b9bcbc"
+        },
+        "parapet": {
+          "high": 0.6,
+          "colour": "#b9bcbc"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31128,
+              103.821618
+            ],
+            [
+              1.311309,
+              103.821663
+            ],
+            [
+              1.311337,
+              103.82171
+            ],
+            [
+              1.311359,
+              103.821763
+            ]
+          ],
+          "high": 2,
+          "colour": "#e3e4e4"
+        }
+      ]
+    }
+  }
+}

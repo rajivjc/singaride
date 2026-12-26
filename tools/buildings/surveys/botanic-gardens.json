@@ -1,0 +1,2578 @@
+{
+  "street": "Singapore Botanic Gardens",
+  "notes": [
+    "Houses and halls inside the garden. Written down from the map and from texts, before photos of each were at hand: colours, windows and heights are guesses unless marked."
+  ],
+  "buildings": {
+    "9e30cda1": {
+      "name": "Holttum Hall",
+      "front": "A white house of two storeys from about 1920. Narrow windows in cream frames between flat piers, a tiled roof with deep eaves, and a gabled porch.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Holttum+Hall&ns6=1"
+      ],
+      "height": 7.1,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#c8bd8e",
+          "glass": "#38424a",
+          "bay": 2.3,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.9,
+                "sill": 0.75
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.8,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.14
+          }
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "1ae5f624": {
+      "name": "Ridley Hall",
+      "front": "White halls of two storeys with tiled roofs, joined by covered ways.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "7b688fef": {
+      "name": "The Garage",
+      "front": "A white block of two storeys from the 1920s, plain and square, with a flat roof and wide openings where cars once stood.",
+      "known": {},
+      "sources": [],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#a9a79f",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.1,
+                "high": 1.4,
+                "sill": 0.95
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.12
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0.8
+        },
+        "cornice": {
+          "out": 0.25,
+          "high": 0.15
+        }
+      }
+    },
+    "144fb3a4": {
+      "name": "Corner House",
+      "front": "A black-and-white house of two storeys from 1910 with a deep tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#2b2d2e",
+          "glass": "#38424a",
+          "bay": 2.9,
+          "floors": [
+            {
+              "height": 3.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 2.6,
+                "sill": 0.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "deep": 0.4
+            },
+            {
+              "height": 3.5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "trim": "#2b2d2e"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "3a00089b": {
+      "name": "Visitor Centre",
+      "front": "Low halls under wide roofs, open to the garden with timber and glass.",
+      "known": {},
+      "sources": [],
+      "height": 4.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#5a4636",
+          "glass": "#38424a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "c0a43057": {
+      "name": "Shops beside the Visitor Centre",
+      "front": "A low hall with glass doors under a wide roof.",
+      "known": {},
+      "sources": [],
+      "height": 4,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#5a4636",
+          "glass": "#38424a",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "bd86226c": {
+      "name": "Offices beside the Visitor Centre",
+      "front": "Offices of three storeys with long shaded windows and plants on the ledges.",
+      "known": {},
+      "sources": [],
+      "height": 7.6,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#8b9484",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 0.9,
+                "high": 0.15
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "42774e0b": {
+      "name": "Botany Centre",
+      "front": "A long building of three storeys in sandstone and glass, shaded by slats, with plants on the roof.",
+      "known": {},
+      "sources": [],
+      "height": 7.7,
+      "floors": 3,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#7f8f6c",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#c4b48f",
+          "trim": "#8d7a5c",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.7,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.8
+              },
+              "ledge": {
+                "out": 0.8,
+                "high": 0.15
+              }
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "864e413b": {
+      "name": "Raffles Building",
+      "front": "A long white building of two storeys with arches below and a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 7.2,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 2.8,
+                "sill": 0.1
+              },
+              "deep": 0.5,
+              "arch": true
+            },
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.9,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "8bf887c7": {
+      "name": "Restaurant in the ginger garden",
+      "front": "A low dark pavilion with glass walls, half hidden by plants.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#6d5c4a",
+          "trim": "#3c322b",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "b3396148": {
+      "name": "Inverturret",
+      "front": "A white house of two storeys from 1906 on an arcade of round arches, with a wide tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 7.5,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 2.8,
+                "sill": 0.1
+              },
+              "deep": 0.5,
+              "arch": true
+            },
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "trim": "#2b2d2e"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "76ae84b5": {
+      "name": "School of Horticulture",
+      "front": "Cream classrooms of two storeys round a court.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "bc42bc4f": {
+      "name": "Classrooms",
+      "front": "Cream classrooms of two storeys.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "9729382c": {
+      "name": "Centre for Ethnobotany",
+      "front": "A black-and-white house on low piers, with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.9,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#2b2d2e",
+          "glass": "#38424a",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 3.9,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "trim": "#2b2d2e"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "92ffbc90": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "79c4c4a5": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "b3cc91d4": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "283edaf4": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "4208d1ab": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "dc76f32d": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "3735260e": {
+      "name": "Old campus house",
+      "front": "A white house of two storeys with a tiled roof.",
+      "known": {},
+      "sources": [],
+      "height": 6.7,
+      "floors": 2,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#9a573b",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#dcd9cf",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.7,
+                "sill": 0.85
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "d405685a": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "83e901c6": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "1e553d24": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "c80045eb": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "a60c6848": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "6ab9ef50": {
+      "name": "Pavilion of the children's garden",
+      "front": "A low bright pavilion with glass doors.",
+      "known": {},
+      "sources": [],
+      "height": 3.6,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#686a68",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#dcd9cf",
+          "trim": "#7a6a50",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "lobby"
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "84b064dd": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "3881403a": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "94b945d8": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "7d8c32e9": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "fccd8c10": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "84257b0f": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "ec0ba0ea": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "8d967c0a": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "e0e86317": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "54b55045": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "ee1fdbc3": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "1f17a449": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "7fdc090f": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "b7cb851a": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "1291ff8b": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "5bba7578": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "42182695": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "c0632524": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    },
+    "6738ce9d": {
+      "name": "Garden pavilion",
+      "front": "A low cream building with a wide brown roof.",
+      "known": {},
+      "sources": [],
+      "height": 3.2,
+      "floors": 1,
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "banners": false
+      },
+      "roofColour": "#5c4f45",
+      "design": [
+        {
+          "faces": [
+            "north",
+            "north-east",
+            "east",
+            "south-east",
+            "south",
+            "south-west",
+            "west",
+            "north-west"
+          ],
+          "wall": "#cfc6b0",
+          "trim": "#4b3b30",
+          "glass": "#38424a",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.1,
+                "sill": 1.3
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "top": {
+        "parapet": {
+          "high": 0
+        }
+      }
+    }
+  }
+}

@@ -25,6 +25,8 @@ export interface Placed {
   lift: number;
   /** Which way it is turned, or left to chance. */
   yaw?: number;
+  /** Has yellow-green leaves. */
+  yellow?: boolean;
 }
 export interface Requests {
   clearings: Clearing[];
@@ -43,6 +45,7 @@ interface PlacedEntry {
   scale?: number;
   lift?: number;
   heading?: number;
+  yellow?: boolean;
   at: [e: number, n: number][];
 }
 
@@ -61,14 +64,14 @@ export function readClearing({ name, circle, polygon, mappedToo = false }: Clear
   return { ring: Array.from({ length: polygon.length / 2 }, (_, i) => toWorld(polygon[i * 2]!, polygon[i * 2 + 1]!)).flat(), mappedToo };
 }
 
-export function readPlaced({ name, kind, scale = 1, lift = 0, heading, at }: PlacedEntry): Placed[] {
+export function readPlaced({ name, kind, scale = 1, lift = 0, heading, yellow, at }: PlacedEntry): Placed[] {
   if (!(kind in KINDS)) throw new Error(`"${name}" asks for "${kind}", which is not one of ${Object.keys(KINDS).join(', ')}`);
   if (!(lift >= 0)) throw new Error(`"${name}" has a lift of ${lift}, which should be metres above the ground`);
   // Models have their long side along x, which is a heading of 90 degrees.
   const yaw = heading === undefined ? undefined : ((90 - heading) * Math.PI) / 180;
   return at.map(([e, n]) => {
     const [x, z] = toWorld(e, n);
-    return { kind: kind as KindId, x, z, scale, lift, yaw };
+    return { kind: kind as KindId, x, z, scale, lift, yaw, yellow };
   });
 }
 

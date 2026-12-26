@@ -11,10 +11,10 @@ import { random, type Random } from './random.ts';
  */
 const CELL = 512;
 const COLUMNS = 4;
-const ROWS = 2;
+const ROWS = 3;
 export const ALPHA_TEST = 0.45;
 
-export const SPRITES = ['broad', 'feather', 'palm', 'paddle', 'yellow', 'pink', 'frangipani', 'bark'] as const;
+export const SPRITES = ['broad', 'feather', 'palm', 'paddle', 'yellow', 'pink', 'frangipani', 'bark', 'fan'] as const;
 export type Sprite = (typeof SPRITES)[number];
 
 /** Corners of a sprite in the texture: left, bottom, right, top. */
@@ -98,6 +98,32 @@ const PAINTERS: Record<Sprite, Painter> = {
     c.moveTo(CELL / 2, CELL);
     c.lineTo(CELL / 2, CELL * 0.1);
     c.stroke();
+  },
+  /** A round leaf in pleats, split at the edge, on a stalk that comes up from the bottom. */
+  fan: (c, r) => {
+    const [x, y] = [CELL / 2, CELL * 0.5];
+    c.strokeStyle = hsl(80, 32, 40);
+    c.lineWidth = 13;
+    c.beginPath();
+    c.moveTo(x, CELL);
+    c.lineTo(x, y);
+    c.stroke();
+    const blades = 38;
+    for (let i = 0; i < blades; i++) {
+      // Open towards the stalk.
+      const turn = ((i + 0.5) / blades - 0.5) * 2;
+      const a = -Math.PI / 2 + turn * 2.55;
+      const reach = CELL * (0.47 - 0.1 * Math.abs(turn) ** 3) * (0.94 + r() * 0.06);
+      for (const side of [-1, 1]) {
+        // The two faces of a pleat catch the light differently.
+        c.fillStyle = hsl(94 + r() * 8, 36 + r() * 8, side < 0 ? 26 + r() * 6 : 36 + r() * 7);
+        c.beginPath();
+        c.moveTo(x, y);
+        c.lineTo(x + Math.cos(a) * reach, y + Math.sin(a) * reach);
+        c.lineTo(x + Math.cos(a + side * 0.072) * reach * 0.62, y + Math.sin(a + side * 0.072) * reach * 0.62);
+        c.fill();
+      }
+    }
   },
   /** One long banana-like leaf with torn edges, stalk at the bottom. */
   paddle: (c, r) => {

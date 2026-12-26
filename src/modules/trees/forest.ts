@@ -8,7 +8,7 @@ import { SUN_DIRECTION } from '../../look/sky.ts';
 import { NO_FAR_SHADOW } from '../../world/build.ts';
 import { tileOrigin } from '../../world/grid.ts';
 import type { Tile } from '../../world/tilefile.ts';
-import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, RESORT, isShrub, ranges, type KindId } from './catalogue.ts';
+import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, RESORT, YELLOW_NAME, isShrub, ranges, type KindId } from './catalogue.ts';
 import { hash } from './random.ts';
 import { plainShape } from './species.ts';
 
@@ -44,6 +44,9 @@ export function castsInto(map: 'close' | 'middle', id: KindId, scale: number, dx
   const foot = ((dx * x + dz * z) / flat) * y;
   return foot > -room && foot - height * scale * flat < room;
 }
+
+/** What makes green leaves yellow-green. */
+const YELLOW = [1.75, 1.4, 0.55] as const;
 
 interface Plants {
   x: number;
@@ -190,7 +193,9 @@ class Pool {
 export function readPlants(tile: Tile): Map<KindId, Plants> {
   const origin = tileOrigin(tile.tx, tile.ty);
   const read = new Map<KindId, { matrices: number[]; tints: number[] }>();
-  for (const { model, transform: t } of tile.instances ?? []) {
+  for (const { model: name, transform: t } of tile.instances ?? []) {
+    const yellow = name.endsWith(YELLOW_NAME);
+    const model = yellow ? name.slice(0, -YELLOW_NAME.length) : name;
     const id = KIND_IDS.find((k) => model === KINDS[k].name || model === KINDS[k].name + ARCHING_NAME);
     if (!id) continue;
     const arching = model === KINDS[id].name ? undefined : ARCHING[id];
@@ -207,7 +212,8 @@ export function readPlants(tile: Tile): Map<KindId, Plants> {
       // No two trees are quite the same green.
       const light = 0.86 + 0.26 * hash(x * 64, z * 64, 1);
       const warm = (hash(x * 64, z * 64, 2) - 0.5) * 0.16;
-      plants.tints.push(light * (1 + warm), light, light * (1 - warm));
+      const [red, green, blue] = yellow ? YELLOW : [1, 1, 1];
+      plants.tints.push(light * (1 + warm) * red, light * green, light * (1 - warm) * blue);
     }
   }
   return new Map([...read].map(([id, p]) => [id, {

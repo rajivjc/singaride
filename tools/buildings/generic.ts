@@ -154,9 +154,14 @@ export type Shell = Pick<Block, 'ring' | 'holes' | 'ground' | 'bottom' | 'top'> 
 export const streetsThrough = (block: Shell, city: City): Street[] => {
   const c = centroid(block.ring);
   const reach = Math.max(...block.ring.map((p) => Math.hypot(p[0] - c[0], p[1] - c[1])));
+  // Whatever lies wholly on one side of this box, a metre wider than the building, doesn't touch it.
+  const [west, east] = [Math.min(...block.ring.map((p) => p[0])) - 1, Math.max(...block.ring.map((p) => p[0])) + 1];
+  const [north, south] = [Math.min(...block.ring.map((p) => p[1])) - 1, Math.max(...block.ring.map((p) => p[1])) + 1];
   return city.streetsNear(c[0], c[1], reach).filter((s) => s.level >= 0 && s.points.some(([x, y, z], i) => {
     if (y + 2 < block.bottom || y > block.top) return false;
     const next = s.points[i + 1];
+    const [x2, , z2] = next ?? [x, y, z];
+    if ((x < west && x2 < west) || (x > east && x2 > east) || (z < north && z2 < north) || (z > south && z2 > south)) return false;
     return contains(block.ring, x, z) || (next !== undefined && (alongWall(block, city, [x, z], [next[0], next[2]]) || block.ring.some((a, k) =>
       crossing(a, block.ring[(k + 1) % block.ring.length]!, [x, z], [next[0], next[2]]) !== null)));
   }));
@@ -168,11 +173,12 @@ export const streetsThrough = (block: Shell, city: City): Street[] => {
  */
 const alongWall = (block: Shell, city: City, p: P, q: P): boolean => {
   const middle = lerp(p, q, 0.5);
-  if (Math.hypot(q[0] - p[0], q[1] - p[1]) < 5 || !city.over(...middle).some((b) => b.look.kind !== 'canopy' && b.bottom <= b.ground + 0.5)) return false;
-  return block.ring.some((a, k) => {
+  if (Math.hypot(q[0] - p[0], q[1] - p[1]) < 5) return false;
+  const along = block.ring.some((a, k) => {
     const wall = { points: [a, block.ring[(k + 1) % block.ring.length]!].map(([x, z]): [number, number, number] => [x, 0, z]) };
     return [lerp(p, q, 0.1), middle, lerp(p, q, 0.9)].every(([x, z]) => nearestOn(wall, x, z).distance < 0.5);
   });
+  return along && city.over(...middle).some((b) => b.look.kind !== 'canopy' && b.bottom <= b.ground + 0.5);
 };
 
 const crossesBelow = (block: Block, city: City): boolean => {

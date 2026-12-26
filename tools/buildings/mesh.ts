@@ -17,6 +17,20 @@ const UV_STEP = 1 / 256;
 /** Real white paint is far from pure white, and brighter walls would burn out in the sun. */
 const WHITEST = 224;
 
+const shares = new Map<string, V3>();
+/** Red, green and blue of a colour such as "#d8c8a0", as shares of the whitest a wall may be. */
+function shareOf(colour: string): V3 {
+  let share = shares.get(colour);
+  if (!share) {
+    if (!/^#[0-9a-f]{6}$/i.test(colour)) throw new Error(`Bad colour "${colour}"`);
+    const n = parseInt(colour.slice(1), 16);
+    const [r, g, b] = [n >> 16, (n >> 8) & 255, n & 255];
+    const k = Math.min(1, WHITEST / Math.max(r, g, b, 1)) / 255;
+    shares.set(colour, (share = [r * k, g * k, b * k]));
+  }
+  return share;
+}
+
 /** Collects the triangles of one tile. Positions are tile metres with y above sea level. */
 export class Mesh {
   readonly position: number[] = [];
@@ -34,17 +48,14 @@ export class Mesh {
     for (let i = from * 3; i < this.index.length; i += 3) yield [at(this.index[i]!), at(this.index[i + 1]!), at(this.index[i + 2]!)];
   }
 
-  vertex([x, y, z]: V3, [u, v]: P, paint: Paint): number {
-    const n = parseInt(paint.colour.slice(1), 16);
-    if (!/^#[0-9a-f]{6}$/i.test(paint.colour)) throw new Error(`Bad colour "${paint.colour}"`);
-    this.position.push(x, y, z);
-    this.uv.push(u, v);
-    const [r, g, b] = [n >> 16, (n >> 8) & 255, n & 255];
-    const k = Math.min(1, WHITEST / Math.max(r, g, b, 1)) / 255;
+  vertex(p: V3, uv: P, paint: Paint): number {
+    const [r, g, b] = shareOf(paint.colour);
+    this.position.push(p[0], p[1], p[2]);
+    this.uv.push(uv[0], uv[1]);
     this.colour.push(
-      r * k + COLOUR_STEP * facadeId(paint.facade),
-      g * k + COLOUR_STEP * ((paint.seed ?? 0) % SEEDS),
-      b * k + COLOUR_STEP * ACCENT[paint.accent ?? 'white'],
+      r + COLOUR_STEP * facadeId(paint.facade),
+      g + COLOUR_STEP * ((paint.seed ?? 0) % SEEDS),
+      b + COLOUR_STEP * ACCENT[paint.accent ?? 'white'],
     );
     return this.position.length / 3 - 1;
   }
