@@ -3,11 +3,11 @@ import type { AppModule } from '../../core/module.ts';
 import { MURALS } from './list.ts';
 import { paintMural } from './paint.ts';
 
-/** Murals waiting to be painted. One a frame, so that riding into Haji Lane never stutters. */
+/** Murals waiting to be painted. One a frame, so that riding into a lane never stutters. */
 const waiting = new Map(MURALS.map((mural) => [mural.id, mural]));
 const wet = new Set<string>();
 
-/** The murals of Haji Lane. The tiles come from tools/murals. */
+/** The murals of Haji Lane and Tiong Bahru. The tiles come from tools/murals. */
 export default {
   id: 'murals',
   order: 300,

@@ -9,13 +9,14 @@
  */
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { MURALS, type Mural } from '../../src/modules/murals/list.ts';
+import { MURALS, type DrawnWall, type MappedWall, type Mural } from '../../src/modules/murals/list.ts';
 import { parseTileId, tileOrigin } from '../../src/world/grid.ts';
 import { TILE_VERSION, packTile, type LayerIndex, type TileInput } from '../../src/world/tilefile.ts';
 import { City, ROOT } from '../buildings/city.ts';
 import { edgesOf } from '../buildings/generic.ts';
 import { allCorrections } from '../buildings/landmarks/index.ts';
 import { decide } from '../buildings/look.ts';
+import type { P } from '../buildings/shape.ts';
 
 /** Clear of the plaster, and of the thin mouldings on it. */
 const PROUD = 0.05;
@@ -29,13 +30,36 @@ const lane = 'Haji Lane';
 
 function panel(mural: Mural): NonNullable<TileInput['meshes']>[number] {
   const { tx, ty } = parseTileId(mural.tile);
-  const origin = tileOrigin(tx, ty);
-  const block = city.blocks(tx, ty).find((b) => b.feature.id.startsWith(mural.building));
-  if (!block) throw new Error(`No building ${mural.building} for ${mural.id}`);
+  const { a, b, ground } = 'building' in mural.wall ? mapped(mural, mural.wall) : drawn(mural.wall);
+  const { x, z } = tileOrigin(tx, ty);
+  const long = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const [nx, nz] = [(-(b[1] - a[1]) / long) * PROUD - x, ((b[0] - a[0]) / long) * PROUD - z];
+  const at = ([px, pz]: P, y: number): number[] => [px + nx, ground + y, pz + nz];
+  return {
+    material: mural.id,
+    position: new Float32Array([at(a, mural.from), at(b, mural.from), at(b, mural.to), at(a, mural.to)].flat()),
+    uv: new Float32Array([0, 0, 1, 0, 1, 1, 0, 1]),
+    index: new Uint16Array([0, 1, 2, 0, 2, 3]),
+  };
+}
+
+interface Stretch {
+  a: P;
+  b: P;
+  ground: number;
+}
+
+const drawn = ({ a, b }: DrawnWall): Stretch => ({ a, b, ground: city.groundAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) });
+
+/** The part of a mapped building's side that a picture covers. */
+function mapped(mural: Mural, { building, faces, clear }: MappedWall): Stretch {
+  const { tx, ty } = parseTileId(mural.tile);
+  const block = city.blocks(tx, ty).find((b) => b.feature.id.startsWith(building));
+  if (!block) throw new Error(`No building ${building} for ${mural.id}`);
   const wall = edgesOf(block.ring, block, city)
-    .filter((e) => e.nx * mural.faces[0] + e.nz * mural.faces[1] > 0.97)
+    .filter((e) => e.nx * faces[0] + e.nz * faces[1] > 0.97)
     .sort((a, b) => b.length - a.length)[0];
-  if (!wall) throw new Error(`No wall of ${mural.building} faces the right way for ${mural.id}`);
+  if (!wall) throw new Error(`No wall of ${building} faces the right way for ${mural.id}`);
   const distance = ([x, z]: [number, number]): number => Math.min(...city.streetsNear(x, z, 40)
     .filter((s) => s.name === lane).flatMap((s) => s.points.map(([a, , b], i) => {
       const [c, , d] = s.points[i + 1] ?? [a, 0, b];
@@ -44,18 +68,9 @@ function panel(mural: Mural): NonNullable<TileInput['meshes']>[number] {
       return Math.hypot(x - a - t * (c - a), z - b - t * (d - b));
     })));
   const atStart = distance(wall.a) < distance(wall.b);
-  const [from, to] = atStart ? [mural.clear, wall.length - 0.2] : [0.2, wall.length - mural.clear];
-  const at = (s: number, y: number): number[] => [
-    wall.a[0] + (wall.b[0] - wall.a[0]) * (s / wall.length) + wall.nx * PROUD - origin.x,
-    block.ground + y,
-    wall.a[1] + (wall.b[1] - wall.a[1]) * (s / wall.length) + wall.nz * PROUD - origin.z,
-  ];
-  return {
-    material: mural.id,
-    position: new Float32Array([at(from, mural.from), at(to, mural.from), at(to, mural.to), at(from, mural.to)].flat()),
-    uv: new Float32Array([0, 0, 1, 0, 1, 1, 0, 1]),
-    index: new Uint16Array([0, 1, 2, 0, 2, 3]),
-  };
+  const [from, to] = atStart ? [clear, wall.length - 0.2] : [0.2, wall.length - clear];
+  const at = (s: number): P => [wall.a[0] + (wall.b[0] - wall.a[0]) * (s / wall.length), wall.a[1] + (wall.b[1] - wall.a[1]) * (s / wall.length)];
+  return { a: at(from), b: at(to), ground: block.ground };
 }
 
 const tiles = [...new Set(MURALS.map((m) => m.tile))].sort();

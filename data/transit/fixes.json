@@ -55,5 +55,9 @@
   "26465_32108": { "skip": true, "why": "The north stairs are inside a building. The ground tiles draw the mapped bridge instead" },
   "26901_31817": { "skip": true, "why": "The east end has no room for stairs. The ground tiles draw the mapped bridge instead" },
   "28857_31561": { "stairs": [], "why": "It joins two buildings" },
-  "28040_30953": { "stairs": [{ "path": [[28042.13, 30961.36], [28053.04, 30959.9]], "width": 1.8 }, { "path": [[28038.4, 30944.2], [28052.6, 30942.3]], "width": 1.8 }], "why": "The south stairs go down to the east, as mapped, and not across River Valley Green" }
+  "28040_30953": { "stairs": [{ "path": [[28042.13, 30961.36], [28053.04, 30959.9]], "width": 1.8 }, { "path": [[28038.4, 30944.2], [28052.6, 30942.3]], "width": 1.8 }], "why": "The south stairs go down to the east, as mapped, and not across River Valley Green" },
+  "28164_29909": { "skip": true, "why": "The east end stands beside the road, with no stairs. The ground tiles draw the mapped bridge instead" },
+  "28584_29326": { "skip": true, "why": "The north stairs are inside a building. The ground tiles draw the mapped bridge instead" },
+  "27766_29280": { "skip": true, "why": "A long ramp that the survey joins to the deck. The ground tiles draw the mapped bridge instead" },
+  "28544_29822": { "skip": true, "why": "It crosses a road that is itself on a ramp. The ground tiles draw the mapped bridge instead" }
 }

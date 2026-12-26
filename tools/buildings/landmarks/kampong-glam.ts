@@ -16,7 +16,9 @@ import { paint } from './kit.ts';
 
 /** The walls with murals stay free of shops, windows and air conditioners. */
 const corrections: Record<string, Correction> = {};
-for (const { building, faces } of MURALS) {
+for (const { wall } of MURALS) {
+  if (!('building' in wall)) continue;
+  const { building, faces } = wall;
   const bare = corrections[building]?.look?.bare ?? [];
   corrections[building] = { look: { bare: [...bare, faces] }, why: 'A mural covers its side wall' };
 }

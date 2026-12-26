@@ -119,6 +119,15 @@ const PAGES: Record<Area, Entry[]> = {
     ['cuppage', 'Cuppage Terrace', 1.30203, 103.84025, 50, 'A row of old shophouses, just off Orchard Road.'],
     ['newton', 'Newton Food Centre', 1.31210, 103.83953, 80, 'Food stalls round an open court, under low red roofs.', 'hawker'],
   ],
+  tiongbahru: [
+    ['tb-market', 'Tiong Bahru Market', 1.28490, 103.83243, 80, 'A round white building on red columns, with a market below and food stalls above.', 'hawker'],
+    ['corner-house', 'Seng Poh Corner House', 1.28509, 103.83358, 50, 'An old corner house with a wooden balcony all round, under orange tiles.'],
+    ['back-lane', 'Seng Poh Lane', 1.28375, 103.83332, 55, 'A lane behind the old flats, with yard walls and stairs that go up in spirals.'],
+    ['horseshoe', 'Horseshoe Block', 1.28318, 103.83062, 90, 'Block 78, a long block of flats that curves round a garden like a horseshoe.'],
+    ['stair-towers', 'Moh Guan Terrace', 1.28440, 103.83106, 60, 'White flats of 1949, with round towers for the stairs.'],
+    ['tb-plaza', 'Tiong Bahru Plaza', 1.28640, 103.82733, 100, 'A shopping centre with a curved corner of upright slats.'],
+    ['tan-boon-liat', 'Tan Boon Liat Building', 1.28753, 103.83409, 90, 'A long white and blue block beside the canal, with towers that stand up past its roof.'],
+  ],
 };
 
 export const PAGE_IDS = Object.keys(AREAS) as Area[];

@@ -1,0 +1,5076 @@
+{
+  "street": "Tiong Bahru Road",
+  "notes": [
+    "Written down from KartaView photos of April 2023, mostly from the middle of the road.",
+    "The old flats of the 1930s on the south side, Block 55 and the market are not here: tools/tiong-bahru draws them. Public housing is drawn by tools/hdb, with its real colours in tools/hdb/paint.ts.",
+    "Very big rain trees with spreading crowns stand on both sides from Lower Delta Road to Boon Tiong Road and meet over the road. Coconut palms stand between the cream blocks, and slim young trees along the hotel.",
+    "Green iron railings run along the kerb and in the middle of the road near the shopping centre.",
+    "A covered walk runs along the south side from the shopping centre to Kim Tian Road, in front of a beige wall with a tall hedge over it. The wall is not drawn, because the map leaves no room for it.",
+    "Heights are counted storeys, not measured."
+  ],
+  "buildings": {
+    "adb1ac9b": {
+      "name": "Tiong Bahru Plaza",
+      "front": "A shopping centre of four storeys. Its upper walls are white panels crossed by thin lines of red-brown, with two big bays of upright pale metal slats in red-brown frames, over glass shop fronts. A curved corner of the same slats faces the crossing.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1/track-info",
+        "2023-04 https://kartaview.org/details/8339209/5/track-info",
+        "2023-04 https://kartaview.org/details/8338553/3964/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "south-west",
+            "south-east"
+          ],
+          "glass": "#8fa9a6",
+          "bay": 5,
+          "sections": [
+            {
+              "wide": "2/5",
+              "wall": "#f0efec",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                }
+              ]
+            },
+            {
+              "wide": "2/5",
+              "wall": "#d3c9d2",
+              "trim": "#8c2f35",
+              "finish": "metal",
+              "out": 0.6,
+              "ribs": {
+                "wide": 0.12,
+                "out": 0.25,
+                "colour": "#eee8ee"
+              },
+              "bay": 1.3,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 0.4,
+                  "kind": "blank",
+                  "wall": "#8c2f35"
+                },
+                {
+                  "height": 5.5,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.4,
+                  "kind": "blank",
+                  "wall": "#8c2f35"
+                },
+                {
+                  "height": 6.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.4,
+                  "kind": "blank",
+                  "wall": "#8c2f35"
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "wall": "#f0efec",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "blank"
+                },
+                {
+                  "height": 0.3,
+                  "kind": "blank",
+                  "wall": "#93423f"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2e2df",
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 4.4,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#dedddb"
+        }
+      }
+    },
+    "41cd6595": {
+      "front": "Part of the office tower beside the shopping centre: flat bands of blue mirror glass and pale beige-grey panels one above the other, with a taller strip of plain blue glass at the corners and a flat overhanging lid on top.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/11/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2065/track-info",
+        "2023-04 https://kartaview.org/details/8339209/28/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d6cfca",
+          "trim": "#c9c3bf",
+          "glass": "#3f638f",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "glass"
+            },
+            {
+              "height": 3.6,
+              "times": 16,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [2, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.5,
+          "colour": "#cfcac6"
+        }
+      }
+    },
+    "3b3a7328": {
+      "front": "Part of the office tower beside the shopping centre: flat bands of blue mirror glass and pale beige-grey panels one above the other, with a taller strip of plain blue glass at the corners and a flat overhanging lid on top.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/11/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2065/track-info",
+        "2023-04 https://kartaview.org/details/8339209/28/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d6cfca",
+          "trim": "#c9c3bf",
+          "glass": "#3f638f",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "glass"
+            },
+            {
+              "height": 3.6,
+              "times": 16,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [2, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.5,
+          "colour": "#cfcac6"
+        }
+      }
+    },
+    "67e6de22": {
+      "front": "Part of the office tower beside the shopping centre: flat bands of blue mirror glass and pale beige-grey panels one above the other, with a taller strip of plain blue glass at the corners and a flat overhanging lid on top.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/11/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2065/track-info",
+        "2023-04 https://kartaview.org/details/8339209/28/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d6cfca",
+          "trim": "#c9c3bf",
+          "glass": "#3f638f",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "glass"
+            },
+            {
+              "height": 3.6,
+              "times": 16,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.9
+              },
+              "panes": [2, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.8,
+          "high": 0.5,
+          "colour": "#cfcac6"
+        }
+      }
+    },
+    "a56b70bf": {
+      "front": "The low front of the office tower: two storeys with white and beige panels, red-brown lines and glass, behind steps, planting and a covered walk.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/11/track-info",
+        "2023-04 https://kartaview.org/details/8339209/13/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dcd7d1",
+          "trim": "#8c3a38",
+          "glass": "#6f8790",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.8,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1
+              },
+              "ledge": {
+                "out": 0.6,
+                "high": 0.25,
+                "colour": "#8c3a38",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      }
+    },
+    "e63139ac": {
+      "front": "The low front of the office tower: two storeys with white and beige panels, red-brown lines and glass, behind steps, planting and a covered walk.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/11/track-info",
+        "2023-04 https://kartaview.org/details/8339209/13/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dcd7d1",
+          "trim": "#8c3a38",
+          "glass": "#6f8790",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.8,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1
+              },
+              "ledge": {
+                "out": 0.6,
+                "high": 0.25,
+                "colour": "#8c3a38",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      }
+    },
+    "7a610a81": {
+      "front": "A long plain block of flats of four storeys in cream plaster. Wide dark windows stand out in shallow boxes over panels of brown brick, with a small dark window on each side. A thin flat roof with a brown edge sticks out, and the end walls are blank. It stands on a lawn behind green railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/37/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1093/track-info"
+      ],
+      "height": 13.4,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "north"
+          ],
+          "wall": "#e6dbc9",
+          "trim": "#5b4a45",
+          "glass": "#262f38",
+          "sections": [
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2d6c3",
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#6b5650"
+        }
+      }
+    },
+    "03853de1": {
+      "front": "A long plain block of flats of four storeys in cream plaster. Wide dark windows stand out in shallow boxes over panels of brown brick, with a small dark window on each side. A thin flat roof with a brown edge sticks out, and the end walls are blank. It stands on a lawn behind green railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/3179/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1085/track-info"
+      ],
+      "height": 13.4,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "north"
+          ],
+          "wall": "#e6dbc9",
+          "trim": "#5b4a45",
+          "glass": "#262f38",
+          "sections": [
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2d6c3",
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#6b5650"
+        }
+      }
+    },
+    "56f7edb2": {
+      "front": "A long plain block of flats of four storeys in cream plaster. Wide dark windows stand out in shallow boxes over panels of brown brick, with a small dark window on each side. A thin flat roof with a brown edge sticks out, and the end walls are blank. It stands on a lawn behind green railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/3179/track-info",
+        "2023-04 https://kartaview.org/details/8339209/57/track-info"
+      ],
+      "height": 13.4,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "north"
+          ],
+          "wall": "#e6dbc9",
+          "trim": "#5b4a45",
+          "glass": "#262f38",
+          "sections": [
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2d6c3",
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#6b5650"
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.286116, 103.831933],
+            [1.2861, 103.831441]
+          ],
+          "kind": "railing",
+          "high": 1.05,
+          "colour": "#2f7f55"
+        }
+      ]
+    },
+    "c6a9423c": {
+      "front": "A long plain block of flats of four storeys in cream plaster. Wide dark windows stand out in shallow boxes over panels of brown brick, with a small dark window on each side. A thin flat roof with a brown edge sticks out, and the end walls are blank. It stands on a lawn behind green railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/57/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1148/track-info"
+      ],
+      "height": 13.4,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "north"
+          ],
+          "wall": "#e6dbc9",
+          "trim": "#5b4a45",
+          "glass": "#262f38",
+          "sections": [
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2d6c3",
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#6b5650"
+        }
+      }
+    },
+    "5b5cfe5c": {
+      "front": "A long plain block of flats of four storeys in cream plaster. Wide dark windows stand out in shallow boxes over panels of brown brick, with a small dark window on each side. A thin flat roof with a brown edge sticks out, and the end walls are blank. It stands on a lawn behind green railings.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1148/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1155/track-info"
+      ],
+      "height": 13.4,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "Tiong Bahru Road",
+            "south",
+            "north"
+          ],
+          "wall": "#e6dbc9",
+          "trim": "#5b4a45",
+          "glass": "#262f38",
+          "sections": [
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            },
+            {
+              "wide": 4.9,
+              "bay": 4.9,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3.7,
+                    "high": 1.65,
+                    "sill": 1.05
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.45,
+                    "high": 0.75,
+                    "colour": "#7c6459",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "bay": 3,
+              "floors": [
+                {
+                  "height": 3.25,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.8,
+                    "high": 1.15,
+                    "sill": 1.15
+                  },
+                  "panes": [1, 1]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#e2d6c3",
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.9,
+          "high": 0.3,
+          "colour": "#6b5650"
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.285975, 103.833236],
+            [1.286083, 103.832885]
+          ],
+          "kind": "railing",
+          "high": 1.05,
+          "colour": "#2f7f55"
+        }
+      ]
+    },
+    "9984536b": {
+      "front": "A white block of flats behind big trees, with rows of blue-grey windows between plain white piers, stepped at the sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/9/track-info",
+        "2023-04 https://kartaview.org/details/8339209/13/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dde0e1",
+          "trim": "#c9cdd0",
+          "glass": "#7b8a96",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [4, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#dde0e1"
+        }
+      }
+    },
+    "867654bb": {
+      "front": "A white block of flats behind big trees, with rows of blue-grey windows between plain white piers, stepped at the sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/9/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dde0e1",
+          "trim": "#c9cdd0",
+          "glass": "#7b8a96",
+          "bay": 4.8,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.35,
+            "colour": "#eceeee",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [4, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#dde0e1"
+        }
+      }
+    },
+    "83263c74": {
+      "front": "A white block of flats behind big trees, with rows of blue-grey windows between plain white piers, stepped at the sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/9/track-info",
+        "2023-04 https://kartaview.org/details/8339209/13/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dde0e1",
+          "trim": "#c9cdd0",
+          "glass": "#7b8a96",
+          "bay": 4.8,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.35,
+            "colour": "#eceeee",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 22,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [4, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#dde0e1"
+        }
+      }
+    },
+    "8714a4a5": {
+      "front": "A white block of flats behind big trees, with rows of blue-grey windows between plain white piers, stepped at the sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2063/track-info",
+        "2023-04 https://kartaview.org/details/8338553/660/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dde0e1",
+          "trim": "#c9cdd0",
+          "glass": "#7b8a96",
+          "bay": 4.8,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [2, 1]
+            },
+            {
+              "height": 3.4,
+              "times": 9,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [4, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#dde0e1"
+        }
+      }
+    },
+    "50f78562": {
+      "front": "A white block of flats behind big trees, with rows of blue-grey windows between plain white piers, stepped at the sides.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/660/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dde0e1",
+          "trim": "#c9cdd0",
+          "glass": "#7b8a96",
+          "bay": 4.8,
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.35,
+            "colour": "#eceeee",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.7,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [4, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#dde0e1"
+        }
+      }
+    },
+    "138561d8": {
+      "front": "A low building beside the flats, behind the wall and trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/9/track-info",
+        "2023-04 https://kartaview.org/details/8339209/13/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dedfda"
+      }
+    },
+    "27dbb217": {
+      "front": "A low building or pavilion beside the flats, behind the wall and trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2063/track-info",
+        "2023-04 https://kartaview.org/details/8338553/660/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dedfda"
+      }
+    },
+    "36dc27b0": {
+      "front": "A small roof or shelter beside the shops, hidden behind hedges and trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/28/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2452/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#c9c4ba"
+      }
+    },
+    "14ee6ba4": {
+      "front": "A small roof or shelter beside the shops, hidden behind hedges and trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/28/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2452/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#c9c4ba"
+      }
+    },
+    "8fa325d8": {
+      "front": "A small roof or shelter beside the shops, hidden behind hedges and trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/28/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2452/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#c9c4ba"
+      }
+    },
+    "bc8e2a4a": {
+      "front": "The end of a covered walk with a low roof of dark red metal on white posts, beside the bus stop.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1148/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#8f3535",
+        "roofColour": "#8f3535"
+      }
+    },
+    "ddbfda1e": {
+      "front": "A low stack of tanks or frames on the lawn beside the shopping centre. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/3966/track-info",
+        "2023-04 https://kartaview.org/details/8338553/3964/track-info"
+      ],
+      "height": 2.8,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#bdb49a"
+      }
+    },
+    "5766383d": {
+      "front": "A low stack of tanks or frames on the lawn beside the shopping centre. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/3966/track-info",
+        "2023-04 https://kartaview.org/details/8338553/3964/track-info"
+      ],
+      "height": 2.8,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#bdb49a"
+      }
+    },
+    "2f8443f5": {
+      "front": "A yellow iron frame round an old tree at the tip of the hotel, like the birdcages that used to hang there: thin posts, a flat yellow ring on top and a fringe.",
+      "known": {
+        "height": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1550/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1548/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#d8b544",
+        "roofColour": "#d8b544"
+      }
+    },
+    "80c103db": {
+      "front": "A plain building of five storeys in pale beige-grey stone, with bands of blue glass on the upper floors, small square windows at the side and a tall ground floor.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1550/track-info"
+      ],
+      "height": 20,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cdc6bb",
+          "trim": "#bab3a8",
+          "glass": "#6d8ba6",
+          "finish": "stone",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "shops"
+            },
+            {
+              "height": 3.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.7,
+                "sill": 1
+              },
+              "panes": [2, 1]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2,
+          "colour": "#cdc6bb"
+        }
+      }
+    },
+    "951d9bce": {
+      "front": "A low white hall with a pale pitched roof behind a hedge on the island between the roads. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1160/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1550/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "gable",
+        "colour": "#e6e6e1",
+        "roofColour": "#c9ccca"
+      },
+      "edge": [
+        {
+          "line": [
+            [1.285736, 103.833937],
+            [1.285855, 103.833842]
+          ],
+          "kind": "hedge",
+          "high": 1.6
+        }
+      ]
+    },
+    "9d10e448": {
+      "name": "Hotel at the corner of Seng Poh Road",
+      "front": "The corner house of the row: two storeys with a dark brown wooden balcony all round under a roof of orange-red tiles, on white columns with round red awnings. A white block of five storeys with brown shuttered windows stands behind it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1549/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info"
+      ],
+      "height": 17,
+      "floors": 5,
+      "tower": {
+        "from": 8.4,
+        "back": {
+          "north-east": 13,
+          "north-west": 3
+        }
+      },
+      "design": [
+        {
+          "wall": "#e9e6de",
+          "trim": "#6b4034",
+          "glass": "#3a2f2b",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1,
+              "trim": "#e9e6de"
+            },
+            {
+              "height": 4.2,
+              "kind": "openings",
+              "wall": "#7a5546",
+              "window": {
+                "wide": 3,
+                "high": 1.9,
+                "sill": 1.1
+              },
+              "ledge": {
+                "out": 0.4,
+                "high": 0.9,
+                "colour": "#6b4034",
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "shutters": "#6b3a2f",
+              "glass": "#59453d"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.5,
+          "high": 0.35,
+          "colour": "#7a4334"
+        }
+      }
+    },
+    "9d848add": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. Its plaster is pale brown and the upper floor has a long open window front.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#cdb98f",
+          "trim": "#6a5c4b",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#b9a27a"
+            }
+          ]
+        }
+      ]
+    },
+    "4ee0606e": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. Its upper floor has a row of dark windows and the shop front is dark red.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#d6b487",
+          "trim": "#5d4b3d",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#8c5a3f"
+            }
+          ]
+        }
+      ]
+    },
+    "b1b43bf6": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. It is white, with cream shutters standing open and a scroll ornament under the windows.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1545/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#e4dfd0",
+          "trim": "#e9e6dc",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#efe9da"
+            }
+          ]
+        }
+      ]
+    },
+    "309fd08a": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. It is white, with cream shutters standing open.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1545/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#dfdccf",
+          "trim": "#e9e6dc",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#efe9da"
+            }
+          ]
+        }
+      ]
+    },
+    "47ba91c3": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. It is cream, with white shutters.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1547/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1545/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#e3d9c4",
+          "trim": "#c98f6d",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#f0ece2"
+            }
+          ]
+        }
+      ]
+    },
+    "7a1c3f32": {
+      "front": "A shophouse of two storeys with a roof of orange-red tiles in a row that slopes away from the corner. The corner house is painted in peach and pink with pale blue frames, white shuttered windows, orange ornament under them and yellow-orange columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1545/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1543/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "roofColour": "#b5583c"
+      },
+      "design": [
+        {
+          "wall": "#dfa98c",
+          "trim": "#b5764f",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "shutters": "#f1eee6"
+            }
+          ]
+        }
+      ]
+    },
+    "75ccd789": {
+      "name": "Hotel, northern block",
+      "front": "A very long white building of four storeys that used to be flats. Wide green-blue windows with brown-red balcony ledges take turns with small windows between brown shutters, under a thin brown roof edge. Shops stand behind round cream columns. A glass canopy marks the entrance, and an enclosed white footbridge crosses the road at the south-eastern end; the bridge and the canopy are not drawn.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1548/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1546/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1544/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1542/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "south-west",
+            "north-east"
+          ],
+          "wall": "#eee7dc",
+          "trim": "#e6dfcf",
+          "glass": "#7ccabf",
+          "sections": [
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#eee7dc",
+          "trim": "#e6dfcf",
+          "glass": "#7ccabf",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "shutters": "#5e3230"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.35,
+          "colour": "#6b3b38"
+        }
+      }
+    },
+    "add628e2": {
+      "name": "Hotel, southern block",
+      "front": "The second half of the hotel across the road, in the same design: white, four storeys, green-blue windows with brown-red ledges and brown shutters, cream columns below, and a hedge and a green railing in front. The bridge between the two is not drawn.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8339209/1539/track-info",
+        "2023-04 https://kartaview.org/details/8339209/1536/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south",
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#eee7dc",
+          "trim": "#e6dfcf",
+          "glass": "#7ccabf",
+          "sections": [
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            },
+            {
+              "wide": 4,
+              "bay": 4,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "lobby",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 1.9,
+                    "sill": 0.75
+                  },
+                  "panes": [3, 1],
+                  "ledge": {
+                    "out": 0.5,
+                    "high": 0.4,
+                    "colour": "#7a4340",
+                    "at": "sill"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 2.7,
+              "bay": 2.7,
+              "floors": [
+                {
+                  "height": 4,
+                  "kind": "blank",
+                  "wall": "#e0d8c8"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.1,
+                    "high": 1.2,
+                    "sill": 1.1
+                  },
+                  "shutters": "#5e3230"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#eee7dc",
+          "trim": "#e6dfcf",
+          "glass": "#7ccabf",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "shutters": "#5e3230"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.35,
+          "colour": "#6b3b38"
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.284043, 103.834622],
+            [1.28384, 103.835231]
+          ],
+          "kind": "railing",
+          "high": 1.05,
+          "colour": "#2f7f55"
+        }
+      ]
+    }
+  }
+}

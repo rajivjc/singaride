@@ -13,7 +13,7 @@ export const DISTRICTS = {
 export type District = keyof typeof DISTRICTS;
 
 /** Every part of the city with a tile pattern and a page in the passport, also those without stories so far. */
-export const AREAS = { ...DISTRICTS, littleindia: 'Little India', orchard: 'Orchard Road' } as const;
+export const AREAS = { ...DISTRICTS, littleindia: 'Little India', orchard: 'Orchard Road', tiongbahru: 'Tiong Bahru' } as const;
 export type Area = keyof typeof AREAS;
 
 export interface Story {

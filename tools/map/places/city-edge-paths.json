@@ -2,5 +2,11 @@
   {"ways": ["35236e0b"], "do": "remove", "why": "Crawford Bridge: stairs drawn across the riverside cycling path that runs under the road"},
   {"ways": ["bea8339e"], "circle": [1.30775, 103.85227, 15], "width": 3.0, "why": "The lane beside Sri Veeramakaliamman Temple: the next building stands at its edge"},
   {"ways": ["ca7a1948", "b95913f0"], "slope": [1.306496, 103.863888, 8, 48, -3.0], "why": "Crawford Street: the cycling path was not yet deep enough where the road above it begins"},
-  {"ways": ["8a6e739e"], "do": "remove", "why": "Balestier Road: a ramp to an overhead bridge that stairs lead to, which ended high above the pavement"}
+  {"ways": ["8a6e739e"], "do": "remove", "why": "Balestier Road: a ramp to an overhead bridge that stairs lead to, which ended high above the pavement"},
+  {"ways": ["d864158d"], "do": "remove", "why": "Zion Bridge: a second footway beside the road's own, which came down across the cycling path"},
+  {"ways": ["00c649a4"], "do": "remove", "why": "Lower Delta Road: a footway mapped inside the slip road's ramp"},
+  {"circle": [1.29201, 103.82335, 3], "from": ["water"], "to": "footpath", "why": "Prince Charles Crescent: the footbridge starts a little way out over the canal"},
+  {"gap": [1.29201, 103.82335, 3], "why": "The same"},
+  {"ways": ["3aacea26"], "do": "remove", "why": "Chin Swee: a footbridge that came out too low over the Central Expressway's ramp"},
+  {"ways": ["244c1e42"], "points": [[1.279071, 103.823962, 2.8], [1.27904, 103.824038, 2.3]], "why": "Lower Delta Road: the slip road went down before it had left the road beside it, which made a step"}
 ]

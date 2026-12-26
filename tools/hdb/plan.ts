@@ -5,6 +5,7 @@ import { parseTileId, tileOrigin } from '../../src/world/grid.ts';
 import { ROOT, type Feature } from '../buildings/city.ts';
 import { hash } from '../buildings/look.ts';
 import { area, boundingBox, centroid, contains, orient, rectangle, tidy, toRing, type P, type Ring } from '../buildings/shape.ts';
+import { isOldFlat } from '../tiong-bahru/blocks.ts';
 import type { GroundFloor } from './ground.ts';
 import type { HdbBlock } from './types.ts';
 
@@ -144,7 +145,7 @@ export async function makePlans(folders: { blocks?: string; buildings?: string; 
   const plans: Plan[] = [];
   for (const { tile, items } of blocks) {
     for (const block of items) {
-      if (BY_HAND.has(`${block.block}|${block.street}`)) continue;
+      if (BY_HAND.has(`${block.block}|${block.street}`) || isOldFlat(block)) continue;
       block.polygons.forEach((polygon, i) => {
         const [ring, ...holes] = ringsOf(polygon, tile);
         if (!ring || area(ring) < 8) return;

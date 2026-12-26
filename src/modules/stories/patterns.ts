@@ -206,13 +206,22 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     disc(c, '#4f7a34', 24);
     disc(c, '#e3b94a', 13);
   },
+  /** Curved ledges in bands, as on the flats of the 1930s, round a flower. */
+  tiongbahru(c) {
+    corners(c, () => ['#8a3b32', CREAM, '#8a3b32', CREAM, '#d98b4a', CREAM, '#2f7f86'].forEach((colour, i) => disc(c, colour, 122 - i * 14)));
+    round(c, 4, () => petal(c, '#2f7f86', 20, 126, 13));
+    round(c, 4, () => petal(c, '#d98b4a', 12, 64, 19, 0.6), 0.5);
+    round(c, 4, () => petal(c, '#f0c27a', 16, 48, 10, 0.6), 0.5);
+    disc(c, '#8a3b32', 17);
+    disc(c, CREAM, 8);
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168', orchard: '#4c5a1c',
+  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320',
 };
 const BAND_WIDE = 17;
 

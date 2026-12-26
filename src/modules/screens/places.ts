@@ -51,6 +51,8 @@ export const PLACES: readonly Place[] = [
   place('Ngee Ann City', 'Red stone towers behind a wide forecourt on Orchard Road', 1.30325, 103.83470, 175),
   place('Emerald Hill', 'Old terrace houses up a quiet lane off Orchard Road', 1.30165, 103.83922, 335),
   place('Newton Food Centre', 'Food stalls around an open court with little flags', 1.31198, 103.83943, 60),
+  place('Tiong Bahru Market', 'A round market with a food centre upstairs', 1.28523, 103.83298, 262),
+  place('Tiong Bahru flats', 'White flats with round corners from the 1930s, and one shaped like a horseshoe', 1.28290, 103.83073, 0),
   place('Toa Payoh Dragon Playground', 'An orange dragon to climb, among the flats', 1.33187, 103.85421, 45),
   place('Toa Payoh Town Park', 'Willows, ponds and a tall lookout tower', 1.33040, 103.84835, 60),
   place('Shuang Lin Monastery', 'Red roofs, courtyards and a pagoda in Toa Payoh', 1.32970, 103.85700, 30),

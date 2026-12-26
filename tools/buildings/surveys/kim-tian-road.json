@@ -1,0 +1,2128 @@
+{
+  "street": "Kim Tian Road",
+  "notes": [
+    "Written down from KartaView photos of October 2022 and April 2023. Most of the street is public housing, which tools/hdb draws; its real colours are in tools/hdb/paint.ts.",
+    "Big trees with spreading crowns and rows of tall palms stand on grass verges on both sides, with green railings along the lawns and covered walkways on the south side of the western arm.",
+    "Lawns rise in banks up to 2 metres above the pavement. The land in the app is flat, so the banks and the steps up to the blocks are missing.",
+    "The footbridge at Jalan Bukit Merah has a curved roof and purple flowers along its sides.",
+    "Heights are counted storeys or guesses, not measured."
+  ],
+  "buildings": {
+    "79ea5af6": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns. The corner is round.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "1bd5e952": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "62b81942": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "1c2af4bc": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "cbc938e8": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "c57d0a80": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "7a992f6a": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "1a32ef86": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "80d26024": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "e1a67c7b": {
+      "front": "One house of a plain white row of four storeys from about the 1970s: long dark windows with air-conditioners between flat grey-green piers and thin grey ledges, over shops with awnings behind white-tiled columns.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2455/track-info"
+      ],
+      "height": 14.4,
+      "floors": 4,
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      },
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south",
+            "Kim Tian Road"
+          ],
+          "wall": "#e4e4de",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 2.9,
+          "ends": [0.35, 0.35],
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.3,
+            "colour": "#6f7774",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns",
+              "canopy": 1.4
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.3,
+                "high": 1.4,
+                "sill": 1
+              },
+              "panes": [4, 1],
+              "ledge": {
+                "out": 0.35,
+                "high": 0.15,
+                "colour": "#6f7774",
+                "at": "sill"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd5",
+          "trim": "#6f7774",
+          "glass": "#39434a",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.2,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank",
+      "top": {
+        "parapet": {
+          "high": 0.8,
+          "colour": "#dcdcd5"
+        }
+      }
+    },
+    "b263ad46": {
+      "name": "Regency Suites, lower block",
+      "front": "A long four-storey block with green glass in white upright frames. Rows of pale grey slats stand out in front of the glass against the sun. The end walls are plain beige. It stands on a dark open ground floor behind a green railing, a hedge and slim trees.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2467/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2463/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "faces": [
+            "east",
+            "Kim Tian Road"
+          ],
+          "wall": "#e6e7e3",
+          "trim": "#d4d8d6",
+          "glass": "#4f9a8c",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.6,
+            "colour": "#eceeea"
+          },
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "openings",
+              "wall": "#4c4a4b",
+              "window": {
+                "wide": 2.6,
+                "high": 2,
+                "sill": 0.6
+              }
+            },
+            {
+              "height": 4.6,
+              "times": 3,
+              "kind": "glass",
+              "panes": [2, 2],
+              "ledge": {
+                "out": 0.9,
+                "high": 0.18,
+                "colour": "#c9cdcb",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "south"
+          ],
+          "wall": "#b8a899",
+          "trim": "#e6e7e3",
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.6,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1,
+          "colour": "#e6e7e3"
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.284533, 103.829357],
+            [1.284149, 103.829366]
+          ],
+          "kind": "railing",
+          "high": 1.05,
+          "colour": "#2f7a55"
+        }
+      ]
+    },
+    "bbac10c6": {
+      "name": "Regency Suites, deck",
+      "front": "The low deck between the lower block and the tower: white, with parking behind openings.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2467/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 9.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dfe1dd",
+          "trim": "#c9cdcb",
+          "glass": "#5d6a6a",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.4,
+              "kind": "blank"
+            },
+            {
+              "height": 3,
+              "times": 2,
+              "kind": "openings",
+              "window": {
+                "wide": 3,
+                "high": 1.4,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1
+        }
+      }
+    },
+    "001a3bd2": {
+      "name": "Regency Suites, tower",
+      "front": "A slim white tower of flats, 36 storeys by the map, with green glass and rows of curved white balconies.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2476/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north",
+            "south"
+          ],
+          "wall": "#e9eae6",
+          "trim": "#dfe1dd",
+          "glass": "#5f9a90",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 35,
+              "kind": "balconies"
+            }
+          ]
+        },
+        {
+          "wall": "#e6e7e3",
+          "trim": "#d4d8d6",
+          "glass": "#5f9a90",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 35,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.9,
+                "sill": 0.8
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.4
+        }
+      }
+    },
+    "66914f44": {
+      "name": "Highline Residences, southern block",
+      "front": "A block of four storeys along the street, with a tower of flats standing back behind it. Pale grey-beige stone walls stand between tall panels of dark blue-grey slats and glass. One long curved white slab with plants on it runs over the low blocks like a flying roof and bridges the entrance; it is drawn as a flat edge on each block. A fence of dark upright slats on a white kerb runs along the pavement in front of small trees.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2476/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info"
+      ],
+      "tower": {
+        "from": 16.6,
+        "back": {
+          "west": 15
+        }
+      },
+      "design": [
+        {
+          "faces": [
+            "west",
+            "Kim Tian Road"
+          ],
+          "wall": "#d9d5cd",
+          "trim": "#e6e6e1",
+          "glass": "#4b5a6c",
+          "finish": "stone",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.6,
+                "sill": 0.7
+              },
+              "panes": [4, 1]
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 3.2,
+                "sill": 0.5
+              },
+              "panes": [5, 1]
+            },
+            {
+              "height": 3.3,
+              "times": 17,
+              "kind": "glass",
+              "panes": [3, 1],
+              "wall": "#dfe0dc",
+              "finish": "paint",
+              "glass": "#64737d",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.5,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#d9d9d4",
+          "trim": "#e6e6e1",
+          "glass": "#5c6a74",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 17,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.284062, 103.829604],
+            [1.284411, 103.829599]
+          ],
+          "kind": "wall and railing",
+          "high": 2.1,
+          "colour": "#e2e2dd"
+        }
+      ]
+    },
+    "29ebe018": {
+      "name": "Highline Residences, middle block",
+      "front": "A block of four storeys along the street, with a tower of flats standing back behind it. Pale grey-beige stone walls stand between tall panels of dark blue-grey slats and glass. One long curved white slab with plants on it runs over the low blocks like a flying roof and bridges the entrance; it is drawn as a flat edge on each block. A fence of dark upright slats on a white kerb runs along the pavement in front of small trees.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2467/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "tower": {
+        "from": 16.6,
+        "back": {
+          "west": 15
+        }
+      },
+      "design": [
+        {
+          "faces": [
+            "west",
+            "Kim Tian Road"
+          ],
+          "wall": "#d9d5cd",
+          "trim": "#e6e6e1",
+          "glass": "#4b5a6c",
+          "finish": "stone",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.6,
+                "sill": 0.7
+              },
+              "panes": [4, 1]
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 3.2,
+                "sill": 0.5
+              },
+              "panes": [5, 1]
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "glass",
+              "panes": [3, 1],
+              "wall": "#dfe0dc",
+              "finish": "paint",
+              "glass": "#64737d",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.5,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#d9d9d4",
+          "trim": "#e6e6e1",
+          "glass": "#5c6a74",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      }
+    },
+    "f2e41f43": {
+      "name": "Highline Residences, northern block",
+      "front": "A block of four storeys along the street, with a tower of flats standing back behind it. Pale grey-beige stone walls stand between tall panels of dark blue-grey slats and glass. One long curved white slab with plants on it runs over the low blocks like a flying roof and bridges the entrance; it is drawn as a flat edge on each block. A fence of dark upright slats on a white kerb runs along the pavement in front of small trees.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2461/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2455/track-info"
+      ],
+      "tower": {
+        "from": 16.6,
+        "back": {
+          "west": 15
+        }
+      },
+      "design": [
+        {
+          "faces": [
+            "west",
+            "Kim Tian Road"
+          ],
+          "wall": "#d9d5cd",
+          "trim": "#e6e6e1",
+          "glass": "#4b5a6c",
+          "finish": "stone",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.6,
+                "sill": 0.7
+              },
+              "panes": [4, 1]
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 3.2,
+                "sill": 0.5
+              },
+              "panes": [5, 1]
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "glass",
+              "panes": [3, 1],
+              "wall": "#dfe0dc",
+              "finish": "paint",
+              "glass": "#64737d",
+              "ledge": {
+                "out": 0.5,
+                "high": 0.5,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        },
+        {
+          "wall": "#d9d9d4",
+          "trim": "#e6e6e1",
+          "glass": "#5c6a74",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 2.2,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.8,
+                "sill": 0.9
+              },
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "colour": "#e4e5e1",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "parapet": {
+          "high": 1.2
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.284748, 103.829588],
+            [1.285701, 103.829554]
+          ],
+          "kind": "wall and railing",
+          "high": 2.1,
+          "colour": "#e2e2dd"
+        }
+      ]
+    },
+    "16b08727": {
+      "front": "A plain white block of flats of 13 storeys with rows of small windows, seen behind the trees from the corner of Tiong Bahru Road.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2455/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5689/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e3e4e0",
+          "trim": "#cfd1cd",
+          "glass": "#5b666b",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "openings"
+            },
+            {
+              "height": 3.5,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.4,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      }
+    },
+    "eb67b661": {
+      "name": "Substation",
+      "front": "A plain white building of about two storeys with a flat projecting roof with rounded corners and tall grey panels of slats, behind a low white wall and palms. The map lists it with the flats behind, but it stands on its own at the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2455/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5689/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebebe6",
+          "trim": "#f0f0ec",
+          "glass": "#8b918f",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "panes": [1, 6]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.6,
+          "colour": "#f0f0ec"
+        }
+      },
+      "edge": [
+        {
+          "line": [
+            [1.28552, 103.829343],
+            [1.285452, 103.829346]
+          ],
+          "kind": "wall",
+          "high": 1.8,
+          "colour": "#ecece7"
+        }
+      ]
+    },
+    "8fc03a66": {
+      "name": "Substation",
+      "front": "A plain white building of about two storeys with a flat projecting roof with rounded corners and tall grey panels of slats, behind a low white wall and palms. The map lists it with the flats behind, but it stands on its own at the corner.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2455/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5689/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#ebebe6",
+          "trim": "#f0f0ec",
+          "glass": "#8b918f",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "panes": [1, 6]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "look": {
+        "roof": "flat"
+      },
+      "top": {
+        "cornice": {
+          "out": 0.7,
+          "high": 0.6,
+          "colour": "#f0f0ec"
+        }
+      }
+    },
+    "af72cabd": {
+      "front": "A low Chinese temple of two halls side by side, one storey each, with curved dark green tiled roofs one above the other, red eaves and red columns, and red lanterns. Beige walls between them, a red gate, and a small red furnace with a green roof beside it. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2513/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2509/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2511/track-info"
+      ],
+      "height": 7.5,
+      "floors": 1,
+      "look": {
+        "kind": "chinese-temple",
+        "colour": "#d8c4a6",
+        "accent": "oxblood",
+        "roofColour": "#3f5a55"
+      },
+      "edge": [
+        {
+          "line": [
+            [1.282578, 103.827271],
+            [1.282474, 103.827492]
+          ],
+          "kind": "railing",
+          "high": 1.4,
+          "colour": "#b8322b",
+          "gates": [
+            {
+              "at": 6.0,
+              "wide": 4.5,
+              "high": 1.9,
+              "colour": "#b8322b",
+              "posts": "#b8322b"
+            },
+            {
+              "at": 21.1,
+              "wide": 4.5,
+              "high": 1.9,
+              "posts": "#b8322b"
+            }
+          ]
+        }
+      ]
+    },
+    "e5f44c75": {
+      "front": "A low building with a brown-red roof between the street and the block of flats, half hidden by trees. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/6181/track-info",
+        "2023-04 https://kartaview.org/details/8337113/6176/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#8a4b3c"
+      }
+    },
+    "52d085c6": {
+      "front": "A low pavilion with red tiled roofs on the bank above the street. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2519/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2515/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#9c4a3c"
+      }
+    },
+    "32b557da": {
+      "front": "A small shelter or entrance roof beside the block of flats. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2524/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2519/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#a9aaa5"
+      }
+    },
+    "ea853eba": {
+      "front": "A small shelter or entrance roof beside the block of flats. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/6186/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#a9aaa5"
+      }
+    },
+    "a99cd873": {
+      "front": "A small shelter or entrance roof beside the block of flats. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8337113/6186/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#a9aaa5"
+      }
+    },
+    "e6b556db": {
+      "front": "A small shelter or entrance roof beside the block of flats. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2476/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#a9aaa5"
+      }
+    },
+    "f65492e1": {
+      "front": "A small shelter or entrance roof beside the block of flats. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2481/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#a9aaa5"
+      }
+    },
+    "01aec53e": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "6cecea74": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "14b1acc0": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "be8d7a18": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "068d5da1": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "9a07ec40": {
+      "front": "A small guard post or bin house beside the drive. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2469/track-info",
+        "2023-04 https://kartaview.org/details/8337113/5394/track-info"
+      ],
+      "height": 3,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#dadbd6"
+      }
+    },
+    "d4fe9b6c": {
+      "front": "A round shelter in the park. The map had no height for it.",
+      "known": {
+        "height": "guess",
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8338553/2165/track-info",
+        "2023-04 https://kartaview.org/details/8338553/2476/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "block",
+        "roof": "flat",
+        "colour": "#d8d9d4"
+      }
+    }
+  }
+}

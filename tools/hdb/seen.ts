@@ -34,7 +34,13 @@ export const SEEN: { street: string; blocks?: string[]; scheme: Scheme; podium?:
   { street: 'KIM TIAN PL', blocks: ['7', '8'], scheme: { wall: '#e4e2df', soft: '#d9d6d2', second: '#a5524c', accent: 'oxblood' }, design: 'bands' },
   { street: 'JLN BT MERAH', blocks: ['131'], scheme: { wall: '#e4e2de', soft: '#dcc3c4', second: '#cf7466', accent: 'coral' }, design: 'ends' },
   { street: 'JLN MEMBINA', blocks: ['118C', '118D'], scheme: { wall: '#e5e7e2', soft: '#b9d690', second: '#8fb85f', accent: 'green' }, design: 'set-back' },
-  { street: 'JLN MEMBINA', blocks: ['117A', '18', '18A', '19', '19A', '22', '23'], scheme: { wall: '#e4e5e3', soft: '#d2d4d2', second: '#8a9092', accent: 'charcoal' }, design: 'set-back' },
+  // Tiong Bahru Road, April 2023.
+  { street: 'JLN MEMBINA', blocks: ['20', '21'], scheme: { wall: '#e8e4d8', soft: '#dcd2bf', second: '#4fa9b0', accent: 'turquoise' }, design: 'set-back' },
+  { street: 'JLN MEMBINA', blocks: ['18'], scheme: { wall: '#e3dccb', soft: '#8fd0d3', second: '#4fb3ba', accent: 'turquoise' }, design: 'bands' },
+  { street: 'BOON TIONG RD', blocks: ['2A', '2B', '2C', '2D', '4A', '4B', '6A', '6B', '6C', '8A', '8B', '8C'], scheme: { wall: '#e6e7e6', soft: '#e3d9ae', second: '#d9b43c', accent: 'ochre' }, design: 'set-back' },
+  { street: 'BOON TIONG RD', blocks: ['9A', '9B', '9C', '10A', '10B'], scheme: { wall: '#e5e5e6', soft: '#e6c3a3', second: '#d99a68', accent: 'ochre' }, design: 'set-back' },
+  { street: 'BOON TIONG RD', blocks: ['11A', '11B'], scheme: { wall: '#ddcdb9', soft: '#e3b04f', second: '#d8942c', accent: 'ochre' }, design: 'bands' },
+  { street: 'JLN MEMBINA', blocks: ['117A', '18A', '19', '19A', '22', '23'], scheme: { wall: '#e4e5e3', soft: '#d2d4d2', second: '#8a9092', accent: 'charcoal' }, design: 'set-back' },
   // Between Race Course Road and Serangoon Road, May to July 2023: rose red under every row of windows, cream frames.
   { street: 'RACE COURSE RD', blocks: ['681', '682', '684', '685'], scheme: ROSE, design: 'floors' },
   { street: 'TESSENSOHN RD', blocks: ['683'], scheme: ROSE, design: 'floors' },
