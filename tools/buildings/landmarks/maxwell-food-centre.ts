@@ -40,7 +40,7 @@ const BACK = 2.5;
 const say = (word: string): number => (SIGNS.names as readonly string[]).indexOf(word);
 const DISHES = ['CHICKEN RICE', 'LAKSA', 'POPIAH', 'NASI LEMAK', 'ROJAK', 'KOPI-O', 'BAK KUT TEH', 'CHENDOL', 'OTAH OTAH', 'KUEH', 'TEH TARIK', 'ICE KACANG', 'KAYA TOAST', 'SATAY', 'PRATA'].map(say).filter((n) => n >= 0);
 
-function stall(site: Site, at: Place, side: number, n: number): void {
+export function stall(site: Site, at: Place, side: number, n: number): void {
   const { mesh, details } = site;
   const face = side > 0 ? at : new Place(at.x, at.z, at.y, -at.ux, -at.uz);
   const w = STALL - 0.12;
@@ -70,7 +70,7 @@ function stall(site: Site, at: Place, side: number, n: number): void {
   for (const u of [-0.2, 0.4]) face.patch(details, u, u + 0.42, 0.95, 1.3, 0.5, STEEL);
 }
 
-function table({ mesh, details }: Site, [x, z]: [number, number], y: number, n: number): void {
+export function table({ mesh, details }: Site, [x, z]: [number, number], y: number, n: number): void {
   const stool = paint(STOOLS[n % 3]!);
   mesh.walls(circle(x, z, 0.09, 5), y, y + 0.72, STEEL);
   // No undersides on tables and stools: a rider's eyes are above them.

@@ -59,8 +59,9 @@ export async function readSurvey(folder: string): Promise<Survey> {
     out.arrows.push(...file.arrows.map(mark));
     out.words.push(...file.words.map(mark));
     for (const [signal, ...v] of file.crossings) {
-      const p = points(v);
-      out.crossings.push({ signal: signal === 1, a: p[0]!, b: p.at(-1)! });
+      const [a, b] = [points(v)[0]!, points(v).at(-1)!];
+      // One in LTA's data starts where it ends, and can't be painted.
+      if (Math.hypot(b[0] - a[0], b[1] - a[1]) > 0.5) out.crossings.push({ signal: signal === 1, a, b });
     }
   }
   return out;

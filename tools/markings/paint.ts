@@ -3,6 +3,7 @@ import { ARROWS, GIVE_WAY, word, type Glyph } from './glyphs.ts';
 import type { Tracks } from './lanes.ts';
 import { Path, randomFrom } from './line.ts';
 import { GROUND, type Point, type Roads } from './road.ts';
+import type { RoadLine } from './kerb-paint.ts';
 import type { Sheet } from './sheet.ts';
 import type { Crossing, PaintedLine, PaintedMark, Survey } from './survey.ts';
 
@@ -15,6 +16,11 @@ const linear = (hex: string): [number, number, number] =>
 const WHITE = linear('#d6d3ca');
 const YELLOW = linear('#d0a84e');
 const RED = linear('#8a4238');
+/** Red asphalt before the departure halls of Changi Airport. */
+const COAT = linear('#8f5048');
+const COATED = new Set(['T2 Departure Drive', 'T3 Departure Drive', 'T4 Departure Drive']);
+const LAND = 3;
+const RAISED = 3;
 type Colour = typeof WHITE;
 
 interface Stroke {
@@ -96,6 +102,7 @@ export class Painter {
   }
 
   paint(survey: Survey): void {
+    this.coats();
     for (const line of survey.lines) this.line(line);
     for (const arrow of survey.arrows) this.mark(arrow, ARROWS[arrow.code] ?? null);
     for (const w of survey.words) {
@@ -107,6 +114,17 @@ export class Painter {
     }
     const flanks = survey.lines.filter((l) => l.level === GROUND && (l.code === 'A4' || l.code === 'J' || l.code === 'M'));
     for (const c of survey.crossings) if (!c.signal && !flanked(c, flanks)) this.zebra(c);
+  }
+
+  /** Colours the whole width of the raised drives that photos show in red. */
+  private coats(): void {
+    for (const { x, z, tile } of this.roads.tiles.values()) {
+      for (const { kind, name = '', width, points: p } of (tile.data?.lines ?? []) as RoadLine[]) {
+        if (kind !== 'road' || !COATED.has(name) || p.some((v, i) => i % 3 === 1 && v < LAND + 1)) continue;
+        const path = new Path(Array.from({ length: p.length / 3 }, (_, i): Point => [p[i * 3]! + x, p[i * 3 + 2]! + z]));
+        for (const { shape } of path.strips(0.35 - width / 2, width / 2 - 0.35, 0, path.length, 12)) this.shape(shape, RAISED, COAT, 0.2);
+      }
+    }
   }
 
   private shape(corners: Point[], level: number, colour: Colour, age: number): void {

@@ -157,6 +157,12 @@ def lay_roads(net, bounds):
     strips = kerbs.footpaths(kerbs.Pieces(lines["footpath"], 3.0), kerb, roads)
     roads, strips = trim_teeth(shapely.simplify(roads, 0.05)), shapely.simplify(strips, 0.05)
 
+    for w, south, e, n in (cfg.AREAS[a] for a in cfg.EVEN_KERBS):
+        homes = box(w * cfg.TILE, south * cfg.TILE, (e + 1) * cfg.TILE, (n + 1) * cfg.TILE)
+        if homes.intersects(area_box := box(*area)):
+            even = polygonal(trim_teeth(roads.intersection(homes), wide=6.0, most=14.0).simplify(0.2))
+            roads = polygonal(unary_union([even, roads.difference(homes)])) if not homes.contains(area_box) else even
+
     # Kerbs and footpaths on a bridge must not become ground across the water under it.
     spanned = under_bridges(net)
     roads, strips = shapely.difference(roads, spanned), shapely.difference(strips, spanned)

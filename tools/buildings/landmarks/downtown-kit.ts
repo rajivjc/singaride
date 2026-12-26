@@ -202,9 +202,10 @@ const PAVED = 0.14;
 export interface Drive { points: [number, number, number][]; half: number }
 
 /** Streets that run in under a tower, such as drop-offs and car park ramps, in tile metres. */
-export function drivesThrough(site: Site, glass: Ring): Drive[] {
+export function drivesThrough(site: Site, glass: Ring, beside: readonly Ring[] = []): Drive[] {
+  const within = (x: number, z: number): boolean => [glass, ...beside].some((r) => contains(r, x, z));
   const [cx, cz] = centroid(glass);
-  const reach = Math.max(...glass.map(([x, z]) => Math.hypot(x - cx, z - cz)));
+  const reach = Math.max(...[glass, ...beside].flat().map(([x, z]) => Math.hypot(x - cx, z - cz)));
   return site.city.streetsNear(cx - site.dx, cz - site.dz, reach + 260).filter((s) => s.level === 0).map((s) => {
     const points: Drive['points'] = [];
     s.points.forEach(([x, h, z], i) => {
@@ -216,24 +217,103 @@ export function drivesThrough(site: Site, glass: Ring): Drive[] {
       }
     });
     return { points, half: s.width / 2 + 0.7 };
-  }).filter((d) => d.points.some(([x, , z]) => contains(glass, x, z)));
+  }).filter((d) => {
+    // A street that only touches the outline with its end does not run in, whatever it joins there.
+    const inside = d.points.map(([x, , z]) => within(x, z));
+    return inside.some((within, i) => within && (inside.length < 3 || (i > 0 && i < inside.length - 1)));
+  });
 }
 
-/** Plain walls and a ceiling along the part of a driveway that is under the building. */
-export function tunnel(mesh: Mesh, glass: Ring, d: Drive, all: Drive[], y: number): void {
+/** Plain walls and a ceiling along the part of a driveway that is under the building, or under the parts of it that stand `beside`. */
+export function tunnel(mesh: Mesh, glass: Ring, d: Drive, all: Drive[], y: number, beside: readonly Ring[] = []): void {
+  const within = (x: number, z: number): boolean => [glass, ...beside].some((r) => contains(r, x, z));
   const wall = paint('#a9a79f');
+  /** Whether no street runs where this piece of wall would stand. */
+  const clear = (a: P, b: P): boolean => ![0, 0.5, 1].some((t) => all.some((o) => {
+    const near = nearestOn(o, a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t);
+    // A wider street that goes on from the end of this one does not reach back round its end.
+    const last = [o.points[0]!, o.points.at(-1)!].some(([x, , z]) => Math.hypot(x - near.x, z - near.z) < 0.01);
+    return near.distance < (last ? Math.min(o.half, d.half) : o.half) - 0.1;
+  }));
+  /** Where the last piece ended, on both sides. */
+  let end: [P, P] | null = null;
   for (let i = 0; i + 1 < d.points.length; i++) {
     const [ax, , az] = d.points[i]!;
     const [bx, , bz] = d.points[i + 1]!;
-    if (!contains(glass, (ax + bx) / 2, (az + bz) / 2)) continue;
     const l = Math.hypot(bx - ax, bz - az) || 1;
     const [nx, nz] = [(-(bz - az) / l) * d.half, ((bx - ax) / l) * d.half];
     const [p, q, r, s]: [P, P, P, P] = [[ax + nx, az + nz], [bx + nx, bz + nz], [bx - nx, bz - nz], [ax - nx, az - nz]];
-    const clear = (a: P, b: P): boolean => ![0, 0.5, 1].some((t) =>
-      all.some((o) => nearestOn(o, a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t).distance < o.half - 0.1));
-    if (clear(p, q)) mesh.wall(q, p, y, y + DRIVE, wall);
-    if (clear(r, s)) mesh.wall(s, r, y, y + DRIVE, wall);
-    mesh.floor(orient([p, q, r, s]), y + DRIVE, wall, [], true);
+    // A street may run half in and half out, so each side is cut off where it leaves the building.
+    const under = (a: P, b: P): [P, P] | null => {
+      const [first, second] = [within(...a), within(...b)];
+      if (first && second) return [a, b];
+      if (!first && !second) return null;
+      let [low, high] = first ? [0, 1] : [1, 0];
+      for (let k = 0; k < 6; k++) {
+        const t = (low + high) / 2;
+        if (within(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)) low = t;
+        else high = t;
+      }
+      const cut: P = [a[0] + (b[0] - a[0]) * low, a[1] + (b[1] - a[1]) * low];
+      return first ? [a, cut] : [cut, b];
+    };
+    const inside = within((ax + bx) / 2, (az + bz) / 2);
+    const [left, right] = [under(p, q), under(r, s)];
+    if (!inside && !left && !right) {
+      end = null;
+      continue;
+    }
+    // Only the bit of a side that stands in a street is left out, the rest is needed to close the building.
+    const line = ([a, b]: [P, P], turn: boolean): void => {
+      const n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.15));
+      const mark = (k: number): P => [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n];
+      for (let from = 0; from < n; from++) {
+        let to = from;
+        while (to < n && clear(mark(to), mark(to + 1))) to++;
+        if (to === from) continue;
+        if (turn) mesh.wall(mark(to), mark(from), y, y + DRIVE, wall);
+        else mesh.wall(mark(from), mark(to), y, y + DRIVE, wall);
+        from = to;
+      }
+    };
+    if (left) line(left, true);
+    if (right) line([right[1], right[0]], false);
+    // On the outside of a bend, the pieces would leave a gap.
+    if (end && Math.hypot(end[0][0] - p[0], end[0][1] - p[1]) > 0.05) {
+      if (under(end[0], p) && clear(end[0], p)) for (const [a, b] of [[end[0], p], [p, end[0]]] as const) mesh.wall(a, b, y, y + DRIVE, wall);
+      if (under(end[1], s) && clear(end[1], s)) for (const [a, b] of [[end[1], s], [s, end[1]]] as const) mesh.wall(a, b, y, y + DRIVE, wall);
+    }
+    end = [q, r];
+    if (inside) mesh.floor(orient([p, q, r, s]), y + DRIVE, wall, [], true);
+  }
+  // A street that ends inside meets a wall, so that nobody rides on into the empty building.
+  const last = d.points.length - 1;
+  for (const [i, before] of [[0, 1], [last, last - 1]] as const) {
+    const [x, , z] = d.points[i]!;
+    const back = d.points[before];
+    if (!back) continue;
+    const meeting = within(x, z) ? all.filter((o) => o !== d && nearestOn(o, x, z).distance < o.half + 0.5) : [];
+    if (meeting.length) {
+      // Where streets meet at an angle, a rounded corner joins their walls.
+      const reach = Math.max(d.half, ...meeting.map((o) => o.half));
+      const corner = (k: number): P => [x + Math.cos((k / 12) * Math.PI) * reach, z + Math.sin((k / 12) * Math.PI) * reach];
+      for (let k = 0; k < 24; k++) if (within(...corner(k)) && within(...corner(k + 1)) && clear(corner(k), corner(k + 1))) mesh.wall(corner(k + 1), corner(k), y, y + DRIVE, wall);
+      continue;
+    }
+    const l = Math.hypot(x - back[0], z - back[2]) || 1;
+    const [ux, uz] = [(x - back[0]) / l, (z - back[2]) / l];
+    const [a, b]: [P, P] = [[x - uz * d.half, z + ux * d.half], [x + uz * d.half, z - ux * d.half]];
+    // Another street takes over at the front, so the walls only have to reach it.
+    if (!within(x + ux * 1.2, z + uz * 1.2)) {
+      for (const [from, turn] of [[a, false], [b, true]] as const) {
+        let far = 0;
+        while (far < 3 && within(from[0] + ux * far, from[1] + uz * far)) far += 0.1;
+        const to: P = [from[0] + ux * far, from[1] + uz * far];
+        if (far) mesh.wall(turn ? to : from, turn ? from : to, y, y + DRIVE, wall);
+      }
+      continue;
+    }
+    for (const [p, q] of [[a, b], [b, a]] as const) mesh.wall(p, q, y, y + DRIVE, wall);
   }
 }
 

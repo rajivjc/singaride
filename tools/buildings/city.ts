@@ -5,6 +5,7 @@ import { TILE_SIZE, tileId, tileOrigin, worldToTile } from '../../src/world/grid
 import { SURFACES, surfaceId } from '../../src/world/surfaces.ts';
 import { unpackTile, type Tile } from '../../src/world/tilefile.ts';
 import { facing } from './faces.ts';
+import { asHomes } from './estates.ts';
 import { PAVILIONS, pavilionStyle, pick, type Look } from './look.ts';
 import { area, centroid, contains, orient, setBack, signedArea, tidy, toRing, type P, type Ring } from './shape.ts';
 
@@ -207,7 +208,9 @@ export class City {
     }
     // A height above the street that somebody looked up is kept.
     settle(blocks.filter((b) => this.correction(b.feature)?.base === undefined), blocks);
-    standAlone(blocks, (block) => { const said = this.correction(block.feature); return said?.look !== undefined || said?.height !== undefined; });
+    const looked = (block: Block): boolean => { const said = this.correction(block.feature); return said?.look !== undefined || said?.height !== undefined; };
+    standAlone(blocks, looked);
+    asHomes(tx, ty, blocks, this, looked);
     for (const block of blocks) this.giveWay(block, blocks);
     const off = blocks.filter((block) => (this.correction(block.feature) ?? this.correction(block.owner))?.offRoad);
     if (off.length || blocks.some((block) => block.look.kind === 'shophouse')) {
@@ -435,13 +438,18 @@ function asPavilion(block: Block): void {
   block.look = { ...block.look, kind: 'pavilion', wall, street: null, roof, colour: pick(colours, seed >>> 2), roofColour: pick(roofs, seed >>> 7) };
 }
 
+/** An outline with this many corners is a curve. */
+const ROUND = 20;
+
 /**
  * Shophouses come in rows. A small outline on its own with a guessed height is a kiosk, a shelter or
- * a pavilion, unless somebody `looked` at it, as with the surveyed house at the end of a row.
+ * a pavilion, unless somebody `looked` at it, as with the surveyed house at the end of a row. A round
+ * one is never a shophouse, even beside a row.
  */
 function standAlone(blocks: Block[], looked: (block: Block) => boolean): void {
   const rows = blocks.filter((b) => b.look.kind === 'shophouse');
   for (const block of rows) {
+    if (block.ring.length >= ROUND && !looked(block)) block.look = { ...block.look, kind: 'house', wall: 'punched', street: null, roof: 'flat' };
     if (block.feature.heightSource !== 'guess' || block.area > 420 || looked(block)) continue;
     const joined = rows.some((other) => other !== block && block.ring.some(([x, z]) =>
       nearestOn({ points: [...other.ring, other.ring[0]!].map(([a, b]) => [a, 0, b]) }, x, z).distance < 1.5));
@@ -502,7 +510,7 @@ function around(points: readonly (readonly [number, number, number])[], by: numb
 }
 const meet = (a: Box, b: Box): boolean => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
 const extents = new WeakMap<Street, Box>();
-function extent(street: Street): Box {
+export function extent(street: Street): Box {
   let box = extents.get(street);
   if (!box) extents.set(street, box = around(street.points, 0));
   return box;

@@ -77,7 +77,7 @@ describe('overhead bridges', () => {
     }
     expect(rides).toBeGreaterThan(20);
     expect(failed).toEqual([]);
-  });
+  }, 30_000); // two rides for every flight of stairs on the map
 
   it('lead down the long ramp into Fort Canning Park, and back up', () => {
     const ramp = plans.flatMap((p) => p.stairs).find((stair) => stair.ramp)!;

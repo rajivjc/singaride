@@ -57,6 +57,7 @@ export function shopFront(site: Site, block: Block, edge: Edge, p: P, q: P, bott
     x: (p[0] + q[0]) / 2, z: (p[1] + q[1]) / 2, yaw: Math.atan2(edge.nx, edge.nz), width, y: bottom, floors, storey: (top - bottom) / floors,
     kind, ornament: kind === 'early' ? 0 : kind === 'late' ? 1 + (n >>> 4) % 2 : 1,
     body: hex(look.colour), trim: hex(TRIMS[(n >>> 7) % TRIMS.length]!), shutter: hex(ACCENTS[ACCENT[look.accent]]), seed: n % 1024,
+    ...(look.ground === 'home' ? { tiles: null } : {}),
   });
 }
 

@@ -8,15 +8,10 @@ import {
 import { GARDEN_BEDS } from '../../src/modules/gardens/planting.ts';
 import { tileOrigin } from '../../src/world/grid.ts';
 import { toRing, triangulate } from '../buildings/shape.ts';
+import type { Solids } from './ride-layer.ts';
 
 /** The SG50 Lattice and the halls beside it. tools/buildings/landmarks/bayfront-plaza.ts draws their paving. */
 const PLAZA_HALLS = ['d2de4165', 'd803e3a3', '18bc1b2f'];
-
-export interface Solids {
-  floors: { surface: string; corners: [number, number, number][] }[];
-  walls: { a: Point; b: Point; bottom: number; top: number }[];
-  circles: { x: number; z: number; radius: number; bottom: number; top: number }[];
-}
 
 export function solids(): Solids {
   const out: Solids = { floors: [], walls: [], circles: [] };

@@ -5,9 +5,11 @@
 import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { packTile, type LayerIndex } from '../../src/world/tilefile.ts';
+import { airportLines } from './airport.ts';
 import { KerbLayer } from './kerbs.ts';
 import { Tracks, findLanes } from './lanes.ts';
 import { Painter } from './paint.ts';
+import { pathLines } from './paths.ts';
 import { Roads } from './road.ts';
 import { Sheet } from './sheet.ts';
 import { readSurvey } from './survey.ts';
@@ -17,6 +19,7 @@ const ROOT = join(import.meta.dirname, '../..');
 const OUT = join(ROOT, 'public/tiles/markings');
 
 const [roads, survey] = await Promise.all([Roads.load(join(ROOT, 'public/tiles/ground')), readSurvey(join(ROOT, 'data/markings'))]);
+survey.lines.push(...airportLines(roads, survey.lines));
 const lanes = findLanes(survey.lines);
 
 // Drawn in this order, each over the one before.
@@ -25,7 +28,7 @@ const wear = new Sheet('road-wear', 1 / 128);
 const paint = new Sheet('road-paint', 1 / 1024);
 new Wearer(roads, wear).wear(lanes);
 new KerbLayer(roads, concrete, wear).build();
-new Painter(roads, new Tracks(lanes), paint).paint(survey);
+new Painter(roads, new Tracks(lanes), paint).paint({ ...survey, lines: [...survey.lines, ...pathLines(roads)] });
 
 await mkdir(OUT, { recursive: true });
 const sheets = [concrete, wear, paint];

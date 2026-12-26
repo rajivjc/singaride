@@ -226,13 +226,51 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     disc(c, '#e0a52e', 15);
     disc(c, '#7a2352', 7);
   },
+  /** The sun over the beach, with palm leaves and waves at the corners. */
+  sentosa(c) {
+    corners(c, () => ['#1f7f93', CREAM, '#59b0b5', CREAM, '#1f7f93'].forEach((colour, i) => disc(c, colour, 92 - i * 18)));
+    round(c, 4, () => petal(c, '#3f7d4a', 30, 126, 18));
+    round(c, 4, () => petal(c, '#8fbf6a', 44, 114, 7));
+    star(c, '#e58a2b', 16, 72, 44);
+    disc(c, '#f3b84a', 42);
+    round(c, 8, () => petal(c, '#d9603b', 10, 40, 9, 0.6));
+    disc(c, CREAM, 9);
+  },
+  /** Roses in pink and green, as on the old terrace houses of Katong. */
+  katong(c) {
+    corners(c, () => {
+      disc(c, '#2f9f94', 78);
+      disc(c, CREAM, 64);
+      disc(c, '#d86f8f', 48);
+      disc(c, '#f3c4cb', 30);
+    });
+    round(c, 4, () => petal(c, '#2f9f94', 48, 126, 20));
+    round(c, 4, () => petal(c, '#e3b94a', 62, 116, 8));
+    round(c, 8, () => petal(c, '#4f8a4a', 36, 86, 15, 0.5), 0.5);
+    round(c, 6, () => petal(c, '#c23f6c', 4, 64, 27, 0.62));
+    round(c, 6, () => petal(c, '#e58aa6', 6, 46, 18, 0.62), 0.5);
+    round(c, 5, () => petal(c, '#f7d3d8', 3, 28, 12, 0.6));
+    disc(c, '#e3b94a', 8);
+  },
+  /** The glass roof of Jewel seen from below, with falling water in the middle and leaves around it. */
+  changi(c) {
+    corners(c, () => ['#6f7fa0', CREAM, '#a9c3d2', CREAM].forEach((colour, i) => disc(c, colour, 66 - i * 14)));
+    round(c, 12, () => petal(c, '#4f8a5a', 62, 126, 17, 0.4));
+    round(c, 12, () => petal(c, '#9cc27a', 70, 112, 7, 0.4));
+    disc(c, '#3f5a78', 84);
+    round(c, 12, () => petal(c, '#a9d3dc', 24, 82, 13, 0.55), 0.5);
+    round(c, 12, () => petal(c, CREAM, 34, 72, 5, 0.55), 0.5);
+    disc(c, '#3f8fa8', 27);
+    disc(c, '#d9eef0', 17);
+    disc(c, '#3f8fa8', 7);
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63',
+  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63', sentosa: '#7d4a10', katong: '#8a2a52', changi: '#33475c',
 };
 const BAND_WIDE = 17;
 

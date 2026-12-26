@@ -19,6 +19,9 @@ export const AREAS = {
   orchard: 'Orchard Road',
   tiongbahru: 'Tiong Bahru',
   botanic: 'Botanic Gardens',
+  sentosa: 'Sentosa and HarbourFront',
+  katong: 'Katong and East Coast Park',
+  changi: 'Changi and Jewel',
 } as const;
 export type Area = keyof typeof AREAS;
 

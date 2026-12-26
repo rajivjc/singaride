@@ -1,0 +1,321 @@
+{
+  "street": "Changi Village Road",
+  "notes": [
+    "Four-storey blocks of flats over shops along the main road, with tall trees in front. Behind them a paved square, the food centre and the bus terminal. The panels, awnings, roofs and lift towers are in landmarks/changi-village-flats.ts.",
+    "Written from small pictures on Wikimedia Commons, taken between about 2006 and 2025. Which block is in which picture is partly a guess."
+  ],
+  "buildings": {
+    "73ede5f2": {
+      "name": "Changi Village flats, west side of the road",
+      "front": "Four storeys. Pink brick-like panels and white panels in turn, set forward from dark openings, between white upright ribs with a narrow balcony in each gap. A red tiled roof with white ends. Shops on the ground floor under awnings of many colours.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023 KartaView, Changi Village Road and Telok Paku Road, © Grab and KartaView Contributors, CC BY-SA 4.0",
+        "2009-2025 Wikimedia Commons, search for Changi Village and Changi Village Road"
+      ],
+      "height": 13.2,
+      "design": [
+        {
+          "faces": [
+            "a street",
+            "a main road"
+          ],
+          "wall": "#a5686a",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 6.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9d4c8"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.15,
+                "sill": 0.9
+              },
+              "wall": "#a5686a"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west",
+            "north-east",
+            "north-west",
+            "south-east",
+            "south-west"
+          ],
+          "wall": "#a0595d",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 3.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#a0595d"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "holes",
+              "wall": "#a0595d",
+              "window": {
+                "wide": 1.7,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "ledge": {
+                "out": 0.08,
+                "high": 0.35,
+                "colour": "#dedbd3",
+                "at": "top",
+                "whole": true
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {},
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2653a26b": {
+      "name": "Changi Village flats beside the food centre",
+      "front": "Four storeys. Pink brick-like panels and white panels in turn, set forward from dark openings, between white upright ribs with a narrow balcony in each gap. A red tiled roof with white ends. Shops on the ground floor under awnings of many colours.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023 KartaView, Changi Village Road and Telok Paku Road, © Grab and KartaView Contributors, CC BY-SA 4.0",
+        "2009-2025 Wikimedia Commons, search for Changi Village and Changi Village Road"
+      ],
+      "height": 13.2,
+      "design": [
+        {
+          "faces": [
+            "a street",
+            "a main road"
+          ],
+          "wall": "#a5686a",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 6.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9d4c8"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.15,
+                "sill": 0.9
+              },
+              "wall": "#a5686a"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west",
+            "north-east",
+            "north-west",
+            "south-east",
+            "south-west"
+          ],
+          "wall": "#a0595d",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 3.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#a0595d"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "holes",
+              "wall": "#a0595d",
+              "window": {
+                "wide": 1.7,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "ledge": {
+                "out": 0.08,
+                "high": 0.35,
+                "colour": "#dedbd3",
+                "at": "top",
+                "whole": true
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {},
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    },
+    "2f7996a4": {
+      "name": "Changi Village flats round the square",
+      "front": "Four storeys. Pink brick-like panels and white panels in turn, set forward from dark openings, between white upright ribs with a narrow balcony in each gap. A red tiled roof with white ends. Shops on the ground floor under awnings of many colours.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023 KartaView, Changi Village Road and Telok Paku Road, © Grab and KartaView Contributors, CC BY-SA 4.0",
+        "2009-2025 Wikimedia Commons, search for Changi Village and Changi Village Road"
+      ],
+      "height": 13.2,
+      "design": [
+        {
+          "faces": [
+            "a street",
+            "a main road"
+          ],
+          "wall": "#a5686a",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 6.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "wall": "#d9d4c8"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.15,
+                "sill": 0.9
+              },
+              "wall": "#a5686a"
+            }
+          ]
+        },
+        {
+          "faces": [
+            "north",
+            "south",
+            "east",
+            "west",
+            "north-east",
+            "north-west",
+            "south-east",
+            "south-west"
+          ],
+          "wall": "#a0595d",
+          "trim": "#dedbd3",
+          "glass": "#4f5a5e",
+          "finish": "brick",
+          "bay": 3.4,
+          "ends": [
+            1,
+            1
+          ],
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "wall": "#a0595d"
+            },
+            {
+              "height": 2.95,
+              "times": 3,
+              "kind": "holes",
+              "wall": "#a0595d",
+              "window": {
+                "wide": 1.7,
+                "high": 1.1,
+                "sill": 1.0
+              },
+              "ledge": {
+                "out": 0.08,
+                "high": 0.35,
+                "colour": "#dedbd3",
+                "at": "top",
+                "whole": true
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {},
+      "look": {
+        "kind": "block",
+        "roof": "flat"
+      }
+    }
+  }
+}

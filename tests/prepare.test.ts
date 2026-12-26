@@ -95,10 +95,10 @@ test('ground surfaces are joined into one mesh that knows which corner is which'
     normal: new Float32Array([0, 1, 0, 0, 1, 0, 0, 1, 0]),
     index: new Uint16Array([0, 1, 2]),
   });
-  const [ground, ...others] = joinGround([flat('land', 0), flat('kerb', 9), flat('road', 4)]);
+  const [ground, ...others] = joinGround([flat('land', 0), flat('kerb', 9), flat('brick', 4)]);
   expect(ground!.material).toBe(JOINED);
   expect([...ground!.index]).toEqual([0, 1, 2, 3, 4, 5]);
-  expect([...ground!.kinds!].map((k) => GROUND[k])).toEqual(['land', 'land', 'land', 'road', 'road', 'road']);
+  expect([...ground!.kinds!].map((k) => GROUND[k])).toEqual(['land', 'land', 'land', 'brick', 'brick', 'brick']);
   expect(ground!.position[9]).toBe(4);
   expect(others.map((m) => m.material)).toEqual(['kerb']);
 });

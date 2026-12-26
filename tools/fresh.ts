@@ -34,7 +34,7 @@ const LAYERS: Layer[] = [
     after: ['sports tiles'],
     command: 'tools/buildings/build.ts',
     sources: [
-      'tools/buildings', 'data/map/buildings', 'data/heights', 'tools/hdb', 'tools/hawker', 'tools/tiong-bahru', 'src/modules/murals/list.ts', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
+      'tools/buildings', 'data/map/buildings', 'data/heights', 'data/fences', 'tools/hdb', 'tools/hawker', 'tools/tiong-bahru', 'src/modules/murals/list.ts', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
       'tools/shopfronts/catalogue.ts', 'tools/shopfronts/goods.ts', 'tools/shopfronts/kit.ts', 'tools/shopfronts/mesh.ts', 'tools/shopfronts/stalls.ts', 'public/tiles/street', 'tools/shopfronts/widths.ts', 'src/modules/shopfronts/atlas.ts',
       'src/world/grid.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts', 'package-lock.json',
       'tools/merlion/merlion.bin', 'src/modules/merlion/place.ts', 'src/modules/merlion/surface.ts',

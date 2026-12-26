@@ -21,6 +21,7 @@
     "buildings": "node tools/buildings/build.ts && node tools/buildings/check.ts",
     "river": "node tools/river/build.ts",
     "gardens": "node tools/gardens/build.ts",
+    "jewel": "node tools/jewel/build.ts",
     "gardens:planting": "node tools/gardens/planting.ts",
     "bike:model": "node tools/bike-model/build.ts",
     "animals:model": "node tools/animals/build.ts",

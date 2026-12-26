@@ -4,8 +4,8 @@
  *   node tools/trees/check.ts
  *
  * Reports trunks that a bike on the middle of any road or path would hit, trunks
- * on a road, in water or under a bridge, trunks that touch something in another
- * layer, and anything planted in a clearing.
+ * on a road, in water or under a bridge (unless placed by hand, with room above),
+ * trunks that touch something in another layer, and anything planted in a clearing.
  */
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -80,7 +80,7 @@ for (const t of treeTiles) {
   for (const { model, transform: p } of t.instances ?? []) {
     for (let i = 0; i < p.length; i += 5) {
       const [x, z] = [o.x + p[i]!, o.z + p[i + 2]!];
-      if (clearings.some((k) => k.mappedToo && inside(x, z, k.ring))) problems.push(`${model} in a clearing at ${where(x, z)}`);
+      if (clearings.some((k) => k.mappedToo && inside(x, z, k.ring)) && !placed.some((p) => Math.hypot(p.x - x, p.z - z) < 0.1)) problems.push(`${model} in a clearing at ${where(x, z)}`);
     }
   }
   const c = t.blockers?.circles ?? [];
@@ -90,7 +90,7 @@ for (const t of treeTiles) {
     const below = ground.groundAt(x, z, -Infinity);
     const above = ground.groundAt(x, z, Infinity);
     if (!below || below.surface.name === 'road' || !below.surface.rideable) problems.push(`trunk on ${below?.surface.name ?? 'nothing'} at ${where(x, z)}`);
-    else if (above?.deck) problems.push(`trunk under a bridge at ${where(x, z)}`);
+    else if (above?.deck && !(above.height - below.height > 4 && placed.some((p) => Math.hypot(p.x - x, p.z - z) < 0.1))) problems.push(`trunk under a bridge at ${where(x, z)}`);
     else if (Math.abs(below.height + liftAt(x, z) - (c[i + 3]! + 0.5)) > 0.1) problems.push(`trunk off the ground at ${where(x, z)}`);
     const [radius, foot] = [c[i + 2]!, c[i + 3]!];
     if (things.near(x, z, 3).some((b) => b.bottom < foot + 3 && b.top > foot + 0.6 && toShape(x, z, b) < radius + 0.3)) problems.push(`trunk touches something at ${where(x, z)}`);

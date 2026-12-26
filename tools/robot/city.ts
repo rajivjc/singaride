@@ -76,7 +76,7 @@ export function sidesOf(b: Blocker, layer: string): Side[] {
 }
 
 /** Layers whose tiles hold what stops the bike, while their module draws some or all of what is seen. */
-const DRAWN_BY_MODULE = new Set(['traffic', 'gardens', 'flyer-helix']);
+const DRAWN_BY_MODULE = new Set(['traffic', 'gardens', 'jewel', 'flyer-helix']);
 
 const CELL = 4;
 
@@ -333,8 +333,8 @@ export function assemble(tiles: Iterable<Tile>, { pictures = true } = {}): City 
       const alone = new BlockerIndex();
       alone.add(tile);
       const o = tileOrigin(tile.tx, tile.ty);
-      // Objects may overhang their tile by up to one more.
-      const all = alone.near(o.x + TILE_SIZE / 2, o.z + TILE_SIZE / 2, TILE_SIZE * 2);
+      // Most objects overhang their tile by one more at most, but an airport terminal reaches further.
+      const all = alone.near(o.x + TILE_SIZE / 2, o.z + TILE_SIZE / 2, TILE_SIZE * 4);
       for (const b of all) sides.push(...sidesOf(b, tile.layer));
     }
     if (tile.ground) ids.add(tileId(tile.tx, tile.ty));

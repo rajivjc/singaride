@@ -2,7 +2,8 @@ import { expect, test } from 'vitest';
 import { tileOrigin } from '../src/world/grid.ts';
 import { surfaceId } from '../src/world/surfaces.ts';
 import type { Tile } from '../src/world/tilefile.ts';
-import { KerbPaint } from '../tools/markings/kerb-paint.ts';
+import { KerbPaint, isYellow } from '../tools/markings/kerb-paint.ts';
+import { airportLines } from '../tools/markings/airport.ts';
 import { KerbLayer } from '../tools/markings/kerbs.ts';
 import { Tracks, findLanes } from '../tools/markings/lanes.ts';
 import { Path } from '../tools/markings/line.ts';
@@ -146,4 +147,16 @@ test('kerbs are painted along big roads, apart from the ones named as exceptions
   const both = paint(10, ['Beach Road', 'secondary', 100], ['Adis Road', 'residential', 140]);
   expect([both.at(at(80, 106)), both.at(at(80, 134))]).toEqual([true, false]);
   expect(paint(10, ['', 'trunk', 100, 9]).at(at(80, 105))).toBe(false);
+});
+
+test('only the kerbs of Changi Airport are yellow', () => {
+  expect(isYellow([45200 - 29952, 29952 - 37600])).toBe(true);
+  expect(isYellow([30000 - 29952, 29952 - 30000])).toBe(false);
+});
+
+test('only the roads of Changi Airport get lane lines that the survey does not have', () => {
+  const roads = roadsWith([[20, 90, 200, 101, 3, 3]]);
+  const road = roads.tiles.get('0_0')!;
+  road.tile.data = { lines: [{ kind: 'road', class: 'secondary', name: 'T2 Arrival Drive', width: 11, points: [30, 3, 95, 190, 3, 95] }] };
+  expect(airportLines(roads, [])).toEqual([]);
 });

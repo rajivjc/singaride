@@ -14,15 +14,22 @@ const COLUMNS = 4;
 const ROWS = 3;
 export const ALPHA_TEST = 0.45;
 
-export const SPRITES = ['broad', 'feather', 'palm', 'paddle', 'yellow', 'pink', 'frangipani', 'bark', 'fan'] as const;
+export const SPRITES = ['broad', 'feather', 'palm', 'paddle', 'yellow', 'pink', 'frangipani', 'bark', 'fan', 'needles'] as const;
 export type Sprite = (typeof SPRITES)[number];
+/** Bark and needles share a cell, each half as wide. */
+const SHARED = SPRITES.indexOf('bark');
 
 /** Corners of a sprite in the texture: left, bottom, right, top. */
 export function spriteBox(sprite: Sprite): [number, number, number, number] {
-  const i = SPRITES.indexOf(sprite);
+  const i = sprite === 'needles' ? SHARED : SPRITES.indexOf(sprite);
   const inset = 4 / CELL;
   const u = i % COLUMNS;
   const v = ROWS - 1 - Math.floor(i / COLUMNS);
+  if (i === SHARED) {
+    const [from, to] = sprite === 'needles' ? [u + 0.5 + 8 * inset, u + 1 - 8 * inset] : [u + inset, u + 0.5 - inset];
+    // Needles keep well away from the bark, which would show as a line in the smaller copies.
+    return [from / COLUMNS, (v + 2 * inset) / ROWS, to / COLUMNS, (v + 1 - 2 * inset) / ROWS];
+  }
   return [(u + inset) / COLUMNS, (v + inset) / ROWS, (u + 1 - inset) / COLUMNS, (v + 1 - inset) / ROWS];
 }
 
@@ -71,6 +78,24 @@ const broadLeaf = (c: Paint, r: Random, length: number, hue = 92) => (x: number,
   leaf(c, x, y, out + (r() - 0.5) * 2.2, length * (0.75 + r() * 0.5), length * 0.36, hsl(hue + r() * 14 - 7, 30 + r() * 12, 23 + light * 21 + r() * 6));
 
 const PAINTERS: Record<Sprite, Painter> = {
+  /** Thin twigs that hang from the top edge, in the right half of the cell. */
+  needles: (c, r) => {
+    c.lineCap = 'round';
+    for (let i = 0; i < 74; i++) {
+      const light = i / 74;
+      const across = r() * 2 - 1;
+      const x = CELL * (0.75 + across * 0.1);
+      const y = CELL * (0.03 + r() * 0.3);
+      const long = CELL * (0.28 + r() * 0.4) * (1 - 0.35 * across * across);
+      const out = across * CELL * (0.05 + r() * 0.07);
+      c.strokeStyle = hsl(80 + r() * 22, 18 + r() * 12, 24 + light * 22 + r() * 6);
+      c.lineWidth = 3.4 + r() * 2.4;
+      c.beginPath();
+      c.moveTo(x, y);
+      c.quadraticCurveTo(x + out * 1.2, y + long * 0.35, x + out + (r() - 0.5) * 14, y + long);
+      c.stroke();
+    }
+  },
   broad: (c, r) => foliage(r, 210, broadLeaf(c, r, 62)),
   /** Small paired leaflets, as on rain trees. */
   feather: (c, r) =>
@@ -149,13 +174,14 @@ const PAINTERS: Record<Sprite, Painter> = {
     foliage(r, 60, broadLeaf(c, r, 120, 104));
     foliage(r, 26, (x, y) => flower(c, x, y, 26, hsl(50, 40, 94), hsl(46, 90, 62), r() * 6));
   },
-  /** Fills its cell. Lightness only: the model sets the colour. */
+  /** Fills its half of the cell. Lightness only: the model sets the colour. */
   bark: (c, r) => {
     c.fillStyle = hsl(35, 8, 74);
-    c.fillRect(0, 0, CELL, CELL);
+    c.fillRect(0, 0, CELL / 2, CELL);
     for (let i = 0; i < 900; i++) {
       c.fillStyle = `hsl(32 10% ${45 + r() * 45}% / 0.35)`;
-      c.fillRect(r() * CELL, r() * CELL, 2 + r() * 7, 20 + r() * 90);
+      const [x, y, wide] = [(r() * CELL) / 2, r() * CELL, 1 + r() * 3.5];
+      c.fillRect(x, y, Math.min(wide, CELL / 2 - x), 20 + r() * 90);
     }
   },
 };
@@ -208,15 +234,20 @@ export function paintLeafPixels(): Level[] {
   const pixels = new Uint8Array(width * height * 4);
   const cover: number[] = [];
 
-  SPRITES.forEach((sprite, i) => {
+  SPRITES.filter((sprite) => sprite !== 'needles').forEach((sprite, i) => {
     const c = canvasFor(CELL, CELL);
     PAINTERS[sprite](c, random(i + 11));
+    const shared = i === SHARED;
+    if (shared) PAINTERS.needles(c, random(i + 12));
     const { data } = c.getImageData(0, 0, CELL, CELL);
+    // The average colour, and in the shared cell only of its right half.
     const mean = [0, 0, 0];
-    let solid = 0;
+    let [solid, counted] = [0, 0];
     for (let p = 0; p < data.length; p += 4) {
       if (data[p + 3]! < 200) continue;
       solid++;
+      if (shared && (p / 4) % CELL < CELL / 2) continue;
+      counted++;
       for (let k = 0; k < 3; k++) mean[k]! += data[p + k]!;
     }
     // Textures are stored bottom row first.
@@ -229,7 +260,7 @@ export function paintLeafPixels(): Level[] {
         const o = ((row * CELL + y) * width + column * CELL + x) * 4;
         const alpha = data[p + 3]!;
         // Clear pixels take the average colour, so no dark fringe shows around leaves.
-        for (let k = 0; k < 3; k++) pixels[o + k] = alpha > 100 ? data[p + k]! : mean[k]! / solid;
+        for (let k = 0; k < 3; k++) pixels[o + k] = alpha > 100 ? data[p + k]! : mean[k]! / counted;
         pixels[o + 3] = alpha;
       }
     }

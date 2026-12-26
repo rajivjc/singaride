@@ -47,12 +47,16 @@ export const KINDS = {
   datePalm: kind('date-palm', 5.9, 2.8, 2.5, 0.35, [0.8, 1.2]),
   /** Bambusa. A dense clump of thin stems that arch outwards under feathery leaves. */
   bamboo: kind('bamboo', 8.9, 3.5, 1.5, 0.75, [0.7, 1.2]),
+  /** Phoenix sylvestris. A rough trunk under a round head of stiff bluish leaves. */
+  wildDatePalm: kind('wild-date-palm', 8.6, 3.2, 4.2, 0.3, [0.75, 1.25]),
   /** Ravenala madagascariensis. A flat fan. */
   travellers: kind('travellers-palm', 6.5, 4.1, 1.5, 0.3, [0.8, 1.15]),
   /** Livistona. Round pleated leaves on a slim trunk, dead ones hanging below. */
   fanPalm: kind('fan-palm', 11, 2.3, 7, 0.2, [0.7, 1.4]),
   /** The same while young, with leaves nearly down to the lawn. */
   lowFanPalm: kind('low-fan-palm', 3.1, 2.4, 0.8, 0.25, [0.7, 1.3]),
+  /** Bismarckia nobilis. Large stiff fans, silver all over, low on a stout trunk. */
+  silverPalm: kind('silver-palm', 8, 3.5, 2.4, 0.32, [0.75, 1.15]),
   /** Cyrtostachys renda, the sealing-wax palm. A clump of thin stems with red sleeves. */
   waxPalm: kind('sealing-wax-palm', 5.5, 2.65, 1, 0.6, [0.6, 1.2]),
   /** A few tall slim palms out of a mound of lower ones, as on the islands in the Botanic Gardens. */
@@ -71,8 +75,14 @@ export const KINDS = {
   deepBed: kind('deep-bed', 1.45, 1.45, 0, 0, [1, 1]),
   /** Two metres of dense clipped hedge, higher than a car. The long side is along x. */
   tallHedge: kind('tall-hedge', 3.2, 1.55, 0, 0, [1, 1]),
+  /** Four metres of old creepers and saplings, for the steep sides of a road. The leaves face +z, and the long side is along x. */
+  thicket: kind('thicket', 8.3, 2.95, 0, 0, [0.6, 1.3]),
+  /** The same with red young leaves. */
+  redThicket: kind('red-thicket', 8.3, 2.95, 0, 0, [0.6, 1.3]),
   /** Soil with a stone edge, where a trunk comes up through paving. */
   treePit: kind('tree-pit', 0.1, 0.85, 0, 0, [1, 1]),
+  /** Casuarina equisetifolia. Tall and wispy, with hanging twigs like needles. Along the beaches. */
+  casuarina: kind('casuarina', 18, 4.85, 4, 0.35, [0.7, 1.15]),
 } satisfies Record<string, Kind>;
 
 export type KindId = keyof typeof KINDS;
@@ -112,6 +122,8 @@ export const overhang = (id: KindId, scale: number): number => ARCHING[id]!.lean
  */
 const TREE_RANGES = [55, 140] as const;
 const SHRUB_RANGES = [28, 80] as const;
+/** Far taller than a shrub, so its better models are used for longer. */
+const THICKET_RANGES = [40, 100] as const;
 /** Most trees in view are further away than this. There they have a fourth model, if there are enough of them to be worth one more draw. */
 const FAR_OFF = 400;
 const COMMON = new Set<KindId>(['rain', 'angsana', 'mahogany', 'seaApple', 'yellowFlame']);
@@ -119,6 +131,7 @@ export const isShrub = (id: KindId): boolean => KINDS[id].trunk === 0;
 export function ranges(id: KindId): readonly number[] {
   // Too plain to need simpler models, which would cost a draw each.
   if (id === 'treePit') return [];
+  if (id === 'thicket' || id === 'redThicket') return THICKET_RANGES;
   if (isShrub(id)) return SHRUB_RANGES;
   return COMMON.has(id) ? [...TREE_RANGES, FAR_OFF] : TREE_RANGES;
 }

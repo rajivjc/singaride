@@ -1,7 +1,7 @@
 import { BufferAttribute, BufferGeometry, Color, Vector3 } from 'three';
 
-/** How the shared "frame" material paints a surface. */
-export const PAINT = { plain: 0, planted: 1, metal: 2, paving: 3, glow: 4, setts: 5 } as const;
+/** How the shared "frame" material paints a surface. Only Jewel's version knows stonework. */
+export const PAINT = { plain: 0, planted: 1, metal: 2, paving: 3, glow: 4, setts: 5, stonework: 6 } as const;
 export type PaintKind = (typeof PAINT)[keyof typeof PAINT];
 
 type V3 = [number, number, number];

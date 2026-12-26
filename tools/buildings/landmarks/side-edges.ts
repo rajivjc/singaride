@@ -1,7 +1,8 @@
 /**
- * Hoarding along the open edges of Little India, the Botanic Gardens, Orchard Road and Tiong Bahru, so that the streets that end there
- * don't run out into the sea. Nothing like it stands there. When tiles join on one side, take that
- * side out of `SIDES`: nothing else knows about it.
+ * Hoarding along the open edges of Little India, the Botanic Gardens, Orchard Road, Tiong Bahru,
+ * HarbourFront, Sentosa, Katong and Changi, so that the streets that end there don't run out into
+ * the sea. Nothing like it stands there. When tiles join on one side, take that side out of `SIDES`:
+ * nothing else knows about it.
  */
 import type { Site } from '../generic.ts';
 import type { P } from '../shape.ts';
@@ -15,6 +16,10 @@ const WEST: P[] = [[-PAST, 256], [-PAST, 0]];
 const EAST: P[] = [[256 + PAST, 0], [256 + PAST, 256]];
 const NORTH: P[] = [[0, -PAST], [256, -PAST]];
 const SOUTH: P[] = [[256, 256 + PAST], [0, 256 + PAST]];
+/** Part of an edge, where the rest is open water. In metres from the north, or from the west. */
+const west = (from: number, to: number): P[] => [[-PAST, to], [-PAST, from]];
+const east = (from: number, to: number): P[] => [[256 + PAST, from], [256 + PAST, to]];
+const south = (from: number, to: number): P[] => [[to, 256 + PAST], [from, 256 + PAST]];
 
 const column = (x: number, from: number, to: number): string[] => Array.from({ length: to - from + 1 }, (_, i) => `${x}_${from + i}`);
 const row = (y: number, from: number, to: number): string[] => Array.from({ length: to - from + 1 }, (_, i) => `${from + i}_${y}`);
@@ -26,8 +31,30 @@ const SIDES: { name: string; tiles: string[]; line: P[] }[] = [
   { name: 'Botanic Gardens, west edge', tiles: column(98, 124, 133), line: WEST },
   { name: 'Botanic Gardens, south edge', tiles: row(124, 98, 101), line: SOUTH },
   { name: 'Botanic Gardens, north edge', tiles: row(133, 98, 109), line: NORTH },
-  { name: 'Tiong Bahru, west edge', tiles: column(105, 112, 119), line: WEST },
-  { name: 'Tiong Bahru, south edge', tiles: row(112, 105, 112), line: SOUTH },
+  { name: 'Tiong Bahru, west edge', tiles: column(105, 114, 119), line: WEST },
+  { name: 'Tiong Bahru, south edge', tiles: row(112, 109, 112), line: SOUTH },
+  { name: 'HarbourFront, north edge', tiles: row(113, 97, 104), line: NORTH },
+  { name: 'HarbourFront, west edge', tiles: column(97, 107, 113), line: WEST },
+  { name: 'HarbourFront, west shore', tiles: ['97_106'], line: west(0, 170) },
+  { name: 'Port, east edge', tiles: column(108, 109, 111), line: EAST },
+  { name: 'Port, wharf', tiles: ['108_108'], line: east(0, 135) },
+  { name: 'Pulau Brani, north shore', tiles: ['108_106'], line: east(31, 256) },
+  { name: 'Pulau Brani, east edge', tiles: column(108, 104, 105), line: EAST },
+  { name: 'Pulau Brani, south shore', tiles: ['108_103'], line: east(0, 109) },
+  { name: 'Sentosa, north shore', tiles: ['108_102'], line: east(13, 256) },
+  { name: 'Sentosa, east edge', tiles: column(108, 97, 101), line: EAST },
+  { name: 'Sentosa, south edge', tiles: ['108_97'], line: south(12, 256) },
+  { name: 'Katong, west edge', tiles: column(128, 124, 129), line: WEST },
+  { name: 'Katong, north edge', tiles: row(129, 128, 156), line: NORTH },
+  { name: 'Katong, east edge', tiles: column(156, 127, 129), line: EAST },
+  { name: 'Katong, east edge by the beach', tiles: ['156_126'], line: east(0, 184) },
+  { name: 'Katong, south edge', tiles: row(119, 128, 133), line: SOUTH },
+  { name: 'Katong, south edge by the beach', tiles: ['134_119'], line: south(0, 149) },
+  { name: 'Changi, west edge', tiles: column(170, 137, 159), line: WEST },
+  { name: 'Changi, west edge at Loyang', tiles: ['170_160'], line: west(172, 256) },
+  { name: 'Changi, south edge', tiles: row(137, 170, 182), line: SOUTH },
+  { name: 'Changi, east edge', tiles: column(182, 137, 156), line: EAST },
+  { name: 'Changi, east edge at the beach', tiles: ['182_157'], line: east(2, 256) },
 ];
 
 export default {

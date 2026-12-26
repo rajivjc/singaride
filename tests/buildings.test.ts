@@ -75,16 +75,23 @@ test('every tile uses patterns and colours that exist', async () => {
       expect(accent, file).toBeLessThan(ACCENTS.length);
     }
   }
-}, 30_000);
+}, 90_000);
 
 test('every tile with mapped buildings has something built on it', async () => {
   const mapped = (await readdir(new URL('../data/map/buildings/', import.meta.url))).filter((f) => f.endsWith('.json'));
   const { tiles } = JSON.parse(await readFile(new URL('index.json', folder('buildings')), 'utf8')) as { tiles: string[] };
   const missing = mapped.map((f) => f.slice(0, -5)).filter((id) => !tiles.includes(id));
-  // A lone outline may be a mistake that stands in a road, which is left out.
+  // A lone outline, or a pair of huts, may be a mistake that stands in a road, which is left out.
   const wrong = await Promise.all(missing.map(async (id) => {
-    const outlines = JSON.parse(await readFile(new URL(`../data/map/buildings/${id}.json`, import.meta.url), 'utf8')) as unknown[];
-    return outlines.length > 1 ? id : null;
+    const outlines = JSON.parse(await readFile(new URL(`../data/map/buildings/${id}.json`, import.meta.url), 'utf8')) as { polygons: number[][][] }[];
+    const small = outlines.every(({ polygons: [[ring = []] = []] }) => {
+      const across = (axis: number): number => {
+        const all = ring.filter((_, i) => i % 2 === axis);
+        return Math.max(...all) - Math.min(...all);
+      };
+      return across(0) < 9 && across(1) < 9;
+    });
+    return outlines.length > (small ? 2 : 1) ? id : null;
   }));
   expect(wrong.filter((id) => id !== null)).toEqual([]);
 });

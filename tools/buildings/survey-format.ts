@@ -38,6 +38,8 @@ export interface Building extends Omit<Correction, 'why'> {
   top?: Top;
   /** Walls, railings and hedges on the edge of the plot. */
   edge?: Edge[];
+  /** A garden wall of this colour, with a hedge or a railing and one gate, wherever there is room before the pavement. For flats; houses get one from `look.home`. */
+  plotWall?: string;
 }
 
 /**

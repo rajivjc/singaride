@@ -188,7 +188,8 @@ const WEAR = `
 
 /**
  * `vMark` is metres across from the kerb face, then along. `vInk.r` tells the
- * channel from the kerb stone, and `vInk.g` whether the stone is painted.
+ * channel from the kerb stone, `vInk.g` whether the stone is painted,
+ * and `vInk.b` whether the paint is yellow instead of white.
  */
 const KERB = `
   float pixel = max(fwidth(vMark.y), 0.0005);
@@ -216,7 +217,8 @@ const KERB = `
       vec2 ends = vMark.y * 0.5 + vec2(0.25, -0.25) * pixel;
       vec2 sums = floor(ends) + max(fract(ends) * 2.0 - 1.0, 0.0);
       float black = clamp((sums.x - sums.y) * 2.0 / pixel, 0.0, 1.0);
-      vec3 coat = mix(vec3(0.62, 0.61, 0.57), vec3(0.017), black) * (0.8 + 0.3 * soft);
+      vec3 pale = mix(vec3(0.62, 0.61, 0.57), vec3(0.72, 0.42, 0.012), vInk.b);
+      vec3 coat = mix(pale, vec3(0.017), black) * (0.8 + 0.3 * soft);
       // Each block has had its own luck: some are fresh, some rubbed down to the stone.
       float luck = fract(sin(floor(vMark.y) * 12.9898) * 43758.5453);
       luck = mix(luck, 0.5, smoothstep(0.4, 1.2, pixel));

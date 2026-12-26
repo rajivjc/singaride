@@ -151,6 +151,43 @@ export function drawLaunch(full: boolean): Pen {
   return pen;
 }
 
+// ---- The wooden passenger boats of Changi Point, 11 m: a long cabin with open windows on a blue and white hull.
+
+const FERRY: Hull = {
+  lines: [[-5.5, 1.25, 1.15], [-3, 1.6, 1.05], [1, 1.6, 1.1], [3.4, 1.2, 1.35], [4.8, 0.55, 1.65], [5.5, 0.06, 1.85]],
+  low: -0.5,
+  bands: [[0, 0.42, DARK], [0.42, 0.86, paint('#2d6da8')], [0.86, 1, WHITE]],
+  tuck: 0.6,
+  rake: 0.8,
+  stern: WHITE,
+};
+
+export function drawFerry(full: boolean): Pen {
+  const pen = new Pen();
+  const blue = paint('#2d6da8');
+  const stations = drawHull(pen, FERRY, full ? 16 : 6);
+  drawDeck(pen, FERRY, stations, (u) => along(FERRY.lines, u).top - (u > 2.2 ? 0.08 : 0.4), 0.95, OFF_WHITE);
+  const [back, front, wide] = [-4.4, 1.8, 1.32];
+  // The cabin: a wall to the sills, windows with posts between, and a flat roof with a blue edge.
+  pen.box(back, front, 0.6, 1.5, -wide, wide, WHITE);
+  pen.box(back + 0.1, front - 0.1, 1.5, 2.2, -wide + 0.08, wide - 0.08, GLASS);
+  pen.box(back - 0.5, front + 0.45, 2.2, 2.32, -wide - 0.2, wide + 0.2, blue);
+  pen.box(back - 0.4, front + 0.35, 2.32, 2.38, -wide - 0.12, wide + 0.12, WHITE);
+  // The wheelhouse, a little higher at the front.
+  pen.box(0.7, 2.1, 2.38, 2.86, -0.8, 0.8, WHITE);
+  pen.box(0.55, 2.3, 2.86, 2.94, -0.95, 0.95, blue);
+  if (!full) return pen;
+  pen.box(2.1, 2.13, 2.46, 2.78, -0.66, 0.66, GLASS);
+  for (const s of [-1, 1]) {
+    for (let i = 0; i <= 6; i++) pen.bar([back + ((front - back) * i) / 6, 1.5, s * wide], [back + ((front - back) * i) / 6, 2.2, s * wide], 0.09, 0.09, WHITE);
+    pen.tube(stations.map((u) => skin(FERRY, u, 0.9, s, 0.04)), 0.07, 6, RUBBER);
+    // Old tyres hang along the sides.
+    for (const u of [-3.4, -1.2, 1]) ring(pen, [u, 0.72, s * 1.7], 0.3, 0.09, RUBBER);
+  }
+  pen.bar([1.2, 2.94, 0], [1.2, 4.1, 0], 0.05, 0.05, WHITE);
+  return pen;
+}
+
 // ---- The boat that picks up leaves and litter, 8 m, on two floats.
 
 export function drawSweeper(full: boolean): Pen {

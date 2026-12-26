@@ -1,0 +1,53 @@
+{
+  "street": "East Coast Park Service Road",
+  "notes": [
+    "From photos of May and August 2023. The other buildings along this road stand behind trees; what stands on the beach side is in landmarks/east-coast-park.ts."
+  ],
+  "buildings": {
+    "f5d6ce40": {
+      "front": "Marine Cove: tall glass between white frames, and a screen of purple-brown slats above.",
+      "known": {
+        "height": "guess",
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-05 https://kartaview.org/details/8345001/7543/track-info"
+      ],
+      "height": 8.2,
+      "floors": 2,
+      "look": {
+        "kind": "block",
+        "wall": "punched",
+        "street": null,
+        "roof": "flat",
+        "colour": "#e4e2dd"
+      },
+      "sides": "same",
+      "design": [
+        {
+          "wall": "#e4e2dd",
+          "trim": "#f0efeb",
+          "glass": "#48535a",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "shops"
+            },
+            {
+              "height": 3.4,
+              "kind": "louvres",
+              "wall": "#5e3a40",
+              "trim": "#6b4249"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

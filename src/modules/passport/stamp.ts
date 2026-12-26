@@ -19,6 +19,9 @@ const INKS: Record<Area, { ink: string; edge: Edge }> = {
   orchard: { ink: '#566318', edge: 'octagon' },
   tiongbahru: { ink: '#6e4122', edge: 'round' },
   botanic: { ink: '#743a8a', edge: 'star' },
+  sentosa: { ink: '#8a5f0c', edge: 'teeth' },
+  katong: { ink: '#b0355f', edge: 'petals' },
+  changi: { ink: '#465a73', edge: 'round' },
 };
 type Edge = 'round' | 'petals' | 'octagon' | 'teeth' | 'star';
 export const inkOf = (page: Area): string => INKS[page].ink;

@@ -34,11 +34,21 @@ AREAS = {
     "tiong-bahru": (105, 112, 112, 119),
     # The Botanic Gardens and the roads round them, over to Orchard and Novena.
     "botanic-gardens": (98, 124, 109, 133),
+    # All of Sentosa but the golf course and the Cove, with VivoCity, Keppel Bay, Mount Faber and Telok Blangah.
+    "sentosa-harbourfront": (97, 97, 108, 113),
+    # Kallang, Tanjong Rhu, Katong, Joo Chiat, Geylang Serai and East Coast Park to the skate park.
+    "katong": (128, 119, 156, 129),
+    # Changi Airport with Jewel, the roads north of it, and Changi Village with its beach. It touches no other area.
+    "changi": (170, 137, 182, 162),
 }
 # The ones with HDB estates, where estates.py lays the ground between blocks.
-TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru", "botanic-gardens"}
+TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru", "botanic-gardens", "sentosa-harbourfront", "katong", "changi"}
 # Of those, the ones where flats stand among shophouses, malls and houses. Only the ground round flats is lawn.
 MIXED = TOWNS - {"toa-payoh"}
+
+# Streets of private houses, where every gate has its own apron in the kerb line.
+# Evened out, the road edges look calmer and need far fewer shapes.
+EVEN_KERBS = {"katong"}
 
 # What a tile may hold before it is drawn with calmer outlines. The limit is in tools/speed/budget.json.
 MOST_TRIANGLES = 17_800

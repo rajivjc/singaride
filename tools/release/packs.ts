@@ -30,7 +30,7 @@ const GROUPS: Record<string, Group> = {
   goods: { layers: ['shop-goods'], kB: 40 },
   shops: { layers: ['shopfronts', 'transit-details', 'promenade-details', 'river-details'], kB: 40 },
   details: { layers: ['building-details', 'murals'], kB: 40 },
-  roads: { layers: ['markings', 'street', 'traffic', 'gardens'], kB: 40 },
+  roads: { layers: ['markings', 'street', 'traffic', 'gardens', 'jewel'], kB: 40 },
   // The ride waits for these.
   ground: { layers: ['ground', 'transit', 'flyer-helix', 'dragon', 'sports'], kB: 40 },
   buildings: { layers: ['buildings', 'trees', 'river', 'promenade'], kB: 100 },

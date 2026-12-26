@@ -64,6 +64,7 @@ export class City {
   private blockers = new BlockerIndex();
   private cells = new Map<string, Piece[]>();
   private houses = new Map<string, number[][]>();
+  private cycling = new Map<string, Piece[][]>();
   private readonly entrances = (readJson<{ name: string; exit: string; ring: number[] }[]>('data/transit/entrances.json') ?? [])
     .map(({ name, exit, ring }) => ({ name, exit, ring: ring.map((v, i) => (i % 2 ? ORIGIN_N - v : v - ORIGIN_E)) }));
 
@@ -109,11 +110,13 @@ export class City {
     const o = tileOrigin(tile.tx, tile.ty);
     for (const l of (tile.data?.lines ?? []) as (Piece['line'] & { points: number[] })[]) {
       const { points: p, ...line } = l;
+      const whole: Piece[] = [];
       for (let i = 3; i < p.length; i += 3) {
         const [ax, az, bx, bz] = [p[i - 3]! + o.x, p[i - 1]! + o.z, p[i]! + o.x, p[i + 2]! + o.z];
         const length = Math.hypot(bx - ax, bz - az);
         if (length < 0.01) continue;
         const piece: Piece = { ax, az, bx, bz, length, heading: Math.atan2(bx - ax, az - bz), line };
+        whole.push(piece);
         for (let cz = Math.floor(Math.min(az, bz) / CELL); cz <= Math.floor(Math.max(az, bz) / CELL); cz++) {
           for (let cx = Math.floor(Math.min(ax, bx) / CELL); cx <= Math.floor(Math.max(ax, bx) / CELL); cx++) {
             const key = `${cx},${cz}`;
@@ -123,7 +126,16 @@ export class City {
           }
         }
       }
+      if (line.kind === 'cyclepath') {
+        const id = tileId(tile.tx, tile.ty);
+        this.cycling.set(id, [...(this.cycling.get(id) ?? []), whole]);
+      }
     }
+  }
+
+  /** The cycling paths on a tile, each as its pieces in order. */
+  cyclePaths(id: string): Piece[][] {
+    return this.cycling.get(id) ?? [];
   }
 
   /** Pieces within `reach` metres, nearest first. */

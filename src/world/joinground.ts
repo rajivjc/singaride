@@ -1,7 +1,7 @@
 import type { TileMesh } from './tilefile.ts';
 
 /** Ground surfaces that are drawn together. Every separate draw costs time, however few triangles are in it. */
-export const GROUND = ['road', 'footpath', 'cyclepath', 'plaza', 'boardwalk', 'grass', 'land', 'sand'] as const;
+export const GROUND = ['road', 'footpath', 'cyclepath', 'plaza', 'boardwalk', 'grass', 'land', 'sand', 'brick'] as const;
 export type GroundName = (typeof GROUND)[number];
 /** The material that draws all of them. See look/ground.ts. */
 export const JOINED = 'ground';

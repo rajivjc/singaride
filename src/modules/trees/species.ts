@@ -145,6 +145,8 @@ interface FrondStyle {
   /** How far tips hang below the crown, as a share of the length. */
   hang: number;
   colour: string;
+  /** Multiplies red, green and blue, for leaves paler than the painted ones. */
+  pale?: [number, number, number];
   /** 'fan' for round leaves on stalks. */
   sprite?: 'palm' | 'fan';
   /** From a frond that stands up in the middle to the lowest one. 1 brings that level. */
@@ -161,6 +163,7 @@ interface FrondStyle {
 function fronds(b: PlantBuilder, r: Random, detail: Detail, heart: Vector3, s: FrondStyle, last = false): void {
   const levels = thinned(s.fronds, Math.ceil(s.fronds * 0.7), s.few ?? 7);
   const colour = new Color(s.colour);
+  if (s.pale) colour.setRGB(colour.r * s.pale[0], colour.g * s.pale[1], colour.b * s.pale[2]);
   const sprite = s.sprite ?? 'palm';
   for (let i = 0; i < s.fronds; i++) {
     // Young fronds stand up in the middle and old ones hang at the outside.
@@ -394,6 +397,19 @@ const deepBed: Grow = (b, r, detail) => {
   addCrown(b, r, row(0.5, 0.26, 0.42, 0.3, [-0.72, -0.24, 0.24, 0.72]), { sprite: 'broad', colour: '#d2e89c', leaf: 0.21, cards: 70 }, detail);
 };
 
+/** Uneven masses of leaves in four rows, leaning back as they go up. */
+const thicket = (colour: string, bloom?: CrownStyle['bloom']): Grow => (b, r, detail) => {
+  const clumps: Clump[] = [];
+  for (const [row, y] of [0.7, 2.3, 4, 5.6, 7].entries()) {
+    const count = row === 4 ? 2 : 3;
+    for (let i = 0; i < count; i++) {
+      const x = ((i + 0.5) / count - 0.5) * 3.6 + (row % 2 ? 0.35 : -0.3) + (r() - 0.5) * 0.5;
+      clumps.push({ at: v(x, y + (r() - 0.5) * 1.3, 0.35 - row * 0.12 + (r() - 0.5) * 1.1), radius: 0.95 + r() * 0.3, height: 0.95 + r() * 0.35 });
+    }
+  }
+  addCrown(b, r, clumps, { sprite: 'broad', colour, leaf: 0.42, cards: 300, droop: 0.4, bloom }, detail);
+};
+
 const treePit: Grow = (b) => {
   const sides = 12;
   const ring = (radius: number): Vector3[] => Array.from({ length: sides }, (_, i) => {
@@ -455,6 +471,10 @@ const GROW: Record<KindId, Grow> = {
     bark: '#8f7650', height: 4.2, girth: [0.27, 0.25, 0.3], lean: 0, fronds: 40, length: 3, width: 0.95, hang: 0.5,
     colour: '#d6dfc6', open: 1.2, few: 13,
   }),
+  wildDatePalm: palm({
+    bark: '#6d5f4e', height: 6.3, girth: [0.31, 0.24, 0.3], lean: 0.25, fronds: 36, length: 3.3, width: 1.05, hang: 0.72,
+    colour: '#d3d8c4', few: 14,
+  }),
   travellers: fan,
   bamboo,
   fanPalm: palm({
@@ -464,6 +484,10 @@ const GROW: Record<KindId, Grow> = {
   lowFanPalm: palm({
     bark: '#6f614e', height: 1.5, girth: [0.2, 0.19, 0.07], lean: 0, fronds: 18, length: 2.65, width: 1.65, hang: 0.4,
     colour: '#d9ecb0', sprite: 'fan', open: 1.45, few: 11,
+  }),
+  silverPalm: palm({
+    bark: '#82796b', height: 4.9, girth: [0.36, 0.29, 0.22], lean: 0, fronds: 30, length: 3.3, width: 2.5, hang: 0.25,
+    colour: '#ffffff', pale: [2.7, 1.4, 5.6], sprite: 'fan', open: 1.45, few: 13,
   }),
   waxPalm: clump({
     count: 14, left: [9, 6], height: [1.2, 4.1], foot: 0.6, lean: 0.5, girth: 0.042, bark: '#87906a', shaft: 1.15, sleeve: '#ee3218',
@@ -488,7 +512,14 @@ const GROW: Record<KindId, Grow> = {
   tallHedge,
   doubleHedge,
   deepBed,
+  thicket: thicket('#a5c687'),
+  redThicket: thicket('#b4c882', { sprite: 'broad', share: 0.4, colour: '#ff7a48', bright: 2.3 }),
   treePit,
+  casuarina: tree({
+    bark: '#7d7166', girth: 0.3, fork: 5, limbs: 9,
+    clumps: (r) => egg(r, 27, 4.4, 3.8, 18.4, 0.26, [1.05, 1.5]),
+    crown: { sprite: 'needles', colour: '#dfe6cf', leaf: 1.05, cards: 640, droop: 1.6, hanging: 0.55 },
+  }),
 };
 
 /** Models of one kind, from nearest to furthest. */
@@ -508,7 +539,7 @@ export function growModels(id: KindId): BufferGeometry[] {
 /** Share of a crown's width that its shadow has, since light gets between the leaves and fronds at the edge. */
 const SOLID = 0.9;
 const SOLID_PALM = 0.7;
-const PALMS = new Set<KindId>(['royalPalm', 'coconut', 'datePalm', 'travellers', 'fanPalm', 'lowFanPalm', 'waxPalm', 'palmClump']);
+const PALMS = new Set<KindId>(['royalPalm', 'coconut', 'datePalm', 'wildDatePalm', 'travellers', 'fanPalm', 'lowFanPalm', 'silverPalm', 'waxPalm', 'palmClump']);
 
 /**
  * A plain crown on a stem, as wide and high as `model`. The widest shadow map has

@@ -108,10 +108,13 @@ export function sweptRoof(mesh: Mesh, cx: number, cz: number, ux: number, uz: nu
 
 const GODS = ['#d8694f', '#5aa0a8', '#e6b84c', '#7d9a55', '#d58aa0', '#efe3c6', '#6f7fb5'];
 
+interface GopuramLook { base: string; tier: string; roof: string; ledge: string; figures: string[] }
+
 /** The stepped gate tower, covered in small painted figures. */
-export function gopuram(mesh: Mesh, cx: number, cz: number, ux: number, uz: number, wide: number, deep: number, y: number, height: number, tiers = 5): void {
+export function gopuram(mesh: Mesh, cx: number, cz: number, ux: number, uz: number, wide: number, deep: number, y: number, height: number, tiers = 5, look: Partial<GopuramLook> = {}): void {
+  const colours = { base: '#ead9b4', tier: '#e2cfa2', roof: '#c98f5c', ledge: '#6f9d94', figures: GODS, ...look };
   const base = height * 0.3;
-  mesh.box(cx, cz, ux, uz, wide, deep, y, y + base, { facade: 'plain', colour: '#ead9b4' });
+  mesh.box(cx, cz, ux, uz, wide, deep, y, y + base, { facade: 'plain', colour: colours.base });
   mesh.box(cx, cz, ux, uz, wide * 0.3, deep + 0.1, y, y + base * 0.75, { facade: 'plain', colour: '#5d3b2a' });
   const step = (height * 0.6) / tiers;
   for (let t = 0; t < tiers; t++) {
@@ -119,15 +122,15 @@ export function gopuram(mesh: Mesh, cx: number, cz: number, ux: number, uz: numb
     const w = wide * k * 0.94;
     const d = deep * k * 0.94;
     const y0 = y + base + t * step;
-    mesh.box(cx, cz, ux, uz, w, d, y0, y0 + step, { facade: 'plain', colour: '#e2cfa2' }, { facade: 'plain', colour: '#c98f5c' });
-    mesh.box(cx, cz, ux, uz, w + 0.5, d + 0.5, y0 + step * 0.88, y0 + step, { facade: 'plain', colour: '#6f9d94' });
+    mesh.box(cx, cz, ux, uz, w, d, y0, y0 + step, { facade: 'plain', colour: colours.tier }, { facade: 'plain', colour: colours.roof });
+    mesh.box(cx, cz, ux, uz, w + 0.5, d + 0.5, y0 + step * 0.88, y0 + step, { facade: 'plain', colour: colours.ledge });
     const n = Math.max(3, Math.round(w / 0.85));
     for (let i = 0; i < n; i++) {
       for (const side of [-1, 1]) {
         const u = ((i + 0.5) / n - 0.5) * w;
         const v = (side * d) / 2;
         const tall = step * (0.55 + ((i * 7 + t * 3) % 4) * 0.07);
-        mesh.box(cx + ux * u - uz * v, cz + uz * u + ux * v, ux, uz, 0.42, 0.45, y0, y0 + tall, { facade: 'plain', colour: GODS[(i * 3 + t * 2 + (side > 0 ? 1 : 0)) % GODS.length]! });
+        mesh.box(cx + ux * u - uz * v, cz + uz * u + ux * v, ux, uz, 0.42, 0.45, y0, y0 + tall, { facade: 'plain', colour: colours.figures[(i * 3 + t * 2 + (side > 0 ? 1 : 0)) % colours.figures.length]! });
       }
     }
   }

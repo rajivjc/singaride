@@ -16,12 +16,16 @@ export interface Look {
   banners?: boolean;
   /** The street level, when it differs from the floors above. */
   street: FacadeName | null;
-  /** What a shophouse has on the ground floor. Left to chance, by district and street, when left out. */
-  ground?: 'shop' | 'closed';
+  /** False leaves out planters, benches and bollards along the walls: for a building whose sides nobody can reach. */
+  furniture?: boolean;
+  /** What a shophouse has on the ground floor. A `home` is a terrace house: a porch and a front door, no sign, and only one wall on the street. Left to chance, by district and street, when left out. */
+  ground?: 'shop' | 'closed' | 'home';
+  /** People live here. A house gets a garden wall, and a shophouse has doors with half-doors, shuttered windows and pots on the ground floor instead of a shop. */
+  home?: boolean;
   /** Directions (x east, z south) in which a shophouse has a plain wall, with no shops or windows, for a mural. */
   bare?: [number, number][];
-  /** A shophouse that people live in: doors and shuttered windows on the ground floor instead of a shop. */
-  home?: boolean;
+  /** Dark timbers across the pointed gables of a house and its porch. */
+  timbers?: boolean;
   roof: 'flat' | 'gable' | 'hip' | 'pyramid' | 'dome' | 'round' | 'slope';
   /** A roof runs along the longer side of a building. `across` turns it, so that the gable is on the long side. */
   ridge?: 'across';

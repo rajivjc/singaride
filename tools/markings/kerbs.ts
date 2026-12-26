@@ -3,7 +3,7 @@
  * kerb stones beside it: joints, stains, and black and white paint. The stones
  * themselves are in the ground tiles, which decide where they stand and how high.
  */
-import { KerbPaint } from './kerb-paint.ts';
+import { KerbPaint, isYellow } from './kerb-paint.ts';
 import { Path } from './line.ts';
 import { GROUND, type Point, type RoadTile, type Roads } from './road.ts';
 import type { Ink, Sheet } from './sheet.ts';
@@ -65,7 +65,8 @@ export class KerbLayer {
     for (const run of this.runs(path)) {
       if (run.edge === 'none') continue;
       const paint = run.painted ? 1 : 0;
-      const ink = (u: number, v: number, part: number): Ink => ({ uv: [u, v], color: [part, paint, 0] });
+      const yellow = paint && isYellow(path.spot(run.from).point) ? 1 : 0;
+      const ink = (u: number, v: number, part: number): Ink => ({ uv: [u, v], color: [part, paint, yellow] });
       for (const s of path.strips(-CHANNEL, 0, run.from, run.to, 60)) {
         const [li, le, re, ri] = s.shape as [Point, Point, Point, Point];
         const [lf, lo, ro, rf] = [...path.strips(-COAT, run.deep === STONE ? STONE : run.deep + COAT, s.from, s.to, 1e6)][0]!.shape as [Point, Point, Point, Point];

@@ -137,6 +137,34 @@ const PAGES: Record<Area, Entry[]> = {
     ['symphony-lake', 'Symphony Lake', 1.31375, 103.81504, 90, 'A stage on an island in a lake, under a curved white roof.'],
     ['bukit-timah-gate', 'Bukit Timah Gate', 1.32244, 103.81510, 70, 'The gate at the north end of the Gardens, right beside the train station.'],
   ],
+  sentosa: [
+    ['vivocity', 'VivoCity', 1.26437, 103.82209, 190, 'A white mall with walls like waves, and a park with a pool on its roof.'],
+    ['st-james', 'St James Power Station', 1.26475, 103.82484, 100, 'A power station of red brick from 1927, with two white chimneys.'],
+    ['seah-im', 'Seah Im Food Centre', 1.26661, 103.81918, 90, 'An open food centre under a long roof, just across the road from the harbour.', 'hawker'],
+    ['faber-peak', 'Faber Peak', 1.27123, 103.81949, 100, 'The top of Mount Faber, where cable cars leave for the harbour and Sentosa.'],
+    ['boardwalk', 'Sentosa Boardwalk', 1.26029, 103.82335, 150, 'A walk over the water to Sentosa, under a long rounded roof.'],
+    ['resort-globe', 'Resort Globe', 1.25589, 103.82106, 90, 'A large globe that turns in front of the resort on Sentosa.'],
+    ['fort-siloso', 'Fort Siloso', 1.25945, 103.80926, 130, 'An old fort on the western tip of Sentosa, with big guns that face the sea.'],
+    ['rope-bridge', 'Palawan Rope Bridge', 1.24839, 103.82175, 100, 'A bridge of ropes and planks that sways on the way to a small island with two lookouts.'],
+  ],
+  katong: [
+    ['koon-seng', 'Koon Seng Road', 1.31030, 103.90260, 70, 'Two rows of terrace houses in soft colours, with glazed tiles and small front yards.'],
+    ['senpaga', 'Senpaga Vinayagar Temple', 1.30562, 103.90246, 70, 'A Hindu temple on Ceylon Road, with a pale yellow tower over its door.'],
+    ['holy-family', 'Church of the Holy Family', 1.30671, 103.90697, 80, 'A white church on East Coast Road, with a statue under a green shell.'],
+    ['siglap-mosque', 'Kampung Siglap Mosque', 1.30978, 103.92763, 80, 'A mosque on Marine Parade Road, with a square red tower.'],
+    ['amber-beacon', 'Amber Beacon Tower', 1.29786, 103.90579, 70, 'A yellow lookout by the sea, with two stairs that wind up round a post.'],
+    ['lagoon-food', 'Lagoon Food Village', 1.30681, 103.93511, 100, 'Food stalls under long roofs beside the beach, close to the lagoon.', 'hawker'],
+    ['bedok-jetty', 'Bedok Jetty', 1.30640, 103.94130, 120, 'A long jetty where people come to fish and to watch the ships.'],
+  ],
+  changi: [
+    ['jewel', 'Jewel', 1.36022, 103.98976, 130, 'A glass dome at the airport, with a garden inside and water that falls from the roof.'],
+    ['control-tower', 'Changi Control Tower', 1.35917, 103.98933, 80, 'The tall tower that guides the planes, with a round glass room at the top.'],
+    ['terminal-3', 'Terminal 3', 1.35582, 103.98736, 130, 'A glass hall under one flat roof, with hundreds of small skylights.'],
+    ['terminal-4', 'Terminal 4', 1.33832, 103.98276, 130, 'The long silver terminal, south of the others.'],
+    ['changi-village', 'Changi Village Food Centre', 1.38961, 103.98811, 90, 'A food centre with two tiled roofs, known for its nasi lemak.', 'hawker'],
+    ['ferry-point', 'Changi Point Ferry Terminal', 1.39125, 103.98753, 100, 'A jetty on a creek, where small boats leave for Pulau Ubin.'],
+    ['changi-beach', 'Changi Beach Park', 1.39167, 103.99021, 120, 'A long green park by the sea, with old trees and planes low overhead.'],
+  ],
 };
 
 export const PAGE_IDS = Object.keys(AREAS) as Area[];

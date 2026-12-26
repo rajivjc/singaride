@@ -14,6 +14,8 @@ import { plainShape } from './species.ts';
 
 /** Shrubs are too small to see beyond this. */
 const SHRUB_REACH = 220;
+/** Metres beyond which nobody can tell a shrub's shadow from the shade of the wood around it. */
+const SHRUB_SHADE = 40;
 /** Plants are sorted again after turning this far, in degrees, as well as after RESORT metres. */
 const TURN = 5;
 /** Wind can move leaves out of a plant's own shape by about this many metres. */
@@ -23,6 +25,7 @@ const SWAY = 1;
 const FAR = SHADOWS.find((s) => s.name === 'far')!;
 /** How far the rider goes before the list of trees that can cast into that map is made again. */
 const RECAST = 30;
+const MAPS = { close: SHADOWS.find((s) => s.name === 'close')!, middle: SHADOWS.find((s) => s.name === 'middle')! };
 /** The map is square, trails the rider by up to a step, and catches shadows of trees a little outside it. */
 const CAST_REACH = FAR.reach * Math.SQRT2 + FAR.step + 40 + RECAST;
 
@@ -33,11 +36,11 @@ const CAST_REACH = FAR.reach * Math.SQRT2 + FAR.step + 40 + RECAST;
  * are sorted again and the map follows. `dx` and `dz` are from the rider to the plant.
  */
 export function castsInto(map: 'close' | 'middle', id: KindId, scale: number, dx: number, dz: number): boolean {
-  const { reach, step } = SHADOWS.find((s) => s.name === map)!;
+  const { reach, step } = MAPS[map];
   const { crown, height } = KINDS[id];
   const { wide = 1, lean = 0 } = ARCHING[id] ?? {};
   const { x, y, z } = SUN_DIRECTION;
-  const flat = Math.hypot(x, z);
+  const flat = Math.sqrt(x * x + z * z);
   const room = reach + (crown * wide + height * lean) * scale + step + RESORT;
   if (Math.abs(dx * z - dz * x) / flat > room) return false;
   // How far down the map the foot is, and how much higher in it the top is.
@@ -102,7 +105,7 @@ class Sight {
       m[i + 2]! * x + m[i + 6]! * y + m[i + 10]! * z + m[i + 14]!,
     );
     // Arching trees are wider than they are high, and lean.
-    const across = Math.hypot(m[i]!, m[i + 2]!) + Math.hypot(m[i + 4]!, m[i + 6]!);
+    const across = Math.sqrt(m[i]! ** 2 + m[i + 2]! ** 2) + Math.sqrt(m[i + 4]! ** 2 + m[i + 6]! ** 2);
     this.sphere.radius = Math.max(scale, across) * shape.radius + SWAY + RESORT;
     return this.frustum.intersectsSphere(this.sphere);
   }
@@ -134,25 +137,24 @@ class Pool {
 
   fill(all: { from: Plants; at: number }[], looking: boolean): void {
     const shape = this.geometry.boundingSphere!;
-    const ahead: typeof all = [];
-    const others: typeof all = [];
-    for (const plant of all) (!looking || this.sight.sees(plant.from.matrices, plant.at, shape) ? ahead : others).push(plant);
-    const plants = [...ahead, ...others];
-    this.inSight = ahead.length;
-    if (plants.length > (this.mesh?.instanceMatrix.count ?? 0)) this.grow(Math.ceil(plants.length * 1.5) + 8);
+    if (all.length > (this.mesh?.instanceMatrix.count ?? 0)) this.grow(Math.ceil(all.length * 1.5) + 8);
     const mesh = this.mesh;
     if (!mesh) return;
     const matrices = mesh.instanceMatrix.array as Float32Array;
     const tints = mesh.instanceColor!.array as Float32Array;
-    plants.forEach(({ from, at }, i) => {
+    // Those in sight go in from the front, and the others from the back.
+    let [front, back] = [0, all.length];
+    for (const { from, at } of all) {
+      const i = !looking || this.sight.sees(from.matrices, at, shape) ? front++ : --back;
       for (let k = 0; k < 16; k++) matrices[i * 16 + k] = from.matrices[at * 16 + k]!;
       for (let k = 0; k < 3; k++) tints[i * 3 + k] = from.tints[at * 3 + k]!;
-    });
-    mesh.count = plants.length;
-    mesh.visible = plants.length > 0;
+    }
+    this.inSight = front;
+    mesh.count = all.length;
+    mesh.visible = all.length > 0;
     for (const [a, size] of [[mesh.instanceMatrix, 16], [mesh.instanceColor!, 3]] as const) {
       a.clearUpdateRanges();
-      a.addUpdateRange(0, plants.length * size);
+      a.addUpdateRange(0, all.length * size);
       a.needsUpdate = true;
     }
   }
@@ -293,18 +295,28 @@ export class Forest {
       const until = ranges(id).map((d) => d * this.closeness);
       const reach = isShrub(id) ? SHRUB_REACH : Infinity;
       const lists: { from: Plants; at: number }[][] = [[], ...until.map(() => [])];
-      for (const p of this.within(id, x, z, reach)) lists[until.filter((d) => p.d >= d).length]!.push(p);
+      const shade = isShrub(id) ? SHRUB_SHADE : Infinity;
+      /** For each model, the plants near enough to cast a shadow that shows. A wooded hill has 20,000 shrubs, and few are. */
+      const near: { from: Plants; at: number }[][] = lists.map(() => []);
+      for (const p of this.within(id, x, z, reach)) {
+        let detail = 0;
+        for (const d of until) if (p.d >= d) detail++;
+        lists[detail]!.push(p);
+        if (p.d <= shade) near[detail]!.push(p);
+      }
       this.lists.set(id, lists);
+      const casting = this.casting.get(id);
+      if (!casting) continue;
       const into = (map: 'close' | 'middle') => ({ from, at }: { from: Plants; at: number }): boolean => {
         const m = from.matrices;
         return castsInto(map, id, m[at * 16 + 5]!, m[at * 16 + 12]! - x, m[at * 16 + 14]! - z);
       };
-      const casting = this.casting.get(id);
-      if (!casting) continue;
-      for (const [map, split] of [['close', 1], ['middle', 2]] as const) {
+      // Creepers stand close together before a wall that casts the same shadow, so plain ones will do.
+      const plain = id === 'thicket' || id === 'redThicket';
+      for (const [map, split] of [['close', plain ? 0 : 1], ['middle', plain ? 0 : 2]] as const) {
         const [better, plainer] = casting[map];
-        better!.fill(lists.slice(0, split).flat().filter(into(map)), false);
-        plainer!.fill(lists.slice(split).flat().filter(into(map)), false);
+        better!.fill(near.slice(0, split).flat().filter(into(map)), false);
+        plainer!.fill(near.slice(split).flat().filter(into(map)), false);
       }
     }
   }
@@ -317,7 +329,8 @@ export class Forest {
       // 182 m is from the middle of a tile to its corner.
       if (!from || Math.hypot(from.x - x, from.z - z) > reach + 182) continue;
       for (let at = 0; at < from.tints.length / 3; at++) {
-        const d = Math.hypot(from.matrices[at * 16 + 12]! - x, from.matrices[at * 16 + 14]! - z);
+        const [dx, dz] = [from.matrices[at * 16 + 12]! - x, from.matrices[at * 16 + 14]! - z];
+        const d = Math.sqrt(dx * dx + dz * dz);
         if (d < reach) out.push({ from, at, d });
       }
     }

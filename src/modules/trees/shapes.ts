@@ -196,9 +196,11 @@ export interface CrownStyle {
   /** Cards for the whole crown at full detail. */
   cards: number;
   /** Flowers, on this share of the cards nearest the top. */
-  bloom?: { sprite: Sprite; share: number; colour?: string };
+  bloom?: { sprite: Sprite; share: number; colour?: string; bright?: number };
   /** Leaves hang down rather than spread out. */
   droop?: number;
+  /** For a picture that hangs from its top edge: how wide it is, as a share of its height. */
+  hanging?: number;
   /** Makes the leaves this many times lighter, for plants with pale leaves. */
   bright?: number;
 }
@@ -226,7 +228,7 @@ function shareOut(clumps: Clump[], cards: number, detail: Detail): number[] {
  */
 export function addCrown(b: PlantBuilder, r: Random, clumps: Clump[], style: CrownStyle, detail: Detail): void {
   const colour = new Color(style.colour).multiplyScalar(style.bright ?? 1);
-  const petals = new Color(style.bloom?.colour ?? '#ffffff');
+  const petals = new Color(style.bloom?.colour ?? '#ffffff').multiplyScalar(style.bloom?.bright ?? 1);
   const middle = new Vector3();
   let low = Infinity;
   let high = -Infinity;
@@ -269,8 +271,9 @@ export function addCrown(b: PlantBuilder, r: Random, clumps: Clump[], style: Cro
       right.set(own() - 0.5, own() - 0.5, own() - 0.5).cross(up).normalize();
       up.cross(right);
       if (style.droop) up.addScaledVector(UP, -style.droop * Math.sign(up.y || 1)).normalize();
+      if (style.hanging && up.y < 0) up.negate();
       const scale = here.size * (0.8 + own() * 0.4);
-      right.multiplyScalar(scale);
+      right.multiplyScalar(scale * (style.hanging ?? 1));
       up.multiplyScalar(scale);
 
       const height = (at.y - low) / Math.max(0.1, high - low);

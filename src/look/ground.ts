@@ -95,6 +95,34 @@ const LOOKS: Record<GroundName, Look> = {
       sheen = 0.45;
       rough = 0.12;`,
   },
+  brick: {
+    // A look only: riding treats it as a plaza.
+    colour: '#98685a',
+    paint: `
+      // Clay bricks of 25 by 12.5 cm in a herringbone, each two squares long.
+      vec2 square = at * 8.0;
+      vec2 cell = floor(square);
+      vec2 part = square - cell;
+      float turn = mod(cell.x - cell.y, 4.0);
+      vec2 id = turn < 1.5 ? vec2(cell.x - turn, cell.y) : vec2(cell.x, cell.y + turn - 3.0);
+      vec2 on = turn < 1.5 ? vec2(part.x + turn, part.y) : vec2(part.y + 3.0 - turn, part.x);
+      float near = 1.0 - smoothstep(10.0, 40.0, view);
+      float tint = fract(sin(dot(mod(id, 512.0), vec2(12.9898, 78.233))) * 43758.5453);
+      // Some were fired darker, and some have gone grey.
+      c *= 1.0 + (tint - 0.5) * 0.34 * near;
+      c = mix(c, vec3(dot(c, vec3(0.33))) * vec3(1.12, 1.0, 0.92), step(0.86, tint) * 0.4 * near);
+      float edge = min(min(on.x, 2.0 - on.x), min(on.y, 1.0 - on.y));
+      float soften = max(fwidth(square.x) + fwidth(square.y), 0.01);
+      float joint = (1.0 - smoothstep(0.03, 0.05 + soften, edge)) * min(1.0, 0.09 / soften);
+      // Sand in the joints, green where it stays damp.
+      c = mix(c, mix(vec3(0.075, 0.06, 0.048), vec3(0.05, 0.062, 0.03), smoothstep(0.45, 0.75, area)), 0.7 * joint);
+      c *= 0.82 + 0.2 * soft + 0.16 * broad;
+      c = mix(c, c * vec3(0.76, 0.8, 0.8), smoothstep(0.5, 0.78, area));
+      c *= 1.0 - 0.2 * smoothstep(0.70, 0.86, spot);
+      c *= 0.84 + 0.32 * grain;
+      sheen = 0.4;
+      rough = 0.14;`,
+  },
   boardwalk: {
     colour: '#8d745c',
     paint: `
@@ -204,29 +232,34 @@ function detailed(name: string, { colour, paint }: Look, noise: { value: Texture
   return material;
 }
 
-/** Concrete, for kerbs, quays and tunnel linings: rain streaks and a dark foot. */
+/** Concrete, for kerbs, quays and tunnel linings: rain streaks and blotches. */
 function wall(noise: { value: Texture }): Material {
   const material = new MeshLambertMaterial({ name: 'wall', color: '#aba69b' });
   material.onBeforeCompile = (shader) => {
     shader.uniforms.groundNoise = noise;
     shader.vertexShader = shader.vertexShader
-      .replace('#include <common>', `#include <common>${VARYINGS}`)
+      .replace('#include <common>', `#include <common>${VARYINGS}varying float vDown;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>
+        vDown = -normal.y;
         vAt = position.xz;
         vPlace = (modelMatrix * vec4(position, 1.0)).xyz;`);
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', `#include <common>${VARYINGS}
+        varying float vDown;
         uniform sampler2D groundNoise;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
         {
-          vec2 face = vec2(vAt.x + vAt.y, vPlace.y);
+          // Rain runs down a side, but not along an underside.
+          bool below = vDown > 0.5;
+          vec2 face = below ? vAt : vec2(vAt.x + vAt.y, vPlace.y);
           float blotch = texture2D(groundNoise, face / 8.0).r;
-          float streak = texture2D(groundNoise, face * vec2(0.5, 0.03125)).r;
+          float streak = texture2D(groundNoise, below ? face / 32.0 : face * vec2(0.5, 0.03125)).r;
           float grain = texture2D(groundNoise, face).g;
           diffuseColor.rgb *= (0.78 + 0.3 * blotch) * (0.78 + 0.36 * streak) * (0.88 + 0.24 * grain);
-          // Green-black tide mark just above the water.
-          float wet = 1.0 - smoothstep(0.15, 0.7, vPlace.y + 0.3 * blotch);
-          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.035, 0.045, 0.03), wet * 0.8);
+          #ifndef FOG_EXP2
+            // By day the light off the ground is yellow, as over grass. A bridge has mostly grey road below it.
+            diffuseColor.rgb *= mix(vec3(1.0), vec3(1.6, 1.83, 2.9), smoothstep(0.5, 0.9, vDown));
+          #endif
         }`);
   };
   material.customProgramCacheKey = () => 'ground-wall';

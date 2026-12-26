@@ -92,6 +92,8 @@ export const STREET_CHANGES: Record<string, Partial<StreetPlan>> = {
   'Raffles Avenue': { trees: { rain: 2, mahogany: 3 }, beds: 0.5, shrubs: 0.9 },
   "Saint Andrew's Road": { trees: { rain: 1 }, spacing: 16 },
   'East Coast Parkway': { trees: { rain: 1 } },
+  // Wide old rain trees on both sides, whose crowns meet over the lanes, above flowering shrubs.
+  'East Coast Park Service Road': { trees: { rain: 1 }, narrow: { rain: 1, angsana: 1 }, arching: ['rain', 'angsana'], spacing: 20, beds: 0.35, shrubs: 0.8, edge: 'hedge' },
   // Dense dark green on both sides. The tall hedges and rows are in data/trees/placed.
   'Cluny Road': { trees: { angsana: 2, seaApple: 3, mahogany: 1 }, narrow: { seaApple: 1 }, spacing: 9, shrubs: 0.15, beds: 0 },
   // Old broadleaf trees and young slim ones, also on the middle strip. Rows from photos are in placed/napier-road.json.
@@ -112,7 +114,51 @@ export const STREET_CHANGES: Record<string, Partial<StreetPlan>> = {
   // Plain green crowns of about 10 m, none in flower. On Adis Road young trees stand close together.
   'Sophia Road': { trees: { angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11 },
   'Wilkie Road': { trees: { seaApple: 2, angsana: 1 }, narrow: { seaApple: 1 }, spacing: 10 },
+  // Changi Airport: old rain trees with crowns like umbrellas, over clipped hedges.
+  'Airport Boulevard': { trees: { rain: 1 }, narrow: { rain: 3, royalPalm: 1 }, arching: ['rain'], spacing: 14, shrubs: 0.5, beds: 0.75, edge: 'hedge' },
+  'T1 Boulevard': { trees: { rain: 1 }, narrow: { rain: 3, royalPalm: 1 }, arching: ['rain'], spacing: 14, shrubs: 0.5, beds: 0.75, edge: 'hedge' },
+  'T1 Departure Crescent': { trees: { rain: 1 }, narrow: { rain: 3, royalPalm: 1 }, arching: ['rain'], spacing: 14, shrubs: 0.5, beds: 0.75, edge: 'hedge' },
+  'T2 Arrival Drive': { trees: { rain: 1 }, narrow: { rain: 3, royalPalm: 1 }, arching: ['rain'], spacing: 14, shrubs: 0.5, beds: 0.75, edge: 'hedge' },
+  'T3 Arrival Drive': { trees: { rain: 1 }, narrow: { rain: 3, royalPalm: 1 }, arching: ['rain'], spacing: 14, shrubs: 0.5, beds: 0.75, edge: 'hedge' },
+  // Tall old trees on both sides and clipped hedges by the path, in photos of 2022 to 2025.
+  'Changi Village Road': { trees: { rain: 2, angsana: 2, mahogany: 1 }, narrow: { angsana: 1, seaApple: 1 }, arching: ['rain', 'angsana'], spacing: 9, beds: 0.55, shrubs: 0.5, edge: 'hedge' },
+  // Woods and gardens come right down to the kerb here.
+  'Netheravon Road': { trees: { rain: 2, angsana: 2, mahogany: 2 }, narrow: { mahogany: 1, seaApple: 2 }, arching: ['rain', 'angsana'], spacing: 8, beds: 0.7, shrubs: 0.9 },
+  'Lorong Bekukong': { trees: { angsana: 1, seaApple: 2 }, narrow: { seaApple: 1 }, spacing: 8, beds: 0.6, shrubs: 0.8, edge: 'hedge' },
+  'Telok Paku Road': { trees: { rain: 2, mahogany: 1, angsana: 1 }, narrow: { mahogany: 1, seaApple: 1 }, arching: ['rain'], spacing: 12, beds: 0.15, shrubs: 0.3 },
+  'Loyang Avenue': { trees: { mahogany: 3, angsana: 1 }, narrow: { mahogany: 1, seaApple: 1 }, spacing: 11, beds: 0.25, shrubs: 0.4 },
+  // Small trees with yellow leaves between big ones, over grass and hedges.
+  'Nicoll Drive': { trees: { yellowFlame: 2, seaApple: 1, rain: 1 }, narrow: { yellowFlame: 1 }, spacing: 11, beds: 0.35, shrubs: 0.4, edge: 'hedge' },
   'Adis Road': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 7.5 },
+  // Slim dark trees over a clipped hedge, along nearly the whole kerb of the offices.
+  'Harbourfront Place': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 11, beds: 0.92, shrubs: 0, edge: 'hedge' },
+  // Pale lilies in front of a darker hedge.
+  'Harbourfront Avenue': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 11, beds: 0.92, shrubs: 0, edge: 'doubleHedge' },
+  'Harbourfront Walk': { trees: { rain: 1 }, narrow: { seaApple: 1 }, spacing: 14, beds: 0.75, shrubs: 0, edge: 'hedge' },
+  'Maritime Square': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 10, beds: 0.6, shrubs: 0, edge: 'hedge' },
+  'Seah Im Road': { trees: { rain: 1 }, narrow: { angsana: 1 }, spacing: 15, shrubs: 0.4 },
+  // Plain green trees in turf, and a thick growth of shrubs under the viaduct.
+  'Telok Blangah Road': { trees: { angsana: 2, seaApple: 2, rain: 1 }, narrow: { seaApple: 1 }, spacing: 12, beds: 0.35, shrubs: 0.75 },
+  // Roads through the forest of Mount Faber and Sentosa, with crowns that nearly meet above them.
+  'Mount Faber Road': { trees: { rain: 2, angsana: 3 }, narrow: { angsana: 1 }, arching: ['angsana'], spacing: 9, beds: 0.7, edge: 'hedge' },
+  // Old rain trees that meet above the road. The hedges between the lanes are in tools/buildings/landmarks/kampong-bahru-road.ts.
+  'Kampong Bahru Road': { trees: { rain: 3, angsana: 2 }, narrow: { seaApple: 1 }, arching: ['rain', 'angsana'], spacing: 12, beds: 0, shrubs: 0.2 },
+  'Mount Faber Loop': { trees: { rain: 2, angsana: 2 }, narrow: { angsana: 1 }, spacing: 10, beds: 0.6, edge: 'hedge' },
+  'Siloso Road': { trees: { rain: 2, angsana: 3 }, narrow: { angsana: 1 }, arching: ['angsana'], spacing: 16, shrubs: 0.3 },
+  'Imbiah Road': { trees: { rain: 2, angsana: 3 }, narrow: { angsana: 1 }, spacing: 10, beds: 0.6, shrubs: 0.8 },
+  // Behind walls of creepers, with a clipped hedge between the lanes. The walls are in tools/trees/thickets.ts.
+  'Artillery Avenue': { trees: { rain: 3, angsana: 1 }, narrow: { seaApple: 1 }, spacing: 14, beds: 0.8, shrubs: 0, edge: 'hedge' },
+  'Gateway Avenue': { trees: { rain: 2, seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 14, beds: 0.9, shrubs: 0, edge: 'hedge' },
+  'Sentosa Gateway': { trees: { seaApple: 1 }, narrow: { seaApple: 1 }, spacing: 14, beds: 0.9, shrubs: 0, edge: 'hedge' },
+  // Palms all the way along the sand.
+  'Siloso Beach Walk': { trees: { coconut: 1 }, narrow: { coconut: 1 }, spacing: 8, beds: 0.3, shrubs: 0.5 },
+  'Palawan Beach Walk': { trees: { coconut: 1 }, narrow: { coconut: 1 }, spacing: 8, beds: 0.3, shrubs: 0.5 },
+  // Inland from the sand: forest, with frangipani on the lawns in front of it and low beds along the kerb.
+  'Tanjong Beach Walk': { trees: { angsana: 1, seaApple: 2 }, narrow: { frangipani: 1 }, spacing: 13, beds: 0.6, shrubs: 0, edge: 'doubleHedge' },
+  // Slim dark trees in the grass between the carriageway and the walls of leaves.
+  'Allanbrooke Road': { trees: { seaApple: 3, angsana: 1 }, narrow: { seaApple: 1 }, spacing: 11, beds: 0.15, shrubs: 0.2 },
+  // Next to no trees: the hedges, dark columns and gardens are in tools/buildings/landmarks/keppel-bay-drive.ts.
+  'Keppel Bay Drive': { trees: { angsana: 1 }, narrow: { angsana: 1 }, spacing: 400, beds: 0, shrubs: 0 },
 };
 
 export interface AreaPlan {
@@ -123,6 +169,8 @@ export interface AreaPlan {
   trees: Mix;
   /** For a named place: plant its nameless lawns like the rest of it, instead of as open lawn. */
   lawnsToo?: boolean;
+  /** Trees along open water beside the area, where they differ from WATERFRONT. Metres are from the edge of the water. */
+  palms?: { from: number; to: number; trees: Mix };
   /** How much larger its trees are than the usual ones of their kind. */
   tall?: number;
   /** What fills the space under the trees near paths and along the outside, where riders can see it. */
@@ -142,6 +190,13 @@ export interface Undergrowth {
 /** Metres into a wood from where it is thinner, and the share of trees left there. */
 export const DEEP_IN_WOODS = { from: 16, share: 0.07 };
 
+/** Photos show rows of slim coconut palms where the lawn meets the sand, and wide rain trees on open lawn behind, with darker trees among them. */
+const SEASIDE: Partial<AreaPlan> = {
+  spacing: 10.5, cover: 0.5, lawnsToo: true,
+  trees: { rain: 4, seaApple: 2.5, coconut: 2, casuarina: 1.5, angsana: 1.5, yellowFlame: 0.5 },
+  palms: { from: 14, to: 30, trees: { coconut: 5, casuarina: 1 } },
+};
+
 export const AREAS: Record<string, AreaPlan | null> = {
   wood: {
     spacing: 6.5, cover: 1, trees: { angsana: 3, seaApple: 4, mahogany: 3, rain: 1 },
@@ -151,6 +206,8 @@ export const AREAS: Record<string, AreaPlan | null> = {
   lawn: { spacing: 13, cover: 0.3, trees: { angsana: 2, yellowFlame: 2, trumpet: 1, rain: 1, seaApple: 1 } },
   field: { spacing: 16, cover: 0.12, trees: { angsana: 2, rain: 1, seaApple: 1 } },
   campus: { spacing: 13, cover: 0.35, trees: { seaApple: 2, frangipani: 2, yellowFlame: 1, trumpet: 1, royalPalm: 1 } },
+  /** Sand that belongs to nothing else on the map. */
+  beach: { spacing: 8, cover: 0.35, trees: { coconut: 7, seaApple: 1 } },
   /** Pitches, building sites and other places that stay clear. */
   open: null,
   /** Anywhere the map says nothing about. */
@@ -168,6 +225,10 @@ export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   'Fort Canning Park': { spacing: 8, cover: 0.8, trees: { rain: 3, angsana: 3, mahogany: 3, seaApple: 2, frangipani: 1 } },
   // Photos show big, wide trees close around it on every side.
   "Saint Andrew's Cathedral": { spacing: 11, cover: 0.8, trees: { rain: 5, angsana: 3, yellowFlame: 1, seaApple: 1 }, lawnsToo: true },
+  'East Coast Park': SEASIDE,
+  ...Object.fromEntries(['A', 'B', 'C', 'D', 'E', 'F', 'G'].map((zone) => [`East Coast Park (Zone ${zone})`, SEASIDE])),
+  // Casuarinas along the sand and wide rain trees behind them, with open lawn between.
+  'Changi Beach Park': { spacing: 9, cover: 0.6, trees: { casuarina: 5, rain: 3, seaApple: 2, coconut: 1, angsana: 1 }, lawnsToo: true },
   // Photos show old, broad green trees round open lawns, and few in flower.
   'Singapore Botanic Gardens': GARDENS,
   'Singapore Botanic Gardens Gallop Extension': GARDENS,
@@ -178,7 +239,16 @@ export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   },
   // As it was before 2024: dark trees around the ponds and the tower, and young ones on open lawn.
   'Toa Payoh Town Park': { spacing: 10, cover: 0.4, trees: { seaApple: 4, angsana: 3, trumpet: 2, yellowFlame: 2, frangipani: 1, rain: 1 }, lawnsToo: true },
-  'East Coast Park': { trees: { coconut: 4, rain: 3, angsana: 2, seaApple: 1 } },
+  // Hills under forest, open only at the lookouts.
+  'Mount Faber Park': {
+    spacing: 16.5, cover: 0.85, trees: { rain: 5, angsana: 2, mahogany: 3, seaApple: 2 }, lawnsToo: true,
+    undergrowth: { plants: { shrub: 14, travellers: 0.5 }, deep: 9, spacing: 2.2, tall: 2.2 },
+  },
+  'Telok Blangah Hill Park': { spacing: 16, cover: 0.85, trees: { rain: 5, angsana: 2, mahogany: 3, seaApple: 2 } },
+  // The islets off the beaches.
+  'Siloso Beach Island': { spacing: 6.5, cover: 0.9, trees: { coconut: 5, seaApple: 2 } },
+  'Siloso East Island': { spacing: 6.5, cover: 0.9, trees: { coconut: 5, seaApple: 2 } },
+  'Sentosa Sensoryscape': { spacing: 8, cover: 0.6, trees: { frangipani: 2, travellers: 2, seaApple: 2, trumpet: 1 } },
   'The Lawn@Marina Bay': null,
   'The Promontory@Marina Bay': null,
 };
@@ -205,4 +275,6 @@ export const WATERFRONT = {
   to: 7,
   spacing: 9,
   trees: { coconut: 3, royalPalm: 2 } as Mix,
+  /** Where there is sand at the water. */
+  beach: { casuarina: 3, coconut: 2 } as Mix,
 };

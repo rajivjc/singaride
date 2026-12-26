@@ -26,6 +26,7 @@ The models are in `src/modules/street/models.ts` and the sign pictures in `pictu
 - **Real (OpenStreetMap):** benches, hydrants, bike racks and some bins.
 - **Placed by hand:** the benches, lamps and bins in `courts.json`, in courts that no map furnishes. `facing` is where someone on the bench looks, in degrees clockwise from north. Keep them 2.5 m from the trees in `data/trees/placed`.
 - **Guessed:** pole heights and shapes, which way a lamp's arm points (at the nearest road), the shelter's exact spot beside its bus stop pole, which shelters have planted roofs, a bin at each shelter, the words on direction signs (the next street ahead), bus arrival times, and signal timing.
+- **Added by rule:** park lamps along the cycling paths named in `LIT_PATHS` in `place.ts`, because LTA's lamps stand along roads only. Their spacing is a guess.
 - **Moved:** an object that would stand on a road or in a building moves to the nearest free spot within a few metres, or is left out.
 - **Left out:** sign types with no picture yet, anything in a tunnel, signs on walls and bridges, and signal types that LTA does not explain.
 

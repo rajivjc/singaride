@@ -39,7 +39,9 @@ export function hut(block: Block, site: Site): boolean {
   const door: Paint = { facade: 'plain', colour: pick(DOORS, h >>> 3) };
   const here = (r: Ring): Ring => r.map(([x, z]): P => [x + dx, z + dz]);
   const edges = edgesOf(ring, block, site.city);
-  const kind = (h >>> 6) % 4;
+  // Between homes stand plain painted switch rooms.
+  const plain = block.look.home;
+  const kind = plain ? 3 : (h >>> 6) % 4;
   // A guard has windows all round, so those posts are the smaller ones.
   const guard = kind === 0 && area < 26;
   const roof = here(inset(ring, guard ? -0.55 : -0.28));
@@ -75,7 +77,7 @@ export function hut(block: Block, site: Site): boolean {
       const n = Math.max(3, Math.round(l / 0.42));
       for (let i = 0; i < n; i++) f.on(site.details).post(((i + 0.18) * l) / n, ((i + 0.72) * l) / n, ground + 0.12, eaves - 0.05, 0, 0.07, { facade: 'plain', colour: i % 3 ? '#a07a55' : '#93704d' });
     } else {
-      f.flat(0, l, bottom, eaves, 0, { ...wall, facade: h % 2 ? 'plain' : 'brick', ...(h % 2 ? {} : { colour: '#a9704f' }) });
+      f.flat(0, l, bottom, eaves, 0, { ...wall, facade: h % 2 || plain ? 'plain' : 'brick', ...(h % 2 || plain ? {} : { colour: '#a9704f' }) });
       f.flat(0, l, eaves - 0.42, eaves - 0.3, 0.05, SLAB);
       if (edge !== front && l > 1.4) for (let y = eaves - 1.15; y < eaves - 0.55; y += 0.12) f.on(site.details).flat(l / 2 - 0.45, l / 2 + 0.45, y, y + 0.06, 0.03, DARK);
     }

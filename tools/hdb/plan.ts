@@ -14,6 +14,8 @@ const BY_HAND = new Set([
   ...['480', '490', '500', '520', '530'].map((n) => `${n}|LOR 6 TOA PAYOH`),
   // Hawker centres, which tools/hawker builds, and Tekka Centre.
   '665|BUFFALO RD',
+  // Changi Village: flats, food centre and car park are in tools/buildings/landmarks/changi-village*.ts.
+  ...['1', '2', '3', '4', '5', '6'].map((n) => `${n}|CHANGI VILLAGE RD`), '1A|TELOK PAKU RD',
   '75|LOR 5 TOA PAYOH', '210|LOR 8 TOA PAYOH', '74|LOR 4 TOA PAYOH', '22|LOR 7 TOA PAYOH', '127|LOR 1 TOA PAYOH', '93|LOR 4 TOA PAYOH',
 ]);
 /** Toa Payoh's dragon playground, which has a model of its own. */

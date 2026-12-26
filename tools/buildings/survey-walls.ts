@@ -157,7 +157,9 @@ export function surveyed(block: Block, site: Site): 'no' | 'solid' | 'open' {
   const entry = known ?? unseen(block, site.city);
   if (!entry) return 'no';
   if (known && !meet(known.id)) for (const edge of known.edge ?? []) plotEdge(site, edge);
-  if (!known && 'garden' in entry && entry.garden) garden(block, site, entry.design![0]!.wall!);
+  if (known) {
+    if (known.plotWall && block.bottom < block.ground + 0.5) garden(block, site, known.plotWall);
+  } else if ('garden' in entry && entry.garden) garden(block, site, entry.design![0]!.wall!);
   if (!entry.design || (known && block.look.kind !== 'block')) return 'no';
   draw(block, site, entry);
   if (block.bottom >= block.ground + 0.5 || !hasWalk(entry.design)) return 'solid';

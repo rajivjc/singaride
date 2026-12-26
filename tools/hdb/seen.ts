@@ -35,6 +35,9 @@ export const SEEN: { street: string; blocks?: string[]; scheme: Scheme; podium?:
   { street: 'JLN BT MERAH', blocks: ['131'], scheme: { wall: '#e4e2de', soft: '#dcc3c4', second: '#cf7466', accent: 'coral' }, design: 'ends' },
   { street: 'JLN MEMBINA', blocks: ['118C', '118D'], scheme: { wall: '#e5e7e2', soft: '#b9d690', second: '#8fb85f', accent: 'green' }, design: 'set-back' },
   // Tiong Bahru Road, April 2023.
+  // Seen from Kampong Bahru Road: 148, white with turquoise stair towers. Its neighbours are taken to match.
+  { street: 'SILAT AVE', blocks: ['147', '148', '149', '150'], scheme: { wall: '#e1e6e2', soft: '#cfe0da', second: '#3fa898', accent: 'turquoise' }, design: 'towers' },
+  { street: 'JLN BT MERAH', blocks: ['145', '146'], scheme: { wall: '#e1e6e2', soft: '#cfe0da', second: '#3fa898', accent: 'turquoise' }, design: 'towers' },
   { street: 'JLN MEMBINA', blocks: ['20', '21'], scheme: { wall: '#e8e4d8', soft: '#dcd2bf', second: '#4fa9b0', accent: 'turquoise' }, design: 'set-back' },
   { street: 'JLN MEMBINA', blocks: ['18'], scheme: { wall: '#e3dccb', soft: '#8fd0d3', second: '#4fb3ba', accent: 'turquoise' }, design: 'bands' },
   { street: 'BOON TIONG RD', blocks: ['2A', '2B', '2C', '2D', '4A', '4B', '6A', '6B', '6C', '8A', '8B', '8C'], scheme: { wall: '#e6e7e6', soft: '#e3d9ae', second: '#d9b43c', accent: 'ochre' }, design: 'set-back' },

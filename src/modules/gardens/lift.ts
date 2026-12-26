@@ -4,7 +4,7 @@ import { GROUND, LIFT, PAVING, SKYWAY, SKYWAY_ENDS, landing } from './layout.ts'
 /** Seconds for the ride, half of it with the picture faded out. */
 const RIDE = 2.4;
 
-interface Stop {
+export interface Stop {
   /** Rolling this near to the doors calls the lift. */
   x: number;
   z: number;
@@ -32,13 +32,14 @@ function stops(): Stop[] {
 
 /** Rides the lift when the bike rolls up to its doors. */
 export class Lift {
-  private readonly stops = stops();
+  private readonly stops: Stop[];
   private readonly shade = document.createElement('div');
   private ride: { stop: Stop; time: number; moved: boolean; release: () => void } | null = null;
   /** The bike has to leave the doors before they open again. */
   private armed = true;
 
-  constructor(app: AppContext) {
+  constructor(app: AppContext, at: Stop[] = stops()) {
+    this.stops = at;
     this.shade.className = 'gardens-lift';
     this.shade.setAttribute('aria-hidden', 'true');
     app.hud.append(this.shade);

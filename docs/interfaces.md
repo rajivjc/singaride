@@ -73,6 +73,7 @@ The bytes, for anyone reading a file without the code: the file is gzipped. Insi
 - `height`: 65 × 65 samples, 4 m apart, row by row from the north-west. Edge samples are shared, so they must equal the neighbour's.
 - `surface`: 256 × 256 cells of 1 m, row by row from the north-west, holding an id from `surfaces.ts`.
 - Each surface has a `rise`, such as 0.12 m for a footpath. **The visible mesh must sit at height + rise**, because that is where the wheels go.
+- `brick` is only a look: a mesh with the material `brick` shows red clay paving. In the `surface` raster it is a `plaza` (5), so riding, walking and planting treat it the same.
 - Water is a surface. Set `height` there to the water level. Add `walls` for shorelines with railings.
 - Decks are cut at the tile edge, like the ground.
 - Surface 9, `none`, is a hole: no ground there, only decks. Use it over the open part of a ramp down to an underpass, and leave the same gap in the visible mesh.

@@ -38,7 +38,7 @@ export class Faces {
   }
 
   /** An upright bar from (ax, az) to (bx, bz), `half` metres thick to each side. */
-  beam(ax: number, az: number, bx: number, bz: number, half: number, ya: number, yb: number, height: number, ends = true): this {
+  beam(ax: number, az: number, bx: number, bz: number, half: number, ya: number, yb: number, height: number, ends = true, under = true): this {
     const l = Math.hypot(bx - ax, bz - az) || 1;
     const [nx, nz] = [(-(bz - az) / l) * half, ((bx - ax) / l) * half];
     const low = (x: number, z: number, y: number): V3 => [x, y, z];
@@ -47,7 +47,7 @@ export class Faces {
     this.quad(a1, b1, up(b1), up(a1));
     this.quad(b0, a0, up(a0), up(b0));
     this.quad(up(a1), up(b1), up(b0), up(a0));
-    this.quad(a0, b0, b1, a1);
+    if (under) this.quad(a0, b0, b1, a1);
     if (ends) {
       this.quad(b1, b0, up(b0), up(b1));
       this.quad(a0, a1, up(a1), up(a0));

@@ -160,7 +160,7 @@ class Street {
  * one without speckles, so they blend into an even, half-clear grey. The top
  * rail and the posts are solid shapes of their own.
  */
-function railingMaterial(): MeshStandardMaterial {
+function railingMaterial(name: string, color: string): MeshStandardMaterial {
   const canvas = document.createElement('canvas');
   canvas.width = 64;
   canvas.height = 64;
@@ -174,7 +174,7 @@ function railingMaterial(): MeshStandardMaterial {
   map.anisotropy = 8;
   // The hard edge at `alphaTest` is only for the shadow.
   const material = new MeshStandardMaterial({
-    name: 'street-railing', color: '#7f8a86', map, alphaTest: 0.3, transparent: true, depthWrite: false, roughness: 0.5, metalness: 0.3,
+    name, color, map, alphaTest: 0.3, transparent: true, depthWrite: false, roughness: 0.5, metalness: 0.3,
   });
   material.onBeforeCompile = (shader) => {
     shader.fragmentShader = shader.fragmentShader
@@ -193,7 +193,8 @@ export default {
   layers: [{ name: LAYER, radius: 520 }],
   init({ scene, materials, models, events }) {
     materials.register('street-metal', new MeshStandardMaterial({ name: 'street-metal', vertexColors: true, roughness: 0.5, metalness: 0.3 }));
-    materials.register('street-railing', railingMaterial());
+    materials.register('street-railing', railingMaterial('street-railing', '#7f8a86'));
+    materials.register('street-railing-green', railingMaterial('street-railing-green', '#2f7a55'));
     // This module draws them itself, so the app gets empty models.
     for (const kind of Object.keys(KINDS)) models.register(kind, { parts: [] });
     const own = new Street(scene);

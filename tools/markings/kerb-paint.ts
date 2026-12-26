@@ -2,6 +2,7 @@
  * Which kerbs are painted black and white. No open data says, so this is a rule read
  * from street photos of 2022 and 2023: big roads are painted on both sides and along
  * their islands, quiet streets are not. The roads that break the rule are named here.
+ * At Changi Airport the paint is black and yellow.
  */
 import type { Point, Roads } from './road.ts';
 
@@ -9,9 +10,17 @@ const PAINTED = new Set(['trunk', 'primary', 'secondary']);
 /** Big, but plain in the photos: the shopping belt and the old civic centre. */
 const PLAIN_ROADS = new Set(['Orchard Road', 'Bras Basah Road', 'Stamford Road', 'Esplanade Drive']);
 /** Small, but painted in the photos. */
-const PAINTED_ROADS = new Set(['Bencoolen Link', 'Handy Road', 'Zubir Said Drive', 'Temasek Boulevard', 'Waterloo Link']);
+const PAINTED_ROADS = new Set(['Bencoolen Link', 'Handy Road', 'Zubir Said Drive', 'Temasek Boulevard', 'Waterloo Link', 'Koon Seng Road', 'Changi Village Road', 'Lorong Bekukong', 'Netheravon Road', 'Telok Paku Road', 'Nicoll Drive', 'Loyang Avenue', 'Changi Coast Road']);
 /** Painted only north of this SVY21 northing. */
 const PAINTED_NORTH_OF = new Map([['Queen Street', 31180]]);
+
+/** Roads of Changi Airport, west, south, east and north in SVY21 metres. */
+const AIRPORT = [43900, 35000, 46300, 38600] as const;
+
+export function isYellow([x, z]: Point): boolean {
+  const [e, n] = [x + 29952, 29952 - z];
+  return e > AIRPORT[0] && n > AIRPORT[1] && e < AIRPORT[2] && n < AIRPORT[3];
+}
 
 const LAND = 3;
 const CELL = 32;

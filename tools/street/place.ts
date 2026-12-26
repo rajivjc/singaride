@@ -1,7 +1,7 @@
 import type { FaceRow, KindName, StandRow, SignalKind, SignalRow, StopRow, TextRow } from '../../src/modules/street/catalogue.ts';
 import { PICTURES } from '../../src/modules/street/pictures.ts';
 import { within, type City, type Found, type Near, type Piece } from './city.ts';
-import { svy21ToTile, svy21ToWorld, tileId, wgs84ToSvy21 } from '../../src/world/grid.ts';
+import { ORIGIN_E, ORIGIN_N, svy21ToTile, svy21ToWorld, tileId, wgs84ToSvy21 } from '../../src/world/grid.ts';
 import courts from './courts.json' with { type: 'json' };
 import { Faces } from './mesh.ts';
 
@@ -10,6 +10,11 @@ const MAIN = new Set(['motorway', 'trunk', 'primary', 'secondary']);
 const TURN = Math.PI * 2;
 /** Room for a bike beside the line it follows, in metres. */
 const LANE = 0.65;
+/**
+ * LTA's lamps stand along roads only. Cycling paths with these names get park lamps on
+ * the side of the sea, as in photos of East Coast Park. The spacing in metres is a guess.
+ */
+const LIT_PATHS = new Map([['East Coast Park', 28]]);
 
 /** Everything on one tile, in world metres. build.ts makes it local. */
 export interface Placed {
@@ -23,6 +28,7 @@ export interface Placed {
   circles: number[];
   metal: Faces;
   railing: Faces;
+  greenRailing: Faces;
 }
 
 /** Same position every time, from 0 to 1. */
@@ -167,7 +173,7 @@ export class Placer {
     const found = this.city.found(id);
     const out: Placed = {
       objects: [], signals: [], faces: [], texts: [], stands: [], stops: [], walls: [], circles: [],
-      metal: new Faces(), railing: new Faces(),
+      metal: new Faces(), railing: new Faces(), greenRailing: new Faces(),
     };
     const world = <T extends [number, number, ...unknown[]]>(list: T[] | undefined): T[] =>
       (list ?? []).map(([x, z, ...rest]) => [x + o.x, z + o.z, ...rest] as unknown as T);
@@ -177,6 +183,7 @@ export class Placer {
     };
 
     const lamps = this.lamps(world(found.lamps), put);
+    this.pathLamps(id, lamps, put);
     this.signals(world(found.signals), out, put);
     this.signs(world(found.signs), lamps, out, put);
     this.stops(world(found.stops), out, put);
@@ -212,6 +219,32 @@ export class Placer {
       put(kind, s.x, s.y, s.z, -towards);
     }
     return spots;
+  }
+
+  /** Lamps along the cycling paths of a park, where no lamp from LTA stands near. */
+  private pathLamps(id: string, lamps: Spot[], put: Put): void {
+    const all = [...lamps];
+    for (const path of this.city.cyclePaths(id)) {
+      const gap = LIT_PATHS.get(path[0]?.line.name ?? '');
+      if (!gap) continue;
+      const long = path.reduce((sum, p) => sum + p.length, 0);
+      const count = Math.round(long / gap);
+      let [i, before] = [0, 0];
+      for (let k = 0; k < count; k++) {
+        const along = ((k + 0.5) * long) / count;
+        while (i < path.length - 1 && along > before + path[i]!.length) before += path[i++]!.length;
+        const p = path[i]!;
+        const [ux, uz] = [(p.bx - p.ax) / p.length, (p.bz - p.az) / p.length];
+        // South, where the sea is.
+        const side = (ux < 0 ? -1 : 1) * (p.line.width / 2 + 0.9);
+        const [x, z] = [p.ax + ux * (along - before) - uz * side, p.az + uz * (along - before) + ux * side];
+        const s = p.line.level === 0 ? this.stand(x, z, 0, 1.6, 4.2) : null;
+        if (!s || all.some((l) => Math.hypot(l.x - s.x, l.z - s.z) < gap * 0.6)) continue;
+        all.push(s);
+        put('lamp-park', s.x, s.y, s.z, 0);
+        this.count('lamps along paths');
+      }
+    }
   }
 
   /** Lamps on narrow islands, which the ground map may not show. */
@@ -656,15 +689,19 @@ export class Placer {
     const length = Math.hypot(q[0] - p[0], q[1] - p[1]);
     const post = (k: number, half: number, height: number): void => {
       const [x, z] = [p[0] + ((q[0] - p[0]) * k) / parts, p[1] + ((q[1] - p[1]) * k) / parts];
-      out.metal.beam(x - half, z, x + half, z, half, ya + ((yb - ya) * k) / parts - 0.05, ya + ((yb - ya) * k) / parts - 0.05, height, false);
+      out.metal.beam(x - half, z, x + half, z, half, ya + ((yb - ya) * k) / parts - 0.05, ya + ((yb - ya) * k) / parts - 0.05, height, false, false);
     };
     if (railing) {
       const u = run % 128;
+      const [e, n] = [(p[0] + q[0]) / 2 + ORIGIN_E, ORIGIN_N - (p[1] + q[1]) / 2];
+      const green = GREEN_RAILINGS.find(({ box: [west, south, east, north] }) => e > west && e < east && n > south && n < north);
+      const bars = green ? out.greenRailing : out.railing;
       const quad = (s: Point, e: Point, sy: number, ey: number, u0: number, u1: number): void =>
-        void out.railing.quad([s[0], sy + 0.12, s[1]], [e[0], ey + 0.12, e[1]], [e[0], ey + 0.98, e[1]], [s[0], sy + 0.98, s[1]], u0, 0, u1, 0.86);
+        void bars.quad([s[0], sy + 0.12, s[1]], [e[0], ey + 0.12, e[1]], [e[0], ey + 0.98, e[1]], [s[0], sy + 0.98, s[1]], u0, 0, u1, 0.86);
       quad(p, q, ya, yb, u, u + length);
       quad(q, p, yb, ya, u + length, u);
-      out.metal.paint('#7f8a86').beam(p[0], p[1], q[0], q[1], 0.028, ya + 0.97, yb + 0.97, 0.06, false);
+      out.metal.paint(green ? '#2f7a55' : '#7f8a86').beam(p[0], p[1], q[0], q[1], 0.028, ya + 0.97, yb + 0.97, 0.06, false);
+      if (green) out.metal.paint(green.post);
       for (let k = 0; k < parts; k++) post(k, 0.03, 1.02);
     } else {
       // The pressed steel band, with its two ridges, on both sides.
@@ -689,6 +726,13 @@ type Point = [number, number];
 const NO_FENCES = [
   // The waterside walk north of the Helix, under the Bayfront and Benjamin Sheares bridges.
   [1094, -175, 1226, -150],
+] as const;
+/** West, south, east and north edges, as eastings and northings, where photos show the railings painted green, and the colour of their posts. */
+const GREEN_RAILINGS = [
+  // Kampong Bahru Road by the yellow flats.
+  { box: [27590, 28600, 27980, 28775], post: '#2b2f2f' },
+  // Sentosa, HarbourFront and Telok Blangah.
+  { box: [24832, 24832, 27700, 28680], post: '#2a6a4d' },
 ] as const;
 type Put = (kind: KindName, x: number, y: number, z: number, yaw: number) => void;
 type Spot = { x: number; y: number; z: number };

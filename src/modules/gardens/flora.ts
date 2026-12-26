@@ -6,7 +6,7 @@ import { PlantBuilder, addCrown } from '../trees/shapes.ts';
 import { withoutSway } from './plants.ts';
 
 /** Plants that grow only in the Gardens. Sizes are metres at scale 1. */
-export const FLORA = ['bed', 'pinkBed', 'yellowBed', 'fern', 'reeds', 'pads', 'heliconia', 'baobab', 'olive', 'cypress', 'cactus', 'agave', 'palm'] as const;
+export const FLORA = ['bed', 'pinkBed', 'yellowBed', 'fern', 'reeds', 'pads', 'heliconia', 'baobab', 'olive', 'cypress', 'cactus', 'agave', 'palm', 'forest'] as const;
 export type Flora = (typeof FLORA)[number];
 
 export interface Plant {
@@ -126,6 +126,18 @@ const GROW: Record<Flora, (b: PlantBuilder, r: Random, far: boolean) => void> = 
   palm: (b, r, far) => {
     b.limb([v(0, -0.2, 0), v(0.05, 2.5, 0), v(0.15, 5.6, 0.1)], [0.3, 0.2, 0.17], far ? 5 : 9, new Color('#8a7d6b'));
     fountain(b, r, 5.5, far ? 9 : 18, 2.9, 0.95, 0.85, 0.95, 'palm', '#cfe49a', far ? 3 : 6);
+  },
+  /** A slender rainforest tree, 5.5 m tall, with its leaves in flat layers. */
+  forest: (b, r, far) => {
+    const bark = new Color('#94866f');
+    b.limb([v(0, -0.2, 0), v(0.08, 1.8, 0.05), v(-0.04, 3.6, 0.06), v(0.06, 5, 0)], [0.1, 0.08, 0.06, 0.03], far ? 3 : 6, bark);
+    const clumps = Array.from({ length: 6 }, (_, i) => {
+      const a = i * 2.4 + r();
+      const d = i === 5 ? 0.1 : 0.75 + r() * 0.35;
+      return { at: v(Math.cos(a) * d, 1.7 + i * 0.68, Math.sin(a) * d), radius: 1.05 - i * 0.07, height: 0.42 };
+    });
+    if (!far) for (const c of clumps) b.limb([v(0, c.at.y - 0.35, 0), c.at], [0.035, 0.015], 3, bark, 0.8);
+    addCrown(b, r, clumps, { sprite: 'feather', colour: '#a9c886', leaf: 0.44, cards: 104 }, far ? 1 : 0);
   },
 };
 

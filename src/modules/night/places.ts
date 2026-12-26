@@ -1,7 +1,9 @@
+import * as JEWEL from '../jewel/layout.ts';
 import { Color } from 'three';
 import type { Halo } from '../../look/halos.ts';
 import type { Pool } from '../../look/lamps.ts';
 import { DOMES, onFloor } from '../gardens/layout.ts';
+import { eastFloods, jettyLamps } from './east-coast.ts';
 import { lanterns, townFloods } from './toa-payoh.ts';
 
 /** Light in linear colour, so the strength can go above 1. */
@@ -112,10 +114,23 @@ const domeLamps = DOMES.flatMap((dome) => [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.
   return { x, z, radius: 7, top: dome.name === 'cloud' ? 36 : 17, colour: PLANTS };
 })));
 
+/** In Jewel: warm lamps among the plants, and lines of them along the galleries and round the water. */
+const jewelLamps: Pool[] = [
+  ...JEWEL.BEDS.map(({ at: [x, z] }) => ({ x, z, radius: 6, top: 16, colour: light('#ffd9a0', 0.9) })),
+  ...JEWEL.HILLS.flatMap(({ line }) => line.filter((_, i) => i % 9 === 4).map(({ p: [x, z], y }) => ({ x, z, radius: 5, top: y + 9, colour: light('#ffd28e', 0.55) }))),
+  ...Array.from({ length: 30 }, (_, i) => {
+    const [x, z] = JEWEL.onOval([JEWEL.GARDEN[0] + 2, JEWEL.GARDEN[1] + 2], (i / 30) * Math.PI * 2);
+    return { x, z, radius: 7, top: 33, colour: light('#ffe2b4', 0.75) };
+  }),
+  ...Array.from({ length: 10 }, (_, i) => ({ x: JEWEL.POOL.at[0] + Math.cos(i * 0.628) * 15, z: JEWEL.POOL.at[1] + Math.sin(i * 0.628) * 15, radius: 5, top: 12, colour: light('#cfe4ff', 0.4) })),
+];
+
 export const floods: readonly Pool[] = [
+  ...jewelLamps,
   ...FLOODS.map(([, x, z, radius, top, hex, strength]) => ({ x, z, radius, top, colour: light(hex, strength) })),
   ...domeLamps,
   ...townFloods,
+  ...eastFloods,
 ];
 
 /** The glow of single lamps that belong to a building: world x, y and z, the size of the glow in metres, colour and strength. */
@@ -129,4 +144,5 @@ export const beacons: readonly Halo[] = [
   { x: 1067, y: 7, z: -546, size: 3, colour: light(WARM, 2.4) },
   { x: 1014, y: 7, z: -506, size: 3, colour: light(WARM, 2.4) },
   ...lanterns,
+  ...jettyLamps,
 ];

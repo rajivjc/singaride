@@ -1,0 +1,1202 @@
+{
+ "street": "Telok Blangah Road",
+ "notes": [
+  "A dual carriageway under and beside the West Coast Highway viaduct. The strip under the viaduct is thick with shrubs and small trees, and ivy climbs the columns.",
+  "Grass verges with plain green trees about 12 m apart. Black and white kerbs. Green railings along the strip.",
+  "West of Wishart Road, a dense hedge of over 4 m lines the south side. Pandan trees stand by the footpath near King's Dock.",
+  "Date palms and clipped beds line the north side of the big mall. A yard for rail works lies opposite, behind boards with a green net.",
+  "The photos are from April 2023."
+ ],
+ "buildings": {
+  "ddb30b9b": {
+   "name": "St. Andrew's Nursing Home",
+   "front": "Four curved storeys wrapped in square panels of orange, ochre, brown, grey and white, with white bands between them, over a low white ground floor behind a hedge and a white wall.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8334441/993/track-info",
+    "2023-04 https://kartaview.org/details/8333945/8354/track-info",
+    "2023-04 https://kartaview.org/details/8333945/8351/track-info"
+   ],
+   "height": 19,
+   "floors": 5,
+   "sides": "same",
+   "top": {
+    "parapet": {
+     "high": 0.9,
+     "colour": "#efeeea"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e4e3df",
+     "trim": "#efeeea",
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "columns",
+       "back": "wall"
+      },
+      {
+       "height": 3.7,
+       "times": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.25,
+        "high": 2.7,
+        "sill": 0.6
+       },
+       "mix": [
+        "#c4682f",
+        "#c89a35",
+        "#8d5a3c",
+        "#a9a49c",
+        "#dcd8cf",
+        "#b9523a",
+        "#e0c27a"
+       ],
+       "ledge": {
+        "out": 0.4,
+        "high": 0.5,
+        "colour": "#efeeea",
+        "at": "sill"
+       }
+      }
+     ],
+     "bay": 1.5
+    }
+   ]
+  },
+  "5e659969": {
+   "front": "A white block of three storeys with a tall dark glass screen in a white frame, and white upright blades at its east side.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/8351/track-info",
+    "2023-04 https://kartaview.org/details/8333945/8348/track-info"
+   ],
+   "height": 15,
+   "floors": 4,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e6e7e6",
+     "trim": "#f0f0ee",
+     "glass": "#3f5a62",
+     "sections": [
+      {
+       "wide": 3,
+       "floors": [
+        {
+         "height": 3.8,
+         "times": 4,
+         "kind": "blank"
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 3.6,
+         "kind": "columns"
+        },
+        {
+         "height": 3.8,
+         "times": 3,
+         "kind": "glass",
+         "panes": [
+          3,
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "wide": 5,
+       "out": 0.6,
+       "rise": 1.5,
+       "floors": [
+        {
+         "height": 3.8,
+         "times": 4,
+         "kind": "blank"
+        }
+       ]
+      }
+     ],
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "blank"
+      },
+      {
+       "height": 3.8,
+       "times": 3,
+       "kind": "strip",
+       "window": {
+        "high": 1.4,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "673c5e3b": {
+   "name": "Hotel Faber Park",
+   "front": "A dark block of six storeys: grey glass in a bright red frame, crossed by bronze blades from top to bottom, over a dark grey foot. Its sides are light grey panels.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7965/track-info",
+    "2023-04 https://kartaview.org/details/8333945/8347/track-info",
+    "2023-04 https://kartaview.org/details/8333785/11254/track-info"
+   ],
+   "height": 23,
+   "floors": 6,
+   "sides": "plain",
+   "top": {
+    "band": {
+     "high": 1.6,
+     "colour": "#5b5f66"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "faces": [
+      "Telok Blangah Road",
+      "south-west",
+      "south"
+     ],
+     "wall": "#4a4d55",
+     "trim": "#a86a3c",
+     "glass": "#46525e",
+     "ribs": {
+      "wide": 0.35,
+      "out": 0.6,
+      "colour": "#a8683a"
+     },
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "columns"
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#c5323a"
+      },
+      {
+       "height": 3.4,
+       "times": 5,
+       "kind": "glass",
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 0.5,
+       "kind": "blank",
+       "wall": "#c5323a"
+      }
+     ],
+     "bay": 3
+    },
+    {
+     "wall": "#c3c6c8",
+     "trim": "#8f9498",
+     "floors": [
+      {
+       "height": 5.2,
+       "kind": "blank",
+       "wall": "#4a4d55"
+      },
+      {
+       "height": 3.6,
+       "times": 5,
+       "kind": "holes",
+       "window": {
+        "wide": 1.2,
+        "high": 1.5,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "bdcb4d97": {
+   "name": "Christian Community Chapel",
+   "front": "A box of brown upright battens in a white frame, with one long window low in it, standing out over a white porch with glass doors. Railings and a sliding gate in front.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333785/11254/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1006/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1007/track-info"
+   ],
+   "height": 12,
+   "floors": 3,
+   "top": {
+    "parapet": {
+     "high": 0.6,
+     "colour": "#e6e4de"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "faces": [
+      "Telok Blangah Road",
+      "south-west",
+      "south"
+     ],
+     "wall": "#7a6a5c",
+     "trim": "#e6e4de",
+     "glass": "#3a464b",
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "columns",
+       "wall": "#dcdad3",
+       "back": "wall"
+      },
+      {
+       "height": 3,
+       "kind": "strip",
+       "window": {
+        "high": 1.5,
+        "sill": 0.8
+       },
+       "over": 1.2,
+       "ends": [
+        2.5,
+        2.5
+       ]
+      },
+      {
+       "height": 4.6,
+       "kind": "blank"
+      }
+     ],
+     "ribs": {
+      "wide": 0.12,
+      "out": 0.12,
+      "colour": "#8c7b6b"
+     },
+     "bay": 1
+    },
+    {
+     "wall": "#dcdad3",
+     "trim": "#e9e7e1",
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "blank"
+      },
+      {
+       "height": 3.6,
+       "times": 2,
+       "kind": "holes",
+       "window": {
+        "wide": 1,
+        "high": 1.6,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "7c80b042": {
+   "front": "Three storeys of dark grey metal and glass, stepping forward at an angle, with a covered terrace for diners on the ground floor.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333785/11254/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1007/track-info"
+   ],
+   "height": 12,
+   "floors": 3,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#6b7076",
+     "trim": "#4c5157",
+     "glass": "#56666f",
+     "finish": "metal",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "shops",
+       "canopy": 2,
+       "sign": 0.6
+      },
+      {
+       "height": 4,
+       "times": 2,
+       "kind": "strip",
+       "window": {
+        "high": 1.9,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "2b4f43ab": {
+   "front": "Five storeys painted pale yellow, with square bay windows in blue frames and a shop front with a blue sign at the corner.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8334441/1007/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1009/track-info"
+   ],
+   "height": 17,
+   "floors": 5,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e6d596",
+     "trim": "#f0ead2",
+     "glass": "#4d6679",
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "sign": 0.6
+      },
+      {
+       "height": 3.2,
+       "times": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.7,
+        "high": 1.5,
+        "sill": 0.9
+       },
+       "panes": [
+        3,
+        1
+       ]
+      }
+     ],
+     "bay": 3.4
+    }
+   ]
+  },
+  "4e85b5ea": {
+   "name": "Grace Methodist Church",
+   "front": "A plain wall of grey board-marked concrete towards the road, with a hedge in front. At its side a blue frame holds an open stair, and the long side is white with rows of windows.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8334441/1009/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1011/track-info"
+   ],
+   "height": 18,
+   "floors": 5,
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "faces": [
+      "Telok Blangah Road",
+      "south-west",
+      "south"
+     ],
+     "wall": "#8e8f8d",
+     "trim": "#9c9d9a",
+     "finish": "concrete",
+     "floors": [
+      {
+       "height": 3.6,
+       "times": 5,
+       "kind": "blank"
+      }
+     ]
+    },
+    {
+     "wall": "#e3e4e4",
+     "trim": "#2f5fae",
+     "glass": "#4a5a63",
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "columns"
+      },
+      {
+       "height": 3.6,
+       "times": 4,
+       "kind": "strip",
+       "window": {
+        "high": 1.5,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "616c7a0b": {
+   "name": "Telok Ayer Chinese Methodist Church",
+   "front": "Cream walls over a foot of red-brown brick, a wide low-pitched roof, round windows high up and one tall round-headed window over the door. A white wall with railings and palms in front.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8334441/1011/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1012/track-info"
+   ],
+   "height": 23,
+   "floors": 4,
+   "sides": "same",
+   "look": {
+    "roof": "hip",
+    "roofColour": "#8d9294"
+   },
+   "edge": [],
+   "design": [
+    {
+     "wall": "#ece3cd",
+     "trim": "#f3eee0",
+     "glass": "#4a6f78",
+     "floors": [
+      {
+       "height": 4.4,
+       "kind": "holes",
+       "wall": "#a4685a",
+       "window": {
+        "wide": 1.2,
+        "high": 2.6,
+        "sill": 0.8
+       }
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "wall": "#a4685a",
+       "window": {
+        "wide": 1.2,
+        "high": 2,
+        "sill": 0.8
+       }
+      },
+      {
+       "height": 4,
+       "kind": "holes",
+       "window": {
+        "wide": 1.2,
+        "high": 2,
+        "sill": 0.8
+       }
+      },
+      {
+       "height": 4.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.5,
+        "high": 1.5,
+        "sill": 1.4
+       },
+       "arch": true
+      }
+     ],
+     "bay": 5
+    }
+   ]
+  },
+  "4ef728c5": {
+   "name": "368 Wishart Road",
+   "front": "Two storeys clad in silver-white upright metal strips of uneven length, over a grey ground floor with dark shop windows and a grey awning at the corner.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8334441/1014/track-info",
+    "2023-04 https://kartaview.org/details/8334441/1015/track-info"
+   ],
+   "height": 13,
+   "floors": 3,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#7c7a7c",
+     "trim": "#8a888a",
+     "glass": "#33383b",
+     "floors": [
+      {
+       "height": 4.2,
+       "kind": "shops",
+       "canopy": 1.6,
+       "sign": 0.5
+      },
+      {
+       "height": 0.6,
+       "kind": "blank",
+       "wall": "#3c3d42"
+      },
+      {
+       "height": 4,
+       "times": 2,
+       "kind": "louvres",
+       "wall": "#c9cac6",
+       "finish": "metal"
+      }
+     ],
+     "ribs": {
+      "wide": 0.25,
+      "out": 0.2,
+      "colour": "#dcdcd8"
+     },
+     "bay": 1.3
+    }
+   ]
+  },
+  "6d8232ee": {
+   "name": "Yeo's Building",
+   "front": "A long, low, single-storey hall with a brown tiled roof and red railings along its front, on a grass bank behind a wire fence.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7924/track-info"
+   ],
+   "height": 6,
+   "floors": 1,
+   "sides": "same",
+   "look": {
+    "roof": "hip",
+    "roofColour": "#7d5745"
+   },
+   "design": [
+    {
+     "wall": "#c9b79f",
+     "trim": "#a3382f",
+     "glass": "#4b4a45",
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "columns",
+       "back": "wall"
+      }
+     ],
+     "bay": 4
+    }
+   ]
+  },
+  "da5a1d67": {
+   "front": "A tall block of flats in teal glass and grey bands, with deep balconies, standing on round grey columns about eight storeys high.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7635/track-info",
+    "2023-04 https://kartaview.org/details/8333945/7632/track-info"
+   ],
+   "height": 95,
+   "floors": 25,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#a7adb0",
+     "trim": "#c9cccc",
+     "glass": "#2f6f70",
+     "floors": [
+      {
+       "height": 20,
+       "kind": "columns",
+       "back": "wall",
+       "wall": "#7f868a"
+      },
+      {
+       "height": 3.1,
+       "times": 24,
+       "kind": "glass",
+       "panes": [
+        3,
+        1
+       ],
+       "wall": "#3a7f80"
+      }
+     ],
+     "bay": 5,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "strip",
+         "window": {
+          "high": 1.8,
+          "sill": 1.1
+         },
+         "ledge": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#c9cccc",
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "f445c8d0": {
+   "front": "A tall block of flats in teal glass and grey bands, with deep balconies, standing on round grey columns about eight storeys high.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7635/track-info",
+    "2023-04 https://kartaview.org/details/8333945/7632/track-info"
+   ],
+   "height": 95,
+   "floors": 25,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#a7adb0",
+     "trim": "#c9cccc",
+     "glass": "#2f6f70",
+     "floors": [
+      {
+       "height": 20,
+       "kind": "columns",
+       "back": "wall",
+       "wall": "#7f868a"
+      },
+      {
+       "height": 3.1,
+       "times": 24,
+       "kind": "glass",
+       "panes": [
+        3,
+        1
+       ],
+       "wall": "#3a7f80"
+      }
+     ],
+     "bay": 5,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "strip",
+         "window": {
+          "high": 1.8,
+          "sill": 1.1
+         },
+         "ledge": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#c9cccc",
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "10c2885b": {
+   "front": "A tall block of flats in teal glass and grey bands, with deep balconies, standing on round grey columns about eight storeys high.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7635/track-info",
+    "2023-04 https://kartaview.org/details/8333945/7632/track-info"
+   ],
+   "height": 95,
+   "floors": 25,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#a7adb0",
+     "trim": "#c9cccc",
+     "glass": "#2f6f70",
+     "floors": [
+      {
+       "height": 20,
+       "kind": "columns",
+       "back": "wall",
+       "wall": "#7f868a"
+      },
+      {
+       "height": 3.1,
+       "times": 24,
+       "kind": "glass",
+       "panes": [
+        3,
+        1
+       ],
+       "wall": "#3a7f80"
+      }
+     ],
+     "bay": 5,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "strip",
+         "window": {
+          "high": 1.8,
+          "sill": 1.1
+         },
+         "ledge": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#c9cccc",
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "39bc0068": {
+   "front": "A tall block of flats in teal glass and grey bands, with deep balconies, standing on round grey columns about eight storeys high.",
+   "known": {
+    "height": "guess",
+    "storeys": "guess",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7635/track-info",
+    "2023-04 https://kartaview.org/details/8333945/7632/track-info"
+   ],
+   "height": 95,
+   "floors": 25,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#a7adb0",
+     "trim": "#c9cccc",
+     "glass": "#2f6f70",
+     "floors": [
+      {
+       "height": 20,
+       "kind": "columns",
+       "back": "wall",
+       "wall": "#7f868a"
+      },
+      {
+       "height": 3.1,
+       "times": 24,
+       "kind": "glass",
+       "panes": [
+        3,
+        1
+       ],
+       "wall": "#3a7f80"
+      }
+     ],
+     "bay": 5,
+     "sections": [
+      {
+       "wide": "1/3",
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "glass",
+         "panes": [
+          3,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "floors": [
+        {
+         "height": 20,
+         "kind": "columns",
+         "back": "wall",
+         "wall": "#7f868a"
+        },
+        {
+         "height": 3.1,
+         "times": 24,
+         "kind": "strip",
+         "window": {
+          "high": 1.8,
+          "sill": 1.1
+         },
+         "ledge": {
+          "out": 0.9,
+          "high": 0.25,
+          "colour": "#c9cccc",
+          "at": "sill"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "d0091d76": {
+   "name": "Harbour View Towers",
+   "front": "A white tower of 25 storeys with rows of dark square windows, blue glass near the top beside a tall gap through the building.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7632/track-info",
+    "2023-04 https://kartaview.org/details/8333785/1647/track-info"
+   ],
+   "height": 85,
+   "floors": 25,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e9eaea",
+     "trim": "#f2f2f0",
+     "glass": "#3c4c58",
+     "floors": [
+      {
+       "height": 4,
+       "kind": "columns"
+      },
+      {
+       "height": 3.3,
+       "times": 20,
+       "kind": "holes",
+       "window": {
+        "wide": 1.9,
+        "high": 1.6,
+        "sill": 0.9
+       },
+       "panes": [
+        2,
+        1
+       ]
+      },
+      {
+       "height": 3.3,
+       "times": 3,
+       "kind": "glass",
+       "glass": "#2f6f8d"
+      },
+      {
+       "height": 3.3,
+       "times": 2,
+       "kind": "holes",
+       "window": {
+        "wide": 1.9,
+        "high": 1.6,
+        "sill": 0.9
+       }
+      }
+     ],
+     "bay": 3.6
+    }
+   ]
+  },
+  "7706ba10": {
+   "name": "HarbourLights",
+   "front": "White flats of seven storeys with dark windows, columns of small black balconies below two gables, behind a grey wall, trees and a covered path.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8333945/7287/track-info",
+    "2023-04 https://kartaview.org/details/8339193/70/track-info",
+    "2023-04 https://kartaview.org/details/8333785/11544/track-info"
+   ],
+   "height": 24,
+   "floors": 7,
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.6,
+     "high": 0.4,
+     "colour": "#f3f3ef"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e8e8e4",
+     "trim": "#f3f3ef",
+     "glass": "#39444b",
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.6,
+        "high": 1.8,
+        "sill": 0.8
+       }
+      },
+      {
+       "height": 3.3,
+       "times": 6,
+       "kind": "holes",
+       "window": {
+        "wide": 1.75,
+        "high": 1.8,
+        "sill": 0.7
+       }
+      }
+     ],
+     "bay": 3.6
+    }
+   ]
+  },
+  "78f66d0e": {
+   "front": "A long open shed roof over the coach stand, dark brown sheet metal on steel posts.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "guess",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/58/track-info"
+   ],
+   "height": 4.6,
+   "floors": 1
+  }
+ }
+}

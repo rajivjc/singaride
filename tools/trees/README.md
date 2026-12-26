@@ -53,7 +53,7 @@ For anything else, add a JSON file for your place. Positions are SVY21 metres, e
 
 For an old forest, give the place `tall`, which makes its trees larger, and `undergrowth`, which fills the space under them where riders can see it.
 
-Some kinds are only for places like the Botanic Gardens and are planted by chance only where `plan.ts` names them: `fanPalm` and `lowFanPalm` (Livistona), `waxPalm` (clumps with red stems), `palmClump` (tall palms out of a mound of lower ones) and `tembusu`. Each kind in view takes up to three more draws, and as many again for its shadows, so use few kinds together. A `palmClump` has 5,000 triangles close up: plant single ones, not rows.
+Some kinds are only for places like the Botanic Gardens and are planted by chance only where `plan.ts` names them: `datePalm` (low and stout), `wildDatePalm`, `fanPalm` and `lowFanPalm` (Livistona), `waxPalm` (clumps with red stems), `palmClump` (tall palms out of a mound of lower ones) and `tembusu`. Each kind in view takes up to three more draws, and as many again for its shadows, so use few kinds together. A `palmClump` has 5,000 triangles close up: plant single ones, not rows.
 
 ## Where each tree comes from
 

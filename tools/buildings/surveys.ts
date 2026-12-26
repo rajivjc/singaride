@@ -15,7 +15,7 @@ const UPPER = ['holes', 'strip', 'glass', 'louvres', 'openings', 'balconies', 'b
 const GROUND = ['shops', 'lobby', 'arcade', 'columns', 'shutters', 'openings', 'blank'];
 
 /** Everything in a survey that corrections.json doesn't have. */
-type Drawn = Pick<Building, 'design' | 'sides' | 'top' | 'edge' | 'podium'>;
+type Drawn = Pick<Building, 'design' | 'sides' | 'top' | 'edge' | 'podium' | 'plotWall'>;
 
 /** What is wrong with an entry, in words. */
 export function faults(id: string, building: Building): string[] {

@@ -1,6 +1,6 @@
 import { CatmullRomCurve3, Euler, Vector3 } from 'three';
 import { boatLoop, drawBumboat, drawPlainBumboat } from './boats.ts';
-import { drawCruiser, drawDragonBoat, drawKayak, drawKayakPaddle, drawLaunch, drawPaddles, drawSweeper } from './craft.ts';
+import { drawCruiser, drawDragonBoat, drawFerry, drawKayak, drawKayakPaddle, drawLaunch, drawPaddles, drawSweeper } from './craft.ts';
 import type { Craft, Stroke, Trip } from './fleet.ts';
 import type { P } from './pen.ts';
 
@@ -34,6 +34,9 @@ export const ROUTES: Record<string, P[]> = {
 export const MOORED: [craft: string, x: number, z: number, degrees: number][] = [
   ['bumboat', 628, -153, 180],
   ['cruiser', 640, 550.2, -57],
+  // At Changi Point: beside the jetty, two abreast in places, and in a row further down the creek.
+  ...([[-13, 9.4], [-1, 9.6], [11, 9.3], [-9, 13.4], [4, 13.3], [-31, 6], [-33, 10], [-45, 7], [-58, 5], [-60, 9.4], [-73, 7]] as P[])
+    .map(([u, v], i): [string, number, number, number] => ['ferry', 15199.8 + u * 0.737 + v * 0.676, -11542.6 + u * 0.676 - v * 0.737, (i % 3 ? 42.5 : 222.5) + ((i * 7) % 5) - 2]),
 ];
 
 export const route = (name: string): CatmullRomCurve3 => new CatmullRomCurve3(ROUTES[name]!.map(([x, z]) => new Vector3(x, 0, z)), true, 'centripetal');
@@ -58,6 +61,7 @@ export const crafts = (): Record<string, Craft> => ({
   'empty-bumboat': { full: drawBumboat(), plain: drawPlainBumboat(), length: 14, beam: 4, rock: 0.6 },
   cruiser: { full: drawCruiser(true), plain: drawCruiser(false), length: 18, beam: 4.6, rock: 0.7 },
   launch: { full: drawLaunch(true), plain: drawLaunch(false), length: 9.4, beam: 2.8, rock: 1.8 },
+  ferry: { full: drawFerry(true), plain: drawFerry(false), length: 11, beam: 3.2, rock: 1.1 },
   sweeper: { full: drawSweeper(true), plain: drawSweeper(false), length: 8, beam: 3.4, rock: 1.2 },
   dragon: { full: drawDragonBoat(true), plain: drawDragonBoat(false), length: 12.4, beam: 1.5, rock: 0.9, stroke: pull },
   'yellow-kayak': kayak('#c99a22', 1),

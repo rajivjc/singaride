@@ -85,10 +85,10 @@ export function withDrives(site: Site, s: Side, y: number, top: number, drives: 
   }
 }
 
-/** The driveways that run in under an outline, lined with walls and a ceiling. */
-export function driveways(site: Site, ring: Ring, y: number): Drive[] {
-  const drives = drivesThrough(site, ring);
-  for (const d of drives) tunnel(site.mesh, ring, d, drives, y);
+/** The driveways that run in under an outline, lined with walls and a ceiling. They run on into the parts that stand `beside`. */
+export function driveways(site: Site, ring: Ring, y: number, beside: readonly Ring[] = []): Drive[] {
+  const drives = drivesThrough(site, ring, beside);
+  for (const d of drives) tunnel(site.mesh, ring, d, drives, y, beside);
   return drives;
 }
 

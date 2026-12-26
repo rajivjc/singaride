@@ -19,7 +19,7 @@ const SPARE = 10;
  * Where the ride starts, as in src/core/app.ts, and a spot in each area that no street joins to
  * the first one. Riders get there by picking a place on the map.
  */
-const STARTS = [{ lat: 1.28805, lon: 103.85437 }, { lat: 1.3342, lon: 103.8512 }];
+const STARTS = [{ lat: 1.28805, lon: 103.85437 }, { lat: 1.3342, lon: 103.8512 }, { lat: 1.359, lon: 103.989 }, { lat: 1.389, lon: 103.9876 }];
 
 const { lines } = await readCity(undefined, { pictures: false });
 const links = new Map<string, Set<string>>();

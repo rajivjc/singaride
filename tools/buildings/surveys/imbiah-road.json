@@ -1,0 +1,271 @@
+{
+ "street": "Imbiah Road",
+ "notes": [
+  "Two lanes under tall trees grown over with creepers, down to a small roundabout with a bed of flowers. Black and white kerbs, zigzag lines before the crossings, steel guard rails on the outside of the bend.",
+  "The canopy where buses stop and the tiled shelters are modelled in sentosa-roadside.ts, the cable car station in sentosa-imbiah.ts.",
+  "The photos are from 2023."
+ ],
+ "buildings": {
+  "b30cf54d": {
+   "front": "A white hall with round columns, long brown louvres under a heavy white beam, red doors at the back of the porch and a white balustrade along the roof.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/801/track-info",
+    "2023-04 https://kartaview.org/details/8339193/799/track-info"
+   ],
+   "height": 7.6,
+   "floors": 1,
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 0.4,
+     "high": 0.3,
+     "colour": "#f2f1ec"
+    },
+    "parapet": {
+     "high": 0.9,
+     "colour": "#efeee9"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#e9e8e2",
+     "trim": "#f2f1ec",
+     "floors": [
+      {
+       "height": 3.3,
+       "kind": "columns",
+       "back": "wall"
+      },
+      {
+       "height": 1.7,
+       "kind": "louvres",
+       "wall": "#6a5a4c"
+      },
+      {
+       "height": 1.4,
+       "kind": "blank"
+      }
+     ],
+     "bay": 4
+    }
+   ]
+  },
+  "ba0102ce": {
+   "front": "A ticket hall of bright green boards under a thin white roof that stands far out over an open counter.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/799/track-info"
+   ],
+   "height": 4.4,
+   "floors": 1,
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 1.1,
+     "high": 0.35,
+     "colour": "#e8e8e4"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#1f8a4d",
+     "trim": "#e8e8e4",
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "strip",
+       "window": {
+        "high": 1.5,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "ae0dbc94": {
+   "front": "A ticket hall of bright green boards under a thin white roof that stands far out over an open counter.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/799/track-info"
+   ],
+   "height": 4.4,
+   "floors": 1,
+   "sides": "same",
+   "top": {
+    "cornice": {
+     "out": 1.1,
+     "high": 0.35,
+     "colour": "#e8e8e4"
+    }
+   },
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#1f8a4d",
+     "trim": "#e8e8e4",
+     "floors": [
+      {
+       "height": 3.8,
+       "kind": "strip",
+       "window": {
+        "high": 1.5,
+        "sill": 1.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "1ed97637": {
+   "front": "A dark grey hall set back behind trees, a grey canopy and a sloping walk with steel railings.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/823/track-info",
+    "2023-04 https://kartaview.org/details/8339193/821/track-info"
+   ],
+   "height": 8,
+   "floors": 2,
+   "sides": "same",
+   "look": {
+    "roof": "flat"
+   },
+   "design": [
+    {
+     "wall": "#7d8589",
+     "trim": "#8c9498",
+     "finish": "metal",
+     "floors": [
+      {
+       "height": 4.6,
+       "kind": "blank"
+      },
+      {
+       "height": 3.2,
+       "kind": "strip",
+       "window": {
+        "high": 1.2,
+        "sill": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "c4de9286": {
+   "front": "Low halls under red tiled roofs, behind a dark net full of plants.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/807/track-info",
+    "2023-04 https://kartaview.org/details/8339193/805/track-info"
+   ],
+   "height": 6.4,
+   "floors": 1,
+   "sides": "same",
+   "look": {
+    "roof": "hip",
+    "roofColour": "#b8623f"
+   },
+   "design": [
+    {
+     "wall": "#6b5a48",
+     "trim": "#4c3a2e",
+     "floors": [
+      {
+       "height": 3.6,
+       "kind": "columns",
+       "back": "wall"
+      }
+     ],
+     "bay": 4
+    }
+   ]
+  },
+  "d8191fe1": {
+   "front": "A long low hall with a red tiled roof on dark red posts, beside a covered walk with a grey metal roof.",
+   "known": {
+    "height": "guess",
+    "storeys": "photo",
+    "colours": "photo",
+    "front": "photo",
+    "ground": "photo",
+    "sides": "guess",
+    "roof": "guess"
+   },
+   "sources": [
+    "2023-04 https://kartaview.org/details/8339193/811/track-info",
+    "2023-04 https://kartaview.org/details/8339193/807/track-info"
+   ],
+   "height": 6,
+   "floors": 1,
+   "sides": "same",
+   "look": {
+    "roof": "hip",
+    "roofColour": "#b8623f"
+   },
+   "design": [
+    {
+     "wall": "#7a6452",
+     "trim": "#6a3a2c",
+     "floors": [
+      {
+       "height": 3.4,
+       "kind": "columns",
+       "back": "wall"
+      }
+     ],
+     "bay": 3.6
+    }
+   ]
+  }
+ }
+}

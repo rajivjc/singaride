@@ -5,7 +5,7 @@
 import { facade, type FacadeName } from '../../src/modules/buildings/facades.ts';
 import { nearestOn, type Block } from './city.ts';
 import { entrance } from './entrances.ts';
-import { inPassage, type Edge, type Site } from './generic.ts';
+import { inPassage, roofHeight, type Edge, type Site } from './generic.ts';
 import { streetFronts } from './street-fronts.ts';
 import { shop } from '../shopfronts/kit.ts';
 import { hash } from './look.ts';
@@ -237,6 +237,7 @@ export function streetLevel(block: Block, site: Site, edges: Edge[]): Set<Edge> 
         });
         continue;
       }
+      if (look.furniture === false) continue;
       const choice = h % 10;
       if (homes) {
         if (choice < 2) bench(site, ...at(0.8), ux, uz, y);
@@ -261,7 +262,7 @@ export function streetLevel(block: Block, site: Site, edges: Edge[]): Set<Edge> 
       const z = edge.a[1] + (edge.b[1] - edge.a[1]) * (0.7 / edge.length) + edge.nz * 0.09 + site.dz;
       // None down into the opening of a street that runs through the building.
       if (inPassage(block, city, x - site.dx, z - site.dz)) continue;
-      details.walls(circle(x, z, 0.07, 4), ground, block.top - 0.5, plain('#a29d92'));
+      details.walls(circle(x, z, 0.07, 4), ground, block.top - (look.roof === 'flat' ? 0.5 : roofHeight(block)), plain('#a29d92'));
     }
   }
   return taken;

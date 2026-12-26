@@ -13,6 +13,7 @@ import { banners, posterCases } from './banners.ts';
 import { home } from './homes.ts';
 import { bed, hut, inTheRoad } from './huts.ts';
 import { pavilion } from './pavilions.ts';
+import { garden } from './unseen.ts';
 import { Face } from './relief.ts';
 import { facing } from './faces.ts';
 import { rooftop } from './rooftops.ts';
@@ -506,7 +507,10 @@ function draw(block: Block, site: Site): boolean {
       break;
     case 'hut': if (!hut(block, site)) solid(block, site); break;
     case 'pavilion': if (streetsThrough(block, site.city).length || !pavilion(block, site)) solid(block, site); break;
-    case 'house': if (block.look.wall !== 'plain' || !hut(block, site)) solid(block, site); break;
+    case 'house':
+      if (block.look.wall !== 'plain' || !hut(block, site)) solid(block, site);
+      if (block.look.home) garden(block, site, block.look.colour);
+      break;
     case 'church': church(block, site); break;
     case 'mosque': mosque(block, site); break;
     case 'chinese-temple': chineseTemple(block, site); break;
@@ -646,10 +650,30 @@ function dress(block: Block, site: Site, streetTop: number, top: number, taken: 
 const OLD = new Set<FacadeName>(['church', 'arcade', 'colonial', 'police', 'columns', 'brick']);
 const STAIRS = ['#c9c2b2', '#a9744f', '#8c9a9c', '#d2c8ae', '#b3765e', '#7f8f86', '#c9c2b2'];
 
+/** How much the roof of a house rises, unless the map says. */
+const HOME_ROOF = 2.4;
+/** Outlines in square metres up to this are sheds and porches. */
+export const SHED = 70;
+
+/** The wall of a house with its front door, on the nearest street. */
+export function homeFront(block: Block, city: City): { edge: Edge; row: boolean } | null {
+  if (!block.look.home || block.look.kind !== 'house') return null;
+  const edges = edgesOf(block.ring, block, city);
+  const away = (e: Edge): number => streetOn(e, city)?.distance ?? Infinity;
+  const edge = edges.filter((e) => e.length > 3.5 && e.hidden < block.ground + 2).sort((p, q) => away(p) - away(q))[0];
+  // Joined to the next house, so it is one of a row or half of a pair.
+  const row = edges.some((e) => e.neighbour && e.neighbour.area > SHED && e.length > 5 && e.hidden > block.ground + 2);
+  return edge && away(edge) < Infinity ? { edge, row } : null;
+}
+
+/** How many houses stand under one outline, by the width of its front. */
+export const baysOf = (front: number): number => (front > 11 ? Math.round(front / 6.5) : 1);
+
 export function roofHeight(block: Block): number {
   const { look, feature } = block;
   if (look.roof === 'flat') return 0;
   const height = block.top - block.bottom;
+  if (look.home && look.kind === 'house' && !feature.roofHeight) return Math.min(HOME_ROOF, height * 0.35);
   const box = boundingBox(block.ring);
   const natural = {
     gable: look.ridge ? box.along * 0.25 : box.across * 0.5, hip: box.across * 0.5, pyramid: Math.max(box.across * 0.6, 2), dome: Math.min(box.across, height * 0.6),
@@ -674,6 +698,38 @@ export function roof(block: Block, site: Site, top: number, parapet: number): vo
   const found = boundingBox(ring);
   const box = look.ridge ? { ...found, along: found.across, across: found.along, ux: -found.uz, uz: found.ux } : found;
   if (rise > 0.2 && !holes.length) {
+    const home = look.roof === 'hip' || look.roof === 'gable' ? homeFront(block, site.city) : null;
+    if (home?.row && look.roof === 'hip') {
+      const front = home.edge;
+      // The ridge runs along the row, so that the tiles slope down to the street. A `gable` keeps its point at the front.
+      const reach = ring.map(([x, z]) => x * front.nx + z * front.nz);
+      const [low, high] = [Math.min(...reach), Math.max(...reach)];
+      const plain = wallPaint({ ...look, wall: 'plain' });
+      ridged(mesh, ring, front.nx, front.nz, [[low, top], [(low + high) / 2, block.top], [high, top]], cover, plain, top);
+      const f = new Face(mesh, [front.a[0] + site.dx, front.a[1] + site.dz], [front.b[0] + site.dx, front.b[1] + site.dz]);
+      return overhang(mesh, f, top + 0.02, cover, plain, cover.colour);
+    }
+    const bays = home && look.roof === 'gable' ? baysOf(home.edge.length) : 1;
+    if (home && bays > 1) {
+      // Several houses under one outline: a ridge along the street, and a point over each front door.
+      const front = home.edge;
+      const reach = ring.map(([x, z]) => x * front.nx + z * front.nz);
+      const [low, high] = [Math.min(...reach), Math.max(...reach)];
+      const plain = wallPaint({ ...look, wall: 'plain' });
+      ridged(mesh, ring, front.nx, front.nz, [[low, top], [(low + high) / 2, block.top], [high, top]], cover, plain, top);
+      const f = new Face(mesh, [front.a[0] + site.dx, front.a[1] + site.dz], [front.b[0] + site.dx, front.b[1] + site.dz]);
+      const wide = f.length / bays;
+      const peak = Math.min(block.top - 0.1, top + wide * 0.36);
+      // Behind the point its tiles run back until they meet the slope.
+      const back = -((high - low) / 2) * ((peak - top) / rise);
+      for (let k = 0; k < bays; k++) {
+        const [u0, u1] = [k * wide + wide * 0.08, (k + 1) * wide - wide * 0.08];
+        const end = f.at((u0 + u1) / 2, peak, 0);
+        mesh.panel(f.at(u0, top, 0), f.at(u1, top, 0), end, end, plain);
+        gableEnd(f, f.on(site.details), u0, u1, back, 0.5, top, peak, cover, look.timbers);
+      }
+      return;
+    }
     if (look.roof === 'pyramid') return mesh.pyramid(ring, top, [...withHeight(centroid(ring), block.top)] as V3, cover);
     if (look.roof === 'dome') {
       const c = centroid(ring);
@@ -693,6 +749,14 @@ export function roof(block: Block, site: Site, top: number, parapet: number): vo
     }[look.roof as 'gable' | 'hip' | 'round' | 'slope'];
     const breaks = look.roof === 'slope' ? [-w, w] : look.roof === 'round' ? [-1, -0.92, -0.7, -0.4, 0, 0.4, 0.7, 0.92, 1].map((t) => t * w) : [-w, 0, w];
     ridged(mesh, ring, -box.uz, box.ux, breaks.map((d) => [d + across, top + profile(d) * rise]), cover, wallPaint({ ...look, wall: look.wall === 'brick' ? 'brick' : 'plain' }), top);
+    const front = look.roof === 'gable' ? home?.edge : undefined;
+    // The point looks at the street when the ridge runs away from it.
+    if (front && Math.abs(front.nx * box.ux + front.nz * box.uz) > 0.95 && front.length > w) {
+      const f = new Face(mesh, [front.a[0] + site.dx, front.a[1] + site.dz], [front.b[0] + site.dx, front.b[1] + site.dz]);
+      const reach = ring.map(([x, z]) => (x - f.a[0]) * f.ux + (z - f.a[1]) * f.uz);
+      // Where part of the front stands back, the tiles stop with the wall that is in front.
+      gableEnd(f, f.on(site.details), Math.min(...reach), Math.max(...reach), 0, 0.5, top, block.top, cover, look.timbers, [0, f.length]);
+    }
     return;
   }
 
@@ -880,7 +944,7 @@ function canopy(block: Block, site: Site): void {
 const isBare = (edge: Edge, look: Look): boolean => !!look.bare?.some(([x, z]) => (edge.nx * x + edge.nz * z) / Math.hypot(x, z) > 0.97);
 
 /** Which walls of a shophouse face a street rather than a back lane. */
-function fronts(edges: Edge[], city: City, look: Look): Set<Edge> {
+function fronts(edges: Edge[], city: City, look: Look, street?: string): Set<Edge> {
   const open = edges.filter((e) => e.length > 2.8 && e.hidden === -Infinity && !isBare(e, look));
   const scored = open.map((edge) => {
     const [x, z] = lerp(edge.a, edge.b, 0.5);
@@ -902,6 +966,8 @@ function fronts(edges: Edge[], city: City, look: Look): Set<Edge> {
     const longest = [...open].sort((a, b) => b.length - a.length)[0];
     return new Set(longest ? [longest] : []);
   }
+  // A home has one front, on the street that a survey names. Its back lane may be nearer.
+  if (look.ground === 'home') return new Set([(scored.find(({ edge }) => street && streetName(edge, city) === street) ?? scored.find((s) => s.score === best)!).edge]);
   const chosen = new Set(scored.filter((s) => s.score < Math.max(best + 3, 11)).map((s) => s.edge));
   // Cut-off corners belong to the street front too.
   edges.forEach((edge, i) => {
@@ -953,7 +1019,9 @@ const inwardOf = ({ a, b, nx, nz }: Edge, t: number, by: number): P => {
 };
 
 /** The named street that a wall looks on. */
-function streetName(edge: Edge, city: City): string | undefined {
+const streetName = (edge: Edge, city: City): string | undefined => streetOn(edge, city)?.name;
+
+function streetOn(edge: Edge, city: City): { name: string; distance: number } | undefined {
   const [x, z] = lerp(edge.a, edge.b, 0.5);
   let found: string | undefined;
   let best = 24;
@@ -962,7 +1030,7 @@ function streetName(edge: Edge, city: City): string | undefined {
     const p = nearestOn(s, x, z);
     if (p.distance < best && (p.x - x) * edge.nx + (p.z - z) * edge.nz > p.distance * 0.6) [best, found] = [p.distance, s.name];
   }
-  return found;
+  return found === undefined ? undefined : { name: found, distance: best };
 }
 
 const PILLAR = 0.3;
@@ -1018,15 +1086,62 @@ function archway(f: Face, close: Face, [u0, u1]: P, ground: number, lintel: numb
   close.block(middle - 0.13, middle + 0.13, spring + rise - 0.04, lintel + 0.14, 0, 0.11, trim);
 }
 
+/** Carved brackets in the upper corners of a porch, and a moulding along its beam. */
+function porch(f: Face, side: number, lintel: number, trim: Paint): void {
+  const [far, steps] = [0.55, 5];
+  for (const [from, way] of [[side, 1], [f.length - side, -1]] as const) for (let i = 0; i < steps; i++) {
+    // A quarter circle, hollow towards the middle.
+    const at = (k: number): P => { const t = (k / steps) * (Math.PI / 2); return [from + way * far * (1 - Math.cos(t)), lintel - far * (1 - Math.sin(t))]; };
+    const [[u0, y0], [u1, y1]] = [at(i), at(i + 1)];
+    for (const [out, turn] of [[-0.02, way], [-0.14, -way]] as const) {
+      const corners = [f.at(u0, y0, out), f.at(u1, y1, out), f.at(u1, lintel, out), f.at(u0, lintel, out)] as const;
+      if (turn > 0) f.mesh.panel(...corners, trim); else f.mesh.panel(corners[1], corners[0], corners[3], corners[2], trim);
+    }
+  }
+  f.block(0, f.length, lintel + 0.04, lintel + 0.12, 0, 0.05, trim);
+  f.block(0, f.length, lintel + 0.26, lintel + 0.36, 0, 0.09, trim);
+}
+
 /** The lowest tiles of a roof, out over the street, with the gutter under them. */
-function overhang(mesh: Mesh, f: Face, eaves: number, tiles: Paint, trim: Paint): void {
+export function overhang(mesh: Mesh, f: Face, eaves: number, tiles: Paint, trim: Paint, edge?: string): void {
   const [out, drop, w] = [0.62, 0.62 * PITCH, f.length];
   const { width, height } = facade('tiles');
   const slope = Math.hypot(out, drop) / height;
   mesh.quad(f.at(0, eaves - drop, out), f.at(w, eaves - drop, out), f.at(w, eaves, 0), f.at(0, eaves, 0), tiles, [0, 0, w / width, slope]);
   mesh.panel(f.at(0, eaves - 0.08, 0), f.at(w, eaves - 0.08, 0), f.at(w, eaves - drop - 0.1, out), f.at(0, eaves - drop - 0.1, out), { facade: 'plain', colour: '#8b8272' });
-  f.flat(0, w, eaves - drop - 0.1, eaves - drop, out, { facade: 'plain', colour: '#6d6a64' });
+  f.flat(0, w, eaves - drop - (edge ? 0.22 : 0.1), eaves - drop, out, { facade: 'plain', colour: edge ?? '#6d6a64' });
   f.block(0, w, eaves - 0.5, eaves - 0.22, 0, 0.16, trim);
+}
+
+/** Tiles that hang out past a pointed gable from `from` to `out`, their edge, and dark timbers on the wall below. */
+export function gableEnd(f: Face, near: Face, u0: number, u1: number, from: number, out: number, eaves: number, peak: number, tiles: Paint, timbers?: boolean, only?: [number, number]): void {
+  const middle = (u0 + u1) / 2;
+  const { width, height } = facade('tiles');
+  const slope = Math.hypot(middle - u0, peak - eaves);
+  const edge: Paint = { facade: 'plain', colour: tiles.colour };
+  const under: Paint = { facade: 'plain', colour: '#8b8272' };
+  const high = peak + 0.05;
+  const map = [0, 0, (out - from) / width, slope / height] as [number, number, number, number];
+  for (const side of [-1, 1]) {
+    const end = side < 0 ? Math.max(u0, only?.[0] ?? u0) : Math.min(u1, only?.[1] ?? u1);
+    if ((end - middle) * side < 0.2) continue;
+    const low = high - ((peak - eaves) * Math.abs(end - middle)) / (middle - u0);
+    const [first, last] = side < 0 ? [from, out] : [out, from];
+    f.mesh.quad(f.at(end, low, first), f.at(end, low, last), f.at(middle, high, last), f.at(middle, high, first), tiles, map);
+    const [[a, ya], [b, yb]] = side < 0 ? [[end, low], [middle, high]] as const : [[middle, high], [end, low]] as const;
+    f.mesh.panel(f.at(a, ya - 0.22, out), f.at(b, yb - 0.22, out), f.at(b, yb, out), f.at(a, ya, out), edge);
+    f.mesh.panel(f.at(a, ya - 0.22, from), f.at(b, yb - 0.22, from), f.at(b, yb - 0.22, out), f.at(a, ya - 0.22, out), under);
+  }
+  if (!timbers || (only && u1 - u0 > (only[1] - only[0]) * 1.1)) return;
+  const wood: Paint = { facade: 'plain', colour: '#3a2f2a' };
+  const [wide, tall] = [(u1 - u0) / 2, peak - eaves];
+  const wall = from > 0 ? from : 0;
+  const beam = (a: number, ya: number, b: number, yb: number): void => near.mesh.panel(
+    near.at(a, ya - 0.09, wall + 0.04), near.at(b, yb - 0.09, wall + 0.04), near.at(b, yb + 0.09, wall + 0.04), near.at(a, ya + 0.09, wall + 0.04), wood);
+  near.flat(u0 + 0.1, u1 - 0.1, eaves, eaves + 0.18, wall + 0.04, wood);
+  near.flat(middle - 0.09, middle + 0.09, eaves, peak - 0.3, wall + 0.04, wood);
+  beam(middle - wide * 0.5, eaves + tall * 0.42, middle, eaves + 0.15);
+  beam(middle, eaves + 0.15, middle + wide * 0.5, eaves + tall * 0.42);
 }
 
 const shophouseFloors = (block: Block): number => Math.max(2, Math.min(5, block.feature.floors ?? Math.round((block.top - block.ground) / 5)));
@@ -1038,12 +1153,12 @@ export function shophouse(block: Block, site: Site): void {
   const floors = shophouseFloors(block);
   const eaves = shophouseEaves(block);
   const edges = edgesOf(block.ring, block, city);
-  const front = fronts(edges, city, look);
+  const design = surveyOf(block.feature, block.owner)?.design;
+  const front = fronts(edges, city, look, [design?.[0]?.faces ?? []].flat()[0]);
   const box = boundingBox(block.ring);
   const deep = Math.min(box.across, box.along) * 2 > 6.5 || box.along * 2 > 12;
   const body = wallPaint(look);
   const plain: Paint = { ...body, facade: 'plain' };
-  const design = surveyOf(block.feature, block.owner)?.design;
   /** A survey may paint an end wall in a colour of its own. */
   const painted = (edge: Edge): Paint => {
     const own = design?.find((d) => d.wall && d.faces && !front.has(edge) && [d.faces].flat().some((face) => facing(edge, city, face)));
@@ -1064,6 +1179,7 @@ export function shophouse(block: Block, site: Site): void {
   /** Round arches between the pillars, where a survey says so. */
   const arched = core === doors && design?.[0]?.floors?.[0]?.kind === 'arcade';
   const thick = arched ? PIER : PILLAR;
+  const housed = look.ground === 'home';
   const cheek = (p: P, q: P, lintel: number): void => {
     mesh.wall(p, q, ground, lintel, plain);
     if (core === doors) site.blockers.walls.push([...p, ...q, ground - 0.5, lintel]);
@@ -1137,15 +1253,15 @@ export function shophouse(block: Block, site: Site): void {
           mesh.wall(s, e, ground + step, lintel, { ...paint, facade: 'plain' });
           home(site, place);
         } else {
-          const closed = look.ground ? look.ground === 'closed' : design?.[0]?.floors?.[0]?.back === 'wall' || dice(place.key)(39) < (arched ? 0.85 : share);
+          const closed = look.ground ? look.ground !== 'shop' : design?.[0]?.floors?.[0]?.back === 'wall' || dice(place.key)(39) < (arched ? 0.85 : share);
           // The pattern is what shows from far away. The real shop stands just in front of it.
           mesh.wall(s, e, ground + step, lintel, { ...paint, facade: closed ? 'plain' : 'shopfront' });
           if (closed) {
             const wall = new Face(mesh, s, e);
-            for (const h of holesIn(wall.length, dice(place.key), arched || undefined)) wall.flat(h.s0, h.s1, ground + step + h.y0, ground + step + h.y1, 0.015, { facade: 'plain', colour: '#2b2c2d' });
+            for (const h of holesIn(wall.length, dice(place.key), housed ? false : arched || undefined)) wall.flat(h.s0, h.s1, ground + step + h.y0, ground + step + h.y1, 0.015, { facade: 'plain', colour: '#2b2c2d' });
           }
           shop(site, {
-            ...place, pillars: { wide: thick, deep: 0.42, last: k === units - 1 }, closed, quarter, arched,
+            ...place, pillars: { wide: thick, deep: 0.42, last: k === units - 1 }, closed, home: housed, quarter, arched,
           });
         }
       }
@@ -1160,6 +1276,7 @@ export function shophouse(block: Block, site: Site): void {
       const n = hash(`${block.feature.id}/${k}`);
       archway(f, f.on(site.details), [thick, f.length - (k === units - 1 ? thick : 0)], ground, lintel, plain, { facade: 'plain', colour: design![0]!.trim ?? trim.colour }, n % 5 < 2 ? AWNINGS[(n >>> 4) % AWNINGS.length]! : null);
     }
+    if (housed) porch(new Face(site.details, a, b), thick, lintel, { facade: 'plain', colour: design?.[0]?.trim ?? trim.colour });
     if (!deep) return;
     const up = (p: P, y: number): V3 => [p[0], y, p[1]];
     mesh.panel(up(ia, ground + step), up(a, ground + step), up(b, ground + step), up(ib, ground + step), { facade: 'plain', colour: '#b98d74' });

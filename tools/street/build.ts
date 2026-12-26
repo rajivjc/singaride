@@ -41,7 +41,7 @@ for (const id of city.ids) {
     const { radius, top } = KINDS[kind] as { radius?: number; top?: number };
     if (radius) for (const c of copies) circles.push(c.x - o.x, c.z - o.z, radius, c.y - 0.3, c.y + top!);
   }
-  for (const [faces, material] of [[p.metal, 'street-metal'], [p.railing, 'street-railing']] as const) {
+  for (const [faces, material] of [[p.metal, 'street-metal'], [p.railing, 'street-railing'], [p.greenRailing, 'street-railing-green']] as const) {
     if (faces.empty) continue;
     faces.move(-o.x, -o.z);
     tile.meshes!.push(faces.mesh(material));

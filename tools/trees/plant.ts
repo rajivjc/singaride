@@ -61,12 +61,15 @@ export interface Plant {
   yellow?: boolean;
 }
 
+/** No trees along the water stand further from it than this. */
+const FURTHEST = 32;
 const ROAD = surfaceId('road');
 const WATER = surfaceId('water');
 const NONE = surfaceId('none');
 const PLAZA = surfaceId('plaza');
 const FOOTPATH = surfaceId('footpath');
-const SOFT = new Set([surfaceId('land'), surfaceId('grass'), surfaceId('sand')]);
+const SAND = surfaceId('sand');
+const SOFT = new Set([surfaceId('land'), surfaceId('grass'), SAND]);
 const PATHS = new Set([surfaceId('footpath'), surfaceId('cyclepath'), surfaceId('boardwalk')]);
 
 /** Mapped names, by the first word that matches. */
@@ -198,7 +201,33 @@ class Site {
     this.outside = distances((c) => (this.plan(c)?.cover ?? 0) < 1);
   }
 
+  /** True on sand and up to 9 m from it. */
+  nearSand(cell: number): boolean {
+    const [cx, cz] = [cell % SIZE, Math.floor(cell / SIZE)];
+    for (let z = -9; z <= 9; z += 3) {
+      for (let x = -9; x <= 9; x += 3) {
+        const [px, pz] = [cx + x, cz + z];
+        if (px >= 0 && pz >= 0 && px < SIZE && pz < SIZE && this.surface[pz * SIZE + px] === SAND) return true;
+      }
+    }
+    return false;
+  }
+
+  /** What the park here, or one that begins within 30 m, wants along the water. The beach itself belongs to no park. */
+  palmsBy(cell: number): AreaPlan['palms'] {
+    const [cx, cz] = [cell % SIZE, Math.floor(cell / SIZE)];
+    for (const far of [0, 10, 20, 30]) {
+      for (const [x, z] of far ? [[far, 0], [0, far], [-far, 0], [0, -far]] as const : [[0, 0]] as const) {
+        const [px, pz] = [cx + x, cz + z];
+        const found = px >= 0 && pz >= 0 && px < SIZE && pz < SIZE ? this.plan(pz * SIZE + px)?.palms : undefined;
+        if (found) return found;
+      }
+    }
+    return undefined;
+  }
+
   plan(cell: number): AreaPlan | null {
+    if (!this.area[cell] && this.surface[cell] === SAND) return AREAS.beach!;
     return this.plans[this.area[cell]!]!;
   }
 
@@ -535,13 +564,16 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
     }
   };
 
-  const palms = WATERFRONT.trees;
   scatter(1.5, 10, (x, z, cell, wx, wz) => {
     const d = site.water[cell]!;
-    if (d < WATERFRONT.from || d > WATERFRONT.to || !site.canStand(cell, 0.3, true) || site.plan(cell) === null) return;
+    const own = d <= FURTHEST ? site.palmsBy(cell) : undefined;
+    const palms = own ?? WATERFRONT;
+    if (d < palms.from || d > palms.to || !site.canStand(cell, 0.3, true) || site.plan(cell) === null) return;
     // Canals and ponds are not a waterfront.
     if (!openWater(site, cell)) return;
-    plantFrom(palms, noise(wx, wz, 160), x, z, site.room(cell), 2);
+    // A beach is recognised from the sand between here and the water.
+    const mix = own?.trees ?? (site.nearSand(cell) ? WATERFRONT.beach : WATERFRONT.trees);
+    plantFrom(mix, mix === WATERFRONT.beach ? noise(wx, wz, 45) : noise(wx, wz, 160), x, z, site.room(cell), 2);
   });
 
   const closest = Math.min(...Object.values({ ...AREAS, ...AREA_CHANGES }).map((p) => p?.spacing ?? Infinity));

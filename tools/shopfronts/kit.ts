@@ -80,6 +80,8 @@ export interface Bay {
   wall?: string;
   /** A house whose front is closed: a plain wall with a door and small windows, and on some a small sign. */
   closed?: boolean;
+  /** Closed, and somebody's home: no sign, no awning and no bar tables. */
+  home?: boolean;
   /** The walk has a round arch in front, so nothing hangs in it. A closed front then has tall dark glass. */
   arched?: boolean;
   /** Leave out what sticks out over the pavement: hanging signs, awnings and blinds. */
@@ -385,9 +387,9 @@ function closedHouse(site: ShopSite, bay: Bay, door: Frame, roll: (n: number) =>
   const covered = bay.street !== undefined && deep > 1;
   const close = door.on(site.goods);
   site.shops.shade = site.goods.shade = covered ? underRoof(bay, bay.street!, deep) : null;
-  closedFront(door, close, bay.floor, bay.head, bay.wall ?? '#d8cfba', roll, bay.arched || undefined);
+  closedFront(door, close, bay.floor, bay.head, bay.wall ?? '#d8cfba', roll, bay.home ? false : bay.arched || undefined);
   const space = bay.head - bay.floor - 2.62;
-  if (bay.board !== false && space > 0.25 && roll(60) < 0.4) {
+  if (bay.board !== false && !bay.home && space > 0.25 && roll(60) < 0.4) {
     const shop = settle(roll);
     const { ratio } = halves(shop);
     const tall = Math.min(space, 0.34, (door.length * 0.6) / ratio);
@@ -395,12 +397,12 @@ function closedHouse(site: ShopSite, bay: Bay, door: Frame, roll: (n: number) =>
   }
   if (covered) {
     walkway(door, close, bay, deep, false, roll);
-    if (deep > 1.8 && roll(61) < 0.35) barTables(close, bay.floor, deep, holesIn(door.length, roll, bay.arched || undefined).filter((h) => h.kind === 'window').map((h) => (h.s0 + h.s1) / 2), roll, site);
+    if (deep > 1.8 && !bay.home && roll(61) < 0.35) barTables(close, bay.floor, deep, holesIn(door.length, roll, bay.arched || undefined).filter((h) => h.kind === 'window').map((h) => (h.s0 + h.s1) / 2), roll, site);
   }
   site.shops.shade = site.goods.shade = null;
   const front = bay.street ? new Frame(site.shops, bay.street.a, bay.street.b) : door;
   if (bay.pillars) pillars(front, bay, bay.pillars, roll);
-  if (!bay.flush && !bay.arched && front.length > 2.8 && roll(62) < 0.28) awning(front, 0.5, front.length - 0.5, bay.head - 0.06, bay.street ? 0 : 0.1, pick(DARK_CANVAS, roll(63)), (n) => (n === 233 ? 1 : roll(n)));
+  if (!bay.flush && !bay.arched && !bay.home && front.length > 2.8 && roll(62) < 0.28) awning(front, 0.5, front.length - 0.5, bay.head - 0.06, bay.street ? 0 : 0.1, pick(DARK_CANVAS, roll(63)), (n) => (n === 233 ? 1 : roll(n)));
 }
 
 /** Metres that a mall's band of names takes above the glass. */
