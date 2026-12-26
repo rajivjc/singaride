@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from 'vitest';
 import { plan } from '../tools/buildings/street-fronts.ts';
-import { HOUSE_FIRSTS, HOUSE_KINDS, HOUSE_WORDS, TOWER_FIRSTS } from '../tools/shopfronts/catalogue.ts';
+import { HOUSE_FIRSTS, HOUSE_KINDS, HOUSE_WORDS, REAL_HOUSES, TOWER_FIRSTS } from '../tools/shopfronts/catalogue.ts';
 import { dice, houseName, type ShopSite } from '../tools/shopfronts/kit.ts';
 import { ShopMesh } from '../tools/shopfronts/mesh.ts';
 import { HOUSE_CELLS } from '../tools/shopfronts/widths.ts';
@@ -62,5 +62,8 @@ test('no building has the name of a real one on the map', () => {
   const real = new Set(readdirSync(folder).flatMap((file) =>
     [...readFileSync(join(folder, file), 'utf8').matchAll(/"name": ?"([^"]+)"/g)].map((m) => m[1]!.toUpperCase())));
   expect(real.size).toBeGreaterThan(200);
-  for (const first of [...HOUSE_FIRSTS, ...TOWER_FIRSTS]) for (const kind of new Set([...HOUSE_KINDS.tall, ...HOUSE_KINDS.low])) expect(real.has(`${first} ${kind}`)).toBe(false);
+  for (const first of [...HOUSE_FIRSTS, ...TOWER_FIRSTS]) for (const kind of new Set([...HOUSE_KINDS.tall, ...HOUSE_KINDS.low])) {
+    const name = `${first} ${kind}`;
+    if (!REAL_HOUSES.includes(name)) expect(real.has(name), name).toBe(false);
+  }
 });

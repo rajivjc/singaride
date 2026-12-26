@@ -10,6 +10,7 @@ import type { Sculpture } from './sculpture.ts';
 import type { Shade } from './shade.ts';
 import { crown, ribs, streetLevel } from './extras.ts';
 import { banners, posterCases } from './banners.ts';
+import { home } from './homes.ts';
 import { bed, hut, inTheRoad } from './huts.ts';
 import { pavilion } from './pavilions.ts';
 import { Face } from './relief.ts';
@@ -1115,7 +1116,7 @@ export function shophouse(block: Block, site: Site): void {
       const tiled = own.wall !== 'deco' && edge.nx * down[0] + edge.nz * down[1] > 0.8;
       if (tiled) overhang(mesh, new Face(mesh, p, q), eaves, { facade: 'tiles', colour: look.roofColour, seed: look.seed }, trim);
       else mesh.box(m[0] + edge.nx * 0.05, m[1] + edge.nz * 0.05, ux, uz, width, 0.55, eaves - 0.3, eaves + 0.15, trim, trim, true);
-      if (!tiled && (n % 3 === 0 || (units === 1 && look.seed % 3 === 0))) {
+      if (!tiled && !look.home && (n % 3 === 0 || (units === 1 && look.seed % 3 === 0))) {
         const back = inward(m, 0.2);
         mesh.box(back[0], back[1], ux, uz, width, 0.3, eaves + 0.15, eaves + 1, { ...paint, facade: 'plain' }, trim);
         mesh.box(back[0], back[1], ux, uz, width * 0.45, 0.36, eaves + 1, eaves + 1.6, { ...paint, facade: 'plain' }, trim);
@@ -1125,19 +1126,22 @@ export function shophouse(block: Block, site: Site): void {
       const e = lerp(ia, ib, (k + 1) / units);
       const forwards = (e[0] - s[0]) * ux + (e[1] - s[1]) * uz > 0;
       if (forwards) {
-        const key = `${block.feature.id}/${i}/${k}`;
-        const closed = look.ground ? look.ground === 'closed' : design?.[0]?.floors?.[0]?.back === 'wall' || dice(key)(39) < (arched ? 0.85 : share);
-        // The pattern is what shows from far away. The real shop stands just in front of it.
-        mesh.wall(s, e, ground + step, lintel, { ...paint, facade: closed ? 'plain' : 'shopfront' });
-        if (closed) {
-          const wall = new Face(mesh, s, e);
-          for (const h of holesIn(wall.length, dice(key), arched || undefined)) wall.flat(h.s0, h.s1, ground + step + h.y0, ground + step + h.y1, 0.015, { facade: 'plain', colour: '#2b2c2d' });
+        const place = { key: `${block.feature.id}/${i}/${k}`, a: s, b: e, floor: ground + step, head: lintel, street: { a: p, b: q }, wall: own.colour, wood: ACCENTS[ACCENT[own.accent]] };
+        if (own.home) {
+          mesh.wall(s, e, ground + step, lintel, { ...paint, facade: 'plain' });
+          home(site, place);
+        } else {
+          const closed = look.ground ? look.ground === 'closed' : design?.[0]?.floors?.[0]?.back === 'wall' || dice(place.key)(39) < (arched ? 0.85 : share);
+          // The pattern is what shows from far away. The real shop stands just in front of it.
+          mesh.wall(s, e, ground + step, lintel, { ...paint, facade: closed ? 'plain' : 'shopfront' });
+          if (closed) {
+            const wall = new Face(mesh, s, e);
+            for (const h of holesIn(wall.length, dice(place.key), arched || undefined)) wall.flat(h.s0, h.s1, ground + step + h.y0, ground + step + h.y1, 0.015, { facade: 'plain', colour: '#2b2c2d' });
+          }
+          shop(site, {
+            ...place, pillars: { wide: thick, deep: 0.42, last: k === units - 1 }, closed, quarter, arched,
+          });
         }
-        shop(site, {
-          key, a: s, b: e, floor: ground + step, head: lintel, street: { a: p, b: q },
-          pillars: { wide: thick, deep: 0.42, last: k === units - 1 }, closed, quarter, arched,
-          wall: own.colour, wood: ACCENTS[ACCENT[own.accent]],
-        });
       }
       for (const [end, way] of (k === units - 1 ? [[p, 1], [q, -1]] as const : [[p, 1]] as const)) {
         const [x, z] = [end[0] - edge.nx * 0.21 + ux * (thick / 2) * way, end[1] - edge.nz * 0.21 + uz * (thick / 2) * way];

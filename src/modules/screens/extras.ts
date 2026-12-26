@@ -3,7 +3,7 @@ import type { Place, Spot } from './places.ts';
 
 /** Places where other modules put a button of their own. */
 export const extras = {
-  /** At the start of the row of round buttons. Hidden on touch screens, where the row is full. */
+  /** At the start of the row of round buttons, or on touch screens, where that row is full, of a second one. */
   row: element('div', 'screens-extras'),
   /** Above the list of places beside the big map. */
   atlas: element('div', 'screens-atlas-extras'),

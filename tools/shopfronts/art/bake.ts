@@ -5,6 +5,9 @@
  *     npm install --prefix tools/shopfronts/art
  *     node tools/shopfronts/art/bake.ts
  *
+ * `art-half.webp` is the same at half the size, for phones. `node tools/shopfronts/art/bake.ts half`
+ * makes only that one, from the `art.webp` that is there.
+ *
  * It draws in Chromium, because Tamil needs a browser's text shaping to come out
  * right. Playwright must be installed. The fonts are all under the SIL Open Font
  * License, and only pictures of their letters end up in the app.
@@ -21,6 +24,7 @@ import { HOUSE_WORDS, LANGUAGE, NAMES, TRADES } from '../catalogue.ts';
 
 const here = import.meta.dirname;
 const out = join(here, '../../../public/shopfronts/art.webp');
+const outHalf = join(here, '../../../public/shopfronts/art-half.webp');
 /** How much of its place the lettering of each half takes, for boards that fit their names. */
 const widths = join(here, '../widths.ts');
 
@@ -51,6 +55,29 @@ const data = {
   sides: SIDE_NAMES.map((name) => [name, sideCell(ROOMS.findIndex((r) => r.side === name))]),
 };
 
+/** Shrinks a picture as the painting page would, and gives it as WebP. */
+async function makeHalf(tab: Page, picture: Buffer): Promise<void> {
+  const half = await tab.evaluate<string>(`(async () => {
+    const file = await (await fetch('data:image/webp;base64,${picture.toString('base64')}')).blob();
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = ${SHEET / 2};
+    const context = canvas.getContext('2d');
+    context.imageSmoothingQuality = 'high';
+    context.drawImage(await createImageBitmap(file), 0, 0, canvas.width, canvas.height);
+    return canvas.toDataURL('image/webp', ${data.quality});
+  })()`);
+  const bytes = Buffer.from(half.split(',')[1]!, 'base64');
+  await writeFile(outHalf, bytes);
+  console.log(`${outHalf}: ${Math.round(bytes.length / 1024)} KB`);
+}
+
+if (process.argv[2] === 'half') {
+  const browser = await playwright().chromium.launch();
+  await makeHalf(await browser.newPage(), await readFile(out));
+  await browser.close();
+  process.exit();
+}
+
 const fonts = join(here, 'node_modules/@fontsource');
 const links: string[] = [];
 for (const family of await readdir(fonts)) {
@@ -72,6 +99,7 @@ try {
   const painted = await tab.evaluate<{ picture: string; used: number[]; houses: Record<string, number[]> }>('window.painted');
   const picture = Buffer.from(painted.picture.split(',')[1]!, 'base64');
   await writeFile(out, picture);
+  await makeHalf(tab, picture);
   await writeFile(widths, `import type { Cell } from '../../src/modules/shopfronts/atlas.ts';\n\n/** Written by art/bake.ts: how much of its place on the sheet each name and then each trade takes. */\nexport const WIDTHS: readonly number[] = [\n${painted.used.reduce((s, v, i) => `${s}${i % 16 ? ' ' : '  '}${v},${i % 16 === 15 ? '\n' : ''}`, '').trimEnd()}\n];\n\n/** Where each word for the names of office buildings is on the sheet: x, y, width and height. */\nexport const HOUSE_CELLS: Readonly<Record<string, Cell>> = {\n${Object.entries(painted.houses).map(([word, at]) => `  '${word}': [${at.join(', ')}],\n`).join('')}};\n`);
   console.log(`${out}: ${Math.round(picture.length / 1024)} KB`);
 } finally {

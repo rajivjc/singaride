@@ -168,11 +168,11 @@
   height: 2.75rem;
 }
 
-/* On its side: between the small map and the buttons. */
+/* On its side: beside the small map, below the row of buttons and clear of the right thumb's. */
 @media (max-height: 30rem) {
   .screens-touch #hud > .stories-card {
-    top: max(0.75rem, env(safe-area-inset-top));
-    right: calc(max(0.75rem, env(safe-area-inset-right)) + 13.2rem);
+    top: calc(max(0.75rem, env(safe-area-inset-top)) + 3.25rem);
+    right: calc(max(0.75rem, env(safe-area-inset-right)) + 5.2rem);
     left: calc(max(0.75rem, env(safe-area-inset-left)) + 8.2rem);
     max-width: 28rem;
   }

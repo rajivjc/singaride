@@ -8,6 +8,7 @@ import {
   PerspectiveCamera, PlaneGeometry, Scene, WebGLRenderer,
 } from 'three';
 import { KINDS, KIND_IDS, type KindId } from '../../src/modules/trees/catalogue.ts';
+import { paintLeafPixels } from '../../src/modules/trees/leaves.ts';
 import { createPlantMaterial } from '../../src/modules/trees/material.ts';
 import { growModels } from '../../src/modules/trees/species.ts';
 
@@ -31,7 +32,8 @@ const floor = new Mesh(new PlaneGeometry(600, 600).rotateX(-Math.PI / 2), new Me
 floor.receiveShadow = true;
 scene.add(floor);
 
-const { material } = createPlantMaterial(renderer.toneMapping);
+const { material, fill } = createPlantMaterial(renderer.toneMapping);
+fill(paintLeafPixels());
 let x = 0;
 let tallest = 0;
 for (const id of kinds) {

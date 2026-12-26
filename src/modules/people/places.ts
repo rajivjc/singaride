@@ -39,6 +39,7 @@ const PLACES: readonly Place[] = [
   { at: [1.2888, 103.856], radius: 260, busy: 0.08, mix: WATERFRONT }, // Esplanade
   { at: [1.2893, 103.8632], radius: 270, busy: 0.055, mix: WATERFRONT }, // Flyer
   { at: [1.291, 103.8515], radius: 300, busy: 0.055, mix: { tourist: 30, office: 22, resident: 28, student: 14, elder: 6 } }, // Civic District
+  { at: [1.3119, 103.8396], radius: 75, busy: 0.1, mix: { tourist: 44, evening: 24, resident: 22, office: 10 } }, // Newton Food Centre
   { at: [1.29, 103.872], radius: 900, busy: 0.02, mix: PARK }, // Marina East and Tanjong Rhu
   { at: [1.335, 103.851], radius: 1300, busy: 0.05, mix: HEARTLAND, eaters: { resident: 48, elder: 28, student: 14, child: 10 } }, // Toa Payoh
 ];

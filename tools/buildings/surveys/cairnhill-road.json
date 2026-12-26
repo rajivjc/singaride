@@ -1,0 +1,6171 @@
+{
+  "street": "Cairnhill Road",
+  "notes": [
+    "One of the greenest streets of the area. From Orchard Road to Cairnhill Circle it is wide with rain trees; north of the junction with the main road it is a two-lane street through terrace houses.",
+    "Kerbs are black and white near the main junctions and plain grey elsewhere. Grass strips lie between kerb and pavement along most of the street, about 1.5 metres wide, with a tree every 8 to 12 metres.",
+    "In front of the terrace houses on the east side cars park on short drives across the grass, and blue and green bins stand at the kerb. Frangipani, bamboo, palms and climbers hide many fronts.",
+    "Yellow box markings lie at Emerald Hill Road, Hullet Road, Cairnhill Circle and the gates of the large estates.",
+    "The west side north of the main junction is one long low white wall with a dark railing, in front of tall trees and travellers palms.",
+    "At Scotts Road the pavement is pink and grey brick, with royal palms, clipped hedges and steel posts.",
+    "The nine houses in a row with small balconies are three outlines on the map, so each of these entries is for three houses. The builder gives wide outlines like these a mix of its own colours; they should all be white, and the southernmost house yellow.",
+    "Photos are from July 2023. The blue building fence of 71 Cairnhill Road was still up then."
+  ],
+  "buildings": {
+    "3a88c520": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and white doors with small panes behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor; steps and a dark brown lattice gate lead up beside it. The north gable is a bare white wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7323/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true,
+        "bare": [
+          [
+            -0.35,
+            -0.94
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e2e2df"
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30807,
+              103.83692
+            ],
+            [
+              1.30848,
+              103.83677
+            ]
+          ],
+          "high": 3.2,
+          "colour": "#e6e6e4",
+          "gates": [
+            {
+              "at": 2.1,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 7.5,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 12.8,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 18.2,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 23.6,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 28.9,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 34.3,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 39.7,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            },
+            {
+              "at": 45.0,
+              "wide": 1.2,
+              "colour": "#4a3a30"
+            }
+          ]
+        }
+      ]
+    },
+    "51c79641": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and three dark shutters behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor, and a beige roller door for a car is let into it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7323/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#33302d"
+            }
+          ]
+        }
+      ]
+    },
+    "4ee6eaed": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and three dark shutters behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor, and a beige roller door for a car is let into it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7323/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#33302d"
+            }
+          ]
+        }
+      ]
+    },
+    "41ea70ec": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and dark doors behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. Palms and bushes stand in front of it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7323/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#33302d"
+            }
+          ]
+        }
+      ]
+    },
+    "d5188860": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and dark doors behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. Palms and bushes stand in front of it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7323/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#33302d"
+            }
+          ]
+        }
+      ]
+    },
+    "0e65fa99": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and doors with small panes behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. Frangipani and palms look over it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#33302d"
+            }
+          ]
+        }
+      ]
+    },
+    "098eda1b": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and grey louvred shutters and doors with small panes behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. A green lattice gate and trimmed bushes stand in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8b8b86"
+            }
+          ]
+        }
+      ]
+    },
+    "e2e4932b": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and grey louvred doors behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. A travellers palm and square trimmed bushes stand in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8b8b86"
+            }
+          ]
+        }
+      ]
+    },
+    "0f6c40a9": {
+      "address": "Cairnhill Road",
+      "front": "One of nine white terrace houses from the early 1900s, two storeys high above the road. Upstairs a deep open veranda between square columns, with a low wall of white lattice, and grey louvred doors behind. A second lattice band lies over the porch. A tall white garden wall with a balustrade on top hides the ground floor. The south gable is a bare white wall with a few small windows with their own tiled hoods, and trimmed bushes stand along the side road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8d5a45",
+        "home": true,
+        "bare": [
+          [
+            0.35,
+            0.94
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#e3e4e3",
+          "trim": "#eeeeec",
+          "glass": "#3b4144",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.1,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8b8b86"
+            }
+          ]
+        }
+      ]
+    },
+    "748a2d56": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys, from the 1920s, three terrace houses in one outline. White plaster, each house with three tall openings upstairs, louvred shutters and a small balcony with an iron railing on two heavy brackets. A deep flat eave, red-brown tiles and raised roof lights. From north to south the shutters are dark brown, dark green and pale grey.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true,
+        "bare": [
+          [
+            -0.35,
+            -0.94
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#e4e5e4",
+          "trim": "#efefed",
+          "glass": "#3f4647",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f4a3c"
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30759,
+              103.83709
+            ],
+            [
+              1.30799,
+              103.83695
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#e6e6e4",
+          "gates": [
+            {
+              "at": 2.0,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 7.2,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 12.4,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 17.6,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 22.8,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 28.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 33.3,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 38.5,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 43.7,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            }
+          ]
+        }
+      ]
+    },
+    "1ecc1a7a": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys, from the 1920s, three terrace houses in one outline. White plaster, each house with three tall openings upstairs, louvred shutters and a small balcony with an iron railing on two heavy brackets. A deep flat eave, red-brown tiles and raised roof lights. All three are white with pale grey shutters. The balcony railings are black, white and black, and one garden door is bright red with a round top.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e5e4",
+          "trim": "#efefed",
+          "glass": "#3f4647",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d4d5d1"
+            }
+          ]
+        }
+      ]
+    },
+    "2958c005": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys, from the 1920s, three terrace houses in one outline. White plaster, each house with three tall openings upstairs, louvred shutters and a small balcony with an iron railing on two heavy brackets. A deep flat eave, red-brown tiles and raised roof lights. The first two are white with pale grey shutters. The last house to the south is pale yellow all over, garden wall too.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e5e4",
+          "trim": "#efefed",
+          "glass": "#3f4647",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.95,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d4d5d1"
+            }
+          ]
+        }
+      ]
+    },
+    "b52fe258": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. The garden wall is dirty white with dark steps between tall pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7333/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.3071,
+              103.8373
+            ],
+            [
+              1.30759,
+              103.83711
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e4e2db",
+          "gates": [
+            {
+              "at": 2.3,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 8.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 13.9,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 19.8,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 25.6,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 31.4,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 37.2,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 43.0,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 48.8,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 54.7,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            }
+          ]
+        }
+      ]
+    },
+    "e6d3a272": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. Red steps lead up through the wall.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7333/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "e1cf36d7": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. White iron gate, salmon pink walls inside the porch.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7333/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "55c970eb": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. The garden wall is cream yellow, with orange-red steps.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7333/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "ef743935": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. Stone balls stand on the pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7333/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "f122f57e": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. A black iron gate, and a big rain of climbers.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7335/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "611b5983": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. Frangipani in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7335/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "0a357c82": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. A wide dark gate for a car between two pillars.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7335/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "bdc2477f": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. Tall bamboo hides the whole front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7335/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "67a2844a": {
+      "address": "Cairnhill Road",
+      "front": "One of ten terrace houses designed in 1919, two storeys, white plaster. Upstairs a veranda with two or three openings with flat round tops over a low white lattice wall, below one wide flat arch over a deep porch with tiled steps. Red clay tiles. A white garden wall with vase-shaped balusters between square pillars, and so much green in front that little of the house shows. Tall bamboo hides the front; a brown wooden gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7335/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2e1dc",
+          "trim": "#edece8",
+          "glass": "#3a3d3b",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b5148",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "d2c85226": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3b3a37"
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30668,
+              103.83746
+            ],
+            [
+              1.30707,
+              103.83731
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#e8e8e6",
+          "gates": [
+            {
+              "at": 2.0,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 7.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 12.2,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 17.4,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 22.5,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 27.7,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 32.8,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 37.9,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 43.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            }
+          ]
+        }
+      ]
+    },
+    "0c00ab55": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3b3a37"
+            }
+          ]
+        }
+      ]
+    },
+    "64f327fb": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3b3a37"
+            }
+          ]
+        }
+      ]
+    },
+    "ba9fc151": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3b3a37"
+            }
+          ]
+        }
+      ]
+    },
+    "4ee6f3f4": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3b3a37"
+            }
+          ]
+        }
+      ]
+    },
+    "8de21a13": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark green shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#24483a"
+            }
+          ]
+        }
+      ]
+    },
+    "c61437e6": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark green shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#24483a"
+            }
+          ]
+        }
+      ]
+    },
+    "b4d7a242": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark green shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#24483a"
+            }
+          ]
+        }
+      ]
+    },
+    "c52c79fa": {
+      "address": "Cairnhill Road",
+      "front": "One of nine terrace houses, two storeys, white plaster. A steep roof of red-brown tiles comes down low over a deep shaded veranda, with white walls between the roofs that step up at the front. Thick white square columns, a small black iron railing on a white balcony slab, dark green shutters and doors. A low white garden wall with balusters and pillars, dark iron gates, lawn and short drives in front. The last house to the south has a hipped roof end and its white side wall has small dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a34f3a",
+        "home": true,
+        "bare": [
+          [
+            0.35,
+            0.94
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#e4e4e2",
+          "trim": "#efefed",
+          "glass": "#2f3433",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.2,
+                "sill": 0.1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#24483a"
+            }
+          ]
+        }
+      ]
+    },
+    "c1cd8668": {
+      "front": "Two-storey box of dark-framed grey glass beside the last terrace house, with palms in front. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info"
+      ],
+      "height": 8,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#6d7678"
+      }
+    },
+    "a53565db": {
+      "address": "Cairnhill Road",
+      "front": "Restaurant in an ornate shophouse of two storeys. Brick-red upper wall with cream stucco flowers, three windows with flat round tops, closed white louvred shutters and bright green mouldings. Cream ground floor with a black awning, dark barred windows, a gold-painted iron gate and small palms. The bare north side wall is brick red.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": false,
+        "bare": [
+          [
+            -0.35,
+            -0.94
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#b9584a",
+          "trim": "#2f8a72",
+          "glass": "#3c3a37",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9e6df",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30597,
+              103.8378
+            ],
+            [
+              1.30615,
+              103.83773
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#e7e4dc",
+          "gates": [
+            {
+              "at": 2.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 7.4,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 12.8,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 18.1,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            }
+          ]
+        }
+      ]
+    },
+    "6c299f31": {
+      "address": "Cairnhill Road",
+      "front": "Ornate terrace house of two storeys, creamy white with rich stucco. Three tall windows with flat round tops and gilded fan lights, white shutters that stand open, and a carved band over them. A small roof of green Chinese tiles runs over the porch. White garden wall with square pillars and lamps. A slim tree hides half of it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/4/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e5dfd2",
+          "trim": "#efeae0",
+          "glass": "#5d7a70",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9e6de",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "87fd9c53": {
+      "address": "Cairnhill Road",
+      "front": "Ornate terrace house of two storeys, creamy white with rich stucco. Three tall windows with flat round tops and gilded fan lights, white shutters that stand open, and a carved band over them. A small roof of green Chinese tiles runs over the porch. White garden wall with square pillars and lamps. A black iron gate and tall garden bushes.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/4/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e5dfd2",
+          "trim": "#efeae0",
+          "glass": "#5d7a70",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9e6de",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "608b26db": {
+      "address": "Cairnhill Road",
+      "front": "Ornate terrace house of two storeys, creamy white with rich stucco. Three tall windows with flat round tops and gilded fan lights, white shutters that stand open, and a carved band over them. A small roof of green Chinese tiles runs over the porch. White garden wall with square pillars and lamps. The corner house. Its long side to the main road is a plain white gable with two rows of small windows in raised frames.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/4/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2/track-info",
+        "2023-07 https://kartaview.org/details/8334185/7/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 10,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e5dfd2",
+          "trim": "#efeae0",
+          "glass": "#5d7a70",
+          "bay": 1.8,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e9e6de",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "0caf878e": {
+      "front": "Low grey service building with louvres behind a grey wall and wide grey sheet-metal gates. Green netting on its roof, large fan palms beside it. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#b9b7b1"
+      }
+    },
+    "7f42d445": {
+      "front": "Stands behind the four ornate houses and is not seen in the photos. No tower shows above the roofs there, so it must be low. The build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/4/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "1ab4cfc1": {
+      "front": "Stands behind the houses with balconies and is not seen in the photos. No tower shows above the roofs there, so it must be low. The build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "18be8554": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. Painted dark blue-grey all over, with white louvre strips under the eave, and a dark blue-grey garden wall. The photos show five houses where the map draws six, and this one is the widest, so it probably takes the first two outlines.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/52/track-info",
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true,
+        "bare": [
+          [
+            0.24,
+            -0.97
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#4b4f59",
+          "trim": "#5b606b",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3a3d"
+            }
+          ]
+        }
+      ]
+    },
+    "bcc64098": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. Probably the second half of the dark blue-grey house at the north end.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/52/track-info",
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#4b4f59",
+          "trim": "#5b606b",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a3a3d"
+            }
+          ]
+        }
+      ]
+    },
+    "bdb96fa6": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. White. A curved flight of steps between white walls leads up to the porch, with trimmed hedges in white boxes.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/52/track-info",
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#dcdcd8",
+          "trim": "#ebebe8",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5a3f33"
+            }
+          ]
+        }
+      ],
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30324,
+              103.83784
+            ],
+            [
+              1.30343,
+              103.8379
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#e3e2de",
+          "gates": [
+            {
+              "at": 2.2,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 7.7,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 13.2,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            },
+            {
+              "at": 18.7,
+              "wide": 1.2,
+              "colour": "#3a3d3f"
+            }
+          ]
+        }
+      ]
+    },
+    "10d6bb44": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. White, with glass between the upper columns. A dark red tiled flight of steps, white pillars with lamps and a tall palm.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/52/track-info",
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#dcdcd8",
+          "trim": "#ebebe8",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5a3f33"
+            }
+          ]
+        }
+      ]
+    },
+    "5218f77a": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. Peach, with dark red bands under the balustrade and a dark red base. Red iron railings along the steps, plain dark windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2023-07 https://kartaview.org/details/8334185/56/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e2b894",
+          "trim": "#a5423a",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#4a332c"
+            }
+          ]
+        }
+      ]
+    },
+    "69419c3d": {
+      "address": "Cairnhill Road",
+      "front": "Two storeys on a high base, so that its ground floor lies well above the road. Upstairs an open veranda with white square columns and green glazed balusters, below a deep porch with dark brown louvred doors. South end house, cream with pink panels. Broad curved stone steps on the left and a tall blank pale wall below the porch. The long south gable is plain pale pink with two rows of narrow windows with dark brown shutters, beside the blue and grey school gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/54/track-info",
+        "2023-07 https://kartaview.org/details/8334185/56/track-info",
+        "2026 https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/cnhl/"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#8f5b48",
+        "home": true
+      },
+      "design": [
+        {
+          "wall": "#e6cfc6",
+          "trim": "#d9d6d0",
+          "glass": "#33312f",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.4,
+                "sill": 0.2
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#4a332c"
+            }
+          ]
+        }
+      ]
+    },
+    "5e67e4d3": {
+      "name": "Environment Building",
+      "address": "40 Scotts Road",
+      "front": "Government offices. White square metal panels with thin dark joints all over, in blank bands with narrow brown ribbon windows deep between them. Two huge round towers of the same white panels stand at the Scotts Road end, and the lower block at Cairnhill Road has cut-off corners and stands on round columns. Grey louvres, coconut-like palms, dark red shrubs and trimmed hedges in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/784/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7304/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7307/track-info",
+        "2023-07 https://kartaview.org/details/8333913/358/track-info",
+        "2023-07 https://kartaview.org/details/8333913/365/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dcdee0",
+          "trim": "#b9bcbf",
+          "glass": "#5a4a42",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.6,
+              "times": 20,
+              "kind": "strip",
+              "window": {
+                "high": 0.8,
+                "sill": 0.3
+              },
+              "deep": 0.4
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "eb558c45": {
+      "name": "Environment Building, walkway",
+      "front": "Flat dark canopy on posts over the walkway beside the offices. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/358/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7304/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "5b2040aa": {
+      "name": "The Scotts Tower",
+      "address": "Cairnhill Road",
+      "front": "Slim apartment tower of 31 storeys in blue-grey glass, with white rounded slabs. A white curved entrance roof and dense tropical planting lie in front, so that only the foot of the tower shows from the road.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/367/track-info",
+        "2023-07 https://kartaview.org/details/8333913/363/track-info",
+        "2023-07 https://kartaview.org/details/8333913/360/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c9cdd1",
+          "trim": "#e4e6e8",
+          "glass": "#6f8795",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 30,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.25,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "49131b90": {
+      "name": "The Scotts Tower, garden",
+      "front": "Curved garden deck with a pergola of brown slats and a white frame. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/363/track-info",
+        "2023-07 https://kartaview.org/details/8333913/360/track-info",
+        "2023-07 https://kartaview.org/details/8333913/367/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      },
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.3102,
+              103.83571
+            ],
+            [
+              1.31,
+              103.83586
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#8d8f92"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31045,
+              103.83552
+            ],
+            [
+              1.31032,
+              103.83563
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#bdb6b3"
+        }
+      ]
+    },
+    "450d4639": {
+      "name": "The Scotts Tower, garden",
+      "front": "Low white curved entrance hall in the garden. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/363/track-info",
+        "2023-07 https://kartaview.org/details/8333913/360/track-info",
+        "2023-07 https://kartaview.org/details/8333913/367/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "cba1e654": {
+      "name": "The Scotts Tower, garden",
+      "front": "Low garden building behind the fence. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/363/track-info",
+        "2023-07 https://kartaview.org/details/8333913/360/track-info",
+        "2023-07 https://kartaview.org/details/8333913/367/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "0a1f860a": {
+      "name": "The Scotts Tower, garden",
+      "front": "Low garden building beside the entrance wall. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/363/track-info",
+        "2023-07 https://kartaview.org/details/8333913/360/track-info",
+        "2023-07 https://kartaview.org/details/8333913/367/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "3c3f8f15": {
+      "name": "Trendale Tower",
+      "address": "79 Cairnhill Road",
+      "front": "Apartment tower of 19 storeys from 1982. White plaster with deep white balcony bands that step in and out, thin white railings, and small fields of red-brown tiles beside dark windows. An open ground floor on grey columns. A white wall of slanted blocks and red sealing-wax palms at the road.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2121/track-info",
+        "2023-07 https://kartaview.org/details/8333913/353/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfe1e0",
+          "trim": "#eceeed",
+          "glass": "#454d50",
+          "finish": "paint",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.4,
+                "high": 2.2,
+                "sill": 0
+              },
+              "deep": 0.9,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.9,
+                "at": "sill"
+              },
+              "mix": [
+                "#dfe1e0",
+                "#a0503f"
+              ]
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.9,
+                "at": "sill"
+              },
+              "mix": [
+                "#dfe1e0",
+                "#a0503f"
+              ],
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.5,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 1.42,
+                "sill": 0.9
+              },
+              "deep": 0.1,
+              "mix": [
+                "#dfe1e0",
+                "#a0503f"
+              ],
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 1.1,
+            "out": 0.04,
+            "colour": "#dfe1e0"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30968,
+              103.83606
+            ],
+            [
+              1.30975,
+              103.83602
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#dcdcda",
+          "gates": [
+            {
+              "at": 5,
+              "wide": 3
+            }
+          ]
+        }
+      ]
+    },
+    "0d1816b4": {
+      "name": "Trendale Tower, garage",
+      "front": "Small garage with a brown door in the slope beside the entrance. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/353/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "da09de86": {
+      "name": "Trendale Tower, entrance",
+      "front": "White sloping name wall at the entrance. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2121/track-info"
+      ],
+      "height": 1.8,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "b3a7761a": {
+      "name": "Scotts 28",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower in cream plaster with rounded balcony fronts that repeat on every floor. Only its upper part shows behind the trees.",
+      "known": {
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/353/track-info",
+        "2023-07 https://kartaview.org/details/8333817/2121/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#ded0b2",
+          "trim": "#e9dfc8",
+          "glass": "#4d5355",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.3,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3,
+                "high": 2.1,
+                "sill": 0
+              },
+              "deep": 1,
+              "ledge": {
+                "out": 1.1,
+                "high": 0.8,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 18,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1.1,
+                "high": 0.8,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 1,
+            "out": 0.04,
+            "colour": "#ded0b2"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "a81a9b87": {
+      "name": "Scotts 28, entrance wing",
+      "address": "Cairnhill Road",
+      "front": "Low cream wing at the entrance, about four storeys, a plain wall with a row of close, very narrow upright slits, and a grey stone base. A small round pavilion with a grey tiled roof and a rough stone wall stand in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/353/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfd0ad",
+          "trim": "#ebe0c8",
+          "glass": "#4a4a45",
+          "finish": "paint",
+          "bay": 1.1,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank",
+              "wall": "#6b6c6a"
+            },
+            {
+              "height": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 0.3,
+                "high": 6,
+                "sill": 1
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 12,
+      "floors": 4
+    },
+    "f1d6bb6b": {
+      "name": "Scotts 28, entrance",
+      "front": "Small entrance pavilion with a grey tiled roof. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/353/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "fa8f511f": {
+      "name": "Scotts 28, entrance",
+      "front": "Small entrance pavilion with a grey tiled roof. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/353/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "72b49836": {
+      "name": "Suites @ Cairnhill",
+      "address": "Cairnhill Road",
+      "front": "Apartment block of 18 storeys. White plaster, with a bay of dark blue glass in white frames at the corner and rows of white balconies and small windows beside it. Dark grey garden walls with planting, and trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7307/track-info",
+        "2023-07 https://kartaview.org/details/8333913/358/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7309/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e0e2e4",
+          "trim": "#eceeef",
+          "glass": "#3a4f6b",
+          "finish": "paint",
+          "bay": 3.4,
+          "sections": [
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.3,
+                  "times": 17,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 6,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.3,
+                  "times": 2,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 2.1,
+                    "sill": 0
+                  },
+                  "deep": 0.8,
+                  "ledge": {
+                    "out": 0.7,
+                    "high": 0.7,
+                    "at": "sill"
+                  }
+                },
+                {
+                  "height": 3.3,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.1,
+                    "sill": 0.12
+                  },
+                  "deep": 0.25,
+                  "ledge": {
+                    "out": 0.7,
+                    "high": 0.7,
+                    "at": "sill"
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.3,
+                  "times": 10,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.4,
+                    "high": 1.52,
+                    "sill": 0.7
+                  },
+                  "deep": 0.1,
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ],
+              "ribs": {
+                "wide": 1.0,
+                "out": 0.04,
+                "colour": "#e0e2e4"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31003,
+              103.83617
+            ],
+            [
+              1.30989,
+              103.83627
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#4d555c",
+          "gates": [
+            {
+              "at": 1.7,
+              "wide": 6.5,
+              "leaf": "open"
+            },
+            {
+              "at": 14.3,
+              "wide": 4.8,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "26fac122": {
+      "name": "Klimt Cairnhill",
+      "address": "71 Cairnhill Road",
+      "front": "Apartment tower of 36 storeys, finished in 2025. In the photos it is still raw concrete behind a blue building fence: a tower with rounded balconies on tall slim columns. Pages about it describe a curved front with golden metal details.",
+      "known": {
+        "storeys": "text",
+        "front": "text",
+        "colours": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7317/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2022 https://www.everand.com/article/577806351/The-Gilded-Age",
+        "2025 https://www.propertyguru.com.sg/listing/500080426"
+      ],
+      "design": [
+        {
+          "wall": "#d8c39a",
+          "trim": "#c79f57",
+          "glass": "#6f7f84",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 7,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.6,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1,
+                "high": 0.25,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 24,
+              "kind": "holes",
+              "window": {
+                "wide": 3,
+                "high": 2.47,
+                "sill": 0.25
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.2,
+            "out": 0.04,
+            "colour": "#d8c39a"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "89fe5330": {
+      "address": "Cairnhill Road",
+      "front": "Car-park building about three storeys high whose wall to the road is covered from top to bottom in ivy, with a dark car-park entrance at the south end. A clipped hedge, a white kerb wall and lawn with two trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#3f5a30",
+          "trim": "#55703f",
+          "glass": "#2a2c2a",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 9,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 9,
+      "floors": 3,
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30883,
+              103.83645
+            ],
+            [
+              1.30871,
+              103.8365
+            ]
+          ],
+          "high": 1.6
+        }
+      ]
+    },
+    "37efa72c": {
+      "front": "Low part behind the ivy-covered car park. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info"
+      ],
+      "height": 9,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#6f7a66"
+      }
+    },
+    "f29faf65": {
+      "name": "The Ritz-Carlton Residences",
+      "address": "65 Cairnhill Road",
+      "front": "Apartment tower of 36 storeys, completed about 2013. Deep blue glass in a grid of thin bronze frames from bottom to top, on tall beige stone columns. It stands far back at the end of a drive with a black and white wave pattern and rows of fan palms.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2024 https://www.propertyguru.com.sg/listing/for-sale-the-ritz-carlton-residences-60163991"
+      ],
+      "design": [
+        {
+          "wall": "#a88468",
+          "trim": "#8c6a52",
+          "glass": "#2f5f8f",
+          "finish": "metal",
+          "bay": 2.6,
+          "ribs": {
+            "wide": 0.15,
+            "out": 0.3,
+            "colour": "#9b765c"
+          },
+          "floors": [
+            {
+              "height": 9,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 35,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8e40a1bd": {
+      "name": "The Ritz-Carlton Residences, garden level",
+      "front": "Low part of the residences behind the trees; the tower itself is the outline beside it. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info"
+      ],
+      "height": 9,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b8a2"
+      }
+    },
+    "28b47587": {
+      "name": "The Ritz-Carlton Residences, entrance",
+      "front": "Low part of the residences beside the drive. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "a91c5186": {
+      "name": "Villa at the residences",
+      "address": "Cairnhill Road",
+      "front": "Old white villa of two storeys on a small rise, restored. Smooth white walls, dark windows with small panes, a big open porch on square columns with a white balustrade on top, and a low hipped roof of orange-red tiles with a wide eave. Palms and lawn around it.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#b5553c",
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#f0f0ee",
+          "glass": "#3c4a55",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.3084,
+              103.83665
+            ],
+            [
+              1.30821,
+              103.83672
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#cfbfae"
+        }
+      ]
+    },
+    "9ec1909a": {
+      "name": "Villa at the residences",
+      "address": "Cairnhill Road",
+      "front": "White back building of the villa with small blue-grey windows and an orange-red tiled roof.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7325/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info"
+      ],
+      "height": 7,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#b5553c",
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#f0f0ee",
+          "glass": "#3c4a55",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "339da6ee": {
+      "name": "Elizabeth Heights",
+      "address": "57 Cairnhill Road",
+      "front": "White plaster tower whose lowest floors lean outwards over the garden on slanted white walls. Small windows with blue-green glass, deep white window boxes, and white balcony trays that stick out one above the other. Travellers palms and tall trees hide most of it.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e4e7ea",
+          "trim": "#eef0f2",
+          "glass": "#5f8f9a",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.35,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 3.1,
+            "out": 0.04,
+            "colour": "#e4e7ea"
+          }
+        }
+      ],
+      "sides": "same",
+      "height": 57,
+      "floors": 16
+    },
+    "44c3de19": {
+      "name": "Elizabeth Heights",
+      "address": "57 Cairnhill Road",
+      "front": "White plaster tower whose lowest floors lean outwards over the garden on slanted white walls. Small windows with blue-green glass, deep white window boxes, and white balcony trays that stick out one above the other. Travellers palms and tall trees hide most of it.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e4e7ea",
+          "trim": "#eef0f2",
+          "glass": "#5f8f9a",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.35,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 13,
+              "kind": "strip",
+              "window": {
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "at": "sill"
+              }
+            }
+          ],
+          "ribs": {
+            "wide": 3.1,
+            "out": 0.04,
+            "colour": "#e4e7ea"
+          }
+        }
+      ],
+      "sides": "same",
+      "height": 57,
+      "floors": 16
+    },
+    "1ab558cf": {
+      "name": "Elizabeth Heights",
+      "address": "57 Cairnhill Road",
+      "front": "White plaster tower whose lowest floors lean outwards over the garden on slanted white walls. Small windows with blue-green glass, deep white window boxes, and white balcony trays that stick out one above the other. Travellers palms and tall trees hide most of it.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7329/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7327/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e4e7ea",
+          "trim": "#eef0f2",
+          "glass": "#5f8f9a",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 15,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.35,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.5,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 57,
+      "floors": 16,
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.3081,
+              103.83678
+            ],
+            [
+              1.30782,
+              103.83686
+            ],
+            [
+              1.30768,
+              103.83692
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#e6e6e4"
+        }
+      ]
+    },
+    "35425596": {
+      "name": "Elizabeth Heights, entrance",
+      "front": "Entrance roof beside the guardhouse. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "7d2c2444": {
+      "name": "Elizabeth Heights, guardhouse",
+      "front": "Small white guardhouse with a flat overhanging roof and a red barrier. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7331/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "45326576": {
+      "name": "The Edge on Cairnhill",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 20 storeys. Round glass bays in blue-green with thin white ring-shaped sunshades on every floor, between flat grey glass fields and tall plain white wall slabs. It stands on white columns above a lawn with coconut palms, trimmed hedges and a white wall with square posts.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7317/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e0e3e5",
+          "trim": "#eceff0",
+          "glass": "#6a8c92",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.5
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "ledge": {
+                "out": 1.1,
+                "high": 0.15,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 13,
+              "kind": "holes",
+              "window": {
+                "sill": 0.5,
+                "high": 2.4,
+                "wide": 2.21
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30925,
+              103.83659
+            ],
+            [
+              1.30887,
+              103.83674
+            ]
+          ],
+          "high": 1.2,
+          "gates": [
+            {
+              "at": 8.9,
+              "wide": 6.5,
+              "leaf": "open"
+            },
+            {
+              "at": 19.4,
+              "wide": 3.0,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "6a081673": {
+      "name": "The Edge on Cairnhill",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 20 storeys. Round glass bays in blue-green with thin white ring-shaped sunshades on every floor, between flat grey glass fields and tall plain white wall slabs. It stands on white columns above a lawn with coconut palms, trimmed hedges and a white wall with square posts.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7317/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e0e3e5",
+          "trim": "#eceff0",
+          "glass": "#6a8c92",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.5
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "ledge": {
+                "out": 1.1,
+                "high": 0.15,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 13,
+              "kind": "holes",
+              "window": {
+                "sill": 0.5,
+                "high": 2.4,
+                "wide": 2.21
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "cd986573": {
+      "name": "The Edge on Cairnhill",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 20 storeys. Round glass bays in blue-green with thin white ring-shaped sunshades on every floor, between flat grey glass fields and tall plain white wall slabs. It stands on white columns above a lawn with coconut palms, trimmed hedges and a white wall with square posts. This block stands behind the other two.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7317/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e0e3e5",
+          "trim": "#eceff0",
+          "glass": "#6a8c92",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 19,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.5
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "ledge": {
+                "out": 1.1,
+                "high": 0.15,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "70fa007b": {
+      "name": "The Edge on Cairnhill, entrance",
+      "front": "White guardhouse with a flat roof. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "ae7e8441": {
+      "name": "The Edge on Cairnhill, entrance",
+      "front": "Round flat entrance roof on slim white columns. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7319/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7321/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "157c89ee": {
+      "name": "Cairnhill Plaza",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 36 storeys, curved in plan. White bands run along the balconies of every floor with dark openings between, broken by stacks of glazed bays with pale green panes and by tall blank white end walls. Palms and dense shrubs at its foot.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info",
+        "2023-07 https://kartaview.org/details/8333817/7775/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfe2e5",
+          "trim": "#eaedef",
+          "glass": "#4a5558",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1,
+                "high": 0.9,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 29,
+              "kind": "holes",
+              "window": {
+                "wide": 2.9,
+                "high": 1.32,
+                "sill": 0.9
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.04,
+            "colour": "#dfe2e5"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30718,
+              103.83709
+            ],
+            [
+              1.30677,
+              103.83725
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#2f7a55",
+          "gates": [
+            {
+              "at": 27.1,
+              "wide": 6.5,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "2415479c": {
+      "name": "Cairnhill Plaza",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 36 storeys, curved in plan. White bands run along the balconies of every floor with dark openings between, broken by stacks of glazed bays with pale green panes and by tall blank white end walls. Palms and dense shrubs at its foot.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7337/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info",
+        "2023-07 https://kartaview.org/details/8333817/7775/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfe2e5",
+          "trim": "#eaedef",
+          "glass": "#4a5558",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1,
+                "high": 0.9,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 29,
+              "kind": "holes",
+              "window": {
+                "wide": 2.9,
+                "high": 1.32,
+                "sill": 0.9
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.3,
+            "out": 0.04,
+            "colour": "#dfe2e5"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30653,
+              103.83734
+            ],
+            [
+              1.30633,
+              103.83742
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#b9a08a",
+          "gates": [
+            {
+              "at": 6.3,
+              "wide": 6.5,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "bfa30d1b": {
+      "front": "Small guardhouse at the entrance. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/7775/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "42511444": {
+      "name": "Helios Residences",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 20 storeys. Towards Cairnhill Road tall blank white wall slabs and round white columns with thin upright grooves, several storeys high; deep white balconies turn to the side. A thick clipped hedge, white gates and a row of slim trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7341/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7339/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2/track-info"
+      ],
+      "design": [
+        {
+          "faces": "Cairnhill Road",
+          "wall": "#d7dade",
+          "trim": "#e8eaed",
+          "glass": "#5a6a70",
+          "finish": "concrete",
+          "bay": 3,
+          "ribs": {
+            "wide": 0.9,
+            "out": 0.6,
+            "colour": "#dfe2e5",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 14,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 16,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#d7dade",
+          "trim": "#e8eaed",
+          "glass": "#5a6a70",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 14,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.4,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 1.2,
+              "ledge": {
+                "out": 1.2,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 14,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1.2,
+                "high": 0.5,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.04,
+            "colour": "#d7dade"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30664,
+              103.8375
+            ],
+            [
+              1.30655,
+              103.83751
+            ],
+            [
+              1.30639,
+              103.8376
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    },
+    "a914dfc1": {
+      "name": "Helios Residences, entrance",
+      "front": "Small white entrance building with a dark lattice front. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "3b8d509e": {
+      "address": "Cairnhill Road",
+      "front": "Long curved apartment block of 20 storeys. White plaster with stacks of windows in light blue glass, small white balconies, and grey strips between. A wall of rough brown stone, clipped hedges and tall trees in front, with a car-park mouth in cream plaster.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/907/track-info",
+        "2023-07 https://kartaview.org/details/8334185/10/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfe3e6",
+          "trim": "#eceff1",
+          "glass": "#5ba7c4",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 6,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.6,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 13,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.9,
+                "sill": 0.6
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 1.2,
+            "out": 0.04,
+            "colour": "#dfe3e6"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30565,
+              103.83773
+            ],
+            [
+              1.30566,
+              103.8378
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#a8937c"
+        }
+      ]
+    },
+    "cea8c753": {
+      "name": "Tan Chin Tuan Mansion",
+      "address": "42 Cairnhill Road",
+      "front": "Old white mansion of two storeys in classical style, kept in front of the tower. White columns with carved heads, balustrades, blue-tinted windows and a bay in the middle. It stands high above the road behind a white car-park wall with narrow slots and hanging purple plants, and trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "roof": "guess",
+        "sides": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/14/track-info"
+      ],
+      "height": 9.5,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e8eaea",
+          "trim": "#f2f2f0",
+          "glass": "#4f7f9b",
+          "finish": "paint",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 4.8,
+              "kind": "columns"
+            },
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.9
+        },
+        "cornice": {
+          "out": 0.6,
+          "high": 0.4
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30539,
+              103.8375
+            ],
+            [
+              1.30532,
+              103.83746
+            ]
+          ],
+          "high": 4,
+          "colour": "#dfe1e2"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30529,
+              103.83727
+            ],
+            [
+              1.30515,
+              103.8372
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#b4c0c6",
+          "gates": [
+            {
+              "at": 8,
+              "wide": 5,
+              "colour": "#9aa1a5"
+            }
+          ]
+        }
+      ]
+    },
+    "f3306674": {
+      "name": "Tan Chin Tuan Mansion, tower",
+      "address": "42 Cairnhill Road",
+      "front": "Slim apartment tower of 20 storeys behind and above the old mansion. Flat front of dark blue glass with close thin upright white lines, and a wall of rough grey stone panels at the side.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/14/track-info",
+        "2023-07 https://kartaview.org/details/8334185/18/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#8e9296",
+          "trim": "#c9ced4",
+          "glass": "#2c4a78",
+          "finish": "metal",
+          "bay": 1.6,
+          "ribs": {
+            "wide": 0.08,
+            "out": 0.15,
+            "colour": "#c9d2dc"
+          },
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 19,
+              "kind": "glass",
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "53b5d1e8": {
+      "name": "Tan Chin Tuan Mansion, service building",
+      "front": "Low grey service building behind a pale grey wall with grey louvred gates and clipped bushes. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/18/track-info",
+        "2023-07 https://kartaview.org/details/8334185/16/track-info"
+      ],
+      "height": 3.8,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "42d1c464": {
+      "name": "The Laurels",
+      "address": "Cairnhill Road",
+      "front": "Apartment block of 19 storeys. Dark grey-brown stone walls, tall strips of pale blue windows, white frames around stacks of deep balconies with thin railings and grey blinds.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/26/track-info",
+        "2023-07 https://kartaview.org/details/8334185/22/track-info",
+        "2023-07 https://kartaview.org/details/8334185/18/track-info",
+        "2023-07 https://kartaview.org/details/8334185/30/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#5f5d63",
+          "trim": "#dfe2e4",
+          "glass": "#7fa0b0",
+          "finish": "stone",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.2,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 1,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.3,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.3,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 2.22,
+                "sill": 0.3
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.04,
+            "colour": "#5f5d63"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.3051,
+              103.83722
+            ],
+            [
+              1.30483,
+              103.83718
+            ],
+            [
+              1.30471,
+              103.83721
+            ]
+          ],
+          "high": 2.8,
+          "colour": "#d9dadb"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30466,
+              103.83719
+            ],
+            [
+              1.30463,
+              103.83726
+            ]
+          ],
+          "high": 4.5,
+          "colour": "#c9ad72"
+        }
+      ]
+    },
+    "83527582": {
+      "name": "The Laurels, second block",
+      "address": "Cairnhill Road",
+      "front": "Apartment block of 19 storeys. Dark grey-brown stone walls, tall strips of pale blue windows, white frames around stacks of deep balconies with thin railings and grey blinds. This is the block further from the road.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/30/track-info",
+        "2023-07 https://kartaview.org/details/8334185/26/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#5f5d63",
+          "trim": "#dfe2e4",
+          "glass": "#7fa0b0",
+          "finish": "stone",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.2,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 1,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.3,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.3,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 3.2,
+                "high": 2.22,
+                "sill": 0.3
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.04,
+            "colour": "#5f5d63"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "605854f6": {
+      "name": "The Laurels, entrance",
+      "front": "Entrance of dark grey stone blocks in steps, with a bridge-like roof over the drive. A tall curved wall of golden stone slabs that ends in a ragged lower edge stands on each side. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/26/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#57555c"
+      }
+    },
+    "5cb7408b": {
+      "name": "Urban Resort Condominium",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 19 storeys with a strong white grid of slim frames in front of the whole building. The lowest storeys are a hall two floors high behind the frames, then tall panes with pale curtains, then balconies with glass fronts. Side balconies with grey slats. Blue sheets over building work lay in front in 2023.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/33/track-info",
+        "2023-07 https://kartaview.org/details/8334185/44/track-info",
+        "2023-07 https://kartaview.org/details/8334185/30/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d3d6d8",
+          "trim": "#eef0f1",
+          "glass": "#7f9a9c",
+          "finish": "metal",
+          "bay": 3.6,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.9,
+            "colour": "#eef0f1"
+          },
+          "floors": [
+            {
+              "height": 7.5,
+              "kind": "columns"
+            },
+            {
+              "height": 7,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.3,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.1,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 0.9
+            },
+            {
+              "height": 3.3,
+              "times": 14,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "c8493b94": {
+      "name": "Urban Resort Condominium, second block",
+      "address": "Cairnhill Road",
+      "front": "Second block of 17 storeys, seen between the others: pale grey walls and blue-green glass with a grid of white slabs.",
+      "known": {
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/30/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b9bfc3",
+          "trim": "#e6e9ea",
+          "glass": "#6d8d96",
+          "finish": "metal",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.9,
+                "high": 2.2,
+                "sill": 0
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 3.4,
+              "times": 14,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.04,
+            "colour": "#b9bfc3"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "28ead830": {
+      "name": "Urban Resort Condominium, terrace",
+      "front": "A narrow planted terrace in front of the tower, about as high as a person, with a low white wall, shrubs and small trees. Nothing taller stands here. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/33/track-info",
+        "2023-07 https://kartaview.org/details/8334185/44/track-info"
+      ],
+      "height": 1.6,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30392,
+              103.8378
+            ],
+            [
+              1.30426,
+              103.8375
+            ]
+          ],
+          "high": 1.3,
+          "colour": "#dcdcda"
+        }
+      ]
+    },
+    "9b0a9abd": {
+      "address": "Cairnhill Road",
+      "front": "Apartment block of 16 storeys, almost hidden by a small wood of tall trees, palms and bamboo. Grey glass and pale slabs can be made out.",
+      "known": {
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/48/track-info",
+        "2023-07 https://kartaview.org/details/8334185/52/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b8bcbe",
+          "trim": "#d6d9da",
+          "glass": "#687a80",
+          "finish": "metal",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3,
+                "high": 2.2,
+                "sill": 0
+              },
+              "deep": 0.8
+            },
+            {
+              "height": 3.4,
+              "times": 13,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.04,
+            "colour": "#b8bcbe"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30391,
+              103.83773
+            ],
+            [
+              1.30379,
+              103.83781
+            ],
+            [
+              1.3037,
+              103.83784
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#a6a5a2"
+        }
+      ]
+    },
+    "c6c9baaa": {
+      "name": "Fraser Residence Orchard",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 20 storeys in cream plaster. Stacks of round bays with curved cream bands and brown windows, flat walls with plain windows between. A garden with a pool in front, behind a fence of thin grey bars between broad taupe pillars.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/311/track-info",
+        "2023-07 https://kartaview.org/details/8333817/2596/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7343/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e0d3b8",
+          "trim": "#ebe1cc",
+          "glass": "#5b4f48",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.25,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.25,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 1.0,
+            "out": 0.04,
+            "colour": "#e0d3b8"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30539,
+              103.83696
+            ],
+            [
+              1.30551,
+              103.8371
+            ],
+            [
+              1.30569,
+              103.83721
+            ]
+          ],
+          "high": 2.1,
+          "colour": "#9a8a82"
+        }
+      ]
+    },
+    "a6232807": {
+      "name": "Fraser Residence, pool",
+      "front": "Swimming pool in the garden, seen through the fence. It is not a building; the build had guessed a tower of 71 metres.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/311/track-info"
+      ],
+      "hide": true
+    },
+    "2f451afa": {
+      "name": "Fraser Residence, garden",
+      "front": "Garden shelter beside the tower. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/311/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "9bb35510": {
+      "front": "Garden shelter behind the brick-pillar fence. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/7775/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "25ba5c6f": {
+      "name": "Richmond Park",
+      "address": "Cairnhill Road",
+      "front": "Apartment tower of 27 storeys. One face is terracotta orange, the others mauve-grey and cream, with stacks of small white slanted balconies at the edges and dark recesses between. A tall smooth brown wall with small lattice openings runs along the road, with lawn and trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/8475/track-info",
+        "2023-07 https://kartaview.org/details/8333817/2596/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b06a4c",
+          "trim": "#e6e4e2",
+          "glass": "#3a3a40",
+          "finish": "paint",
+          "bay": 5,
+          "sections": [
+            {
+              "wide": "1/4",
+              "wall": "#857b80"
+            },
+            {},
+            {
+              "wide": "1/4",
+              "wall": "#857b80"
+            }
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.4,
+                "high": 2,
+                "sill": 0
+              },
+              "deep": 0.8,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.8,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.8,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 19,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.32,
+                "sill": 0.8
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 2.6,
+            "out": 0.04,
+            "colour": "#b06a4c"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30464,
+              103.83664
+            ],
+            [
+              1.30474,
+              103.83669
+            ],
+            [
+              1.30483,
+              103.83674
+            ],
+            [
+              1.30488,
+              103.83676
+            ],
+            [
+              1.30498,
+              103.83681
+            ]
+          ],
+          "high": 2.3,
+          "colour": "#77685c",
+          "gates": [
+            {
+              "at": 3.1,
+              "wide": 6.5,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "bb69e98c": {
+      "name": "COMO Metropolitan Singapore",
+      "address": "30 Bideford Road",
+      "front": "Hotel of 26 storeys, new in 2023. The whole tower is wrapped in thin red-brown metal slats that run round it on every floor, with dark glass and planters behind. A band of sea-green curved glass and pale stone columns at the foot, dark canopies over the drive.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4946/track-info",
+        "2023-07 https://kartaview.org/details/8334185/26/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#6e3f31",
+          "trim": "#9a5a42",
+          "glass": "#2f3e48",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 4,
+              "kind": "glass",
+              "glass": "#6fa79c"
+            },
+            {
+              "height": 3.4,
+              "times": 24,
+              "kind": "louvres"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "da55a4bb": {
+      "name": "Cairnhill Nine and Ascott Orchard, base",
+      "address": "11 Cairnhill Road",
+      "front": "Base of the residences and the serviced apartments, about six storeys. The wall to Cairnhill Road is hung with thick climbing plants from top to bottom, held between slim white posts. A broad band of beige metal zigzags along the front like a folded ribbon, over dark glass and white columns. Close upright brown slats at the corners. Lawn and a row of slim trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/33/track-info",
+        "2023-07 https://kartaview.org/details/8334185/44/track-info",
+        "2023-07 https://kartaview.org/details/8334185/46/track-info",
+        "2023-07 https://kartaview.org/details/8334185/26/track-info"
+      ],
+      "design": [
+        {
+          "faces": "Cairnhill Road",
+          "wall": "#46582f",
+          "trim": "#b8ab98",
+          "glass": "#33383a",
+          "finish": "concrete",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns",
+              "canopy": 2.5
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ]
+    },
+    "aa73a55c": {
+      "name": "Ascott Orchard Singapore",
+      "address": "11 Cairnhill Road",
+      "front": "Serviced apartments of 20 storeys on top of the planted base. Only its foot shows in the photos: pale walls and rows of warm wooden slats.",
+      "known": {
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/33/track-info",
+        "2016 https://www.capitaland.com/en/development/our-portfolio/residential/cairnhill-nine.html"
+      ],
+      "design": [
+        {
+          "wall": "#d2cfca",
+          "trim": "#b58a5e",
+          "glass": "#6b8290",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.18
+            },
+            {
+              "height": 3.45,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 2.2,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.04,
+            "colour": "#d2cfca"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "542ddb2e": {
+      "name": "The Heeren",
+      "address": "260 Orchard Road",
+      "front": "Shopping centre with offices. Towards Cairnhill Road a long curved wall of pale speckled granite with grey bands and a few slim upright lights, over a row of tall square openings between granite piers. At the south end a front of tall blue glass, and before it a low restaurant with red blinds, white panels and a dark flat roof. Open car-park decks above.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/62/track-info",
+        "2023-07 https://kartaview.org/details/8334185/64/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4367/track-info"
+      ],
+      "design": [
+        {
+          "faces": "Cairnhill Road",
+          "wall": "#cbccca",
+          "trim": "#8f9290",
+          "glass": "#4d7186",
+          "finish": "stone",
+          "bay": 6,
+          "sections": [
+            {
+              "wide": "1/3",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "shops",
+                  "wall": "#e0dfdb",
+                  "trim": "#a83a35",
+                  "canopy": 1.5
+                },
+                {
+                  "height": 3.4,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    3,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 7,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 1,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 5,
+                    "high": 2.2,
+                    "sill": 0.9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#cbccca",
+          "trim": "#8f9290",
+          "glass": "#4d7186",
+          "finish": "stone",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 2
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "f97e4b6a": {
+      "name": "Design Orchard",
+      "address": "250 Orchard Road",
+      "front": "Shop and showroom for local design, opened in 2019, with terraces of planting that step up on its roof. Towards Cairnhill Road one slanting wall of raw grey concrete, pierced by many round holes of different sizes in upright rows. Glass railings, trees and an orange parasol on the roof terraces. Clipped hedges and rain trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/64/track-info",
+        "2023-07 https://kartaview.org/details/8334185/66/track-info",
+        "2023-07 https://kartaview.org/details/8334185/62/track-info"
+      ],
+      "look": {
+        "green": true
+      },
+      "design": [
+        {
+          "faces": "Cairnhill Road",
+          "wall": "#8f8c86",
+          "trim": "#a3a09a",
+          "glass": "#3f4a50",
+          "finish": "concrete",
+          "bay": 1.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "times": 3,
+              "kind": "openings",
+              "window": {
+                "wide": 0.6,
+                "high": 0.6,
+                "sill": 1.5
+              },
+              "deep": 0.4,
+              "arch": true
+            }
+          ]
+        },
+        {
+          "wall": "#a09d97",
+          "trim": "#b5b2ac",
+          "glass": "#5d747b",
+          "finish": "concrete",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "shops",
+              "canopy": 2
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8813c3ed": {
+      "name": "Chatsworth International School",
+      "front": "Old white house of the school on a grassy slope above the road, two storeys, with shutters in rows and a low hipped roof of red-brown tiles with a wide eave.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/64/track-info",
+        "2023-07 https://kartaview.org/details/8334185/62/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#8f5240",
+      "design": [
+        {
+          "wall": "#e3e2dc",
+          "trim": "#eeede8",
+          "glass": "#4c585c",
+          "finish": "paint",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30311,
+              103.83785
+            ],
+            [
+              1.30303,
+              103.83786
+            ],
+            [
+              1.30283,
+              103.83788
+            ],
+            [
+              1.30265,
+              103.83788
+            ]
+          ],
+          "high": 2.8,
+          "colour": "#8a7d6c",
+          "gates": [
+            {
+              "at": 0,
+              "wide": 3.7
+            }
+          ]
+        }
+      ]
+    },
+    "0697a8e4": {
+      "name": "Chatsworth International School",
+      "front": "Old white house of the school on a grassy slope above the road, two storeys, with shutters in rows and a low hipped roof of red-brown tiles with a wide eave.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/64/track-info",
+        "2023-07 https://kartaview.org/details/8334185/62/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#8f5240",
+      "design": [
+        {
+          "wall": "#e3e2dc",
+          "trim": "#eeede8",
+          "glass": "#4c585c",
+          "finish": "paint",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "6ad08d49": {
+      "name": "Chatsworth International School, walkway",
+      "front": "Covered ramp with light blue railings and a dark blue roof on the slope. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/56/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "ce618583": {
+      "name": "Chatsworth International School",
+      "front": "School building of about three storeys behind the terrace houses, cream walls with green windows and red-brown tiled hipped roofs.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/56/track-info",
+        "2023-07 https://kartaview.org/details/8334185/60/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "roofShape": "hipped",
+      "roofColour": "#8f5240",
+      "design": [
+        {
+          "wall": "#dcd3c0",
+          "trim": "#e8e2d4",
+          "glass": "#5f8f86",
+          "finish": "paint",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

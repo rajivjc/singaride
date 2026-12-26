@@ -1,0 +1,5505 @@
+{
+  "street": "Tanglin Road",
+  "notes": [
+    "A green road all the way. From Alexandra Road to the Napier Road junction it has two or three lanes through garden houses, small apartment blocks and embassies, under rain trees; after the junction it is a one-way shopping street towards Orchard Road.",
+    "Kerbs are black and white from Jervois Road to Tanglin Hill, at Grange Road and at most junctions, plain grey elsewhere.",
+    "A clipped hedge of about 0.7 metres stands between pavement and lawn in front of the petrol station and on the slope towards Jervois Road; green iron railings stand by the open drain at the corner of Jervois Road.",
+    "The bank on the west side, from Tanglin Hill to the Napier Road junction, is grass 2 to 4 metres high with a stone drain at its foot, steps with green railings, bus stops with grey roofs and big trees.",
+    "In front of the houses on the east side lie planted beds with orange flowers, frangipani trees, and blue and green bins on the pavement by the gates. Zigzag yellow lines at the kerb near the consular hall.",
+    "From Tanglin Mall to Orchard Road the pavement is grey stone slabs in several shades, with silver lamp posts with banners, slim cone-shaped trees in square clipped hedges in front of Tudor Court, and wide beds with dark red and green hedges near the hotels.",
+    "The site of Tanglin Shopping Centre is fenced off: a white fence about 3 metres high ran along the pavement in 2023, and the building has been gone since the end of 2024.",
+    "Photos are from April 2023 (west of Bishopsgate) and July 2023 (east of it)."
+  ],
+  "buildings": {
+    "28559684": {
+      "name": "Grace Assembly of God (Tanglin)",
+      "address": "355 Tanglin Road",
+      "front": "Church hall like a huge folded shell. The long side to the road is one tall curved wall that leans outwards, covered with silver-grey metal shingles, without windows, over a dark open ground floor with a glass front. A taller smooth pale fin stands at its north end, beside a slim steel frame with a cross. The north side is grey plaster with a bay of blue-grey glass and tall narrow blocks. A low glass fence, lawn and slim trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8102/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8106/track-info",
+        "2023-04 https://kartaview.org/details/8335913/5372/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8110/track-info"
+      ],
+      "height": 22,
+      "design": [
+        {
+          "faces": [
+            "west",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#a9adb0",
+          "trim": "#c4c6c7",
+          "glass": "#3f4a4e",
+          "finish": "metal",
+          "bay": 1.5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 17,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#c3c3c0",
+          "trim": "#d6d6d3",
+          "glass": "#6f8792",
+          "finish": "concrete",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 4.25,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 3,
+                "sill": 0.4
+              },
+              "panes": [
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "81846f6f": {
+      "front": "Small building in the garden behind the church, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/5372/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "d86b6458": {
+      "name": "Petrol station",
+      "front": "Petrol station. A flat white roof with a red band round its edge, about five metres up, on white posts, over red and white pumps. Behind the pumps a low shop with a yellow and blue band, wide glass and cream ribbed walls. A lawn strip and a black and white kerb at the road.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/5368/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8106/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8110/track-info"
+      ],
+      "height": 5.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#c8242c"
+      }
+    },
+    "838164f0": {
+      "front": "Low white car-wash building beside the petrol station. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8110/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#e2e2de"
+      }
+    },
+    "66432e3a": {
+      "name": "Jervois Meadows",
+      "front": "Five-storey white apartment block on a rise behind the petrol station. Small square windows with dark blue-green glass, balconies in the corners, and a hipped roof of red-orange tiles.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8110/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8106/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info"
+      ],
+      "height": 18.5,
+      "floors": 5,
+      "roofShape": "hipped",
+      "roofColour": "#b4573c",
+      "design": [
+        {
+          "wall": "#e6e6e3",
+          "trim": "#efefed",
+          "glass": "#46626a",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.7,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.7,
+                "high": 1.5,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "45058e9d": {
+      "address": "Tanglin Road",
+      "front": "Large white house of two storeys on top of the green slope, behind a white garden wall. Broad windows, terraces, and a low hipped roof of dark brown tiles with a wide eave. Trees on the slope hide most of it. The build had guessed 18.5 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8047/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "5dba703c": {
+      "address": "Tanglin Road",
+      "front": "Large white house of two storeys on top of the green slope, behind a white garden wall. Broad windows, terraces, and a low hipped roof of dark brown tiles with a wide eave. Trees on the slope hide most of it. The build had guessed 18.5 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8047/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "25866b71": {
+      "address": "Tanglin Road",
+      "front": "Large white house of two storeys on top of the green slope, behind a white garden wall. Broad windows, terraces, and a low hipped roof of dark brown tiles with a wide eave. Trees on the slope hide most of it. The build had guessed 18.5 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8047/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "7ebaf7ba": {
+      "address": "Tanglin Road",
+      "front": "Large white house of two storeys on top of the green slope, behind a white garden wall. Broad windows, terraces, and a low hipped roof of dark brown tiles with a wide eave. Trees on the slope hide most of it. The build had guessed 18.5 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8047/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4a5a0065": {
+      "address": "Tanglin Road",
+      "front": "White house of three storeys at the corner of Jervois Road. White walls with broad windows, a balcony on the first floor, a rounded car porch on the south side, and a flat hipped roof of dark brown tiles with a wide white eave. A white garden wall with dark slats on top and a brown gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8045/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8047/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.6666666666666665,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.29651,
+              103.81674
+            ],
+            [
+              1.29668,
+              103.81687
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#e3e3e0"
+        }
+      ]
+    },
+    "c7f83a2f": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 18.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "a2e7811b": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 18.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "9a611547": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 18.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "8ec8a2e3": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 18.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "29983beb": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 18.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8112/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8116/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "1601fbc8": {
+      "name": "High Commission of Malaysia",
+      "address": "301 Jervois Road",
+      "front": "High commission building in a large garden, only partly seen through the gate: white walls and roofs of red tiles behind big trees and a lawn.",
+      "known": {
+        "colours": "photo",
+        "roof": "photo",
+        "front": "guess",
+        "storeys": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8036/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8033/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "roofShape": "hipped",
+      "roofColour": "#a8503f",
+      "design": [
+        {
+          "wall": "#e4e4e0",
+          "trim": "#eeeeeb",
+          "glass": "#4b5658",
+          "finish": "paint",
+          "bay": 3.5,
+          "floors": [
+            {
+              "height": 3.67,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.29727,
+              103.81694
+            ],
+            [
+              1.2974,
+              103.81695
+            ],
+            [
+              1.29757,
+              103.81697
+            ],
+            [
+              1.29775,
+              103.81698
+            ],
+            [
+              1.29793,
+              103.81699
+            ],
+            [
+              1.29812,
+              103.817
+            ],
+            [
+              1.29828,
+              103.81702
+            ],
+            [
+              1.29845,
+              103.81704
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#c6cbd0",
+          "gates": [
+            {
+              "at": 110.9,
+              "wide": 6.5,
+              "leaf": "open"
+            }
+          ]
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.29716,
+              103.81691
+            ],
+            [
+              1.29709,
+              103.81683
+            ],
+            [
+              1.29693,
+              103.81675
+            ]
+          ],
+          "high": 2.6,
+          "colour": "#c6cbd0",
+          "gates": [
+            {
+              "at": 0,
+              "wide": 1.2
+            },
+            {
+              "at": 2.5,
+              "wide": 7.3,
+              "leaf": "open"
+            },
+            {
+              "at": 12.0,
+              "wide": 6.5,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "7f974a8c": {
+      "name": "High Commission of Malaysia, guardhouse",
+      "front": "Small white guardhouse with a pointed roof of red tiles, in the middle of the drive between tall black gates with golden tips. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8036/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#e6e6e2"
+      }
+    },
+    "425f2ec4": {
+      "address": "Tanglin Road",
+      "front": "Small white house of one storey behind the high commission fence, with a hipped roof of red tiles that turns up a little at the eaves.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8025/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8021/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#b5564c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "531f537f": {
+      "address": "Tanglin Road",
+      "front": "Small white house of one storey behind the high commission fence, with a hipped roof of red tiles that turns up a little at the eaves.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8025/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8021/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#b5564c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "455f67ff": {
+      "address": "Tanglin Road",
+      "front": "White house with stepped hipped roofs of red tiles, mostly hidden by thick bushes. The part to the road is low. The build had guessed 15 metres.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8021/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8025/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#b5564c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "b05ae36a": {
+      "front": "White house behind a dense green wall of bushes, climbers and old trees; nothing of it shows from the road.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8017/track-info"
+      ],
+      "height": 7,
+      "floors": 2,
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.29879,
+              103.81713
+            ],
+            [
+              1.29897,
+              103.81718
+            ],
+            [
+              1.29916,
+              103.81724
+            ]
+          ],
+          "high": 2.8,
+          "gates": [
+            {
+              "at": 41.5,
+              "wide": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    "f2e25c53": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 15 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8005/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8001/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.29976,
+              103.81744
+            ],
+            [
+              1.29997,
+              103.81751
+            ],
+            [
+              1.30019,
+              103.81759
+            ],
+            [
+              1.30042,
+              103.81768
+            ],
+            [
+              1.30063,
+              103.81779
+            ]
+          ],
+          "high": 2.4,
+          "gates": [
+            {
+              "at": 27.4,
+              "wide": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    "37cd8cc9": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 11.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8001/track-info",
+        "2023-04 https://kartaview.org/details/8335913/7999/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "6800a91b": {
+      "front": "Low garden building behind the trees, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8011/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "1a718606": {
+      "address": "Tanglin Road",
+      "front": "Small white house of one storey beside the drive, with a low grey roof. A tall gate of thin grey bars between red brick posts, a dark red clipped hedge in front of a green one.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7999/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "roofShape": "gabled",
+      "roofColour": "#6b6660",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30062,
+              103.81781
+            ],
+            [
+              1.30078,
+              103.8179
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#6a3b42",
+          "gates": [
+            {
+              "at": 4.2,
+              "wide": 8.2,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "ada2e0ab": {
+      "name": "Phoenix Park, Block J",
+      "front": "Small white house of one storey on a lawn, with a red-orange roof edge and dark openings. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8034/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#e6e3dd"
+      }
+    },
+    "b8db8598": {
+      "front": "White building with a lean-to roof in the trees; only a corner shows. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8034/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8023/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#dedcd6"
+      }
+    },
+    "be018ac6": {
+      "front": "White apartment block of four storeys on a low rise. Stacks of small rounded white balconies with black iron railings stand in front of dark windows with arched tops, with wide open terraces between them and small square windows in plain white strips. A flat overhanging roof slab, with a little red tile behind it. A clipped dark hedge above a white garden wall with vase-shaped balusters, then a grassy bank with shrubs and tall trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8015/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8011/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#efefee",
+          "glass": "#2f3436",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 4,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.2,
+                "high": 2.4,
+                "sill": 0
+              },
+              "arch": true,
+              "deep": 0.6,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#e9e9e7"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.29903,
+              103.817
+            ],
+            [
+              1.29922,
+              103.81706
+            ],
+            [
+              1.29941,
+              103.81712
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#ebecec"
+        }
+      ]
+    },
+    "db8edf8c": {
+      "front": "White apartment block of four storeys on a low rise. Stacks of small rounded white balconies with black iron railings stand in front of dark windows with arched tops, with wide open terraces between them and small square windows in plain white strips. A flat overhanging roof slab, with a little red tile behind it. A clipped dark hedge above a white garden wall with vase-shaped balusters, then a grassy bank with shrubs and tall trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8011/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8009/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8007/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#efefee",
+          "glass": "#2f3436",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 4,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.2,
+                "high": 2.4,
+                "sill": 0
+              },
+              "arch": true,
+              "deep": 0.6,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#e9e9e7"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.29941,
+              103.81712
+            ],
+            [
+              1.29962,
+              103.81719
+            ],
+            [
+              1.29982,
+              103.81726
+            ],
+            [
+              1.30003,
+              103.81734
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#ebecec"
+        }
+      ]
+    },
+    "add94c4a": {
+      "front": "White apartment block of four storeys on a low rise. Stacks of small rounded white balconies with black iron railings stand in front of dark windows with arched tops, with wide open terraces between them and small square windows in plain white strips. A flat overhanging roof slab, with a little red tile behind it. A clipped dark hedge above a white garden wall with vase-shaped balusters, then a grassy bank with shrubs and tall trees. Its end wall to the north is blank, with a few tiny windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "edge": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8005/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8003/track-info",
+        "2023-04 https://kartaview.org/details/8335913/8007/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e6e8e8",
+          "trim": "#efefee",
+          "glass": "#2f3436",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 4,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.2,
+                "high": 2.4,
+                "sill": 0
+              },
+              "arch": true,
+              "deep": 0.6,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "top": {
+        "cornice": {
+          "out": 1,
+          "high": 0.35,
+          "colour": "#e9e9e7"
+        }
+      },
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30003,
+              103.81733
+            ],
+            [
+              1.30025,
+              103.81741
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#ebecec"
+        }
+      ]
+    },
+    "1be8266d": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 15 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8003/track-info"
+      ],
+      "height": 6,
+      "floors": 2
+    },
+    "ef6e0104": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 15 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8003/track-info"
+      ],
+      "height": 6,
+      "floors": 2
+    },
+    "177401ff": {
+      "name": "Tanglin Hill, garden",
+      "front": "A round shape like a garden pool beside the brick apartments. Nothing tall stands here in the photo; the build had guessed 15 metres. That it is a pool is a guess from its outline.",
+      "known": {
+        "front": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/8003/track-info"
+      ],
+      "hide": true
+    },
+    "51bf90cb": {
+      "name": "Tanglin Hill apartments",
+      "address": "Tanglin Hill",
+      "front": "Apartment block of four storeys and a roof floor in dark red brick, with white bays and white window frames in pairs, and a roof of orange-red tiles in short steep pieces. The ground floor is white. A low cream garden wall with palms and thick shrubs in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "edge": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7999/track-info",
+        "2023-04 https://kartaview.org/details/8335913/7997/track-info",
+        "2023-04 https://kartaview.org/details/8335913/7993/track-info"
+      ],
+      "height": 16,
+      "floors": 5,
+      "roofShape": "hipped",
+      "roofColour": "#b85a40",
+      "design": [
+        {
+          "wall": "#94503f",
+          "trim": "#e9e8e4",
+          "glass": "#4a6a70",
+          "finish": "brick",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "holes",
+              "wall": "#e6e4de",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ]
+            },
+            {
+              "height": 3.2,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.2
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30071,
+              103.81763
+            ],
+            [
+              1.30091,
+              103.81775
+            ],
+            [
+              1.30107,
+              103.81787
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#dcdacf"
+        }
+      ]
+    },
+    "e8b9c453": {
+      "front": "Long stepped apartment block of four or five storeys in pale grey concrete, with grey balcony walls, dark windows and air-conditioners. Trees, a green fence and tennis courts lie between it and the road.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7995/track-info",
+        "2023-04 https://kartaview.org/details/8335913/7993/track-info",
+        "2023-04 https://kartaview.org/details/8335913/7991/track-info"
+      ],
+      "height": 16,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cfd1cf",
+          "trim": "#dadbd9",
+          "glass": "#434a4c",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.2,
+              "times": 5,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0
+              },
+              "deep": 0.8,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.8,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "5af891ae": {
+      "front": "Low building beside the tennis courts. The photo shows only the green fences of the courts here, so its look is a guess. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7991/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#d8d8d2"
+      }
+    },
+    "18f4cc1e": {
+      "address": "Tanglin Road",
+      "front": "White modern house of three storeys, stepped back, with long balconies of glass and planters, grey louvres and hipped roofs of dark grey tiles. A wide black gate of upright bars closes the drive; on the south side a green fence and a hedge stand on a grassy bank under tall trees.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7991/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "roofShape": "hipped",
+      "roofColour": "#55555a",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#6d8a8c",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.8333333333333335,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.1,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30105,
+              103.81818
+            ],
+            [
+              1.30118,
+              103.81834
+            ]
+          ],
+          "high": 2.2
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30138,
+              103.81865
+            ],
+            [
+              1.30146,
+              103.81879
+            ]
+          ],
+          "high": 2.5
+        }
+      ]
+    },
+    "cd4cbd83": {
+      "front": "White guardhouse with a hipped roof of dark grey tiles and a window, beside the black gate. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-04 https://kartaview.org/details/8335913/7991/track-info"
+      ],
+      "height": 3.6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#e6e6e3"
+      }
+    },
+    "87c92d19": {
+      "address": "Tanglin Road",
+      "front": "Modern house of two storeys behind a high smooth white wall. White walls, a long band of dark brown shutters and glass upstairs, and a low hipped roof of dark brown tiles with a wide eave.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6835/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#5d4238",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.4,
+                "high": 2,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30158,
+              103.81903
+            ],
+            [
+              1.30165,
+              103.81914
+            ]
+          ],
+          "high": 3,
+          "colour": "#e4e4e2"
+        }
+      ]
+    },
+    "bc1f8785": {
+      "address": "Tanglin Road",
+      "front": "House of two storeys in cream plaster with white square windows and a balcony, below a hipped roof of orange tiles with a small gable. A garden wall of rough grey-brown stone blocks with panels of red-brown wooden slats.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6837/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6835/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#b8683f",
+      "design": [
+        {
+          "wall": "#e6dfcd",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30167,
+              103.81917
+            ],
+            [
+              1.30176,
+              103.8193
+            ]
+          ],
+          "high": 2,
+          "colour": "#93877a"
+        }
+      ]
+    },
+    "6877b93d": {
+      "address": "Tanglin Road",
+      "front": "House of two storeys behind an old red brick wall with a high hedge on it, palms and trees; only pale walls and a bit of roof show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "roof": "guess",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6838/track-info",
+        "2023-07 https://kartaview.org/details/8333913/5720/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#7a5a4c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30177,
+              103.81934
+            ],
+            [
+              1.30189,
+              103.81949
+            ]
+          ],
+          "high": 2.2,
+          "colour": "#8a4a3f"
+        }
+      ]
+    },
+    "c8a5c4fe": {
+      "front": "A shape with round ends in the garden, like a pool. Nothing stands above the wall here. That it is a pool is a guess from its outline; the build had guessed 8 metres.",
+      "known": {
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6838/track-info",
+        "2023-07 https://kartaview.org/details/8333913/5720/track-info"
+      ],
+      "hide": true
+    },
+    "989bf385": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 8 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6835/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6837/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "1aaf45f5": {
+      "address": "Tanglin Road",
+      "front": "House of two storeys with low roofs of grey-brown tiles, almost hidden by a thick hedge and a row of slim feather palms along the pavement.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5741/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6842/track-info"
+      ],
+      "height": 7.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#6f625a",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30211,
+              103.8197
+            ],
+            [
+              1.30223,
+              103.81982
+            ]
+          ],
+          "high": 2.6,
+          "gates": [
+            {
+              "at": 0,
+              "wide": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    "51fdb3a6": {
+      "address": "Tanglin Road",
+      "front": "House of two storeys with low roofs of grey-brown tiles, almost hidden by a thick hedge and a row of slim feather palms along the pavement.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/5741/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6842/track-info"
+      ],
+      "height": 7.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#6f625a",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30223,
+              103.81982
+            ],
+            [
+              1.30232,
+              103.81992
+            ]
+          ],
+          "high": 2.6
+        }
+      ]
+    },
+    "94a0c8a4": {
+      "address": "Tanglin Road",
+      "front": "White house of two storeys with an old-fashioned steep roof of red tiles that comes down low, and white windows with small panes. A white gate of iron bars between white posts, and a hedge of broad-leaved plants.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6844/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#9c4a3e",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30233,
+              103.81994
+            ],
+            [
+              1.30243,
+              103.8201
+            ]
+          ],
+          "high": 1.4
+        }
+      ]
+    },
+    "73b3d56c": {
+      "front": "House behind a dense strip of tall trees and climbers; only shade and leaves show behind the bus stop. Two storeys is a guess.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6846/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6844/track-info"
+      ],
+      "height": 7.5,
+      "floors": 2,
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30245,
+              103.82014
+            ],
+            [
+              1.30254,
+              103.82035
+            ]
+          ],
+          "high": 2.8
+        }
+      ]
+    },
+    "9f461fb7": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 8 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6846/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6844/track-info"
+      ],
+      "height": 7.5,
+      "floors": 2
+    },
+    "e8902c80": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 8 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6846/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6844/track-info"
+      ],
+      "height": 7.5,
+      "floors": 2
+    },
+    "0ba69d0c": {
+      "front": "Small building beside the entrance of the apartments, hidden by palms. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6846/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6848/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "d47ef153": {
+      "front": "Small apartment house of three storeys in cream plaster. White windows with panes, in groups of two and three, some under little red-tiled hoods of their own, a loggia at the north end, and low hipped roofs of red-brown tiles with dark eaves. A gate of grey iron bars, palms and banana plants in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "ground": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6848/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6846/track-info"
+      ],
+      "height": 11.5,
+      "floors": 3,
+      "roofShape": "hipped",
+      "roofColour": "#8d4f40",
+      "design": [
+        {
+          "wall": "#e8dfcb",
+          "trim": "#efeae0",
+          "glass": "#5a7a72",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 3.83,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "ledge": {
+                "out": 0.5,
+                "high": 0.2,
+                "colour": "#9a5545",
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30268,
+              103.82059
+            ],
+            [
+              1.30266,
+              103.82054
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#8d9092"
+        }
+      ]
+    },
+    "5dc8ebfa": {
+      "address": "Tanglin Road",
+      "front": "White house of two storeys with a wide hipped roof of bright orange tiles. Windows with white grilles, a rounded corner with a large curved window, and a balcony. A long wall of red brick with a red gate, stone lions and lamps on the gate posts.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6848/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#c06a42",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "102b57c6": {
+      "address": "Tanglin Road",
+      "front": "Unusual white house: a quarter-round white block with small square windows and a sloping roof covered with solar panels, beside a flat dark carport roof on posts. A low gate of grey bars between posts of stacked grey stone.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6851/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6853/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "skillion",
+      "roofColour": "#4a5057",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.8,
+                "high": 0.8,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30274,
+              103.82078
+            ],
+            [
+              1.30284,
+              103.82099
+            ]
+          ],
+          "high": 2,
+          "colour": "#8f4337"
+        },
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30286,
+              103.82104
+            ],
+            [
+              1.30288,
+              103.82106
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#9a9c9c"
+        }
+      ]
+    },
+    "5c222ae7": {
+      "address": "Tanglin Road",
+      "front": "Low house with roofs of red-brown tiles in a garden full of frangipani; a thick hedge of orange heliconias hides the rest. A gate of grey boards between cream posts.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6855/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6853/track-info"
+      ],
+      "height": 6.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a4583f",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 3.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30296,
+              103.82123
+            ],
+            [
+              1.30294,
+              103.8212
+            ]
+          ],
+          "high": 1.9
+        }
+      ]
+    },
+    "c903e872": {
+      "address": "Tanglin Road",
+      "front": "White house of two storeys with dark windows and a balcony, below a hipped roof of red-brown tiles. A garden wall of rough yellow-grey stone blocks, a dark gate and frangipani trees. The build had guessed a tower of 64 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6855/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#9a5a44",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30308,
+              103.82143
+            ],
+            [
+              1.30316,
+              103.82157
+            ]
+          ],
+          "high": 2,
+          "colour": "#9d8b72"
+        }
+      ]
+    },
+    "1a37c289": {
+      "address": "Tanglin Road",
+      "front": "House of two storeys with a roof of red tiles, behind a wall of old grey concrete panels, frangipani and mango trees. The build had guessed a tower of 64 metres.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a4583f",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.3032,
+              103.82161
+            ],
+            [
+              1.30332,
+              103.82174
+            ]
+          ],
+          "high": 2,
+          "colour": "#b3a88f"
+        }
+      ]
+    },
+    "b53a79e1": {
+      "address": "Tanglin Road",
+      "front": "House with a low roof of red-orange tiles behind a dark stone wall and big trees. The build had guessed a tower of 64 metres.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a85a42",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#efefec",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "13068bf2": {
+      "front": "A house in a garden like a small jungle, behind a gate of red-brown wooden bars between stone posts. Only trees show; no tower stands here. The build had guessed 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30353,
+              103.82189
+            ],
+            [
+              1.30372,
+              103.82196
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#6f6c66",
+          "gates": [
+            {
+              "at": 0.2,
+              "wide": 7.2,
+              "leaf": "open"
+            },
+            {
+              "at": 8,
+              "wide": 5,
+              "colour": "#8a3f33"
+            }
+          ]
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30375,
+              103.82198
+            ],
+            [
+              1.30393,
+              103.82205
+            ]
+          ],
+          "high": 2,
+          "colour": "#c9c3b4"
+        }
+      ]
+    },
+    "b4d24d5e": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "c1c120bb": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "647b0b51": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "8360d63f": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "2f926b15": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "29d7f280": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "2e48da46": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed a tower of 64 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "aae3d39c": {
+      "front": "Small building behind the houses, not seen; no tower shows there. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "9a8a921f": {
+      "front": "Small building behind the houses, not seen; no tower shows there. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "1515d928": {
+      "front": "Small building behind the houses, not seen; no tower shows there. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "2a806c34": {
+      "front": "Small building behind the houses, not seen; no tower shows there. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "2543c188": {
+      "front": "Small building behind the houses, not seen; no tower shows there. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "e0e00381": {
+      "front": "A round shape in a garden, like a pool. No tower stands here; the build had guessed 64 metres. That it is a pool is a guess from its outline.",
+      "known": {
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "hide": true
+    },
+    "18c37812": {
+      "name": "Grange Residences",
+      "address": "Grange Road",
+      "front": "Apartment tower of 18 storeys on a planted rise. White walls with pale blue windows, stacks of white balconies with glass fronts in the corners, and long blank white strips from top to bottom. Slanting cream garden walls in two steps with plants between them, palms and tall trees.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6869/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e6e8ea",
+          "trim": "#eff0f1",
+          "glass": "#8fb0bb",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0
+              },
+              "deep": 0.7,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.4,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.4,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.62,
+                "sill": 0.4
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.04,
+            "colour": "#e6e8ea"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30412,
+              103.8222
+            ],
+            [
+              1.3043,
+              103.82231
+            ],
+            [
+              1.30444,
+              103.82242
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#d6cdbd",
+          "gates": [
+            {
+              "at": 4.8,
+              "wide": 6.6,
+              "leaf": "open"
+            },
+            {
+              "at": 13.2,
+              "wide": 14.0,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "ec78bf9d": {
+      "name": "Grange Residences",
+      "address": "Grange Road",
+      "front": "Apartment tower of 18 storeys on a planted rise. White walls with pale blue windows, stacks of white balconies with glass fronts in the corners, and long blank white strips from top to bottom. Slanting cream garden walls in two steps with plants between them, palms and tall trees.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6869/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e6e8ea",
+          "trim": "#eff0f1",
+          "glass": "#8fb0bb",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.6,
+                "high": 1.9,
+                "sill": 0
+              },
+              "deep": 0.7,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.4,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.7,
+                "high": 0.4,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.45,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 1.62,
+                "sill": 0.4
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.8,
+            "out": 0.04,
+            "colour": "#e6e8ea"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "71fccdf8": {
+      "name": "Grange Residences, garden level",
+      "front": "Low part of the residences on the slope, behind trees. The build had guessed a tower of 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6869/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#d8d1c4"
+      }
+    },
+    "06e0de87": {
+      "name": "Embassy of the People's Republic of China",
+      "address": "150 Tanglin Road",
+      "front": "Large oval building of about four storeys on a green bank, like a drum that widens a little upwards. Smooth beige-grey stone in thin level courses, with few windows: upright pairs of blue-green panes, some with dark metal grilles, and one long dark opening. A flat roof line that slants gently.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "sides": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6851/track-info"
+      ],
+      "height": 18,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a39a8b",
+          "trim": "#8c8275",
+          "finish": "stone",
+          "glass": "#2f8a86",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 4.3,
+              "times": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.6,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30304,
+              103.82089
+            ],
+            [
+              1.30315,
+              103.8211
+            ],
+            [
+              1.30326,
+              103.82128
+            ]
+          ],
+          "high": 3,
+          "colour": "#8f8272"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30345,
+              103.82152
+            ],
+            [
+              1.3036,
+              103.82166
+            ]
+          ],
+          "high": 3,
+          "colour": "#8f8272"
+        }
+      ]
+    },
+    "486e827e": {
+      "name": "Embassy of the People's Republic of China",
+      "address": "150 Tanglin Road",
+      "front": "Main building of the embassy behind the gate: a great wall of blue-green glass in a square grid, three storeys high, over a dark base, between beige-grey stone blocks.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6850/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6851/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a39a8b",
+          "trim": "#8c8275",
+          "finish": "stone",
+          "glass": "#2f9a98",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 1
+              }
+            },
+            {
+              "height": 3.67,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "905861b7": {
+      "name": "Embassy of the People's Republic of China, wing",
+      "front": "Three-cornered wing of beige-grey stone, four storeys, almost blank, with a few small blue-green windows.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6850/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#a39a8b",
+          "trim": "#8c8275",
+          "finish": "stone",
+          "glass": "#2f8a86",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 1.3,
+                "sill": 1
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30279,
+              103.82025
+            ],
+            [
+              1.30289,
+              103.82048
+            ]
+          ],
+          "high": 2.8,
+          "colour": "#8f8272"
+        },
+        {
+          "kind": "wall and railing",
+          "line": [
+            [
+              1.30298,
+              103.82073
+            ],
+            [
+              1.30304,
+              103.82089
+            ]
+          ],
+          "high": 2.8,
+          "colour": "#8f8272",
+          "gates": [
+            {
+              "at": 4.5,
+              "wide": 6.6,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "2f47e288": {
+      "name": "Embassy shelter",
+      "front": "Waiting shelter on the bank in front of the wall, open, with a steep gable roof of orange tiles on dark red posts, where people wait for the consular hall. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6857/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6859/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#b8583f"
+      }
+    },
+    "19eabb36": {
+      "name": "Embassy, side building",
+      "front": "Small building behind the embassy wall, only its foot shows. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#a39a8b"
+      }
+    },
+    "82f55acf": {
+      "front": "Small building behind the embassy gate, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6850/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "de6049d3": {
+      "name": "British High Commission, gate building",
+      "front": "Gate building of the high commission: a slanting wall of dark glass panes under a flat pale grey roof that sticks out like a wing. Black gates and cream umbrellas beside it. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#b9bcbd"
+      }
+    },
+    "235c4d34": {
+      "name": "British High Commission",
+      "address": "100 Tanglin Road",
+      "front": "Long building of three storeys in white concrete, seen across the lawn: level white bands with dark ribbon windows between them, on columns, with a flat roof. A wide lawn with big trees lies in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6868/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info"
+      ],
+      "height": 12,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dadbd8",
+          "trim": "#e6e6e3",
+          "glass": "#4a5355",
+          "finish": "concrete",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "7c54d611": {
+      "name": "British High Commission",
+      "address": "100 Tanglin Road",
+      "front": "Long building of three storeys in white concrete, seen across the lawn: level white bands with dark ribbon windows between them, on columns, with a flat roof. A wide lawn with big trees lies in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6868/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info"
+      ],
+      "height": 12,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dadbd8",
+          "trim": "#e6e6e3",
+          "glass": "#4a5355",
+          "finish": "concrete",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "e1588b2c": {
+      "name": "British High Commission",
+      "address": "100 Tanglin Road",
+      "front": "Long building of three storeys in white concrete, seen across the lawn: level white bands with dark ribbon windows between them, on columns, with a flat roof. A wide lawn with big trees lies in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6868/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info"
+      ],
+      "height": 12,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#dadbd8",
+          "trim": "#e6e6e3",
+          "glass": "#4a5355",
+          "finish": "concrete",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 1.9,
+                "sill": 1
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "011bf10d": {
+      "name": "British High Commission, side building",
+      "front": "Low white building with a long flat roof behind the gate. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6861/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6862/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#dcdddb"
+      }
+    },
+    "26e9224c": {
+      "name": "Tanglin Post Office building",
+      "address": "56 Tanglin Road",
+      "front": "Post office and shops, an unusual white building of about three storeys. A big rounded white wall block with a zigzag of open black and white fire stairs beside it, and to the west a low part with two long dark open floors between white bands under a wide flat roof. Glass, parasols and a covered walkway at the foot. Clipped hedges and planted beds in rows in front.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/3198/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6877/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6882/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e8e8e6",
+          "trim": "#f0f0ee",
+          "glass": "#33383b",
+          "finish": "paint",
+          "bay": 4,
+          "sections": [
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "shops",
+                  "canopy": 2.5
+                },
+                {
+                  "height": 3.7,
+                  "times": 2,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.2,
+                    "sill": 1.1
+                  },
+                  "deep": 0.8
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "shops",
+                  "canopy": 2.5
+                },
+                {
+                  "height": 7.4,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "bb0435ec": {
+      "front": "White apartment block on the slope, stepped, with white balconies and grey-blue shadows between tall plain white walls. A small wood hides all but the top.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6882/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6885/track-info"
+      ],
+      "height": 15,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#e2e5e6",
+          "trim": "#eceeee",
+          "glass": "#59666c",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 3.75,
+              "times": 4,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.8,
+                "high": 2,
+                "sill": 0
+              },
+              "deep": 0.8
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "5de2e571": {
+      "front": "Small building at the foot of the flats, not seen through the trees. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6882/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "daadd951": {
+      "front": "Small building at the foot of the flats, not seen through the trees. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6882/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "e4739d76": {
+      "name": "Embassy of the Union of Myanmar",
+      "address": "15 Saint Martin's Drive",
+      "front": "A house on a bank above the road. A dense wall of palms, climbers and trees hides it; a little white shows through. The build had guessed 15 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6885/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6888/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30536,
+              103.82379
+            ],
+            [
+              1.30538,
+              103.82393
+            ],
+            [
+              1.3054,
+              103.82417
+            ],
+            [
+              1.30541,
+              103.82432
+            ]
+          ],
+          "high": 2.6,
+          "gates": [
+            {
+              "at": 6,
+              "wide": 34
+            }
+          ]
+        }
+      ]
+    },
+    "801ddd56": {
+      "front": "Low showroom of one tall storey: a plain grey box above a long dark flat canopy, with a white fence in front of it. The build had guessed 15 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "design": [
+        {
+          "wall": "#b9bcbd",
+          "trim": "#2e3032",
+          "glass": "#2c2f31",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6,
+              "kind": "lobby",
+              "canopy": 1.5
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "f0fb507b": {
+      "address": "Saint Martin's Drive",
+      "front": "Apartment block of five storeys in pale grey plaster. Long grey bands with dark ribbon windows between them, thin upright fins that rise above the roof, and at each end a tall blank tower in dark blue-grey. A low white wall, a dark gate and clipped bushes in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info"
+      ],
+      "height": 18,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#bfc2c3",
+          "trim": "#cfd1d1",
+          "glass": "#3a4248",
+          "finish": "paint",
+          "bay": 3.2,
+          "sections": [
+            {
+              "wide": "1/5",
+              "wall": "#666c72",
+              "rise": 1.2,
+              "out": 0.4,
+              "floors": [
+                {
+                  "height": 18,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 3.6,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 1.6,
+                    "high": 1.8,
+                    "sill": 0.7
+                  }
+                },
+                {
+                  "height": 3.6,
+                  "times": 4,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.5,
+                    "sill": 1.1
+                  },
+                  "deep": 0.4
+                }
+              ]
+            },
+            {
+              "wide": "1/5",
+              "wall": "#666c72",
+              "rise": 1.2,
+              "out": 0.4,
+              "floors": [
+                {
+                  "height": 18,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30553,
+              103.82474
+            ],
+            [
+              1.30561,
+              103.82493
+            ]
+          ],
+          "high": 1.4,
+          "colour": "#d5d4d0"
+        }
+      ]
+    },
+    "b10bb273": {
+      "name": "Tanglin Mall",
+      "address": "163 Tanglin Road",
+      "front": "Shopping centre of three tall storeys and a roof floor. Creamy white plaster with a band of square sunken panels with small green tiles in the middle, wide windows with green crossed bars, and dark green steel: a deep eave, railings and a canopy over the entrance. At the west corner a round building with a cone-shaped roof of orange tiles in steps and a ring-shaped cream sign band. Tall trees and thick hedges in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6880/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6882/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6888/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6871/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6879/track-info"
+      ],
+      "height": 17,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#ece8dd",
+          "trim": "#2f5f50",
+          "glass": "#4c5f60",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "shops",
+              "canopy": 2.5
+            },
+            {
+              "height": 4.3,
+              "kind": "holes",
+              "window": {
+                "wide": 3.4,
+                "high": 2.4,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 4.3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 1.6
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "glass": "#d8d4c8",
+              "deep": 0.3
+            },
+            {
+              "height": 3.9,
+              "kind": "openings",
+              "window": {
+                "wide": 4.2,
+                "high": 2.6,
+                "sill": 0.9
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.8,
+          "high": 0.3,
+          "colour": "#2f5f50"
+        }
+      }
+    },
+    "82bd2067": {
+      "name": "JEN Singapore Tanglin",
+      "address": "1A Cuscaden Road",
+      "front": "Hotel tower of 18 storeys behind the shopping centre. Cream plaster as a strict grid of small square sunken windows with dark glass, set between thin slabs, with a plain strip at the corners and a flat top with a moulding.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "sides": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6888/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e5ddcb",
+          "trim": "#eee8da",
+          "glass": "#3d4245",
+          "finish": "paint",
+          "bay": 3,
+          "ends": [
+            1.5,
+            1.5
+          ],
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.7
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.25
+            },
+            {
+              "height": 3.45,
+              "times": 10,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 1,
+            "out": 0.04,
+            "colour": "#e5ddcb"
+          }
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 0.6,
+          "high": 0.6
+        }
+      }
+    },
+    "031ffe6e": {
+      "name": "Conrad Singapore Orchard",
+      "address": "1 Cuscaden Road",
+      "front": "Hotel of 12 storeys, like a long white shelf behind the old shops. Each floor is one white band with a dark ribbon window above it, and each floor steps back a little from the one below. Plain white end walls and a white stair block; plants hang over the low car-park floors.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "ground": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#e9e8e4",
+          "trim": "#f0efec",
+          "glass": "#4a4744",
+          "finish": "paint",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.5,
+              "times": 11,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1.2
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.6,
+              "ledge": {
+                "out": 0.3,
+                "high": 0.3,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "blank"
+    },
+    "ff916934": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6888/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a",
+        "bare": [
+          [
+            -0.99,
+            0.1
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "01538252": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6888/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "766287c8": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "88115248": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "54b2a69d": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6890/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "5eefd5b6": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "30e4463e": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "f4358728": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "ed636066": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "14e5e375": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The gables are not exactly one to a house in the photos, so which house has one is partly a guess.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "59622018": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a flat front between the gables, and below it an open porch with flat arches between white posts with black corner braces. The gables are not exactly one to a house in the photos, so which house has one is partly a guess. The build had guessed a tower of 71 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a"
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "c893d516": {
+      "address": "Tanglin Road",
+      "front": "One of twelve houses built in the 1920s for government officers in an English country style, two storeys, now shops. White plaster between thick black beams that form squares, crosses and short upright pieces, white windows with small panes that open outwards, and a red-brown tiled roof with low white walls between the houses. It has a wide pointed gable with black beams towards the street, and below it two square shop windows with red awnings in a white wall. The build had guessed a tower of 71 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info",
+        "2026 https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail-from-orchard-to-garden/tudor-court"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#97483a",
+        "bare": [
+          [
+            0.99,
+            -0.1
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#ecece8",
+          "trim": "#2b2a29",
+          "glass": "#4a5052",
+          "bay": 2.5,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 1.2,
+                "sill": 1.1
+              },
+              "panes": [
+                4,
+                3
+              ],
+              "shutters": "#ecece8"
+            }
+          ]
+        }
+      ],
+      "name": "Tudor Court"
+    },
+    "7d0f8fb1": {
+      "name": "Tanglin Place",
+      "address": "91 Tanglin Road",
+      "front": "Shops and offices of five storeys in the same English style, larger. Cream stone panels, tall upright groups of narrow windows framed in dark red-brown timber with crossed braces, brown posts through all floors, and a steep dark grey shingle roof with pointed brown gables. A walkway with shops behind brown posts on the ground floor, and a tall cream stair tower with a slit of dark glass at the west end.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "sides": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/6894/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6896/track-info",
+        "2023-07 https://kartaview.org/details/8333913/6892/track-info"
+      ],
+      "height": 21,
+      "floors": 5,
+      "roofShape": "hipped",
+      "roofColour": "#5b5a58",
+      "design": [
+        {
+          "wall": "#e3dfd3",
+          "trim": "#6d3a30",
+          "glass": "#3d4146",
+          "finish": "stone",
+          "bay": 3.4,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.3,
+            "colour": "#6d3a30",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 4,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 3.1,
+                "sill": 0.4
+              },
+              "panes": [
+                3,
+                3
+              ],
+              "deep": 0.3
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "6deb76b7": {
+      "name": "The St. Regis Singapore",
+      "address": "29 Tanglin Road",
+      "front": "Hotel. Towards Tanglin Road first a rounded hall wrapped in dark silver metal panels, without windows, on a glass and stone ground floor; then the bent glass front of the lobby and tower, in white frames over round metal columns with a wide glass canopy; and at the east end a blank angled block of pale beige stone in thin courses. Red twisted sculptures, tall clipped hedges and flagpoles in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7015/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7019/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7023/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "west",
+            "south-west"
+          ],
+          "wall": "#85888b",
+          "trim": "#a3a6a8",
+          "glass": "#4a5256",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "canopy": 4
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#cfc3b0",
+          "trim": "#dcd3c4",
+          "glass": "#7f939b",
+          "finish": "stone",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "canopy": 4
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8748e8f9": {
+      "name": "The St. Regis Singapore, tower",
+      "front": "Hotel tower with 20 storeys of white-framed glass in a fine square grid, pale grey-blue panes and bent in plan.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7019/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d5dade",
+          "trim": "#e8ebed",
+          "glass": "#9fb4c0",
+          "finish": "metal",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "glass"
+            },
+            {
+              "height": 3.45,
+              "times": 20,
+              "kind": "glass",
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4b7701f3": {
+      "name": "The St. Regis Singapore, tower",
+      "front": "Hotel tower with 20 storeys of white-framed glass in a fine square grid, pale grey-blue panes and bent in plan.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7019/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d5dade",
+          "trim": "#e8ebed",
+          "glass": "#9fb4c0",
+          "finish": "metal",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "glass"
+            },
+            {
+              "height": 3.45,
+              "times": 20,
+              "kind": "glass",
+              "panes": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "d35611b8": {
+      "name": "St Regis Residences",
+      "address": "33 Tanglin Road",
+      "front": "One of two apartment towers of 22 storeys behind the hotel. Dark blue glass strips, white-framed windows in pale grey walls, and dark recesses with stacked balconies between them.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7015/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3ccd3",
+          "trim": "#e3e7ea",
+          "glass": "#4b6a8c",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.48,
+              "times": 21,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#c3ccd3",
+                "#4b5a66"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "e298b8ad": {
+      "name": "St Regis Residences",
+      "address": "33 Tanglin Road",
+      "front": "One of two apartment towers of 22 storeys behind the hotel. Dark blue glass strips, white-framed windows in pale grey walls, and dark recesses with stacked balconies between them.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7015/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3ccd3",
+          "trim": "#e3e7ea",
+          "glass": "#4b6a8c",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.48,
+              "times": 21,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#c3ccd3",
+                "#4b5a66"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "64004099": {
+      "name": "St Regis Residences, entrance",
+      "front": "Narrow low shelter beside the residences, not seen. The build had guessed a tower of 71 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "ab28c34b": {
+      "front": "Small building behind the garden, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7017/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "b293c72a": {
+      "front": "Small building behind the garden, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7017/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "03d32b09": {
+      "front": "Nothing but hedges, shrubs and trees shows here in the photos, so this can only be something small. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7021/track-info"
+      ],
+      "height": 2.6,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "e486b40e": {
+      "name": "Tanglin Shopping Centre (taken down)",
+      "address": "19 Tanglin Road",
+      "front": "Tanglin Shopping Centre stood here. It was taken down by the end of 2024, and a tower of about 30 storeys with a theatre and a museum is to open around 2030. In 2026 this is a building site behind a fence. The photos of July 2023 still show the old building: pink-beige tiles, two rows of small square windows with grilles, a white slab of offices above and a steel canopy like a lattice.",
+      "known": {
+        "front": "text"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7024/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7026/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7027/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7028/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7029/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7030/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Shopping_Centre",
+        "2026 https://www.wohhup.com/project/tanglin-shopping-centre-redevelopment/"
+      ],
+      "hide": true
+    },
+    "7f3c9a57": {
+      "name": "Tanglin Shopping Centre (taken down)",
+      "address": "19 Tanglin Road",
+      "front": "Tanglin Shopping Centre stood here. It was taken down by the end of 2024, and a tower of about 30 storeys with a theatre and a museum is to open around 2030. In 2026 this is a building site behind a fence. The photos of July 2023 still show the old building: pink-beige tiles, two rows of small square windows with grilles, a white slab of offices above and a steel canopy like a lattice.",
+      "known": {
+        "front": "text"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7024/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7026/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7027/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7028/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7029/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7030/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Shopping_Centre",
+        "2026 https://www.wohhup.com/project/tanglin-shopping-centre-redevelopment/"
+      ],
+      "hide": true
+    },
+    "77bc2faa": {
+      "name": "Tanglin Shopping Centre (taken down)",
+      "address": "19 Tanglin Road",
+      "front": "Tanglin Shopping Centre stood here. It was taken down by the end of 2024, and a tower of about 30 storeys with a theatre and a museum is to open around 2030. In 2026 this is a building site behind a fence. The photos of July 2023 still show the old building: pink-beige tiles, two rows of small square windows with grilles, a white slab of offices above and a steel canopy like a lattice.",
+      "known": {
+        "front": "text"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7024/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7026/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7027/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7028/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7029/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7030/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Shopping_Centre",
+        "2026 https://www.wohhup.com/project/tanglin-shopping-centre-redevelopment/"
+      ],
+      "hide": true
+    },
+    "7e1cdcfd": {
+      "name": "EtonHouse International School Orchard",
+      "address": "10 Tanglin Road",
+      "front": "School of two storeys, long and low. Pale grey metal panels with a band of narrow dark windows between orange-red louvred panels upstairs, and a dark open ground floor between dark red-brown stone columns. A black fence with round heads and planted beds in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7023/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7025/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7021/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#c3c7c7",
+          "trim": "#7a4338",
+          "glass": "#2f3538",
+          "finish": "metal",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.3,
+              "kind": "columns"
+            },
+            {
+              "height": 4.7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 3,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "shutters": "#c4532f"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "c6517407": {
+      "address": "1 Nassim Road",
+      "front": "East end of the same building at the corner of Nassim Road, three storeys, bare pale grey metal panels upstairs in stepped blocks with nearly no windows, over a dark glass ground floor and a white front with slim dark posts. Large white letters stand in the clipped hedge at the corner.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7029/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7032/track-info"
+      ],
+      "height": 11,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#b7bcbf",
+          "trim": "#9da2a5",
+          "glass": "#2c3134",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "310c1f38": {
+      "address": "Nassim Road",
+      "front": "Apartment block behind the school, about eight storeys. White and pale grey walls, square bays with blue-green glass, white boxes for air-conditioners, and round glass tops on the highest floor.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7023/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7025/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7021/track-info"
+      ],
+      "height": 27,
+      "floors": 8,
+      "design": [
+        {
+          "wall": "#dfe2e2",
+          "trim": "#ebedec",
+          "glass": "#4f8f8c",
+          "finish": "paint",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.375,
+              "times": 8,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.2,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.3,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8f664b67": {
+      "name": "Artyzen Singapore",
+      "address": "9 Cuscaden Road",
+      "front": "New hotel of 20 storeys. A frame of red-brown lattice panels with deep open terraces full of plants between pale grey walls, seen above the roofs from Tanglin Road. The white fence is that of the building site next to it, where Tanglin Shopping Centre stood.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/2798/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7029/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7034/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c9c9c5",
+          "trim": "#a5583f",
+          "glass": "#59676b",
+          "finish": "metal",
+          "bay": 3.6,
+          "ribs": {
+            "wide": 0.4,
+            "out": 0.5,
+            "colour": "#a5583f"
+          },
+          "floors": [
+            {
+              "height": 7,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 1,
+              "mix": [
+                "#a5583f",
+                "#c9c9c5",
+                "#a5583f"
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 17,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "mix": [
+                "#a5583f",
+                "#c9c9c5",
+                "#a5583f"
+              ],
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.30627,
+              103.82641
+            ],
+            [
+              1.30676,
+              103.82721
+            ],
+            [
+              1.30638,
+              103.82744
+            ],
+            [
+              1.30589,
+              103.82665
+            ],
+            [
+              1.30627,
+              103.82641
+            ]
+          ],
+          "high": 3,
+          "colour": "#e4e6e7",
+          "gates": [
+            {
+              "at": 79,
+              "wide": 20,
+              "leaf": "open"
+            },
+            {
+              "at": 301.2,
+              "wide": 3.0,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "7daacbf0": {
+      "name": "Orchard Rendezvous Hotel",
+      "address": "1 Tanglin Road",
+      "front": "Hotel at the corner of Orchard Road, six storeys to the street with taller parts behind. Broad upright strips of pale pink-beige stone between dark brown fields with pairs of dark windows and brown window boxes, a big arched window in the bent middle, and a dark hipped roof with a wide eave in the style of a pagoda. The lowest floors are wrapped in black upright slats with grass growing on the canopy over the drive. Thick planted beds in front.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7038/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7041/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7034/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7036/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#cdbcae",
+          "trim": "#6b5850",
+          "glass": "#2f3237",
+          "finish": "stone",
+          "bay": 4.6,
+          "ribs": {
+            "wide": 1.3,
+            "out": 0.5,
+            "colour": "#cdbcae"
+          },
+          "floors": [
+            {
+              "height": 4,
+              "kind": "columns",
+              "canopy": 4
+            },
+            {
+              "height": 3.4,
+              "kind": "louvres",
+              "wall": "#26231f",
+              "trim": "#26231f"
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "holes",
+              "wall": "#6b5850",
+              "window": {
+                "wide": 3,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.5,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.3,
+                "colour": "#5b4a43",
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 1.4,
+          "high": 0.4,
+          "colour": "#4a3c36"
+        }
+      }
+    },
+    "c49be6dd": {
+      "name": "Delfi Orchard",
+      "address": "402 Orchard Road",
+      "front": "Shops and offices. To the street a big blank wall of pale grey-white tiles in a square pattern, about three storeys high, over two shop floors with curved glass and round pale columns; terraces with plants above. The taller part behind has white arched openings.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7044/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1962/track-info"
+      ],
+      "height": 19,
+      "floors": 5,
+      "design": [
+        {
+          "wall": "#cdd4d6",
+          "trim": "#dde1e2",
+          "glass": "#5a8f98",
+          "finish": "tiles",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "shops",
+              "canopy": 1.5
+            },
+            {
+              "height": 3.6,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 3.65,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8f9bf497": {
+      "name": "Delfi Orchard, upper floors",
+      "front": "Upper part of the building, about ten storeys, white tiles with a row of white round-topped openings with plants on every floor.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7044/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d8dcdc",
+          "trim": "#e6e8e8",
+          "glass": "#59757c",
+          "finish": "tiles",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "shops",
+              "canopy": 1.5
+            },
+            {
+              "height": 3.6,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 3.65,
+              "times": 3,
+              "kind": "blank",
+              "wall": "#cdd4d6"
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "openings",
+              "window": {
+                "wide": 3,
+                "high": 2.2,
+                "sill": 0.9
+              },
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "c0a72de8": {
+      "name": "Claymore Connect",
+      "address": "442 Orchard Road",
+      "front": "Quarter-round building of about four storeys beside the hotel. A high curved white wall carries a very large advertising screen; below it open floors with beige bands and dark round columns, and a ground floor behind a white fence in 2023. Plants on the roof. The build had guessed a tower of 71 metres.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "storeys": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1962/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7044/track-info"
+      ],
+      "height": 17,
+      "floors": 4,
+      "design": [
+        {
+          "wall": "#dfe1e1",
+          "trim": "#a8937a",
+          "glass": "#3b3a39",
+          "finish": "tiles",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "columns"
+            },
+            {
+              "height": 4,
+              "kind": "openings",
+              "window": {
+                "wide": 4.4,
+                "high": 2.6,
+                "sill": 0.9
+              }
+            },
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "f398b39b": {
+      "address": "Tanglin Road",
+      "front": "Old timbered house of two storeys under tall trees at the corner of Claymore Hill: white walls with black beams, wide dark openings and hipped roofs of red-brown tiles that spread over a veranda. A red telephone box stands at the corner. The build had guessed 32.5 metres.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7038/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#94493c",
+      "design": [
+        {
+          "wall": "#e4e4e1",
+          "trim": "#2d2927",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.5,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4c2aa53a": {
+      "front": "Small building in the garden behind the trees, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7032/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    }
+  }
+}

@@ -4,6 +4,7 @@ import { Finder } from '../src/modules/screens/finder.ts';
 import { Flight, flightFov } from '../src/modules/screens/flight.ts';
 import { PLACES, placeNear } from '../src/modules/screens/places.ts';
 import { Streets } from '../src/modules/screens/streets.ts';
+import { heldSideways } from '../src/modules/screens/turn.ts';
 import { createTimeControl } from '../src/modules/screens/times.ts';
 import { createEmitter } from '../src/core/events.ts';
 import type { TimeOfDay } from '../src/look/evening.ts';
@@ -44,6 +45,19 @@ test('leaves out flyovers overhead, names that are not streets, and streets far 
 
 test('every place has its own spot', () => {
   for (const p of PLACES) expect(placeNear(p.x, p.z, 5)).toBe(p);
+});
+
+test('a landing says how long it still takes', () => {
+  const flight = new Flight();
+  const camera = new PerspectiveCamera();
+  flight.update(0, camera);
+  expect(flight.landsIn(1)).toBe(Infinity);
+  flight.land(camera);
+  // A slow device: a tenth of a second is counted for every half on the clock.
+  for (let i = 0; i < 4; i++) flight.update(0.1, camera);
+  expect(flight.landsIn(2)).toBeGreaterThan(15);
+  for (let i = 0; i < 20; i++) flight.update(0.1, camera);
+  expect(flight.landsIn(2.4)).toBeLessThan(5);
 });
 
 test('the flight hangs almost still while it waits, and then gets going smoothly', () => {
@@ -176,4 +190,12 @@ test('a spot on the map goes to the nearest street, facing along it', () => {
   expect(finder.nameOf(1001, -190)).toBe('Amoy Street');
   expect(finder.nameOf(1040, -190)).toBe('Near Amoy Street');
   expect(finder.nameOf(1005, -20)).toBe('Telok Ayer MRT');
+});
+
+test('knows a phone held sideways from one held upright or lying on a table', () => {
+  expect(heldSideways(5, -80)).toBe(true);
+  expect(heldSideways(-10, 70)).toBe(true);
+  expect(heldSideways(60, 10)).toBe(false);
+  expect(heldSideways(0, 0)).toBe(false);
+  expect(heldSideways(null, null)).toBe(false);
 });

@@ -1,0 +1,4187 @@
+{
+  "street": "Scotts Road",
+  "notes": [
+    "From Orchard Road to the junction with Clemenceau Avenue North a wide double road with three or four lanes each way and a planted strip in the middle: a clipped hedge, low railings, shrubs and lamp posts with two curved arms.",
+    "Kerbs are black and white along the middle strip and along most of the street; the drive of the hotel at the Orchard Road corner has yellow kerbs.",
+    "South of Goodwood Hill the pavement is broad, with rain trees in round beds, bus stops with flat white roofs, and beds of palms and shrubs in front of the shops.",
+    "At Goodwood Hill a steep grass bank about 6 metres high with a hedge on top rises beside the road, with a narrow pavement at its foot.",
+    "From there to Newton big rain trees stand on both sides, with beds of green, yellow and dark red clipped shrubs, and old black-and-white houses in gardens on the north-west side.",
+    "Yellow box markings lie at the drives of the shopping centres, at Clemenceau Avenue North and at the hotel near Newton.",
+    "Between Stevens Road and the club a green mesh fence about 3.5 metres high runs right along the pavement, with tall trees behind it.",
+    "At Newton the verge was a building site in 2023, with red and white barriers and hoardings; this is not drawn.",
+    "Photos are from July 2023."
+  ],
+  "buildings": {
+    "63ea92ba": {
+      "name": "Shaw House",
+      "address": "350 Orchard Road",
+      "front": "Department store and cinema of seven storeys with an office tower. The base is a big curve towards the crossing: a broad pale grey stone band with two rows of dark blue-green ribbon glass, lifted on very tall shiny black round columns, with shops behind and a garden with palms on its roof. Towards Scotts Road a flat pale grey wall with dark brown-red stone frames, two carved grey stone panels and a glass canopy.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1638/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1635/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1763/track-info",
+        "2023-07 https://kartaview.org/details/8333913/538/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c6c7c8",
+          "trim": "#2b2a2c",
+          "glass": "#2f6f78",
+          "finish": "stone",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6,
+              "kind": "columns",
+              "canopy": 2
+            },
+            {
+              "height": 4.2,
+              "times": 2,
+              "kind": "strip",
+              "window": {
+                "high": 3,
+                "sill": 0.6
+              },
+              "deep": 0.5
+            },
+            {
+              "height": 4.2,
+              "times": 1,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 0.7
+              }
+            },
+            {
+              "height": 3.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "8b0b6dd7": {
+      "name": "Shaw House, tower",
+      "address": "Scotts Road",
+      "front": "Office tower of 20 storeys over the store, gently curved towards the crossing: level bands of pale blue-white panels and light blue mirror glass.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1638/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1635/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1640/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d3dce2",
+          "trim": "#e4eaee",
+          "glass": "#7fb4cc",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 25.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 13,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 0.9
+              },
+              "deep": 0.1
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4df0b132": {
+      "name": "Shaw Centre",
+      "address": "1 Scotts Road",
+      "front": "Office and shopping centre. Towards Scotts Road a base of three storeys of dark blue-green glass in a thin silver grid with a wide flat canopy; above it about eight car-park floors with white boxes of pierced metal, dark gaps and long troughs of green plants. A tower with a strict grid of deep square grey-white window frames stands over them.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/538/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7247/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7248/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1635/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south"
+          ],
+          "wall": "#d9dbdc",
+          "trim": "#c9ced1",
+          "glass": "#1f5f68",
+          "finish": "metal",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 4
+            },
+            {
+              "height": 3.6,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 8,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 1.5,
+                "sill": 1.4
+              },
+              "deep": 0.6,
+              "mix": [
+                "#d9dbdc",
+                "#5f7f3f",
+                "#d9dbdc"
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#c9cccd",
+          "trim": "#d9dbdc",
+          "glass": "#3a4146",
+          "finish": "metal",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.5,
+              "times": 10,
+              "kind": "openings",
+              "window": {
+                "wide": 2.6,
+                "high": 1.5,
+                "sill": 1.4
+              },
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "3529cc4d": {
+      "name": "Shaw Centre, tower",
+      "address": "Scotts Road",
+      "front": "Office tower of 23 storeys with small square windows in deep pale grey frames, all alike, between dark side walls.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1635/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1638/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b9bdc0",
+          "trim": "#d5d8da",
+          "glass": "#33383d",
+          "finish": "concrete",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 39.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.8
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.25
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.8,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 1,
+            "out": 0.04,
+            "colour": "#b9bdc0"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "56cfc23c": {
+      "name": "YOTEL Singapore Orchard Road",
+      "address": "366 Orchard Road",
+      "front": "Hotel tower of 20 storeys behind the shopping centre. Only its upper corner is seen from Scotts Road: grey upright strips and dark glass.",
+      "known": {
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1640/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1635/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#8b8f95",
+          "trim": "#6e737a",
+          "glass": "#3b434c",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.45,
+              "times": 19,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "7506d86b": {
+      "name": "Pacific Plaza",
+      "address": "9 Scotts Road",
+      "front": "Shops and offices of 13 storeys. Pink-brown stone in two shades; on the lower floors square columns carry big round arches with dark glass, round windows with blue glass sit above them, and a tall field of blue mirror glass begins higher up. The long north side is plain orange-brown plaster with rows of very small windows. Terrace tables, tall trees and dense beds in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7247/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7248/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7250/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7251/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "south"
+          ],
+          "wall": "#b98f82",
+          "trim": "#c9a497",
+          "glass": "#3f6a94",
+          "finish": "stone",
+          "bay": 5.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 2.5,
+              "wall": "#8a5a50"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 2.6,
+                "sill": 0.6
+              },
+              "wall": "#8a5a50"
+            },
+            {
+              "height": 4.5,
+              "kind": "holes",
+              "window": {
+                "wide": 4,
+                "high": 3,
+                "sill": 0.3
+              },
+              "panes": [
+                4,
+                2
+              ],
+              "arch": true,
+              "deep": 0.8
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.6,
+                "sill": 0.9
+              },
+              "arch": true,
+              "panes": [
+                1,
+                1
+              ]
+            },
+            {
+              "height": 3.25,
+              "times": 8,
+              "kind": "glass",
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#b8623c",
+          "trim": "#a55633",
+          "glass": "#3d4044",
+          "finish": "paint",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.45,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 0.7,
+                "high": 1.2,
+                "sill": 1
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "bf06b816": {
+      "name": "Pacific Plaza, terrace",
+      "front": "Long glass-roofed terrace in front of the shops, one storey, with dark beams and tables, behind a thick bed of palms and shrubs. The build had guessed 22 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7248/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7247/track-info"
+      ],
+      "height": 4.2,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#5a4a45"
+      }
+    },
+    "0a40e2cd": {
+      "name": "Royal Plaza on Scotts",
+      "address": "25 Scotts Road",
+      "front": "Hotel. A wide low concrete canopy runs along the whole front over the drive, with a glass rail and terrace on top. Above it a big blank wall of off-white ribbed stone, then a tall white slab with its narrow, nearly windowless end to the road: plain grey-white panels with one dark slit of small windows. The long sides have rows of square windows in deep white frames.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7250/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7251/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2069/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7252/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "east",
+            "south-east",
+            "north-east"
+          ],
+          "wall": "#d5d3cc",
+          "trim": "#b9b8b1",
+          "glass": "#3b4246",
+          "finish": "stone",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "canopy": 6
+            },
+            {
+              "height": 3.5,
+              "times": 3,
+              "kind": "blank"
+            },
+            {
+              "height": 3.45,
+              "times": 9,
+              "kind": "holes",
+              "wall": "#dfe1e2",
+              "window": {
+                "wide": 0.8,
+                "high": 1.4,
+                "sill": 0.9
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdede",
+          "trim": "#e9eaea",
+          "glass": "#454c50",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 12,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "27019008": {
+      "name": "27 Scotts Road",
+      "address": "25 Scotts Road",
+      "front": "Former duty-free store, a big shell without upper windows. Long level waves of silver-white metal bands, one over the other, bulge out over a dark open ground floor with grey round columns; a strip of blue-green glass lies along the top. A wide drive, a bus stop with a flat white roof and four big rain trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7250/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7252/track-info",
+        "2023-07 https://kartaview.org/details/8333913/2069/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3c6c8",
+          "trim": "#e2e4e5",
+          "glass": "#3f7f86",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns",
+              "canopy": 3
+            },
+            {
+              "height": 1.5,
+              "times": 7,
+              "kind": "blank"
+            },
+            {
+              "height": 3,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 19,
+      "floors": 5
+    },
+    "1c293841": {
+      "front": "The footbridge over Scotts Road. The street layer already draws it; the build had guessed a building of 46.5 metres here, across the road.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "hide": true
+    },
+    "b352bd47": {
+      "front": "Stairs of the footbridge on the shopping centre side, which the street layer draws. The build had guessed a building of 46.5 metres.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "hide": true
+    },
+    "170c1b92": {
+      "front": "Small building in the lane behind the hotel, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7250/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "d5e77ea5": {
+      "name": "Claymore Plaza",
+      "front": "Block in the lane behind Pacific Plaza. Seen only from far off, half hidden; about four storeys is a guess. The build had guessed 22 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7247/track-info"
+      ],
+      "height": 12,
+      "floors": 4
+    },
+    "f1d23090": {
+      "front": "Small building behind the hotel, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7250/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "8a6613b6": {
+      "front": "Small building in the lane, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7247/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "11bd60a3": {
+      "name": "Scotts Square",
+      "address": "6 Scotts Road",
+      "front": "Shopping centre of four tall storeys below two apartment towers. A smooth box of clear glass in large panes in thin steel frames: a shop floor under a pale green glass band, a clear floor, a blue-green floor and a tall floor on top with a picture of threads behind the glass. The side street wall is a silver diamond net. A shallow pool, plant pots, a black ring sculpture and lawn in front, then a strip of trees and a wide bed of low green shrubs.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7245/track-info",
+        "2023-07 https://kartaview.org/details/8333913/538/track-info",
+        "2023-07 https://kartaview.org/details/8333913/420/track-info",
+        "2023-07 https://kartaview.org/details/8333913/418/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "west",
+            "south-west",
+            "north-west"
+          ],
+          "wall": "#cfd8da",
+          "trim": "#dfe5e6",
+          "glass": "#7fb9b8",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 1.5
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                1,
+                1
+              ]
+            },
+            {
+              "height": 6,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ],
+              "glass": "#9fb3bb"
+            }
+          ]
+        },
+        {
+          "wall": "#a9adb0",
+          "trim": "#c3c7c9",
+          "glass": "#6f8a90",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops"
+            },
+            {
+              "height": 4,
+              "times": 2,
+              "kind": "blank"
+            },
+            {
+              "height": 6,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4134c97c": {
+      "name": "Scotts Square, tower",
+      "front": "Slim apartment tower with rows of long white balconies, grey glass and pale upright walls between.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/541/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7245/track-info",
+        "2023-07 https://kartaview.org/details/8333913/538/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3cbce",
+          "trim": "#dde2e4",
+          "glass": "#6f858c",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 19,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.8,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 0.9,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.25,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.25,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.5,
+              "times": 29,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.27,
+                "sill": 0.25
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.4,
+            "out": 0.04,
+            "colour": "#c3cbce"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "da47fc6d": {
+      "name": "Scotts Square, tower",
+      "front": "Slim apartment tower with rows of long white balconies, grey glass and pale upright walls between.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/541/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7245/track-info",
+        "2023-07 https://kartaview.org/details/8333913/538/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3cbce",
+          "trim": "#dde2e4",
+          "glass": "#6f858c",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 19,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 2.8,
+                "high": 2.4,
+                "sill": 0
+              },
+              "deep": 0.9,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.25,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 26,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.9,
+                "high": 0.25,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.4,
+            "out": 0.04,
+            "colour": "#c3cbce"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "d9d9e7fe": {
+      "name": "Grand Hyatt Singapore",
+      "address": "10 Scotts Road",
+      "front": "Hotel base of about three storeys behind palms and thick planting. Dark glass and stone behind the entrance drive, with a broad pale roof over it. The hotel was closed and wrapped in grey sheets behind a painted red fence in 2023, and opened again in 2024 and 2025; no photo of the street front since then was found, so how the base looks today is a guess.",
+      "known": {
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info",
+        "2023-07 https://kartaview.org/details/8333913/418/track-info",
+        "2005 https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Hotel,_Singapore,_Dec_05.JPG",
+        "2025 https://www.hospitalitynet.org/announcement/41012842/a-grand-reintroduction-grand-hyatt-singapore-unveils-a-new-chapter-of-purposeful-hospitality-following-multi-year-transformation"
+      ],
+      "design": [
+        {
+          "wall": "#cfd0cc",
+          "trim": "#e0e0dc",
+          "glass": "#454c4e",
+          "finish": "stone",
+          "bay": 4.5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "canopy": 4
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.2,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 12,
+      "floors": 3
+    },
+    "507aa246": {
+      "name": "Grand Hyatt Singapore, tower",
+      "address": "10 Scotts Road",
+      "front": "Hotel tower of 21 storeys, a big white block with a tight grid of upright white ribs and small dark windows, a taller frame round the top floors with deep dark openings, and plain white ends with a narrow curved edge.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info",
+        "2005 https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Hotel,_Singapore,_Dec_05.JPG",
+        "2025 https://www.hospitalitynet.org/announcement/41012842/a-grand-reintroduction-grand-hyatt-singapore-unveils-a-new-chapter-of-purposeful-hospitality-following-multi-year-transformation"
+      ],
+      "design": [
+        {
+          "wall": "#d9dad8",
+          "trim": "#e6e7e5",
+          "glass": "#4a5054",
+          "finish": "paint",
+          "bay": 2.2,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.6,
+            "colour": "#e3e4e2"
+          },
+          "floors": [
+            {
+              "height": 12,
+              "kind": "blank"
+            },
+            {
+              "height": 3.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.5
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.25
+            },
+            {
+              "height": 3.3,
+              "times": 11,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.1
+            },
+            {
+              "height": 3.4,
+              "kind": "openings",
+              "window": {
+                "wide": 1.6,
+                "high": 2.6,
+                "sill": 0.4
+              },
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "af5d7a05": {
+      "name": "Grand Hyatt Singapore, entrance",
+      "front": "Low roof with a wavy edge over the entrance drive, among tall palms. The build had guessed 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info",
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "909257e5": {
+      "front": "Small building behind the hotel, not seen. The build had guessed a tower of 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "7982acb0": {
+      "front": "Small building behind the hotel, not seen. The build had guessed a tower of 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "9e091d43": {
+      "front": "Small building behind the hotel, not seen. The build had guessed a tower of 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "b4f6215f": {
+      "front": "Small building behind the hotel, not seen. The build had guessed a tower of 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "12ce668e": {
+      "front": "Small building behind the hotel, not seen. The build had guessed a tower of 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/160/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "bfcb7408": {
+      "name": "Far East Plaza",
+      "address": "14 Scotts Road",
+      "front": "Shopping centre of five storeys. Broad blank walls of pale beige-grey square panels with a few dark windows at the corner, over an open ground floor with square columns and steps. A small yellow kiosk with a round roof, trees and tall palms stand on the paved forecourt.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/414/track-info",
+        "2023 https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=%22Far+East+Plaza%22+Singapore+building"
+      ],
+      "design": [
+        {
+          "wall": "#bdb9b0",
+          "trim": "#a9a59c",
+          "glass": "#3a4044",
+          "finish": "tiles",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 3
+            },
+            {
+              "height": 3.4,
+              "kind": "glass",
+              "panes": [
+                3,
+                1
+              ]
+            },
+            {
+              "height": 3.35,
+              "times": 3,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "ebb674e8": {
+      "name": "Far East Plaza Residences",
+      "address": "14 Scotts Road",
+      "front": "Apartment tower of 28 storeys on top of the shopping centre, with cut-off corners. White level bands of balconies with dark gaps between them, all the way round, and a taller block on the roof.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d3d3cf",
+          "trim": "#e0e0dc",
+          "glass": "#3f4549",
+          "finish": "concrete",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 18.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3.6,
+                "high": 2.1,
+                "sill": 0
+              },
+              "deep": 1.2,
+              "ledge": {
+                "out": 1,
+                "high": 1,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.5,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.1,
+                "sill": 0.12
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 1,
+                "high": 1,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.5,
+              "times": 16,
+              "kind": "holes",
+              "window": {
+                "wide": 3.6,
+                "high": 1.22,
+                "sill": 1
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.4,
+            "out": 0.04,
+            "colour": "#d3d3cf"
+          }
+        }
+      ],
+      "sides": "same"
+    },
+    "d8261c5a": {
+      "front": "Low building behind the shopping centre, not seen. The build had guessed 46.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/414/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion"
+      }
+    },
+    "b345a2cb": {
+      "name": "Goodwood Park Hotel",
+      "address": "22 Scotts Road",
+      "front": "Old hotel from 1900 on top of a grassy hill, white, two to three storeys. In the middle an entrance block with a rich white gable in curves, round-topped windows and doors framed with rough blocks, and rising from it an eight-sided tower with a row of small windows and a pointed roof of brown-red tiles. Long lower wings with a gallery of white posts, grey-white walls and roofs of brown-red tiles. From Scotts Road only the tower top shows over the clipped hedge on the crest.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "photo",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info",
+        "2025 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel,_October_2025.jpg",
+        "2006 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel,_Feb_06.JPG",
+        "2006 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel_10,_Feb_06.JPG"
+      ],
+      "design": [
+        {
+          "wall": "#e6e6e1",
+          "trim": "#f1f1ed",
+          "glass": "#454a4b",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "arcade"
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.1,
+                "sill": 0.7
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "arch": true,
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "roofShape": "hipped",
+      "roofColour": "#8a5344"
+    },
+    "4ff20fc6": {
+      "name": "Goodwood Park Hotel, tower",
+      "address": "22 Scotts Road",
+      "front": "Eight-sided tower over the entrance, white, with a band of small square windows below a wide eave and a pointed roof of brown-red tiles.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "guess"
+      },
+      "sources": [
+        "2025 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel,_October_2025.jpg",
+        "2006 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel,_Feb_06.JPG",
+        "2006 https://commons.wikimedia.org/wiki/File:Goodwood_Park_Hotel_10,_Feb_06.JPG"
+      ],
+      "design": [
+        {
+          "wall": "#e8e8e3",
+          "trim": "#f1f1ed",
+          "glass": "#454a4b",
+          "finish": "paint",
+          "bay": 1.6,
+          "floors": [
+            {
+              "height": 11.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.5,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 0.9,
+                "high": 1.5,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "roofShape": "pyramidal",
+      "roofColour": "#8a4a3a",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30917,
+              103.83407
+            ],
+            [
+              1.30931,
+              103.8341
+            ],
+            [
+              1.30957,
+              103.83431
+            ]
+          ],
+          "high": 1.3,
+          "gates": [
+            {
+              "at": 0,
+              "wide": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    "759e51da": {
+      "front": "Garden shelter on the hill, not seen behind the palms. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "745b9501": {
+      "name": "Goodwood Park Hotel, courtyard",
+      "front": "Lies in a courtyard of the old hotel, where a pool or a low garden building stands. Nothing taller than the hotel shows over the hill. The build had guessed 50 metres or more.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "52d628d0": {
+      "name": "Goodwood Park Hotel, courtyard",
+      "front": "Lies in a courtyard of the old hotel, where a pool or a low garden building stands. Nothing taller than the hotel shows over the hill. The build had guessed 50 metres or more.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "339e097a": {
+      "name": "Goodwood Park Hotel, courtyard",
+      "front": "Lies in a courtyard of the old hotel, where a pool or a low garden building stands. Nothing taller than the hotel shows over the hill. The build had guessed 50 metres or more.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "e709f822": {
+      "name": "Goodwood Park Hotel, courtyard",
+      "front": "Lies in a courtyard of the old hotel, where a pool or a low garden building stands. Nothing taller than the hotel shows over the hill. The build had guessed 50 metres or more.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "bac5905d": {
+      "name": "Goodwood Park Hotel, courtyard",
+      "front": "Lies in a courtyard of the old hotel, where a pool or a low garden building stands. Nothing taller than the hotel shows over the hill. The build had guessed 50 metres or more.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/2155/track-info",
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "8c240e92": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 46.5 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/381/track-info"
+      ],
+      "height": 11,
+      "floors": 3
+    },
+    "a9f65fe9": {
+      "address": "Scotts Road",
+      "front": "Old house of two storeys, now used by businesses, with an arched porch and an upper floor of dark glazed verandas. A wall of grey brick pillars with open black bars, a high hedge and broad-leaved plants at the road. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7284/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7283/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31004,
+              103.83417
+            ],
+            [
+              1.31008,
+              103.83431
+            ]
+          ],
+          "high": 2.2
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31018,
+              103.83445
+            ],
+            [
+              1.3102,
+              103.83453
+            ]
+          ],
+          "high": 2
+        }
+      ]
+    },
+    "5512f162": {
+      "front": "Back building of the house, behind trees. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7284/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7286/track-info"
+      ],
+      "height": 4.5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#dcd9d2"
+      }
+    },
+    "97ed336f": {
+      "address": "Scotts Road",
+      "front": "Old house of two storeys in a garden, now a school. A round white arch carries the porch, and above it runs an open wooden gallery with black posts and crossed rails. A low white wall on each side of the drive, a palm and clipped hedges in front. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7286/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7288/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info"
+      ],
+      "height": 8.5,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.25,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.31028,
+              103.8346
+            ],
+            [
+              1.31031,
+              103.83465
+            ],
+            [
+              1.31041,
+              103.83485
+            ]
+          ],
+          "high": 1.5,
+          "colour": "#e3e4e2",
+          "gates": [
+            {
+              "at": 24.8,
+              "wide": 2.4
+            }
+          ]
+        }
+      ]
+    },
+    "4e3dcfe5": {
+      "address": "Scotts Road",
+      "front": "Large single-storey house on a high base with white columns and wide dark windows with small panes all round, and a small upper roof with gables. A thick hedge, broad-leaved plants and rain trees at the road. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7288/track-info"
+      ],
+      "height": 7.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 7.5,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31043,
+              103.83488
+            ],
+            [
+              1.31051,
+              103.83504
+            ],
+            [
+              1.31057,
+              103.83516
+            ]
+          ],
+          "high": 1.2
+        }
+      ]
+    },
+    "11088b6a": {
+      "address": "Scotts Road",
+      "front": "Single-storey restaurant house on a high base, with a black steel frame for awnings over its terrace, behind a white and grey brick wall. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1585/track-info"
+      ],
+      "height": 7,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 7.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31059,
+              103.83517
+            ],
+            [
+              1.31067,
+              103.83531
+            ],
+            [
+              1.31069,
+              103.83536
+            ]
+          ],
+          "high": 1.7,
+          "colour": "#cfcfcb"
+        }
+      ]
+    },
+    "59c9f0fe": {
+      "address": "Scotts Road",
+      "front": "Single-storey restaurant from the early 1900s on a high base. A white porch with pairs of columns and white steps with vase-shaped balusters, black trim around every window, and a dark name board on the roof edge. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4424/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7298/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1583/track-info"
+      ],
+      "height": 7,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 7.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2ce1763a": {
+      "address": "Scotts Road",
+      "front": "Single-storey house like its neighbour: a porch with pairs of white columns under a black and white pointed gable with a round emblem. A clipped hedge behind the bus stop. The build had guessed 74.5 metres. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4424/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7298/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1583/track-info"
+      ],
+      "height": 7,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 7.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31092,
+              103.83561
+            ],
+            [
+              1.311,
+              103.83577
+            ]
+          ],
+          "high": 1.6
+        }
+      ]
+    },
+    "dfc6e99b": {
+      "address": "Scotts Road",
+      "front": "Back building of the restaurants, low, with only its red roof seen. The build had guessed about 70 metres. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4426/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2f0ee3ed": {
+      "address": "Scotts Road",
+      "front": "Back building of the restaurants, low, with only its red roof seen. The build had guessed about 70 metres. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4426/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "6430abd9": {
+      "address": "Scotts Road",
+      "front": "Back building of the restaurants, low, with only its red roof seen. The build had guessed about 70 metres. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4426/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 5.0,
+              "times": 1,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "0ad5bc08": {
+      "address": "Scotts Road",
+      "front": "Back building of the restaurants, low, with only its red roof seen. The build had guessed about 70 metres. White walls with black beams and dark windows with small panes under a hipped roof of orange-red clay tiles with a wide eave. ",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4426/track-info"
+      ],
+      "height": 8,
+      "floors": 2,
+      "roofShape": "hipped",
+      "roofColour": "#a9553f",
+      "design": [
+        {
+          "wall": "#e9e9e5",
+          "trim": "#2c2a29",
+          "glass": "#46504f",
+          "finish": "paint",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 4.0,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.8,
+                "high": 1.7,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "fbff2a26": {
+      "front": "Small back building between the trees, not seen. The build had guessed about 70 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "7697390e": {
+      "front": "Small back building between the trees, not seen. The build had guessed about 70 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "06f9b1c6": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 106 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "a326179f": {
+      "name": "Scotts 28",
+      "address": "28 Scotts Road",
+      "front": "Apartment tower of 30 storeys. Cream walls with white window frames and pale green-grey glass, and broad upright strips in red-brown from bottom to top with small round white balconies. A cream wall with grey bars, palms and split-leaf plants in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1595/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7296/track-info",
+        "2023-07 https://kartaview.org/details/8333913/379/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#ddd0b3",
+          "trim": "#eeeae0",
+          "glass": "#7f9490",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 29,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "mix": [
+                "#ddd0b3",
+                "#ddd0b3",
+                "#a8584a"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "2d4c2d3c": {
+      "name": "Scotts 28, garden building",
+      "address": "28 Scotts Road",
+      "front": "Seen only through trees; no second tower stands here, so it must be a low building of the estate. The build had guessed 67.5 metres.",
+      "known": {
+        "front": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/379/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1595/track-info"
+      ],
+      "height": 8,
+      "floors": 2
+    },
+    "526a7786": {
+      "name": "Scotts 28, garden",
+      "front": "Garden shelter, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/379/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "411d4bbc": {
+      "front": "Garden shelter, not seen. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/379/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "7db04938": {
+      "front": "Not seen in the photos; trees and garden walls hide it. No tower shows above them, so it must be low. The build had guessed 71 metres.",
+      "known": {
+        "height": "guess",
+        "front": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/379/track-info"
+      ],
+      "height": 9,
+      "floors": 2
+    },
+    "0e74150e": {
+      "name": "The Scotts Tower, entrance",
+      "front": "Curved entrance roof of white concrete with a sloped side like a folded sheet and slim posts, at the drive of the tower. The build had guessed 67.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 5.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#cfcdca"
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.31024,
+              103.83514
+            ],
+            [
+              1.31029,
+              103.83521
+            ],
+            [
+              1.31036,
+              103.83536
+            ]
+          ],
+          "high": 1.2,
+          "colour": "#a9a5a0"
+        }
+      ]
+    },
+    "e76ec981": {
+      "name": "The Scotts Tower, garden",
+      "front": "Garden shelter or deck at the foot of the tower, hidden by plants. The build had guessed 15 to 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "c3eca995": {
+      "name": "The Scotts Tower, garden",
+      "front": "Garden shelter or deck at the foot of the tower, hidden by plants. The build had guessed 15 to 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "c8a56afc": {
+      "name": "The Scotts Tower, garden",
+      "front": "Garden shelter or deck at the foot of the tower, hidden by plants. The build had guessed 15 to 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "0df118f6": {
+      "name": "The Scotts Tower, garden",
+      "front": "Garden shelter or deck at the foot of the tower, hidden by plants. The build had guessed 15 to 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "0a0cef17": {
+      "name": "The Scotts Tower, garden",
+      "front": "Garden shelter or deck at the foot of the tower, hidden by plants. The build had guessed 15 to 64 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7292/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7294/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "08eb840f": {
+      "name": "Reignwood Hamilton Scotts",
+      "address": "37 Scotts Road",
+      "front": "Apartment tower of 30 storeys with car parking on every floor. Beige stone strips, white upright bands of pierced concrete with a diamond pattern, dark gaps with small green-edged balconies, and at both corners a clear glass lift shaft in which the cars go up. A long low black canopy, and striped beds of clipped green, yellow and dark red shrubs in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4426/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4429/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4431/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c3b3a6",
+          "trim": "#dcdcd8",
+          "glass": "#9fb6b8",
+          "finish": "stone",
+          "bay": 3.6,
+          "sections": [
+            {
+              "wide": 6,
+              "wall": "#cfd8d8",
+              "glass": "#a9c3c5",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.38,
+                  "times": 30,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "lobby",
+                  "canopy": 5
+                },
+                {
+                  "height": 3.38,
+                  "times": 2,
+                  "kind": "balconies",
+                  "window": {
+                    "wide": 2,
+                    "high": 2.2,
+                    "sill": 0
+                  },
+                  "deep": 0.8,
+                  "mix": [
+                    "#c3b3a6",
+                    "#e2e2de"
+                  ]
+                },
+                {
+                  "height": 3.38,
+                  "times": 5,
+                  "kind": "strip",
+                  "window": {
+                    "high": 2.2,
+                    "sill": 0.12
+                  },
+                  "deep": 0.25,
+                  "mix": [
+                    "#c3b3a6",
+                    "#e2e2de"
+                  ],
+                  "panes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "height": 3.38,
+                  "times": 23,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 2.2,
+                    "sill": 0.12
+                  },
+                  "deep": 0.1,
+                  "mix": [
+                    "#c3b3a6",
+                    "#e2e2de"
+                  ],
+                  "panes": [
+                    2,
+                    1
+                  ]
+                }
+              ],
+              "ribs": {
+                "wide": 1.6,
+                "out": 0.04,
+                "colour": "#c3b3a6"
+              }
+            },
+            {
+              "wide": 6,
+              "wall": "#cfd8d8",
+              "glass": "#a9c3c5",
+              "floors": [
+                {
+                  "height": 4.5,
+                  "kind": "lobby"
+                },
+                {
+                  "height": 3.38,
+                  "times": 30,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "34da4598": {
+      "name": "Sheraton Towers Singapore",
+      "address": "39 Scotts Road",
+      "front": "Hotel of 21 storeys from 1985. A slab of pink-beige square panels with close upright brown glass bays from bottom to top, standing on a wider base: a very broad blank band of pale pink-beige panels with a row of plant boxes on top, over a dark tall entrance. A brown canopy folded like a row of points runs over the drive; red-brown granite steps, flagpoles and fan palms in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4431/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#c4a89c",
+          "trim": "#a88b80",
+          "glass": "#5b4a48",
+          "finish": "tiles",
+          "bay": 2.6,
+          "floors": [
+            {
+              "height": 8,
+              "kind": "columns",
+              "canopy": 6
+            },
+            {
+              "height": 6,
+              "kind": "blank",
+              "wall": "#cfb9ae",
+              "over": 0.4
+            },
+            {
+              "height": 3.36,
+              "times": 18,
+              "kind": "glass",
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ],
+          "ribs": {
+            "wide": 0.5,
+            "out": 0.5,
+            "colour": "#c4a89c"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31139,
+              103.83635
+            ],
+            [
+              1.31143,
+              103.8364
+            ]
+          ],
+          "high": 1
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31149,
+              103.83651
+            ],
+            [
+              1.31151,
+              103.83654
+            ],
+            [
+              1.31158,
+              103.83661
+            ]
+          ],
+          "high": 1,
+          "colour": "#5a3a3f",
+          "gates": [
+            {
+              "at": 8.8,
+              "wide": 6.2,
+              "leaf": "open"
+            }
+          ]
+        }
+      ]
+    },
+    "ed0bc355": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "6deb95c0": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "3f878704": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "0f9a2f19": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "f2b241a1": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "6d8b13bb": {
+      "front": "Low building behind the hotel, not seen; no tower shows there. The build had guessed 36 to 46 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#c9b5aa"
+      }
+    },
+    "5d15f8f0": {
+      "name": "Scotts Highpark",
+      "address": "45 Scotts Road",
+      "front": "Apartment tower, stepped, with its narrow end to the road: a plain wall of white panels with a row of dark dots, and long sides with rows of white-framed blue-green windows and small balconies.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "design": [
+        {
+          "faces": "Scotts Road",
+          "wall": "#d9dcde",
+          "trim": "#e8eaeb",
+          "glass": "#7fa3a8",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 26,
+              "kind": "blank"
+            }
+          ]
+        },
+        {
+          "wall": "#d9dcde",
+          "trim": "#e8eaeb",
+          "glass": "#7fa3a8",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 26,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#d9dcde",
+                "#aebcc0"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "6c99d80b": {
+      "name": "Scotts Highpark, entrance",
+      "front": "Flat entrance roof at the drive of the apartments. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info"
+      ],
+      "height": 3.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "b63f9685": {
+      "name": "Goldbell Towers",
+      "address": "47 Scotts Road",
+      "front": "Slim office tower of 18 storeys with its narrow end to the road. Bands of blue-green glass and pale beige stone alternate all the way up, a tall flat fin of dark green glass stands up the middle of the front and past the roof, and the lowest floors are open between big beige columns with a dark triangular sign frame. The west side has upright beige strips. A white louvred frame leans over the roof edge. Flagpoles and a dark name wall in front. The long side towards Newton is one big field of dark green glass between stepped beige ends.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info",
+        "2024 https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Goldbell_Towers_2024-05-01.jpg",
+        "2006 https://commons.wikimedia.org/wiki/File:Goldbell_Towers_2,_Feb_06.JPG",
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4457/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4441/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "north-east",
+            "south-west"
+          ],
+          "wall": "#cbb596",
+          "trim": "#d8c6ab",
+          "glass": "#1f7f7c",
+          "finish": "stone",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 9,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 16,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "ends": [
+                4,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#cbb596",
+          "trim": "#d8c6ab",
+          "glass": "#2f7f80",
+          "finish": "stone",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 9,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 16,
+              "kind": "strip",
+              "window": {
+                "high": 2.2,
+                "sill": 0.7
+              },
+              "panes": [
+                1,
+                1
+              ],
+              "deep": 0.15
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "e52e24fa": {
+      "name": "Goldbell Towers, back building",
+      "front": "Low part behind the tower, not seen. The build had guessed over 30 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "f19d9c12": {
+      "name": "Goldbell Towers, back building",
+      "front": "Low part behind the tower, not seen. The build had guessed over 30 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "5e9f2217": {
+      "name": "50 Scotts Road",
+      "address": "50 Scotts Road",
+      "front": "Office block of about nine storeys, all in dark blue-green mirror glass with thin level lines between the floors. The corner by the drive leans a little. A covered walkway with a grey roof, a bus stop with a blue roof and big rain trees in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1571/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#2f5f66",
+          "trim": "#8fa9ad",
+          "glass": "#1f6f78",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.8,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 3.1,
+                "sill": 0.4
+              },
+              "panes": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 30.4,
+      "floors": 8
+    },
+    "150f1dba": {
+      "front": "Low building beside the drive to the offices, not seen for trees. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info"
+      ],
+      "height": 5,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#b5bdbd"
+      }
+    },
+    "a8a26be2": {
+      "name": "Walkway",
+      "front": "Long covered walkway with a flat grey roof on thin posts that climbs beside the offices. The build had guessed 11.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4433/track-info"
+      ],
+      "height": 3.4,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#8d9294"
+      }
+    },
+    "2a8e1a10": {
+      "front": "A bed of shrubs with a small stone pillar at the crossing, no building.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7243/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7241/track-info"
+      ],
+      "hide": true
+    },
+    "2cc9032b": {
+      "front": "Way down to the underground walk to the station, beside the hotel drive: a long low box with pale grained stone at the ends and along the top and dark glass between. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/538/track-info",
+        "2023-07 https://kartaview.org/details/8333913/541/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "look": {
+        "kind": "pavilion",
+        "colour": "#b9b0a4"
+      }
+    },
+    "eecc9acd": {
+      "front": "A bus stop with a flat white roof, which the street layer draws. The build had guessed a building of 32.5 metres.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7257/track-info"
+      ],
+      "hide": true
+    },
+    "67a879d2": {
+      "name": "15 Scotts",
+      "address": "15 Scotts Road",
+      "front": "Office block of nine storeys, a plain box all in mirror glass: bands of dark sea-blue windows and paler blue-green glass, floor after floor, with a fine upright grid. The two lowest storeys stand back behind square white columns. In front a grey retaining wall with a tall clipped hedge on it, red-brown to the south, dark green to the north, and a row of slim palms.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7257/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7260/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7261/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7258/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#8fcdd0",
+          "trim": "#bfe3e4",
+          "glass": "#2f93a3",
+          "finish": "metal",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.1
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.30795,
+              103.83298
+            ],
+            [
+              1.30764,
+              103.83288
+            ]
+          ],
+          "high": 3.4,
+          "colour": "#8f9290",
+          "gates": [
+            {
+              "at": 14.1,
+              "wide": 6.0
+            }
+          ]
+        }
+      ]
+    },
+    "c5af5714": {
+      "name": "15 Scotts, back part",
+      "address": "Scotts Road",
+      "front": "Lower back part of the same glass building.",
+      "known": {
+        "colours": "photo",
+        "front": "guess",
+        "ground": "guess",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7260/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#8fcdd0",
+          "trim": "#bfe3e4",
+          "glass": "#2f93a3",
+          "finish": "metal",
+          "bay": 2.8,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 8,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.1
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 22,
+      "floors": 6
+    },
+    "445b6e89": {
+      "name": "The American Club",
+      "address": "10 Claymore Hill",
+      "front": "Club house of three storeys. A tall flat pillar of orange tiles stands at the drive. The upper storeys are boxes of orange panels and blue-grey glass in dark grey steel frames, over a deep dark screen of level slats and an open ground floor. A dark slatted fence, dense beds of orange flowers and feathery trees in front, and a side gate with turnstiles in a dark grey wall.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7260/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7261/track-info",
+        "2023-07 https://kartaview.org/details/8352009/8474/track-info",
+        "2023-07 https://kartaview.org/details/8333913/1610/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7263/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d9703f",
+          "trim": "#3b3e44",
+          "glass": "#5f86a0",
+          "finish": "tiles",
+          "bay": 6,
+          "sections": [
+            {
+              "wide": 5,
+              "floors": [
+                {
+                  "height": 15,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "openings",
+                  "wall": "#3b3e44",
+                  "window": {
+                    "wide": 5,
+                    "high": 3,
+                    "sill": 0.2
+                  }
+                },
+                {
+                  "height": 2.6,
+                  "kind": "louvres",
+                  "wall": "#3b3e44",
+                  "trim": "#33363c",
+                  "window": {
+                    "high": 2.4,
+                    "sill": 0.1
+                  }
+                },
+                {
+                  "height": 8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 3,
+                    "high": 6.6,
+                    "sill": 0.7
+                  },
+                  "panes": [
+                    2,
+                    3
+                  ],
+                  "deep": 0.3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 15,
+      "floors": 3,
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30799,
+              103.83308
+            ],
+            [
+              1.30812,
+              103.83312
+            ],
+            [
+              1.30826,
+              103.83308
+            ]
+          ],
+          "high": 2,
+          "colour": "#34373c"
+        },
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.3083,
+              103.83311
+            ],
+            [
+              1.30841,
+              103.83314
+            ],
+            [
+              1.30862,
+              103.83316
+            ],
+            [
+              1.30874,
+              103.83316
+            ]
+          ],
+          "high": 3.6,
+          "colour": "#1b5a44",
+          "gates": [
+            {
+              "at": 23,
+              "wide": 13
+            }
+          ]
+        }
+      ]
+    },
+    "215da975": {
+      "name": "The Tanglin Club",
+      "address": "5 Stevens Road",
+      "front": "Club house of four storeys, seen between trees: broad off-white bands with deep openings closed by dark red-brown slats.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7263/track-info",
+        "2023-07 https://kartaview.org/details/8333817/56/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Club"
+      ],
+      "design": [
+        {
+          "wall": "#ece7e0",
+          "trim": "#f4f1ec",
+          "glass": "#5b2c28",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.3,
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 14.6,
+      "floors": 4
+    },
+    "8f602b84": {
+      "name": "The Tanglin Club",
+      "address": "5 Stevens Road",
+      "front": "Part of the club house on the Stevens Road side: off-white bands and dark red-brown panels, with a rounded corner where a footbridge arrives. The build had guessed 46 to 85 metres.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/56/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Club"
+      ],
+      "design": [
+        {
+          "wall": "#ece7e0",
+          "trim": "#f4f1ec",
+          "glass": "#5b2c28",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.3,
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 14.6,
+      "floors": 4
+    },
+    "3e4f9b24": {
+      "name": "The Tanglin Club",
+      "address": "5 Stevens Road",
+      "front": "Part of the club house on the Stevens Road side: off-white bands and dark red-brown panels, with a rounded corner where a footbridge arrives. The build had guessed 46 to 85 metres.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/56/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Club"
+      ],
+      "design": [
+        {
+          "wall": "#ece7e0",
+          "trim": "#f4f1ec",
+          "glass": "#5b2c28",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.3,
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 14.6,
+      "floors": 4
+    },
+    "9895e376": {
+      "name": "The Tanglin Club",
+      "address": "5 Stevens Road",
+      "front": "Part of the club house on the Stevens Road side: off-white bands and dark red-brown panels, with a rounded corner where a footbridge arrives. The build had guessed 46 to 85 metres.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "guess",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/56/track-info",
+        "2026 https://en.wikipedia.org/wiki/Tanglin_Club"
+      ],
+      "design": [
+        {
+          "wall": "#ece7e0",
+          "trim": "#f4f1ec",
+          "glass": "#5b2c28",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 3.6,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 4.3,
+                "high": 2.1,
+                "sill": 0.9
+              },
+              "panes": [
+                4,
+                1
+              ],
+              "deep": 0.6
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 14.6,
+      "floors": 4
+    },
+    "ea9c1602": {
+      "name": "The Tanglin Club, low building",
+      "front": "Low building of the club behind the green fence: dark red-brown walls and a wide pale beige roof with a gentle slope. The build had guessed about 80 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7263/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7267/track-info"
+      ],
+      "height": 6.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#cdbfa6",
+      "design": [
+        {
+          "wall": "#6a332d",
+          "trim": "#cdbfa6",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "71984396": {
+      "name": "The Tanglin Club, low building",
+      "front": "Low building of the club behind the green fence: dark red-brown walls and a wide pale beige roof with a gentle slope. The build had guessed about 80 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7263/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7267/track-info"
+      ],
+      "height": 6.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#cdbfa6",
+      "design": [
+        {
+          "wall": "#6a332d",
+          "trim": "#cdbfa6",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "03abb73b": {
+      "name": "The Tanglin Club, low building",
+      "front": "Low building of the club behind the green fence: dark red-brown walls and a wide pale beige roof with a gentle slope. The build had guessed about 80 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7263/track-info",
+        "2023-07 https://kartaview.org/details/8333913/7267/track-info"
+      ],
+      "height": 6.5,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#cdbfa6",
+      "design": [
+        {
+          "wall": "#6a332d",
+          "trim": "#cdbfa6",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 6.5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4893a24d": {
+      "name": "The Tanglin Club, low building",
+      "front": "Low building of the club behind the green fence: dark red-brown walls and a wide pale beige roof with a gentle slope. The build had guessed about 80 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7267/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#cdbfa6",
+      "design": [
+        {
+          "wall": "#6a332d",
+          "trim": "#cdbfa6",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "e3e81c70": {
+      "name": "The Tanglin Club, low building",
+      "front": "Low building of the club behind the green fence: dark red-brown walls and a wide pale beige roof with a gentle slope. The build had guessed about 80 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333913/7267/track-info"
+      ],
+      "height": 4,
+      "floors": 1,
+      "roofShape": "hipped",
+      "roofColour": "#cdbfa6",
+      "design": [
+        {
+          "wall": "#6a332d",
+          "trim": "#cdbfa6",
+          "finish": "paint",
+          "bay": 5,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "94a308bc": {
+      "name": "Prudential",
+      "address": "51 Scotts Road",
+      "front": "Office block of four high storeys. Towards the road a big blind box of terracotta-red tiles with a wide sign board standing on top, and beside it walls of white square panels with large square green-blue windows, one above the other. A lawn with dark conifers and beds of green and dark red shrubs in front, crossed by covered walks with brown roofs.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4443/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4444/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4441/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "Scotts Road",
+            "south-east"
+          ],
+          "wall": "#dfe3e2",
+          "trim": "#c4c9c8",
+          "glass": "#1f8a86",
+          "finish": "tiles",
+          "bay": 4.4,
+          "sections": [
+            {
+              "wide": "1/2",
+              "wall": "#a9523e",
+              "floors": [
+                {
+                  "height": 21,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.8,
+                  "times": 4,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 2.8,
+                    "sill": 1
+                  },
+                  "panes": [
+                    3,
+                    1
+                  ],
+                  "deep": 0.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dfe3e2",
+          "trim": "#c4c9c8",
+          "glass": "#1f8a86",
+          "finish": "tiles",
+          "bay": 4.4,
+          "floors": [
+            {
+              "height": 4.8,
+              "times": 4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.8,
+                "sill": 1
+              },
+              "panes": [
+                3,
+                1
+              ],
+              "deep": 0.4
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 20,
+      "floors": 4
+    },
+    "854dfc19": {
+      "name": "UOB Kay Hian and Keng Leong buildings",
+      "address": "8 Anthony Road",
+      "front": "Office building of four storeys, in several boxes set back and forth: clear blue-green glass from floor to roof in a fine upright grid, and other parts of the same grid in pale grey panels. White round columns stand under the front. A long covered walk with a grey flat roof, a lawn bank and a clipped hedge in front, under big rain trees.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "text",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/1435/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4437/track-info",
+        "2023-07 https://kartaview.org/details/8333817/1432/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#aab4ba",
+          "trim": "#c5cfd2",
+          "glass": "#4f8d95",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.8,
+              "kind": "columns"
+            },
+            {
+              "height": 3.7,
+              "times": 3,
+              "kind": "glass",
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#4f8d95",
+                "#4f8d95",
+                "#4f8d95",
+                "#a9b3b9"
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.31164,
+              103.83726
+            ],
+            [
+              1.31172,
+              103.83743
+            ],
+            [
+              1.31186,
+              103.83759
+            ],
+            [
+              1.31192,
+              103.83773
+            ],
+            [
+              1.312,
+              103.8379
+            ]
+          ],
+          "high": 1
+        }
+      ]
+    },
+    "2d3cb263": {
+      "name": "Newton station, air shafts",
+      "front": "Air shafts of the station: a base of rough dark grey slate and on it tan metal hoods, rounded at the back, with square black grilles.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/1432/track-info"
+      ],
+      "height": 6,
+      "floors": 1,
+      "roofShape": "flat",
+      "roofColour": "#8d7a68",
+      "design": [
+        {
+          "wall": "#dba47c",
+          "trim": "#3a2b27",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 3.2,
+              "kind": "blank",
+              "wall": "#5a5f63",
+              "finish": "stone"
+            },
+            {
+              "height": 2.8,
+              "kind": "louvres",
+              "window": {
+                "high": 2.0999999999999996,
+                "sill": 0.35
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "800fc23f": {
+      "name": "Newton station, air shafts",
+      "front": "Air shafts of the station: a base of rough dark grey slate and on it tan metal hoods, rounded at the back, with square black grilles.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4451/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4448/track-info"
+      ],
+      "height": 8,
+      "floors": 1,
+      "roofShape": "flat",
+      "roofColour": "#8d7a68",
+      "design": [
+        {
+          "wall": "#dba47c",
+          "trim": "#3a2b27",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank",
+              "wall": "#5a5f63",
+              "finish": "stone"
+            },
+            {
+              "height": 3.5,
+              "kind": "louvres",
+              "window": {
+                "high": 2.8,
+                "sill": 0.35
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "c0d7d84c": {
+      "name": "Newton station, air shafts",
+      "front": "Air shafts of the station: a base of rough dark grey slate and on it tan metal hoods, rounded at the back, with square black grilles.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4451/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4448/track-info"
+      ],
+      "height": 8,
+      "floors": 1,
+      "roofShape": "flat",
+      "roofColour": "#8d7a68",
+      "design": [
+        {
+          "wall": "#dba47c",
+          "trim": "#3a2b27",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank",
+              "wall": "#5a5f63",
+              "finish": "stone"
+            },
+            {
+              "height": 3.5,
+              "kind": "louvres",
+              "window": {
+                "high": 2.8,
+                "sill": 0.35
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "490d9ad9": {
+      "name": "Newton station, air shafts",
+      "front": "Air shafts of the station: a base of rough dark grey slate and on it tan metal hoods, rounded at the back, with square black grilles.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4451/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4448/track-info"
+      ],
+      "height": 8,
+      "floors": 1,
+      "roofShape": "flat",
+      "roofColour": "#8d7a68",
+      "design": [
+        {
+          "wall": "#dba47c",
+          "trim": "#3a2b27",
+          "finish": "metal",
+          "bay": 3,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank",
+              "wall": "#5a5f63",
+              "finish": "stone"
+            },
+            {
+              "height": 3.5,
+              "kind": "louvres",
+              "window": {
+                "high": 2.8,
+                "sill": 0.35
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "ac560230": {
+      "front": "A bus stop with a brown roof, which the street layer draws.",
+      "known": {
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8352009/8926/track-info"
+      ],
+      "hide": true
+    },
+    "e86fadcc": {
+      "name": "Bus stop roof",
+      "front": "Large bus stop roof beside the station entrance: a dark grey steel roof that slopes up at the end, with a grey metal screen hanging under it, on square dark posts. The build had guessed 39.5 metres. The build had a guessed height here.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4446/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4448/track-info"
+      ],
+      "height": 5.5,
+      "floors": 1,
+      "look": {
+        "kind": "canopy",
+        "colour": "#474b51"
+      }
+    },
+    "742ba7b1": {
+      "name": "Newton station, plant building",
+      "address": "Scotts Road",
+      "front": "Plant building of the station on the lawn: a windowless block with dark slate below, level brown-grey slats above and an orange line round the roof. The build had guessed 43 metres.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4454/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4451/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4448/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#7d6f60",
+          "trim": "#665a4e",
+          "finish": "metal",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.5,
+              "kind": "blank",
+              "wall": "#5a5f63",
+              "finish": "stone"
+            },
+            {
+              "height": 5.5,
+              "kind": "louvres",
+              "window": {
+                "high": 5,
+                "sill": 0.2
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "height": 10,
+      "floors": 2,
+      "top": {
+        "band": {
+          "high": 0.5,
+          "colour": "#e0963f"
+        }
+      }
+    },
+    "699ee2f4": {
+      "name": "Temporary site office",
+      "front": "White site office of two storeys with flat roofs behind the bus stop, half hidden. It may be gone by now. The build had guessed 39.5 metres.",
+      "known": {
+        "front": "photo",
+        "colours": "photo",
+        "height": "guess",
+        "storeys": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8333817/4446/track-info",
+        "2023-07 https://kartaview.org/details/8333817/4451/track-info"
+      ],
+      "height": 7,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#e6e6e2",
+          "trim": "#cfd0cc",
+          "glass": "#55625f",
+          "finish": "metal",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1.1,
+                "sill": 1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

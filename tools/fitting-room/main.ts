@@ -7,6 +7,7 @@
  */
 import { DirectionalLight, HemisphereLight, Color, Mesh, MeshStandardMaterial, PerspectiveCamera, PlaneGeometry, Scene, WebGLRenderer } from 'three';
 import { SUN_COLOUR, SUN_DIRECTION, SUN_STRENGTH } from '../../src/look/sky.ts';
+import { sculpt } from '../../src/modules/people/body.ts';
 import { PeopleView, type Figure } from '../../src/modules/people/draw.ts';
 import { dress, poseBits, withPiece, type Role } from '../../src/modules/people/looks.ts';
 import type { Arms, Legs, Piece } from '../../src/modules/people/pieces.ts';
@@ -70,6 +71,7 @@ if (params.has('apron')) {
   }
 }
 const view = new PeopleView(front);
+view.furnish(([0, 1, 2, 3] as const).map(sculpt));
 scene.add(view.group);
 // `away` shows them as they are drawn that many metres from the rider.
 view.show(figures, figures.map(() => number('away', [0, 20, 40, 90][number('detail', 0)]!)));

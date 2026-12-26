@@ -233,4 +233,6 @@ export const TOWER_FIRSTS = [
 ] as const;
 /** For high ones, and for the others. */
 export const HOUSE_KINDS = { tall: ['TOWER', 'CENTRE', 'EXCHANGE', 'POINT'], low: ['HOUSE', 'BUILDING', 'COURT', 'POINT', 'CHAMBERS'] } as const;
+/** Pairs that are the name of a real building on the map, so `houseName` never makes them. */
+export const REAL_HOUSES: readonly string[] = ['NUTMEG COURT'];
 export const HOUSE_WORDS: readonly string[] = [...new Set([...HOUSE_FIRSTS, ...HOUSE_KINDS.tall, ...HOUSE_KINDS.low])];

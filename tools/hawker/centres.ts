@@ -13,7 +13,7 @@ import { marketRow } from './market.ts';
 import { spine } from './stall.ts';
 
 /** A hall whose front, v, looks along (nx, nz). The floor lies on the highest paving under it. */
-function hallAt(site: Site, key: string, middle: P, front: P, long: number, deep: number, pair: Pair, outline?: Ring, busy = 1): Hall {
+export function hallAt(site: Site, key: string, middle: P, front: P, long: number, deep: number, pair: Pair, outline?: Ring, busy = 1): Hall {
   const flat = new Place(...middle, 0, front[1], -front[0]);
   let y = -Infinity;
   for (const u of [-1, -0.5, 0, 0.5, 1]) for (const v of [-1, 0, 1]) {
@@ -24,7 +24,7 @@ function hallAt(site: Site, key: string, middle: P, front: P, long: number, deep
   return { site, key, at, long, deep, ring: outline ?? at.ring(long, deep), pair, busy, taken: [] };
 }
 
-const floor = ({ site: { mesh }, at, ring }: Hall, paint: Paint, holes: Ring[] = []): void =>
+export const floor = ({ site: { mesh }, at, ring }: Hall, paint: Paint, holes: Ring[] = []): void =>
   mesh.floor(ring, at.y, { ...paint, facade: 'void-floor' }, holes, false, [at.ux, at.uz]);
 
 /** A strip of other tiles along the hall. */
@@ -32,12 +32,12 @@ const strip = ({ site: { details }, at }: Hall, u: number, v: number, long: numb
   details.floor(at.moved(u, v).ring(long, wide), at.y + 0.012, paint);
 
 /** Letters on a face that looks along v. */
-function words(hall: Hall, at: Place, text: string, u: number, v: number, low: number, tall: number, paint: Paint, longest?: number): void {
+export function words(hall: Hall, at: Place, text: string, u: number, v: number, low: number, tall: number, paint: Paint, longest?: number): void {
   lettering(hall.site.details, text, ...at.p(u, v), { nx: -at.uz, nz: at.ux }, at.y + low, tall, paint, longest);
 }
 
 /** Ceilings get their light from the floor, which warms them, so the paint is a little blue. */
-const UNDER = plain('#ced5dc');
+export const UNDER = plain('#ced5dc');
 
 /** Block 75: brown arches from side to side, one row of stalls down the middle, and the road alongside. */
 export function block75(site: Site): void {

@@ -22,6 +22,7 @@ import { createStartScreen, type StartScreen } from './start.ts';
 import { Streets } from './streets.ts';
 import { createTimeControl, TIME_LABELS } from './times.ts';
 import { createTouchControls } from './touch.ts';
+import { createTurnButton, whenPageStaysUpright } from './turn.ts';
 import { TravelCover } from './travel.ts';
 import './style.css';
 
@@ -40,6 +41,9 @@ const LONGEST_HANG = 30;
 const LONGEST_JUMP_WAIT = 5000;
 /** Seconds. After a ride cut short everything is loaded again, which takes longer than a jump. */
 const LONGEST_RETURN = 20;
+/** After so many seconds of landing, tell how to skip the rest if that is still longer than `WORTH_SKIPPING`. */
+const LANDING_JUDGED = 1.5;
+const WORTH_SKIPPING = 5;
 
 /** Share of the tiles in reach that are in place. */
 function loaded(app: AppContext): number {
@@ -85,6 +89,14 @@ function createOpening(app: AppContext, screen: StartScreen, onHelp: () => void,
   let over = false;
   let hung = 0;
   let quiet = 0;
+  let landingSince = 0;
+  const hint = element('p', 'screens-skip', { textContent: matchMedia('(pointer: coarse)').matches ? 'Tap to start right away' : 'Press any key to start right away', hidden: true });
+  hint.setAttribute('role', 'status');
+  app.hud.append(hint);
+  const suggestSkipping = (): void => {
+    const seconds = (performance.now() - landingSince) / 1000;
+    if (hint.hidden && seconds > LANDING_JUDGED && flight.landsIn(seconds) > WORTH_SKIPPING) hint.hidden = false;
+  };
 
   const uncover = (): void => {
     covered = false;
@@ -100,6 +112,7 @@ function createOpening(app: AppContext, screen: StartScreen, onHelp: () => void,
     uncover();
     screen.leave();
     flight.land(app.camera);
+    landingSince = performance.now();
     app.calm = false;
     if (steadyView.on) flight.finish();
   };
@@ -133,6 +146,7 @@ function createOpening(app: AppContext, screen: StartScreen, onHelp: () => void,
 
   const end = (): void => {
     over = true;
+    hint.remove();
     app.calm = null;
     off();
     clearInterval(watch);
@@ -181,6 +195,7 @@ function createOpening(app: AppContext, screen: StartScreen, onHelp: () => void,
       }
       if (flight.update(steadyView.on && !flight.isLanding ? 0 : dt, app.camera)) {
         // Glides home with the landing. A jump would load a whole neighbourhood at once.
+        if (flight.isLanding) suggestSkipping();
         const { position } = app.rider;
         const away = 1 - flight.landed;
         position.x += (LOAD_AROUND.x - position.x) * away;
@@ -259,7 +274,7 @@ const STOPPED = 0.8;
 const NOTE_TIME = 7;
 
 /** Reminds a new rider of the first few keys until they get going, and on a phone, the first time they stop, how to look around. */
-function createReminder(touch: boolean): { element: HTMLElement; update(speed: number, dt: number): void } {
+function createReminder(touch: boolean): { element: HTMLElement; say(text: string): void; update(speed: number, dt: number): void } {
   const keys = (...names: string[]) => names.map(keyCap);
   const note = touch
     ? element('p', 'screens-reminder', { textContent: 'Hold your left thumb on the screen and push up to ride' })
@@ -268,6 +283,13 @@ function createReminder(touch: boolean): { element: HTMLElement; update(speed: n
   let stood = 0;
   return {
     element: note,
+    say(text) {
+      note.textContent = text;
+      note.classList.remove('screens-leaving');
+      setTimeout(() => {
+        if (note.textContent === text) note.classList.add('screens-leaving');
+      }, NOTE_TIME * 1000);
+    },
     update(speed, dt) {
       if (speed > 2.5) {
         note.classList.add('screens-leaving');
@@ -354,7 +376,8 @@ async function createScreens(app: AppContext): Promise<Update> {
 
   const soundButton = roundButton('sound', 'Sound', 'N', () => sound.toggle());
   const sound = createSoundControl(app.sound, soundButton);
-  const help = createHelp(app, touch, sound.comfort);
+  const turn = touch ? createTurnButton() : null;
+  const help = createHelp(app, touch, turn !== null, sound.comfort);
 
   // Bright things on the screen are turned down once it is dark outside.
   const showDark = (): void => void document.body.classList.toggle('screens-dark', app.time.now !== 'morning');
@@ -377,13 +400,17 @@ async function createScreens(app: AppContext): Promise<Update> {
   if (pickedEarly && pickedEarly !== app.time.now) time.choose(pickedEarly);
 
   const cluster = element('div', 'screens-where', {}, sign.plate);
-  const buttons = element('div', 'screens-buttons', {}, extras.row, timeButton, sound.element, roundButton('help', 'How to ride', 'H', help.toggle));
+  const buttons = element('div', 'screens-buttons', {}, ...(touch ? [] : [extras.row]), timeButton, sound.element, roundButton('help', 'How to ride', 'H', help.toggle));
   app.slot('top-right').append(buttons);
+  if (touch) app.slot('top-right').append(element('div', 'screens-second', {}, extras.row, ...(turn ? [turn] : [])));
   app.slot(touch ? 'top-left' : 'bottom-left').append(cluster);
   if (touch) {
     const thumbs = createTouchControls(app.renderer.domElement);
     app.hud.append(thumbs.stick);
     app.slot('bottom-right').append(thumbs.buttons);
+    whenPageStaysUpright(() => reminder.say(turn
+      ? 'Your phone keeps the page upright. Tap the two arrows at the top to ride sideways.'
+      : 'Your phone keeps the page upright. Turn on auto-rotate, or open the page in your browser, to ride sideways.'));
   }
 
   let opening = start && createOpening(app, start, help.toggle, () => {
@@ -409,7 +436,7 @@ async function createScreens(app: AppContext): Promise<Update> {
       if (start) start.onMap = openMap;
       minimap = new Minimap(index, openMap);
       cluster.append(minimap.button);
-      extras.row.after(roundButton('map', 'Map and places', 'M', openMap));
+      timeButton.before(roundButton('map', 'Map and places', 'M', openMap));
     } catch (error) {
       console.warn('The map is unavailable:', error);
     }

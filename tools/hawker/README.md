@@ -1,10 +1,11 @@
 # Hawker centres
 
-Six hawker centres and wet markets in Toa Payoh: Blocks 75, 210, 74, 22, 127 and 93. `tools/buildings/landmarks/toa-payoh-hawkers.ts` hands them to the building step, so `node tools/buildings/build.ts` draws them.
+Six hawker centres and wet markets in Toa Payoh: Blocks 75, 210, 74, 22, 127 and 93. `tools/buildings/landmarks/toa-payoh-hawkers.ts` hands them to the building step, so `node tools/buildings/build.ts` draws them. Newton Food Centre comes in through `newton-food-centre.ts` in the same folder.
 
 | File | What it does |
 | --- | --- |
 | `centres.ts` | One function for each centre: its floor, roof, colours, and where everything stands |
+| `newton.ts` | Newton Food Centre: a horseshoe of tiled roofs round a court with flagstones, parasols and flags |
 | `stall.ts` | Cooked food stalls, and `spine()`, which puts them back to back in a row |
 | `market.ts` | Wet market counters: fish, vegetables, fruit, meat, eggs, dried goods, flowers |
 | `food.ts` | What the stalls sell, and the dishes in their photos |
@@ -27,3 +28,5 @@ Tables, stools, fans, racks and lanterns are ready-made models in `src/modules/h
 ## What is real
 
 Outlines, block numbers and storeys are from HDB's open data. The look follows photos: Block 75's arched front, Block 127's roof on red columns, Block 210's cream boards. Where the stalls, tables and market rows stand, the heights, and most colours are guesses. All stall names are invented.
+
+Newton Food Centre's outline is from OpenStreetMap. Photos show the red tiled roofs, the grey panels and louvres along the road, the brown lattice over the stalls, the paved court, the white tables and parasols, and the red NEWTON signs. Where each stall, table, gable and sign stands, the heights, and the planted beds are guesses. The plants are listed in `data/trees/placed/newton-food-centre.json`; move them if you move `BEDS` in `newton.ts`.

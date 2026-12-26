@@ -2,6 +2,7 @@ import { createApp, type App } from './core/app.ts';
 import { downloads } from './core/download.ts';
 import { packs } from './world/files.ts';
 import { loading, percent } from './core/loading.ts';
+import { workshop } from './workshop/index.ts';
 import { watchKeyFaces } from './core/keys.ts';
 import type { AppModule } from './core/module.ts';
 import { settle } from './core/taps.ts';
@@ -76,6 +77,7 @@ const modules = Object.values(
   import.meta.glob<AppModule>('./modules/*/index.ts', { eager: true, import: 'default' }),
 );
 
+workshop.begin();
 // The start screen, or the cover of a link to a spot.
 if (byId('hud').childElementCount) uncover();
 

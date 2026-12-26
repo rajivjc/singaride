@@ -10,6 +10,23 @@
     },
     "why": "A link over Victoria Street between two shopping centres"
   },
+  "3632d4ad": {
+    "hide": true,
+    "why": "Its outline lies inside Orchard Towers at the same height, so the two roofs would flicker"
+  },
+  "71b51ffb": {
+    "ignoreParts": true,
+    "why": "Pan Pacific Orchard: the map stacks five blocks of different heights on one outline, and their walls would flicker"
+  },
+  "9f8be344": {
+    "look": {
+      "kind": "block",
+      "wall": "curtain",
+      "street": "mall",
+      "colour": "#8fa9ad"
+    },
+    "why": "Paragon is a shopping centre with a glass front. Without this it came out as flats"
+  },
   "2ff7f49f": {
     "height": 6,
     "why": "Golf driving range"

@@ -53,7 +53,7 @@ The halves are painted in grey, and the tile gives the board and the lettering t
 | `goods.ts` | Tables, crates, sacks, cloth, flowers and menus, and what is left by the pillars: boxes, bins, bicycles, pails |
 | `stalls.ts` | Market stalls. `landmarks/pagoda-street-market.ts` in `tools/buildings` puts them along Pagoda Street |
 | `mesh.ts` | Collects triangles and writes them for the tile |
-| `art/` | Paints `public/shopfronts/art.webp`, the sheet with every sign, menu and interior |
+| `art/` | Paints `public/shopfronts/art.webp` and its half-size copy, the sheet with every sign, menu and interior |
 | `src/modules/shopfronts/atlas.ts` | Where each picture is on the sheet, and what the tile's colours mean |
 | `src/modules/shopfronts/material.ts` | One shader for all of it, with rooms you can look into |
 | `src/modules/shopfronts/upload.ts` | Sends the sheet to the graphics card in strips, so that the ride doesn't stop for it |
@@ -69,7 +69,7 @@ npm install --prefix tools/shopfronts/art
 node tools/shopfronts/art/bake.ts
 ```
 
-This needs Playwright with Chromium, because Tamil letters must be shaped by a browser. Commit the new `art.webp` and `widths.ts`. The sheet has room for `HALVES` names and trades together, and all of those places are used. The two rows for upright boards are full too: they also hold the pictures for market stalls and words for building names. The last 15 places are a little smaller, and lie where the rooms leave space. Trades after the first `UPRIGHTS` have no upright board, so only the housing estates use them.
+This needs Playwright with Chromium, because Tamil letters must be shaped by a browser. Commit the new `art.webp`, `art-half.webp` (the same at half the size, which phones download) and `widths.ts`. The sheet has room for `HALVES` names and trades together, and all of those places are used. The two rows for upright boards are full too: they also hold the pictures for market stalls and words for building names. The last 15 places are a little smaller, and lie where the rooms leave space. Trades after the first `UPRIGHTS` have no upright board, so only the housing estates use them.
 
 All names are invented, with no real brands. The fonts are under the SIL Open Font License 1.1. The interiors, menus and goods are drawn by the code in `art/paint.js`.
 

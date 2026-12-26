@@ -26,9 +26,11 @@ AREAS = {
     "toa-payoh": (110, 133, 127, 143),
     # From the first area up to Toa Payoh, with Farrer Park, Boon Keng and Balestier.
     "little-india": (113, 124, 122, 132),
+    # From River Valley to Newton, and out to Tanglin.
+    "orchard": (102, 120, 112, 127),
 }
 # The ones with HDB estates, where estates.py lays the ground between blocks.
-TOWNS = {"toa-payoh", "little-india"}
+TOWNS = {"toa-payoh", "little-india", "orchard"}
 # Of those, the ones where flats stand among shophouses, malls and houses. Only the ground round flats is lawn.
 MIXED = TOWNS - {"toa-payoh"}
 

@@ -267,9 +267,10 @@ function createPhotoMode(app: AppContext): () => void {
   } }, icon('camera'));
   button.setAttribute('aria-label', 'Take a photo');
   app.slot('top-right').append(button);
-  // The screens module may make its row of buttons later than this. On a phone that row is full.
+  // The screens module may make its row of buttons later than this. On a phone the first is full.
   const joinRow = (): void => {
-    if (!touch) document.querySelector('.screens-buttons')?.prepend(button);
+    if (touch) document.querySelector('.screens-second')?.append(button);
+    else document.querySelector('.screens-buttons')?.prepend(button);
   };
   app.events.on('spawn', joinRow);
 

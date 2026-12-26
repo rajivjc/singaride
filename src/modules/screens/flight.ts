@@ -83,6 +83,12 @@ export class Flight {
     };
   }
 
+  /** Seconds the landing still takes if it goes on as in the first `seconds` on the clock. Slow devices need far longer than planned. */
+  landsIn(seconds: number): number {
+    const t = this.landing?.t ?? 0;
+    return t > 0 ? (seconds * (1 - t)) / t : Infinity;
+  }
+
   /** Goes straight to the handlebar. */
   finish(): void {
     if (this.landing) this.landing.t = 1;

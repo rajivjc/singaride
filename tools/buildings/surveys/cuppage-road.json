@@ -1,0 +1,1107 @@
+{
+  "street": "Cuppage Road",
+  "notes": [
+    "Ten houses in the middle of Cuppage Terrace are hidden in every photo, so their colours are open.",
+    "Travellers palms and shrubs line the east side from Koek Road to the end. At the north end a red and green Chinese gate and a covered footbridge over the main road can be seen.",
+    "Two lanes towards Orchard Road from the car park, with double yellow lines and a low plain kerb on the east side.",
+    "East side: a row of tall royal palms in square beds at the kerb, slim grey lamp posts, and a wide pavement of grey pavers in a slanting pattern.",
+    "A covered footbridge with grey steel trusses crosses from The Centrepoint to Taste Orchard on the second floor, with a sign for 4.5 metres of headroom.",
+    "In front of Cuppage Terrace stands a black steel frame with a dark roof over outdoor tables, and orange car-park gates are at the south end.",
+    "The terrace has 17 conserved two-storey houses, sold in August 2026, so its looks may change.",
+    "Photos are from July 2023."
+  ],
+  "buildings": {
+    "21550017": {
+      "name": "The Centrepoint",
+      "address": "176 Orchard Road",
+      "front": "Six-storey shopping centre. Its Cuppage Road side starts at the Orchard Road corner with a red canopy on edge and a dark-framed glass bay above. Then smooth pale grey panels, a wide field of blue-green glass above a band of grey louvres, and pale grey panels again with a few small top-hung windows and a sloping mauve awning. The ground floor is closed: black glossy panels below, white above, under a ribbed brown soffit. A concrete ramp with a steel railing of six thin bars runs along it, and a covered footbridge leaves it on the second floor.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess",
+        "edge": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2555/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2552/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2550/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "faces": "Cuppage Road",
+          "wall": "#d3d4d8",
+          "trim": "#9b9ca1",
+          "glass": "#6f98a3",
+          "finish": "metal",
+          "bay": 2.4,
+          "sections": [
+            {
+              "wide": 7,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "shops"
+                },
+                {
+                  "height": 3.4,
+                  "times": 5,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "wide": "1/2",
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank",
+                  "wall": "#1f2022"
+                },
+                {
+                  "height": 1.8,
+                  "kind": "louvres"
+                },
+                {
+                  "height": 3.8,
+                  "times": 4,
+                  "kind": "glass",
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "blank",
+                  "wall": "#1f2022",
+                  "canopy": 1.2
+                },
+                {
+                  "height": 3.4,
+                  "times": 5,
+                  "kind": "holes",
+                  "bay": 6,
+                  "window": {
+                    "wide": 1.8,
+                    "high": 0.9,
+                    "sill": 1.6
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d3d4d8",
+          "trim": "#9b9ca1",
+          "glass": "#6f98a3",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "shops",
+              "canopy": 3.5
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "plain",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30115,
+              103.84004
+            ],
+            [
+              1.30125,
+              103.84008
+            ]
+          ],
+          "high": 1.1,
+          "colour": "#a9acae"
+        }
+      ]
+    },
+    "b6bf11f2": {
+      "name": "Taste Orchard",
+      "address": "160 Orchard Road",
+      "front": "Shopping centre in pale beige stone tiles with thin grey bands. Low wide windows in two rows sit high up on the Cuppage Road side, with taller single panes nearer Orchard Road. The corner at Orchard Road is wrapped in long bands of pale green glass. The whole ground floor is dark green glass set back under a deep dark canopy hung from white steel rods; grey stone columns stand at the Orchard Road corner. Tall royal palms and slim lamp posts line the kerb, on grey pavers with a slanting pattern.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2555/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2552/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2550/track-info"
+      ],
+      "design": [
+        {
+          "faces": "Cuppage Road",
+          "wall": "#d8d2c8",
+          "trim": "#8f9296",
+          "glass": "#6d9298",
+          "finish": "stone",
+          "bay": 3.6,
+          "sections": [
+            {
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "lobby",
+                  "glass": "#2c3c3a",
+                  "canopy": 4
+                },
+                {
+                  "height": 3.4,
+                  "kind": "blank"
+                },
+                {
+                  "height": 3.4,
+                  "times": 2,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2.6,
+                    "high": 1.3,
+                    "sill": 1.2
+                  },
+                  "panes": [
+                    2,
+                    1
+                  ],
+                  "deep": 0.3
+                }
+              ]
+            },
+            {
+              "wide": 14,
+              "floors": [
+                {
+                  "height": 5,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.4,
+                  "times": 3,
+                  "kind": "strip",
+                  "glass": "#a9c9c1",
+                  "window": {
+                    "high": 2.5,
+                    "sill": 0.4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d8d2c8",
+          "trim": "#8f9296",
+          "glass": "#a9c9c1",
+          "finish": "stone",
+          "bay": 3.6,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 3,
+              "kind": "strip",
+              "window": {
+                "high": 2.5,
+                "sill": 0.4
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "plain"
+    },
+    "4235b086": {
+      "address": "Cuppage Road",
+      "front": "South end house of Cuppage Terrace, two storeys with a low gable. The whole gable wall is a mural in soft pink, green, yellow, orange and white swirls, with people and flowers towards the back and a dark arched door at the front corner. Trim on the front corner is sea green. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2550/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8333817/6509/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42",
+        "bare": [
+          [
+            -0.31,
+            0.95
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#ece8df",
+          "trim": "#2f9c88",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f9c88",
+              "arch": true
+            }
+          ]
+        },
+        {
+          "faces": "south",
+          "wall": "#e3d2c8",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "1578b6f6": {
+      "address": "Cuppage Road",
+      "front": "North end house of Cuppage Terrace, two storeys, bright orange with moulded orange cornices. Three tall windows with round lights above and white louvred shutters, a small roof of green Chinese tiles over the walkway. The gable wall is painted in wide upright stripes of pink-purple and pale grey, with a white arched opening at the front corner.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42",
+        "bare": [
+          [
+            0.31,
+            -0.95
+          ]
+        ]
+      },
+      "design": [
+        {
+          "wall": "#d9792b",
+          "trim": "#e08a3a",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e6e6e2",
+              "arch": true
+            }
+          ]
+        },
+        {
+          "faces": "north",
+          "wall": "#c98cae",
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 4.2,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "95c1a0cd": {
+      "address": "Cuppage Road",
+      "front": "Second house from the north, two storeys, bright turquoise with paler mouldings, three tall windows with round lights and white shutters, green Chinese tiles over the walkway. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      },
+      "design": [
+        {
+          "wall": "#3fb3a2",
+          "trim": "#7fcabd",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dfe5e2",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "cabb68e6": {
+      "address": "Cuppage Road",
+      "front": "Third house from the north, two storeys, white with wine-red shutters. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      },
+      "design": [
+        {
+          "wall": "#e3dfd8",
+          "trim": "#cfcac2",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#a03a55",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "23281142": {
+      "address": "Cuppage Road",
+      "front": "Fourth house from the north, two storeys, pale yellow with white windows. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      },
+      "design": [
+        {
+          "wall": "#e2cf98",
+          "trim": "#ebe3c8",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e6e3da",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "e4203e2a": {
+      "address": "Cuppage Road",
+      "front": "Fifth house from the north, two storeys, white with green trim. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "guess",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      },
+      "design": [
+        {
+          "wall": "#e0e2dc",
+          "trim": "#4f9a7c",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#4f9a7c",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "77e41d45": {
+      "address": "Cuppage Road",
+      "front": "Sixth house from the north, two storeys, deep blue-purple with white windows. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "guess",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      },
+      "design": [
+        {
+          "wall": "#4b4a94",
+          "trim": "#8f8fc0",
+          "glass": "#3d4a4a",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e2e2e8",
+              "arch": true
+            }
+          ]
+        }
+      ],
+      "name": "Cuppage Terrace"
+    },
+    "8e9f135d": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "4927c68f": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "ecdd7ccf": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "f8bf9419": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "48a5d3b6": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "38501943": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "2b321057": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "44171fdf": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "ad4b71d8": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "b3de695b": {
+      "name": "Cuppage Terrace",
+      "address": "Cuppage Road",
+      "front": "One of the 17 conserved two-storey houses of Cuppage Terrace. The row is painted in a different bright colour for each house. This one is hidden in the photos, so its own colour is not known. In front stands a black steel frame with a dark roof and tall glass over the outdoor tables, so only parts of the fronts show.",
+      "known": {
+        "storeys": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "colours": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2548/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "height": 9,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#9a5a42"
+      }
+    },
+    "2cf8a16a": {
+      "name": "Cuppage Plaza",
+      "address": "5 Koek Road",
+      "front": "Shopping centre and offices of white painted concrete. The upper floors stand out far over a recessed ground floor of cream columns, dark walls and small restaurants. Above it a tall blank white band with a pattern of fine lines at the corner, then a dark strip window behind close upright white fins, then plain white walls with rows of narrow upright slits. Spotlights on arms sit along the edge. Coaches and vans park in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#dfe0dd",
+          "trim": "#ebebe8",
+          "glass": "#3c464a",
+          "finish": "concrete",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4,
+              "kind": "columns"
+            },
+            {
+              "height": 4,
+              "kind": "blank",
+              "over": 1.2
+            },
+            {
+              "height": 3,
+              "kind": "holes",
+              "window": {
+                "wide": 1.9,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "deep": 0.6
+            },
+            {
+              "height": 3.6,
+              "times": 3,
+              "kind": "holes",
+              "bay": 3.6,
+              "window": {
+                "wide": 0.6,
+                "high": 2,
+                "sill": 0.8
+              },
+              "panes": [
+                1,
+                2
+              ],
+              "deep": 0.25
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "f5dd63fc": {
+      "name": "Holiday Inn Singapore Orchard City Centre",
+      "address": "11 Cavenagh Road",
+      "front": "Hotel. The lower block is dark mirror glass in a fine white grid of frames that stands out over a lobby with clear glass, broad cream stone columns and dark polished paving. Parts of the walls are cream stone. A dense row of tall travellers palms and banana plants hides most of it from the road, with clipped shrubs in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2714/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2717/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#d9cbb6",
+          "trim": "#e2e2de",
+          "glass": "#3a4650",
+          "finish": "metal",
+          "bay": 2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.4,
+              "times": 8,
+              "kind": "glass",
+              "panes": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "3c7c5ee9": {
+      "name": "51 Cuppage Road",
+      "address": "51 Cuppage Road",
+      "front": "Office building of ten storeys in smooth pink-beige granite. Deep square blue windows, each of four panes, with darker brown stone lines and small brown squares between them. The corner at the drop-off curves outwards with wide blue glass between round stone columns. The ground floor has square stone piers and a deep covered drive, with white ball planters of pink flowers in front.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/2717/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2714/track-info",
+        "2023-07 https://kartaview.org/details/8334185/2712/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#b39a86",
+          "trim": "#8b6f5e",
+          "glass": "#5d8fb0",
+          "finish": "stone",
+          "bay": 4.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "columns"
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.35
+            },
+            {
+              "height": 3.45,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.25
+            },
+            {
+              "height": 3.45,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.6,
+                "high": 2.3,
+                "sill": 0.6
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 1.6,
+            "out": 0.04,
+            "colour": "#b39a86"
+          }
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

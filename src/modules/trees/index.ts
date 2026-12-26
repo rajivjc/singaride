@@ -5,6 +5,7 @@ import { ARCHING_NAME, KINDS } from './catalogue.ts';
 import { Forest } from './forest.ts';
 import { createPlantMaterial, type PlantMaterial } from './material.ts';
 import { growModels } from './species.ts';
+import { workshop } from '../../workshop/index.ts';
 
 const LAYER = 'trees';
 let forest: Forest | null = null;
@@ -18,7 +19,7 @@ export default {
   id: LAYER,
   order: 150,
   layers: [{ name: LAYER, radius: 900 }],
-  init({ scene, models, materials, events, renderer, quality }) {
+  async init({ scene, models, materials, events, renderer, quality }) {
     plants = createPlantMaterial(renderer.toneMapping);
     // Other modules' plants can share it.
     materials.register('plants', plants.material);
@@ -44,6 +45,7 @@ export default {
     events.on('tile-unloaded', ({ layer, tx, ty }) => {
       if (layer === LAYER) trees.remove(tileId(tx, ty));
     });
+    plants.fill(await workshop.get('leaves'));
   },
   update(dt, { rider, camera }) {
     if (plants) {

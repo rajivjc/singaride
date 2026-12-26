@@ -1,4 +1,5 @@
 import type { BufferGeometry } from 'three';
+import { unflatten, type Flat } from '../../workshop/shapes.ts';
 import { bus, lorry, motorbike } from './big.ts';
 import { carParts, type Detail } from './cars.ts';
 import { KINDS, type KindName } from './catalogue.ts';
@@ -6,6 +7,11 @@ import { KINDS, type KindName } from './catalogue.ts';
 export type ModelName = KindName | 'bike';
 export type Models = Record<ModelName, Record<Detail, BufferGeometry>>;
 export const DETAILS: readonly Detail[] = ['near', 'mid', 'far', 'tiny'];
+
+/** From what src/workshop/ made with `buildModels` in the background. */
+export function readModels(flat: Record<string, Flat[]>): Models {
+  return Object.fromEntries(Object.entries(flat).map(([name, levels]) => [name, Object.fromEntries(levels.map((g, i) => [DETAILS[i], unflatten(g)]))])) as Models;
+}
 
 /** Makes every vehicle at every level of detail. */
 export function buildModels(): Models {

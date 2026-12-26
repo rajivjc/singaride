@@ -11,12 +11,13 @@ import { streetClock } from '../street/clock.ts';
 import { KINDS, type TrafficData } from './catalogue.ts';
 import type { Detail } from './cars.ts';
 import { createPatchMaterial, createVehicleMaterial, createVehicleShadowMaterial, pack } from './material.ts';
-import { PAINTS, buildModels, type ModelName } from './models.ts';
+import { PAINTS, readModels, type ModelName, type Models } from './models.ts';
 import { Network } from './network.ts';
 import { paintPatch, paintVehiclePictures } from './pictures.ts';
 import { Traffic, overlap, randoms } from './sim.ts';
 import { createSurroundings } from './surroundings.ts';
 import type { Vehicle } from './vehicle.ts';
+import { workshop } from '../../workshop/index.ts';
 
 const LAYER = 'traffic';
 /** Up to these distances each model is drawn. A vehicle further than the last is about 60 pixels long. */
@@ -80,12 +81,13 @@ function readParked(tile: Tile): Parked[] {
 class Vehicles {
   readonly net = new Network();
   readonly traffic = new Traffic(this.net, Math.floor(Math.random() * 1e9));
-  private readonly models = buildModels();
   readonly surroundings = createSurroundings();
   private readonly material = createVehicleMaterial(paintVehiclePictures(), this.surroundings);
-  private readonly moving: Crowd;
-  private readonly close: Crowd;
-  private readonly still: Crowd;
+  private readonly scene: Scene;
+  private models!: Models;
+  private moving!: Crowd;
+  private close!: Crowd;
+  private still!: Crowd;
   private readonly patches: InstancedMesh;
   private parked = new Map<string, Parked[]>();
   private sortedAt: { x: number; z: number } | null = null;
@@ -95,6 +97,18 @@ class Vehicles {
   private readonly matrix = new Matrix4();
 
   constructor(scene: Scene) {
+    this.scene = scene;
+    this.patches = new InstancedMesh(new PlaneGeometry(1, 1).rotateX(-Math.PI / 2), createPatchMaterial(paintPatch()), MOST_PATCHES);
+    this.patches.name = 'traffic-patches';
+    this.patches.frustumCulled = false;
+    this.patches.matrixAutoUpdate = false;
+    this.patches.count = 0;
+    scene.add(this.patches);
+  }
+
+  /** Nothing can be drawn before this. */
+  furnish(models: Models): void {
+    this.models = models;
     const all: BufferGeometry[] = Object.values(this.models).flatMap((m) => Object.values(m));
     const driven = Object.entries(this.models).filter(([name]) => name !== 'bike').flatMap(([, m]) => Object.values(m));
     const shadow = createVehicleShadowMaterial();
@@ -103,12 +117,7 @@ class Vehicles {
     this.still = new Crowd('traffic-parked', all, this.material, shadow, 600);
     this.close.mesh.layers.set(MOVING);
     this.still.mesh.layers.set(NO_FAR_SHADOW);
-    this.patches = new InstancedMesh(new PlaneGeometry(1, 1).rotateX(-Math.PI / 2), createPatchMaterial(paintPatch()), MOST_PATCHES);
-    this.patches.name = 'traffic-patches';
-    this.patches.frustumCulled = false;
-    this.patches.matrixAutoUpdate = false;
-    this.patches.count = 0;
-    scene.add(this.moving.mesh, this.close.mesh, this.still.mesh, this.patches);
+    this.scene.add(this.moving.mesh, this.close.mesh, this.still.mesh);
   }
 
   addParked(id: string, tile: Tile): void {
@@ -192,7 +201,7 @@ export default {
   id: LAYER,
   order: 50,
   layers: [{ name: LAYER, radius: 520 }],
-  init({ scene, events, world }) {
+  async init({ scene, events, world }) {
     const made = new Vehicles(scene);
     own = made;
     made.traffic.walkers = () => crossing;
@@ -211,6 +220,7 @@ export default {
       made.removeParked(id);
     });
     world.addBlockerSource((x, z, radius) => made.traffic.blockers(x, z, radius));
+    made.furnish(readModels(await workshop.get('vehicles')));
   },
   update(dt, { rider, camera, world }) {
     if (!own) return;

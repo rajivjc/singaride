@@ -7,6 +7,7 @@ export const PAIRS = {
   cream: ['#d9d2bd', '#d08a2f'],
   green: ['#b3c8ba', '#3f7f6a'],
   blue: ['#cfd3cf', '#41709a'],
+  white: ['#dcd9cf', '#b9bebe'],
 } as const;
 export type Pair = keyof typeof PAIRS;
 

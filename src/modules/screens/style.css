@@ -141,8 +141,21 @@
   display: contents;
 }
 
-.screens-touch .screens-extras {
-  display: none;
+.screens-second {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* On its side there is no room below the first row, but there is beside it. */
+@media (max-height: 30rem) {
+  .screens-touch #hud > .slot.top-right {
+    flex-direction: row;
+    max-width: none;
+  }
+
+  .screens-second {
+    order: -1;
+  }
 }
 
 .screens-street {
@@ -196,7 +209,19 @@
   font: 800 0.7rem/1.35rem var(--screens-font);
 }
 
-.screens-reminder {
+/* While a slow device lands. */
+.screens-skip {
+  position: absolute;
+  bottom: max(2rem, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.screens-skip[hidden] {
+  display: none;
+}
+
+:is(.screens-reminder, .screens-skip) {
   width: max-content;
   box-sizing: border-box;
   max-width: min(26rem, calc(100vw - 2rem));
@@ -308,7 +333,7 @@
 
 /* Start */
 
-body.screens-opening #hud > :not(.screens-start),
+body.screens-opening #hud > :not(.screens-start, .screens-skip),
 body.screens-own-credits #credits-open {
   visibility: hidden;
 }

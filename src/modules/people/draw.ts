@@ -3,7 +3,7 @@ import {
   PlaneGeometry, type BufferGeometry, type Material, type Vector3,
 } from 'three';
 import { shadowOnly } from '../../look/cast.ts';
-import { LIGHTER, sculpt, type Detail } from './body.ts';
+import { LIGHTER } from './body.ts';
 import type { Look } from './looks.ts';
 import { PIECES } from './pieces.ts';
 import { shareOut } from './wardrobe.ts';
@@ -213,8 +213,8 @@ class Level {
 /** Draws everyone in a few draws for each level of detail, and one for the patches of shade. */
 export class PeopleView {
   readonly group = new Group();
-  private readonly levels: Level[];
-  private readonly shadows: Level;
+  private levels: Level[] = [];
+  private shadows!: Level;
   private readonly patches: Mesh;
   private readonly patchData: InstancedInterleavedBuffer;
   private readonly patchGeometry = new InstancedBufferGeometry();
@@ -226,10 +226,6 @@ export class PeopleView {
 
   constructor(sun: Vector3) {
     this.group.name = 'people';
-    const material = createPeopleMaterial();
-    this.levels = LEVELS.map(({ room, draws }, i) => new Level(sculpt(i as Detail), room, draws, material));
-    // Fingers and folds don't show in a shadow, so the second model casts it for the first.
-    this.shadows = new Level(sculpt(1), LEVELS[0].room, 3, new MeshBasicMaterial({ colorWrite: false, depthWrite: false }), createPeopleShadowMaterial());
     const plane = new PlaneGeometry(1, 1);
     this.patchGeometry.setAttribute('position', plane.getAttribute('position'));
     this.patchGeometry.setIndex(plane.index);
@@ -239,7 +235,16 @@ export class PeopleView {
     this.patches = new Mesh(this.patchGeometry, createPatchMaterial(sun));
     this.patches.frustumCulled = false;
     this.patches.matrixAutoUpdate = false;
-    this.group.add(...[...this.levels, this.shadows].flatMap((l) => l.groups.map((g) => g.mesh)), this.patches);
+    this.group.add(this.patches);
+  }
+
+  /** Takes the models from `sculpt`, one for each level of detail. Nobody can be drawn before this. */
+  furnish(models: readonly BufferGeometry[]): void {
+    const material = createPeopleMaterial();
+    this.levels = LEVELS.map(({ room, draws }, i) => new Level(models[i]!, room, draws, material));
+    // Fingers and folds don't show in a shadow, so the second model casts it for the first.
+    this.shadows = new Level(models[1]!, LEVELS[0].room, 3, new MeshBasicMaterial({ colorWrite: false, depthWrite: false }), createPeopleShadowMaterial());
+    this.group.add(...[...this.levels, this.shadows].flatMap((l) => l.groups.map((g) => g.mesh)));
   }
 
   /**

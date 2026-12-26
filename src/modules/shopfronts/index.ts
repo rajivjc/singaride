@@ -9,6 +9,8 @@ import { createShopMaterial } from './material.ts';
 import { AS_PAINTED, SlowUpload, preview } from './upload.ts';
 
 const PICTURE = 'shopfronts/art.webp';
+/** At half the size, for devices with little memory. Its smaller sizes are the same, so far signs look alike. */
+const HALF = 'shopfronts/art-half.webp';
 const GOODS = 'shop-goods';
 /** Tables and crates further away than this are left out. */
 const GOODS_REACH = 85;
@@ -41,12 +43,8 @@ export default {
     app.materials.register('shopfront', material);
     // Fetched once the ride has started, so that it doesn't slow the start. Until it is here, signs are plain boards, then blurred for about a second.
     const load = async (): Promise<void> => {
-      const file = new Blob([await downloads.file(PICTURE, { priority: 'low' })], { type: 'image/webp' });
-      const picture = await createImageBitmap(file, {
-        ...AS_PAINTED,
-        // Its smaller sizes are made from it, so far signs look the same.
-        ...(littleMemory() ? { resizeWidth: 2048, resizeHeight: 2048, resizeQuality: 'high' } : {}),
-      });
+      const file = new Blob([await downloads.file(littleMemory() ? HALF : PICTURE, { priority: 'low' })], { type: 'image/webp' });
+      const picture = await createImageBitmap(file, AS_PAINTED);
       show(await preview(picture));
       upload = new SlowUpload(picture, Math.min(8, app.renderer.capabilities.getMaxAnisotropy()));
     };

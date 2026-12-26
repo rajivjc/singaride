@@ -6,6 +6,8 @@ import type { Site } from '../tools/buildings/generic.ts';
 import { Mesh } from '../tools/buildings/mesh.ts';
 import { Shade } from '../tools/buildings/shade.ts';
 import { block127, block210, block22, block74, block75, block93 } from '../tools/hawker/centres.ts';
+import { flagstones, newton } from '../tools/hawker/newton.ts';
+import { area, type Ring } from '../tools/buildings/shape.ts';
 import { ShopMesh } from '../tools/shopfronts/mesh.ts';
 
 const LAND = 3;
@@ -21,7 +23,7 @@ const make = (build: (site: Site) => void): Site => {
 };
 const MODELS = new Set([...FIXTURES.map(fixtureModel), ...(Object.keys(PAIRS) as Pair[]).flatMap((pair) => TABLES.map((t) => tableModel(t, pair)))]);
 
-describe.each([['75', block75], ['210', block210], ['74', block74], ['22', block22], ['127', block127], ['93', block93]] as const)('Block %s', (_, build) => {
+describe.each([['75', block75], ['210', block210], ['74', block74], ['22', block22], ['127', block127], ['93', block93], ['Newton', newton]] as const)('Hawker centre %s', (_, build) => {
   const site = make(build);
 
   it('stays within what a landmark may cost', () => {
@@ -56,10 +58,34 @@ describe.each([['75', block75], ['210', block210], ['74', block74], ['22', block
 
   it('keeps tables clear of each other', () => {
     const circles = site.blockers.circles.filter(([, , r]) => Math.abs(r - STOOL.out - 0.04) < 0.001);
-    expect(circles.length).toBeGreaterThan(15);
+    expect(circles.length + site.blockers.rings.length).toBeGreaterThan(15);
     for (let i = 0; i < circles.length; i++) for (let j = 0; j < i; j++) {
       const [a, b] = [circles[i]!, circles[j]!];
       expect(Math.hypot(a[0] - b[0], a[1] - b[1])).toBeGreaterThan(a[2] + b[2]);
     }
+  });
+});
+
+describe('Newton Food Centre', () => {
+  const site = make(newton);
+
+  it('leaves room for the bike from the car park, from the avenue and from Newton Circus to the court', () => {
+    const hit = (x: number, z: number): boolean => site.blockers.circles.some(([cx, cz, r]) => Math.hypot(cx - x, cz - z) < r + 0.35)
+      || site.blockers.rings.some(({ points }) => points.some((p, i) => {
+        const q = points[(i + 1) % points.length]!;
+        const [dx, dz] = [q[0] - p[0], q[1] - p[1]];
+        const t = Math.max(0, Math.min(1, ((x - p[0]) * dx + (z - p[1]) * dz) / (dx * dx + dz * dz)));
+        return Math.hypot(p[0] + dx * t - x, p[1] + dz * t - z) < 0.35;
+      }));
+    // The middle of the way through the court, from its open end to the avenue.
+    for (let x = 1; x < 50; x += 0.5) expect(hit(x, 69.3 - (x - 25) * 0.075), `x ${x}`).toBe(false);
+  });
+
+  it('paves the court with stones that do not overlap', () => {
+    const ring: Ring = [[0, 0], [0, 10], [12, 10], [12, 0]];
+    const stones = flagstones(ring, 0.85, 0.045);
+    const paved = stones.reduce((sum, stone) => sum + area(stone), 0);
+    expect(paved).toBeGreaterThan(area(ring) * 0.8);
+    expect(paved).toBeLessThan(area(ring));
   });
 });

@@ -250,11 +250,14 @@ export class City {
     });
     const [cx, cz] = centroid(block.ring);
     // Houses in a row keep the wall they share. A canopy beside one has no wall.
-    const shared = (corner: P): boolean => others.some((o) => o !== block && o.owner !== block.owner && o.look.kind !== 'canopy' && block.look.kind !== 'canopy' && o.ring.some((a, i) => toLine(corner, a, o.ring[(i + 1) % o.ring.length]!) < 0.4));
+    // Everything here happens within a few metres of the outline, so what lies further off is left out first.
+    const reach = around(block.ring.map(([x, z]) => [x, 0, z]), BESIDE);
+    let close: Block[] | undefined;
+    const shared = (corner: P): boolean => (close ??= others.filter((o) => meet(reach, around(o.ring.map(([x, z]) => [x, 0, z]), 0)))).some((o) => o !== block && o.owner !== block.owner && o.look.kind !== 'canopy' && block.look.kind !== 'canopy' && o.ring.some((a, i) => toLine(corner, a, o.ring[(i + 1) % o.ring.length]!) < 0.4));
     const before = block.ring;
     const near = this.streetsNear(cx, cz, 160);
     for (const street of near) {
-      if (street.level !== 0 || street.kind === 'steps' || street.width >= 7) continue;
+      if (street.level !== 0 || street.kind === 'steps' || street.width >= 7 || !meet(reach, extent(street))) continue;
       const room = Math.min(street.width / 2, street.width / 4 + 0.65);
       const moved = block.ring.map((corner, i): P => {
         const on = nearestOn(street, ...corner);
@@ -327,12 +330,18 @@ export class City {
 
   /** Everything solid over a point. Buildings may overhang their own tile. */
   over(x: number, z: number, except?: Block): Block[] {
-    return this.near(x, z, 128, this.tiles).filter((b) => {
-      if (b === except) return false;
-      const box = bounds(b);
-      return x >= box[0] && x <= box[2] && z >= box[1] && z <= box[3] &&
-        contains(b.ring, x, z) && !b.holes.some((h) => contains(h, x, z));
-    });
+    const out: Block[] = [];
+    const [a, c] = [worldToTile(x - 128, z - 128), worldToTile(x + 128, z + 128)];
+    for (let tx = a.tx; tx <= c.tx; tx++) {
+      for (let ty = c.ty; ty <= a.ty; ty++) {
+        for (const b of this.tiles.get(tileId(tx, ty)) ?? []) {
+          if (b === except) continue;
+          const box = bounds(b);
+          if (x >= box[0] && x <= box[2] && z >= box[1] && z <= box[3] && contains(b.ring, x, z) && !b.holes.some((h) => contains(h, x, z))) out.push(b);
+        }
+      }
+    }
+    return out;
   }
 
   /** Buildings with a corner within reach of a point. */
@@ -453,6 +462,27 @@ function bounds(b: Block): [number, number, number, number] {
     box = [Math.min(...xs), Math.min(...zs), Math.max(...xs), Math.max(...zs)];
     boxes.set(b, box);
   }
+  return box;
+}
+
+/** Metres round a building in which streets and neighbours matter to its corners. It moves them by far less. */
+const BESIDE = 12;
+type Box = [number, number, number, number];
+function around(points: readonly (readonly [number, number, number])[], by: number): Box {
+  const box: Box = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const [x, , z] of points) {
+    if (x - by < box[0]) box[0] = x - by;
+    if (z - by < box[1]) box[1] = z - by;
+    if (x + by > box[2]) box[2] = x + by;
+    if (z + by > box[3]) box[3] = z + by;
+  }
+  return box;
+}
+const meet = (a: Box, b: Box): boolean => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
+const extents = new WeakMap<Street, Box>();
+function extent(street: Street): Box {
+  let box = extents.get(street);
+  if (!box) extents.set(street, box = around(street.points, 0));
   return box;
 }
 

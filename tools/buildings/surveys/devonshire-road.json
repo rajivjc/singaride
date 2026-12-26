@@ -1,0 +1,1928 @@
+{
+  "street": "Devonshire Road",
+  "notes": [
+    "Two lanes, quiet and green. Grass strips and slender trees on both sides, clipped hedges, short grey posts on the Comcentre side, yellow double lines and plain grey kerbs.",
+    "West side from south to north: wall and gate of One Devonshire (written down under Killiney Road), The Abode, The Bayron, Devonshire Apartment, a Chinese temple, 33 Devonshire, a long green wall, then The Metz behind bamboo.",
+    "Beyond Exeter Road the terrace of 16 two-storey houses stands on the south side. The nine houses at the east end are right on the pavement and the seven at the west end lie about 3 metres further back behind small front gardens, with a zigzag yellow line and blue and green bins at the kerb and big rain trees opposite. An open plot of grass with a wire fence and a green pipe railing lies between it and The Metz.",
+    "Photos are from July 2023.",
+    "The Comcentre plot on the east side is a building site, see Killiney Road.",
+    "The plot lines of walls and hedges are measured by eye from the photos and may be off by two metres.",
+    "The map draws all 16 terrace houses on one line, so the step back of the seven western houses is not in its outlines.",
+    "At Grange Road the south side is a wall of trees, creepers and hanging fig roots over an old gate, and then a red brick garden wall behind grass."
+  ],
+  "buildings": {
+    "459a0c1e": {
+      "address": "Devonshire Road",
+      "front": "First house from the east, two high storeys, white plaster. Dark-framed windows upstairs, a deep moulded beam on fluted black and white columns, a wide timber door between dark windows, red tiled walkway. Its long east side is a bare, weather-stained grey gable with a few small windows, over a strip of grass behind a green wire fence.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5005/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5001/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#dedcd6",
+          "trim": "#e9e7e1",
+          "glass": "#3a4a55",
+          "bay": 2.2,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 2,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#2f3133"
+            }
+          ]
+        }
+      ]
+    },
+    "bf004cb3": {
+      "address": "Devonshire Road",
+      "front": "Second house from the east, two high storeys, pale grey-cream plaster. Three tall windows with round tops between small columns, a frieze under a deep eave, a black name board over the walkway, a dark glass front behind.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5005/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d6d2c8",
+          "trim": "#e4e2dc",
+          "glass": "#566a74",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.5,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#5b6a72",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "8ba3a30a": {
+      "address": "Devonshire Road",
+      "front": "Third house from the east, two high storeys, cream plaster. A row of plain timber-framed windows upstairs over a band with small square openings of green tiles, a carved frieze under the eave, peach walls and old barred windows in the walkway.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5005/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#ddd5c0",
+          "trim": "#e6e2d6",
+          "glass": "#4f5b5c",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.6,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8f8a78"
+            }
+          ]
+        }
+      ]
+    },
+    "c03d1432": {
+      "address": "Devonshire Road",
+      "front": "Fourth house from the east, two high storeys, cream upper wall with fluted white pilasters between tall dark windows, a deep white moulded beam, white columns with leaf capitals, white panelled double doors and a glass door behind.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#dfcfb2",
+          "trim": "#e6e3dc",
+          "glass": "#4b6374",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.2,
+                "high": 2.4,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#8b8f90"
+            }
+          ]
+        }
+      ]
+    },
+    "07546542": {
+      "address": "Devonshire Road",
+      "front": "Fifth house from the east, two high storeys, white plaster with fluted pilasters between three tall clear windows, deep moulded beam, broad square columns with stucco flowers, three white-framed glass doors with grey surrounds.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#dddcd8",
+          "trim": "#e8e7e3",
+          "glass": "#46647a",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.6,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d9dad8"
+            }
+          ]
+        }
+      ]
+    },
+    "4fdec600": {
+      "address": "Devonshire Road",
+      "front": "Sixth house from the east, two high storeys, old white plaster gone grey. Three tall windows with round tops between small columns with leaf capitals, a carved frieze under the eave, fluted columns below, old doors with half-frosted windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5008/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d3d0c8",
+          "trim": "#e0ddd5",
+          "glass": "#4d6070",
+          "bay": 1.7,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1,
+                "high": 2.5,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#6d7a80",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "8bee4d83": {
+      "address": "Devonshire Road",
+      "front": "Seventh house from the east, two high storeys. The upper wall is plain bright red with one round lattice window, under and over small roofs of glazed green Chinese tiles. A grey name board and a red canvas above the roof. White walls in the walkway.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5008/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5007/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#b3352f",
+          "trim": "#2f7a5e",
+          "glass": "#2f3335",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#3a2a27"
+            }
+          ]
+        }
+      ]
+    },
+    "482ffa93": {
+      "address": "Devonshire Road",
+      "front": "Eighth house from the east, two high storeys, white plaster. Tall windows with white louvred shutters that stand open, a deep moulded beam, carved column heads, a wheel-pattern vent band, and a black-framed glass door between white panelled windows.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5008/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5010/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e0dfdb",
+          "trim": "#ebeae6",
+          "glass": "#64777a",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dcdbd7"
+            }
+          ]
+        }
+      ]
+    },
+    "279237d3": {
+      "address": "Devonshire Road",
+      "front": "Ninth house from the east and the last one that stands right on the pavement, two high storeys, white plaster. Tall clear windows between fluted columns with leaf capitals; below, a full front of grey-framed glass with blinds. Its bare white west gable shows above the front gardens of the next houses.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5008/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5010/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e3e2de",
+          "trim": "#ecebe7",
+          "glass": "#4d6f7c",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.3,
+                "high": 2.5,
+                "sill": 0.3
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#d9dad8"
+            }
+          ]
+        }
+      ]
+    },
+    "b48ef9d9": {
+      "address": "Devonshire Road",
+      "front": "Tenth house from the east, two high storeys, white plaster with carved frieze and pilasters. Three white casement windows with small panes and round lights above. A wide flat arch below, half hidden by frangipani trees, and a red iron gate. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5010/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "arches",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#dfdfd8",
+          "trim": "#ebeae5",
+          "glass": "#59666a",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.7,
+                "sill": 0.9
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#e4e4e0",
+              "arch": true
+            }
+          ]
+        }
+      ]
+    },
+    "2e949ba2": {
+      "address": "Devonshire Road",
+      "front": "Eleventh house from the east, two high storeys, ivory plaster. Three tall windows with ivory shutters that stand open, a wide flat arch with a keystone over the porch, a dark brown arched double door up a few steps. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5010/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e3dac3",
+          "trim": "#ebe5d5",
+          "glass": "#3e5158",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#ddd3bd"
+            }
+          ]
+        }
+      ]
+    },
+    "141986a7": {
+      "address": "Devonshire Road",
+      "front": "Twelfth house from the east, two high storeys, white plaster. Three windows with white wrought-iron grilles in front of their lower half, a wide flat arch with a keystone, arched doors with small panes. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5010/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5012/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e2e1dd",
+          "trim": "#ecebe8",
+          "glass": "#4f6470",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#dfe0de"
+            }
+          ]
+        }
+      ]
+    },
+    "89db85c5": {
+      "address": "Devonshire Road",
+      "front": "Thirteenth house from the east, two high storeys, cream plaster gone old, with thin red lines on the mouldings. Three dark windows, a bright red arch over the porch with plants growing on it. The front wall is of white-painted bricks with red breeze blocks, and a dark sheet-iron gate.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5012/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d9cfb8",
+          "trim": "#b8332b",
+          "glass": "#363c40",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#7d6f60"
+            }
+          ]
+        }
+      ]
+    },
+    "00d5ccf8": {
+      "address": "Devonshire Road",
+      "front": "Fourteenth house from the east, two high storeys, very pale grey plaster. Three dark windows covered by ornate white iron grilles, a wide flat arch below that is closed by a folding white grille. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5012/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5015/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d3d5d8",
+          "trim": "#dfe0e2",
+          "glass": "#3e464c",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c9cbcd"
+            }
+          ]
+        }
+      ]
+    },
+    "44b11bd3": {
+      "address": "Devonshire Road",
+      "front": "Fifteenth house from the east, the twin of the one beside it: very pale grey plaster, three dark windows with ornate white iron grilles, a wide flat arch closed by a folding white grille. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "guess",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5012/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5015/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#d3d5d8",
+          "trim": "#dfe0e2",
+          "glass": "#3e464c",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#c9cbcd"
+            }
+          ]
+        }
+      ]
+    },
+    "33bbd8f3": {
+      "address": "Devonshire Road",
+      "front": "Sixteenth and last house at the west end, two high storeys, white plaster. Three windows with pale shutters, one standing open, a wide flat arch, arched doors and windows with small white panes in taupe walls, a black iron gate. The gable end towards the trees is bare and dark. A lawn and a red brick wall of the next plot follow. Set back behind a small front garden with a white wall that dips in a curve between square pillars with stone balls.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "roof": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5015/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5012/track-info"
+      ],
+      "height": 11,
+      "floors": 2,
+      "look": {
+        "kind": "shophouse",
+        "wall": "shutters",
+        "roof": "gable",
+        "roofColour": "#a5563a"
+      },
+      "design": [
+        {
+          "wall": "#e2e2df",
+          "trim": "#ecebe8",
+          "glass": "#565f66",
+          "bay": 1.9,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "columns"
+            },
+            {
+              "height": 4.2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 2.3,
+                "sill": 0.5
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "shutters": "#cfd2d4"
+            }
+          ]
+        }
+      ]
+    },
+    "84d0163b": {
+      "name": "The Metz",
+      "address": "83 Devonshire Road",
+      "front": "Tower of flats, 27 storeys by the map, white frame with wide blue-green windows in white frames and narrow balconies between, open white pergola and guard house at the drive on Devonshire Road. A white wall with a grey garage door and slatted panels; behind it bamboo, palms and trees so thick that the tower is hidden from close by.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5001/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4999/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4989/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5932/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5928/track-info"
+      ],
+      "height": 95,
+      "floors": 27,
+      "design": [
+        {
+          "wall": "#e4e6e6",
+          "trim": "#eceeee",
+          "glass": "#3f8296",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "wide": 2.8,
+                "high": 3,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2,
+                "sill": 0.5
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.2,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.15,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 2,
+                "sill": 0.5
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.2,
+              "ledge": {
+                "out": 0.4,
+                "high": 0.15,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.3,
+              "times": 19,
+              "kind": "holes",
+              "window": {
+                "wide": 2.8,
+                "high": 2.0,
+                "sill": 0.5
+              },
+              "panes": [
+                3,
+                2
+              ],
+              "deep": 0.1
+            }
+          ],
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.04,
+            "colour": "#e4e6e6"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.29948,
+              103.83673
+            ],
+            [
+              1.29962,
+              103.83684
+            ],
+            [
+              1.29968,
+              103.83696
+            ],
+            [
+              1.29961,
+              103.83709
+            ]
+          ],
+          "high": 2.4,
+          "colour": "#e2e2de",
+          "gates": [
+            {
+              "at": 1,
+              "wide": 6
+            }
+          ]
+        },
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.29946,
+              103.83738
+            ],
+            [
+              1.29931,
+              103.83742
+            ],
+            [
+              1.29919,
+              103.83748
+            ]
+          ],
+          "high": 2,
+          "colour": "#d8d5cd"
+        }
+      ]
+    },
+    "f9e02975": {
+      "name": "The Metz, garden deck",
+      "front": "Garden deck and pool behind the wall of The Metz, under trees. Photos show no building here; the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5932/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4989/track-info"
+      ],
+      "height": 3,
+      "look": {
+        "green": true
+      }
+    },
+    "42e4df7c": {
+      "name": "The Metz, garden deck",
+      "front": "Garden deck and pool behind the wall of The Metz, under trees. Photos show no building here; the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5932/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4989/track-info"
+      ],
+      "height": 3,
+      "look": {
+        "green": true
+      }
+    },
+    "20df4b32": {
+      "name": "The Metz, garden deck",
+      "front": "Garden deck and pool behind the wall of The Metz, under trees. Photos show no building here; the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5932/track-info",
+        "2023-07 https://kartaview.org/details/8334185/4989/track-info"
+      ],
+      "height": 3,
+      "look": {
+        "green": true
+      }
+    },
+    "d01950ec": {
+      "name": "Orchard telephone exchange",
+      "address": "Devonshire Road",
+      "front": "Telephone exchange clad in big flat panels of light grey metal, several storeys. At the foot on Devonshire Road a windowless wall of brown-grey ribbed concrete stands back under the panels, with a paved walk of beige and dark squares and short grey posts. White and grey upright fins and air grilles with fine black slats at the corners; the north end is a tall concrete ramp wall.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "storeys": "guess",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5217/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5928/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5923/track-info"
+      ],
+      "height": 32,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#aeb5b9",
+          "trim": "#c4c9cc",
+          "glass": "#4a5257",
+          "finish": "metal",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank",
+              "wall": "#83786d",
+              "finish": "concrete"
+            },
+            {
+              "height": 4.5,
+              "kind": "blank",
+              "over": 1.5
+            },
+            {
+              "height": 1.4,
+              "kind": "louvres"
+            },
+            {
+              "height": 4.3,
+              "times": 5,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "a04b9b07": {
+      "name": "Devonshire Residences",
+      "address": "55 Devonshire Road",
+      "front": "Tower of flats, 25 storeys, white and dark grey, finished in 2015. A base of about four storeys is a car park behind fine white upright bars over an open drive; above it white frames, long balconies and dark glass. Dark grey gate walls, a dark glass guard house, a dark wire fence and a green wall of climbing plants with big leaves along the pavement.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/4973/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5936/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5217/track-info",
+        "2015 https://www.propertyguru.com.sg/project/devonshire-residences-20614"
+      ],
+      "height": 88,
+      "floors": 25,
+      "design": [
+        {
+          "wall": "#e2e3e2",
+          "trim": "#6d7277",
+          "glass": "#4b5c66",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "openings",
+              "window": {
+                "wide": 3.4,
+                "high": 3.6,
+                "sill": 0
+              }
+            },
+            {
+              "height": 3.2,
+              "times": 3,
+              "kind": "louvres",
+              "wall": "#d5d8d9"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "balconies",
+              "window": {
+                "wide": 3,
+                "high": 2.4,
+                "sill": 0
+              },
+              "ledge": {
+                "out": 1.5,
+                "high": 0.25,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 19,
+              "kind": "strip",
+              "window": {
+                "high": 2.4,
+                "sill": 0.12
+              },
+              "ledge": {
+                "out": 1.5,
+                "high": 0.25,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.18
+            }
+          ],
+          "ribs": {
+            "wide": 1,
+            "out": 0.04,
+            "colour": "#e2e3e2"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.29894,
+              103.83758
+            ],
+            [
+              1.29884,
+              103.8376
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#3b3d3e"
+        },
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.29893,
+              103.83761
+            ],
+            [
+              1.29887,
+              103.83763
+            ]
+          ],
+          "high": 0.8
+        }
+      ]
+    },
+    "dd2ac725": {
+      "name": "33 Devonshire",
+      "address": "33 Devonshire Road",
+      "front": "33 Devonshire: 14 storeys, 21 flats. In July 2023 only the bare concrete frame stood, with deep slabs that shift from floor to floor, so colours and windows are guesses.",
+      "known": {
+        "storeys": "text",
+        "front": "guess",
+        "colours": "guess",
+        "ground": "guess",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5936/track-info",
+        "2022 https://sg.finance.yahoo.com/news/third-gen-scions-international-plaza-230000424.html"
+      ],
+      "like": "balcony-condo-2000s",
+      "height": 48,
+      "floors": 14
+    },
+    "0b2bd22c": {
+      "name": "Chinese temple",
+      "address": "Devonshire Road",
+      "front": "Chinese temple, low halls one behind the other round courts, not flats. White outer wall about four metres high on the street with small square red-brown vent panels near the top; behind it sweeping roofs of orange tiles with dragons on the ridges and white gables with curled tops.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "roof": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5945/track-info"
+      ],
+      "height": 7.5,
+      "floors": 1,
+      "look": {
+        "kind": "chinese-temple",
+        "colour": "#e4dfd2"
+      },
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.2985,
+              103.83765
+            ],
+            [
+              1.29838,
+              103.8377
+            ],
+            [
+              1.29826,
+              103.83774
+            ]
+          ],
+          "high": 4,
+          "colour": "#e0dcd0"
+        }
+      ]
+    },
+    "ef82369e": {
+      "name": "Devonshire Apartment",
+      "address": "Devonshire Road",
+      "front": "Serviced flats, eight storeys, narrow end to the street: brown-red upright strips on both sides, dark grey bands with windows on the left half and a stack of solid cream balconies on the right half. White side walls with scattered small windows. Frangipani trees, a cream wall with red-leaved shrubs and a low iron gate.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "sides": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5945/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5947/track-info"
+      ],
+      "height": 28,
+      "floors": 8,
+      "design": [
+        {
+          "faces": "Devonshire Road",
+          "wall": "#6a6b70",
+          "trim": "#a56a58",
+          "glass": "#4a5a66",
+          "finish": "paint",
+          "sections": [
+            {
+              "wide": 1.2,
+              "rise": 0.8,
+              "wall": "#a56a58",
+              "floors": [
+                {
+                  "height": 28,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "openings"
+                },
+                {
+                  "height": 3.4,
+                  "times": 7,
+                  "kind": "strip",
+                  "window": {
+                    "high": 1.4,
+                    "sill": 0.9
+                  }
+                }
+              ]
+            },
+            {
+              "out": 0.9,
+              "wall": "#cfc5b8",
+              "floors": [
+                {
+                  "height": 4.2,
+                  "kind": "columns"
+                },
+                {
+                  "height": 3.4,
+                  "times": 7,
+                  "kind": "balconies",
+                  "ledge": {
+                    "out": 0.6,
+                    "high": 1,
+                    "at": "sill",
+                    "colour": "#cfc5b8"
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 1.2,
+              "rise": 0.8,
+              "wall": "#a56a58",
+              "floors": [
+                {
+                  "height": 28,
+                  "kind": "blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#dcdcd6",
+          "trim": "#c8c8c2",
+          "glass": "#4a5a66",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.2,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.1,
+                "high": 1.1,
+                "sill": 1.1
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall and hedge",
+          "line": [
+            [
+              1.2981,
+              103.83779
+            ],
+            [
+              1.2982,
+              103.83776
+            ],
+            [
+              1.29826,
+              103.83775
+            ]
+          ],
+          "high": 1.6,
+          "colour": "#d8cfc0",
+          "gates": [
+            {
+              "at": 0.1,
+              "wide": 6.5,
+              "leaf": "open"
+            },
+            {
+              "at": 9,
+              "wide": 6
+            }
+          ]
+        }
+      ]
+    },
+    "fa155480": {
+      "name": "The Bayron",
+      "address": "Devonshire Road",
+      "front": "Flats, seven storeys by the map, pale cream-white with green-blue windows, set back behind trees; a flat white porch over a glazed hall. A worn grey wall, white lattice gates and strap-leaved plants in a kerbed bed.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5947/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5951/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5954/track-info"
+      ],
+      "height": 25,
+      "floors": 7,
+      "design": [
+        {
+          "wall": "#e2ddd0",
+          "trim": "#ece9e1",
+          "glass": "#5f8f8c",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "lobby",
+              "canopy": 3
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.1,
+                "at": "top"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.6,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.1,
+                "at": "top"
+              },
+              "deep": 0.18
+            }
+          ],
+          "ribs": {
+            "wide": 1.4,
+            "out": 0.04,
+            "colour": "#e2ddd0"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.29799,
+              103.8378
+            ],
+            [
+              1.29808,
+              103.83779
+            ]
+          ],
+          "high": 1.8,
+          "colour": "#b5b1a7"
+        }
+      ]
+    },
+    "f9578cba": {
+      "name": "The Abode at Devonshire",
+      "address": "Devonshire Road",
+      "front": "Flats of 15 storeys on a small plot. The street front is a wall of blue-grey glass in squares over a dark stone base; the long side walls are strong yellow with rows of small windows, and one side has a wide brown screen of fine metal mesh.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "sides": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5947/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5951/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5954/track-info",
+        "2023 https://www.propertyguru.com.sg/project/condo-595"
+      ],
+      "height": 52,
+      "floors": 15,
+      "design": [
+        {
+          "faces": "Devonshire Road",
+          "wall": "#6f86a0",
+          "trim": "#59677a",
+          "glass": "#4a6a90",
+          "finish": "metal",
+          "bay": 1.5,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby",
+              "wall": "#54575a"
+            },
+            {
+              "height": 3.35,
+              "times": 14,
+              "kind": "glass",
+              "panes": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "wall": "#d9b840",
+          "trim": "#c4a433",
+          "glass": "#3f5568",
+          "finish": "paint",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.35,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.6,
+                "high": 1,
+                "sill": 1.2
+              },
+              "ledge": {
+                "out": 0.4,
+                "high": 0.1,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.35,
+              "times": 12,
+              "kind": "strip",
+              "window": {
+                "high": 1,
+                "sill": 1.2
+              },
+              "ledge": {
+                "out": 0.4,
+                "high": 0.1,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ],
+              "deep": 0.18
+            }
+          ],
+          "ribs": {
+            "wide": 1.6,
+            "out": 0.04,
+            "colour": "#d9b840"
+          }
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "wall",
+          "line": [
+            [
+              1.29774,
+              103.8379
+            ],
+            [
+              1.29765,
+              103.83792
+            ]
+          ],
+          "high": 1.9,
+          "colour": "#6b6d6c"
+        }
+      ]
+    },
+    "ab25e8a2": {
+      "name": "Petrol station",
+      "address": "Devonshire Road and Killiney Road",
+      "front": "Petrol station: a two-storey white box with a shop at the bottom and an outside stair up its side, and a big flat canopy over the pumps, white with a red stripe and rounded corners, reaching from it towards Killiney Road.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "height": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5951/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5949/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5957/track-info"
+      ],
+      "height": 7,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#dddbd6",
+          "trim": "#c4423a",
+          "glass": "#4b5558",
+          "finish": "paint",
+          "floors": [
+            {
+              "height": 3.6,
+              "kind": "shops",
+              "canopy": 8
+            },
+            {
+              "height": 3.4,
+              "kind": "blank"
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "cde4ce56": {
+      "name": "Devonshire 12",
+      "address": "12 Devonshire Road",
+      "front": "Six storeys at the bend of the road, clad in brown and bronze metal: panels, tall window groups with pale curtains and ribbed screens in an uneven pattern. It stands on slanting white columns over a dark grey ground floor; plants grow on the roof. Grass strip and a drive with a white wall on its south side.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "sides": "photo",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5947/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5949/track-info"
+      ],
+      "height": 22,
+      "floors": 6,
+      "design": [
+        {
+          "wall": "#6b4a42",
+          "trim": "#8a6a5f",
+          "glass": "#8b8f8d",
+          "finish": "metal",
+          "bay": 2.4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "wall": "#4a4a4c",
+              "trim": "#e2ded4"
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 1.5,
+                "high": 2.3,
+                "sill": 0.4
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "mix": [
+                "#8b8f8d",
+                "#c9b9a0",
+                "#4d3a35"
+              ],
+              "deep": 0.12
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "7f42e22b": {
+      "name": "Devonshire Building",
+      "address": "Devonshire Road",
+      "front": "Three storeys, white, with rounded corners. A smooth white band bulges out over a glass ground floor painted with clouds and flowers for a care centre; fat dark green round columns, grey steps up to the door, a recessed dark strip above the band.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5945/track-info"
+      ],
+      "height": 13,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#e4e3df",
+          "trim": "#3c5a45",
+          "glass": "#55707a",
+          "finish": "paint",
+          "bay": 4,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "columns",
+              "trim": "#3c5a45"
+            },
+            {
+              "height": 4.2,
+              "kind": "blank",
+              "over": 1.2
+            },
+            {
+              "height": 4,
+              "kind": "strip",
+              "window": {
+                "high": 1.8,
+                "sill": 0.6
+              },
+              "deep": 1
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "801e2569": {
+      "name": "The Suites at Central, garden deck",
+      "front": "Pool or garden deck of The Suites at Central; the photos show only trees and a green fence here.",
+      "known": {
+        "height": "guess",
+        "front": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info"
+      ],
+      "height": 3,
+      "look": {
+        "green": true
+      }
+    },
+    "08285878": {
+      "name": "The Suites at Central",
+      "address": "57 Devonshire Road",
+      "front": "One of two towers of flats, 33 storeys by the map, seen behind the street: white, with blue-green glass between thin white floors.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5936/track-info"
+      ],
+      "height": 115,
+      "floors": 33,
+      "design": [
+        {
+          "wall": "#e2e5e6",
+          "trim": "#eceeee",
+          "glass": "#4f98aa",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "4d009aa3": {
+      "name": "The Suites at Central",
+      "address": "57 Devonshire Road",
+      "front": "One of two towers of flats, 33 storeys by the map, seen behind the street: white, with blue-green glass between thin white floors.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "ground": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/5941/track-info",
+        "2023-07 https://kartaview.org/details/8334185/5936/track-info"
+      ],
+      "height": 115,
+      "floors": 33,
+      "design": [
+        {
+          "wall": "#e2e5e6",
+          "trim": "#eceeee",
+          "glass": "#4f98aa",
+          "finish": "paint",
+          "bay": 3.4,
+          "floors": [
+            {
+              "height": 5,
+              "kind": "lobby"
+            },
+            {
+              "height": 3.3,
+              "times": 32,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 0.4,
+                "high": 0.35,
+                "at": "sill"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    }
+  }
+}

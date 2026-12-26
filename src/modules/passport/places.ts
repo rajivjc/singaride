@@ -110,6 +110,15 @@ const PAGES: Record<Area, Entry[]> = {
     ['sakya-muni', 'Sakya Muni Buddha Gaya Temple', 1.31457, 103.85676, 55, 'A yellow temple with a wide gable, on Race Course Road.'],
     ['sikh-temple', 'Central Sikh Temple', 1.31876, 103.86053, 70, 'A great ribbed dome in white and gold.'],
   ],
+  orchard: [
+    ['ion', 'ION Orchard', 1.30395, 103.83197, 115, 'A mall with a skin of dark glass, behind steel columns that branch like trees.'],
+    ['tang-plaza', 'Tang Plaza', 1.30505, 103.83304, 90, 'A white tower under a sweeping Chinese roof, on a busy corner.'],
+    ['goodwood', 'Goodwood Park Hotel', 1.30867, 103.83452, 120, 'An old white hotel with a pointed tower, up a slope from Scotts Road.'],
+    ['ngee-ann', 'Ngee Ann City', 1.30261, 103.83471, 120, 'Two towers of red stone, behind a forecourt with a fountain.'],
+    ['emerald-hill', 'Emerald Hill', 1.30215, 103.83895, 70, 'A quiet lane of terrace houses with arched windows and pots of plants.'],
+    ['cuppage', 'Cuppage Terrace', 1.30203, 103.84025, 50, 'A row of old shophouses, just off Orchard Road.'],
+    ['newton', 'Newton Food Centre', 1.31210, 103.83953, 80, 'Food stalls round an open court, under low red roofs.', 'hawker'],
+  ],
 };
 
 export const PAGE_IDS = Object.keys(AREAS) as Area[];

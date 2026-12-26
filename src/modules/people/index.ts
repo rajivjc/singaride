@@ -6,6 +6,8 @@ import { streetClock } from '../street/clock.ts';
 import { BallView } from './ball.ts';
 import { People, type Person } from './crowd.ts';
 import { PeopleView, SHADOW_REACH } from './draw.ts';
+import { workshop } from '../../workshop/index.ts';
+import { unflatten } from '../../workshop/shapes.ts';
 
 let people: People | null = null;
 let view: PeopleView | null = null;
@@ -21,7 +23,7 @@ export default {
   id: 'people',
   // After the bike and the camera, so that everyone is drawn where they are now.
   order: 250,
-  init({ scene, world, events, quality, rider, time }) {
+  async init({ scene, world, events, quality, rider, time }) {
     const crowd = new People(world);
     const drawn = new PeopleView(SUN_DIRECTION);
     people = crowd;
@@ -39,6 +41,7 @@ export default {
     crowd.setEvening(time.now !== 'morning');
     events.on('time', ({ now }) => crowd.setEvening(now !== 'morning'));
     events.on('spawn', () => crowd.clear());
+    drawn.furnish((await workshop.get('people')).map(unflatten));
   },
   update(dt, { rider, camera, still }) {
     if (!people || !view) return;

@@ -1,0 +1,793 @@
+{
+  "street": "Somerset Road",
+  "notes": [
+    "One-way, three lanes, with a bus lane marked by red and yellow lines. Kerbs are black and white along nearly the whole street.",
+    "South side: a clipped hedge with red flowers right behind the kerb from the station to Killiney Road, a dark pipe railing behind it, then a row of fishtail palms and slim ivy-covered trees. Huge rain trees reach over the road in front of TripleOne Somerset and The Red Box.",
+    "Somerset station (cb815a59) belongs to the station entrances, so it is not in this file. In photo 011 (July 2023) it is a long low hall with a white flat roof edge and pale walls, set back in a garden, with a dark-roofed covered path along the pavement, low planter walls, layered shrubs in green and dark red, and palms.",
+    "North side: car drives and car-park mouths cut the pavement; beds with clipped hedges and tall palms stand between them. Lamp posts carry paired banners.",
+    "At Grange Road a yellow box is painted on the junction, and pavements have yellow tiles with raised dots at the crossings.",
+    "Photos are from July 2023. Grange House and the sports centre on Exeter Road were still building sites then."
+  ],
+  "buildings": {
+    "883719c7": {
+      "name": "The Red Box",
+      "address": "113 Somerset Road",
+      "front": "Three storeys, bright red plaster all over, plain and flat, with square dark blue-green windows spaced unevenly. In the middle a glazed entrance bay with steel tubes and a round clock above it. Clipped hedges, red-leaved shrubs and a very large rain tree in front, and a red gate pier.",
+      "known": {
+        "storeys": "photo",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "roof": "photo",
+        "sides": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6040/track-info"
+      ],
+      "height": 12.5,
+      "floors": 3,
+      "design": [
+        {
+          "wall": "#c93f3c",
+          "trim": "#d8574f",
+          "glass": "#3c5a62",
+          "finish": "paint",
+          "bay": 5,
+          "ends": [
+            2,
+            2
+          ],
+          "floors": [
+            {
+              "height": 4.4,
+              "kind": "holes",
+              "window": {
+                "wide": 2.2,
+                "high": 2.4,
+                "sill": 0.8
+              },
+              "panes": [
+                2,
+                3
+              ],
+              "deep": 0.15
+            },
+            {
+              "height": 3.8,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 2,
+                "high": 1.5,
+                "sill": 1
+              },
+              "panes": [
+                2,
+                2
+              ],
+              "deep": 0.15
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "parapet": {
+          "high": 0.7
+        }
+      },
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30069,
+              103.83702
+            ],
+            [
+              1.3007,
+              103.83696
+            ]
+          ],
+          "high": 0.9,
+          "gates": [
+            {
+              "at": 2.8,
+              "wide": 3.9
+            }
+          ]
+        }
+      ]
+    },
+    "75525f15": {
+      "name": "Garden shelter",
+      "front": "No tall building stands here in the photos, only rain trees, hedges, a covered path with a thin flat roof and a small grey kiosk. The map gives an outline without a height, and the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "colours": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6040/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "1d00c70a": {
+      "name": "Garden shelter",
+      "front": "No tall building stands here in the photos, only rain trees, hedges, a covered path with a thin flat roof and a small grey kiosk. The map gives an outline without a height, and the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "colours": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6040/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "350a4f1b": {
+      "name": "Garden shelter",
+      "front": "No tall building stands here in the photos, only rain trees, hedges, a covered path with a thin flat roof and a small grey kiosk. The map gives an outline without a height, and the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "colours": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6040/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "20a3ed7e": {
+      "name": "Garden shelter",
+      "front": "No tall building stands here in the photos, only rain trees, hedges, a covered path with a thin flat roof and a small grey kiosk. The map gives an outline without a height, and the build had guessed a tower.",
+      "known": {
+        "height": "guess",
+        "front": "photo",
+        "colours": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6040/track-info"
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "look": {
+        "kind": "canopy"
+      }
+    },
+    "557b40d6": {
+      "name": "TripleOne Somerset",
+      "address": "111 Somerset Road",
+      "front": "Former utilities headquarters of 17 storeys, a stack of long concrete boxes that jut out in different directions. Each floor is a deep band of cream concrete with close upright fins that slope outwards, dark windows behind them. The lowest floors have been rebuilt as shops: tall clear glass, thin beige metal ledges and a broad flat canopy along Somerset Road.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6033/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6002/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#cbbd9c",
+          "trim": "#d8cdae",
+          "glass": "#5f8a92",
+          "finish": "metal",
+          "bay": 3.2,
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "shops",
+              "canopy": 3.5
+            },
+            {
+              "height": 4.8,
+              "times": 2,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ],
+              "ledge": {
+                "out": 1.2,
+                "high": 0.5,
+                "at": "top"
+              }
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "ba4add82": {
+      "name": "TripleOne Somerset, offices",
+      "address": "111 Somerset Road",
+      "front": "The upper boxes of TripleOne Somerset, 17 storeys: cream concrete bands with close sloping upright fins and dark windows behind.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "sides": "photo",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6033/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6002/track-info"
+      ],
+      "design": [
+        {
+          "wall": "#ddd2ac",
+          "trim": "#e8dfc0",
+          "glass": "#39433f",
+          "finish": "concrete",
+          "bay": 1.8,
+          "ribs": {
+            "wide": 0.35,
+            "out": 0.8,
+            "colour": "#e8dfc0"
+          },
+          "floors": [
+            {
+              "height": 5.5,
+              "kind": "columns"
+            },
+            {
+              "height": 4.8,
+              "times": 2,
+              "kind": "glass",
+              "wall": "#cbbd9c"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 1
+              },
+              "deep": 0.7,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "at": "sill"
+              }
+            },
+            {
+              "height": 3.4,
+              "times": 5,
+              "kind": "strip",
+              "window": {
+                "high": 1.7,
+                "sill": 1
+              },
+              "deep": 0.25,
+              "ledge": {
+                "out": 0.8,
+                "high": 0.5,
+                "at": "sill"
+              },
+              "panes": [
+                2,
+                1
+              ]
+            },
+            {
+              "height": 3.4,
+              "times": 7,
+              "kind": "holes",
+              "window": {
+                "wide": 1.4,
+                "high": 1.7,
+                "sill": 1
+              },
+              "deep": 0.1,
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "5c3aa8a9": {
+      "name": "Grange House",
+      "address": "94 Somerset Road",
+      "front": "Concert hall for 3,000 people, being built on the old car park between Grange Road and Somerset Road and due to open by mid-2027. The photos of 2023 show only a dark printed fence about three metres high and a green railing at the kerb. Late in 2026 it is a building site or a nearly finished shell, so its look is open.",
+      "known": {
+        "front": "text",
+        "storeys": "guess",
+        "height": "guess",
+        "colours": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6038/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2026-09 https://news.pollstar.com/2026/09/01/grange-house-live-nation-unveils-name-details-for-new-singapore-venue/"
+      ],
+      "edge": [
+        {
+          "kind": "railing",
+          "line": [
+            [
+              1.30079,
+              103.8371
+            ],
+            [
+              1.30077,
+              103.83721
+            ]
+          ],
+          "high": 1,
+          "colour": "#2f6b4c"
+        }
+      ]
+    },
+    "9146120b": {
+      "name": "Cathay Cineleisure Orchard",
+      "address": "8 Grange Road",
+      "front": "Shopping and cinema building of about nine storeys, light grey metal panels and blue glass. Its corner to Grange Road is a wall of blue mirror glass; bright red, yellow and blue upright panels stand against the grey at the side. Shops behind glass at street level. In July 2023 part of the front was fenced for renovation.",
+      "known": {
+        "storeys": "guess",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6043/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6038/track-info"
+      ],
+      "height": 38,
+      "floors": 9,
+      "design": [
+        {
+          "wall": "#c9cdcf",
+          "trim": "#b3b8bb",
+          "glass": "#5f9bb8",
+          "finish": "metal",
+          "bay": 3,
+          "sections": [
+            {
+              "wide": "3/5",
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "shops",
+                  "canopy": 1.5
+                },
+                {
+                  "height": 4,
+                  "times": 8,
+                  "kind": "holes",
+                  "window": {
+                    "wide": 2,
+                    "high": 1.5,
+                    "sill": 1.4
+                  }
+                }
+              ]
+            },
+            {
+              "wide": 3,
+              "out": 0.4,
+              "rise": 2,
+              "wall": "#cf3f32",
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "shops"
+                },
+                {
+                  "height": 4,
+                  "times": 8,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "shops",
+                  "canopy": 1.5
+                },
+                {
+                  "height": 4,
+                  "times": 8,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same"
+    },
+    "fcc6869b": {
+      "name": "Pan Pacific Serviced Suites Orchard",
+      "address": "96 Somerset Road",
+      "front": "Serviced flats of 16 storeys, dark grey. Smooth grey panels over a deep dark porch on round steel columns, a wide curved metal canopy, black glass and stone behind it. Above, rows of black horizontal louvres and glass between grey uprights, leaning slightly out. An oval bed with a clipped hedge and tall palms in the drive.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "roof": "guess",
+        "sides": "photo"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6029/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6027/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6025/track-info"
+      ],
+      "height": 57,
+      "floors": 16,
+      "design": [
+        {
+          "wall": "#777d83",
+          "trim": "#8c9196",
+          "glass": "#2f3b46",
+          "finish": "metal",
+          "bay": 3.6,
+          "ribs": {
+            "wide": 0.6,
+            "out": 0.4,
+            "colour": "#8c9196",
+            "every": 2
+          },
+          "floors": [
+            {
+              "height": 7,
+              "kind": "lobby",
+              "canopy": 6,
+              "wall": "#5b6066"
+            },
+            {
+              "height": 4.5,
+              "kind": "blank"
+            },
+            {
+              "height": 3.4,
+              "times": 2,
+              "kind": "louvres",
+              "wall": "#3d4247"
+            },
+            {
+              "height": 3.4,
+              "times": 12,
+              "kind": "glass",
+              "panes": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "edge": [
+        {
+          "kind": "hedge",
+          "line": [
+            [
+              1.30066,
+              103.83784
+            ],
+            [
+              1.30065,
+              103.83794
+            ]
+          ],
+          "high": 0.8
+        }
+      ]
+    },
+    "b133a787": {
+      "name": "313@Somerset",
+      "address": "313 Orchard Road",
+      "front": "Shopping centre. On Somerset Road a plain wall of grey metal panels in a loose zigzag pattern, folded a little, then grey glass in squares further east; below it a car-park entrance and exit under a ribbed canopy, with black and yellow posts, and a lobby with a pale punched-metal wall.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6027/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6020/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6025/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "Somerset Road"
+          ],
+          "wall": "#8f959a",
+          "trim": "#a6abaf",
+          "glass": "#8fa6ae",
+          "finish": "metal",
+          "bay": 3,
+          "sections": [
+            {
+              "wide": "3/5",
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "openings",
+                  "window": {
+                    "wide": 2.8,
+                    "high": 3.6,
+                    "sill": 0
+                  }
+                },
+                {
+                  "height": 5.5,
+                  "times": 6,
+                  "kind": "blank"
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "shops",
+                  "canopy": 1.5
+                },
+                {
+                  "height": 5.5,
+                  "times": 6,
+                  "kind": "glass",
+                  "panes": [
+                    2,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "b1a71e1f": {
+      "name": "Orchard Gateway",
+      "address": "277 Orchard Road",
+      "front": "Shops with a hotel above. The lower storeys on Somerset Road are blue-green glass behind white upright fins that widen and narrow like waves; under them a glass canopy on steel arms and a strip of dark louvres. At the west end a tall open porch for cars, with square and round columns clad in white metal, a grey metal ceiling and walls of brown marble in big squares, and a round black glass lobby.",
+      "known": {
+        "colours": "photo",
+        "front": "photo",
+        "ground": "photo",
+        "height": "guess",
+        "storeys": "guess",
+        "sides": "guess",
+        "roof": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6017/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6010/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6006/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6020/track-info"
+      ],
+      "design": [
+        {
+          "faces": [
+            "Somerset Road"
+          ],
+          "wall": "#e2e5e6",
+          "trim": "#eef0f0",
+          "glass": "#4f97a8",
+          "finish": "metal",
+          "bay": 1.6,
+          "ribs": {
+            "wide": 0.45,
+            "out": 0.7,
+            "colour": "#eceeee"
+          },
+          "sections": [
+            {
+              "wide": 40,
+              "floors": [
+                {
+                  "height": 8,
+                  "kind": "columns",
+                  "trim": "#d9dbdc",
+                  "wall": "#9c7a52"
+                },
+                {
+                  "height": 4.5,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "floors": [
+                {
+                  "height": 5.5,
+                  "kind": "shops",
+                  "canopy": 2.5,
+                  "wall": "#cfd2d3"
+                },
+                {
+                  "height": 1.6,
+                  "kind": "louvres"
+                },
+                {
+                  "height": 4.5,
+                  "times": 5,
+                  "kind": "glass",
+                  "panes": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "b3bb9078": {
+      "name": "Trifecta, snow hall",
+      "address": "10A Exeter Road",
+      "front": "Sports hall of two storeys with rounded ends. Smooth pale beige walls, a big dark opening with glass at the upper level, and a flat roof whose dark edge and ribbed underside reach far out. Fishtail palms and slim trees stand between it and Somerset Road behind a hedge with red flowers.",
+      "known": {
+        "storeys": "text",
+        "colours": "photo",
+        "front": "photo",
+        "height": "guess",
+        "roof": "photo",
+        "sides": "guess",
+        "ground": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6012/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6010/track-info"
+      ],
+      "height": 10,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d2cabd",
+          "trim": "#4b4744",
+          "glass": "#43474a",
+          "finish": "paint",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 4.6,
+                "high": 2.8,
+                "sill": 0.6
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 2.4,
+          "high": 0.4,
+          "colour": "#4b4744"
+        }
+      }
+    },
+    "97696537": {
+      "name": "Trifecta, surf hall",
+      "address": "10A Exeter Road",
+      "front": "Second hall of the same sports centre. In July 2023 it stood behind a printed fence, so it is written down like its neighbour.",
+      "known": {
+        "storeys": "text",
+        "front": "guess",
+        "colours": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6791/track-info"
+      ],
+      "height": 10,
+      "floors": 2,
+      "design": [
+        {
+          "wall": "#d2cabd",
+          "trim": "#4b4744",
+          "glass": "#43474a",
+          "finish": "paint",
+          "bay": 6,
+          "floors": [
+            {
+              "height": 4.6,
+              "kind": "blank"
+            },
+            {
+              "height": 5,
+              "kind": "holes",
+              "window": {
+                "wide": 4.6,
+                "high": 2.8,
+                "sill": 0.6
+              },
+              "deep": 0.5
+            }
+          ]
+        }
+      ],
+      "sides": "same",
+      "top": {
+        "cornice": {
+          "out": 2.4,
+          "high": 0.4,
+          "colour": "#4b4744"
+        }
+      }
+    },
+    "454b4ae4": {
+      "name": "Trifecta, skate bowl",
+      "address": "10A Exeter Road",
+      "front": "Skate bowl of the same sports centre, one low storey. Seen only as a building site in July 2023.",
+      "known": {
+        "storeys": "text",
+        "front": "guess",
+        "colours": "guess",
+        "height": "guess"
+      },
+      "sources": [
+        "2023-07 https://kartaview.org/details/8334185/6791/track-info",
+        "2023-07 https://kartaview.org/details/8334185/6012/track-info"
+      ],
+      "height": 4,
+      "floors": 1
+    }
+  }
+}

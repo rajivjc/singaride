@@ -194,13 +194,25 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     round(c, 12, () => petal(c, '#f3b52e', 8, 40, 10, 0.7));
     disc(c, '#a3400f', 12);
   },
+  /** Nutmegs, split open to show the red mace, for the orchards that gave the road its name. */
+  orchard(c) {
+    corners(c, () => ['#e3b94a', CREAM, '#6f8a2e', '#e3b94a'].forEach((colour, i) => disc(c, colour, 64 - i * 14)));
+    round(c, 4, () => petal(c, '#4f7a34', 34, 126, 22));
+    round(c, 4, () => petal(c, '#8fae4b', 44, 116, 9));
+    round(c, 4, () => petal(c, '#e3b94a', 26, 100, 31, 0.62), 0.5);
+    round(c, 4, () => petal(c, CREAM, 36, 92, 21, 0.62), 0.5);
+    round(c, 4, () => petal(c, '#b8322c', 42, 86, 14, 0.62), 0.5);
+    round(c, 4, () => petal(c, '#4a2a1c', 50, 79, 8, 0.6), 0.5);
+    disc(c, '#4f7a34', 24);
+    disc(c, '#e3b94a', 13);
+  },
 };
 
 /** The strong colour round the edge, so that a tile stands out against white walls and pale paving. */
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168',
+  littleindia: '#7a2168', orchard: '#4c5a1c',
 };
 const BAND_WIDE = 17;
 

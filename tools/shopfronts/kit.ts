@@ -4,7 +4,7 @@
  */
 import { ROOM_VARIANTS, halfCell, smallCell, UPRIGHTS, uprightCell, wideCell, type Cell, type RoomName, type Small } from '../../src/modules/shopfronts/atlas.ts';
 import { svy21ToWgs84, worldToSvy21 } from '../../src/world/grid.ts';
-import { HOUSE_FIRSTS, HOUSE_KINDS, NAMES, TRADES, makeShop, tradeFirst, type Front, type Name, type Quarter, type Shop, type Trade } from './catalogue.ts';
+import { HOUSE_FIRSTS, HOUSE_KINDS, NAMES, REAL_HOUSES, TRADES, makeShop, tradeFirst, type Front, type Name, type Quarter, type Shop, type Trade } from './catalogue.ts';
 import type { City } from '../buildings/city.ts';
 import { closedFront, holesIn } from './closed.ts';
 import { barTables, putGoods } from './goods.ts';
@@ -137,6 +137,8 @@ type Placed = ShopSite['placed'];
 export function choose(quarter: Quarter, roll: (n: number) => number, x: number, z: number, placed: Placed, wanted?: string): Shop {
   const near = new Map<string, number>();
   for (const p of placed) {
+    // Nearly all are too far away, and this tells sooner than the distance does.
+    if (Math.abs(p.x - x) > APART.name || Math.abs(p.z - z) > APART.name) continue;
     const away = Math.hypot(p.x - x, p.z - z);
     if (away > APART.name) continue;
     for (const id of [p.shop, ...p.shop.split('/')]) if (away < (near.get(id) ?? Infinity)) near.set(id, away);
@@ -189,7 +191,7 @@ export function houseName(site: ShopSite, key: string, p: P, high = false, first
   const nearest = (word: string): number => Math.min(1e6, ...houses.filter((h) => h.name[0] === word).map((h) => apart(h, x, z)));
   const first = firsts.map((word, i) => ({ word, far: nearest(word) + roll(i) })).sort((a, b) => b.far - a.far)[0]!.word;
   const near = new Set(houses.filter((h) => apart(h, x, z) < 150).map((h) => h.name[1]));
-  const kinds: readonly string[] = HOUSE_KINDS[high ? 'tall' : 'low'];
+  const kinds: readonly string[] = HOUSE_KINDS[high ? 'tall' : 'low'].filter((k) => !REAL_HOUSES.includes(`${first} ${k}`));
   const taken = new Set(houses.filter((h) => h.name[0] === first).map((h) => h.name[1]));
   const fresh = kinds.filter((k) => !taken.has(k));
   const free = fresh.filter((k) => !near.has(k));

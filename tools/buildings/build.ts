@@ -36,7 +36,9 @@ const { values } = parseArgs({ options: { tiles: { type: 'string' } } });
 
 const sources = (await readdir(join(ROOT, 'data/map/buildings'))).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
 const wanted = new Set(sources);
-for (const { tile } of MODELS) wanted.add(tile);
+// A landmark in an area that the map doesn't have yet waits for its ground.
+const mapped = new Set([...sources, ...(await readdir(folder('ground'))).filter((f) => f.endsWith('.tile')).map((f) => f.slice(0, -5))]);
+for (const { tile } of MODELS) if (mapped.has(tile)) wanted.add(tile);
 const [west, south, east, north] = values.tiles?.split(',').map(Number) ?? [0, 0, 999, 999];
 
 for (const layer of LAYERS) await mkdir(folder(layer), { recursive: true });

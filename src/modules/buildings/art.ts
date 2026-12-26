@@ -1,5 +1,6 @@
 import { freePicture } from '../../look/free.ts';
 import { DataArrayTexture, LinearFilter, LinearMipmapLinearFilter, RGBAFormat, RepeatWrapping, UnsignedByteType } from 'three';
+import { canvasFor } from '../../look/canvas.ts';
 import { DISHES, FACADES, GLYPHS, POSTERS, SIGNS, facade, type Dish, type FacadeName } from './facades.ts';
 
 /**
@@ -1458,11 +1459,9 @@ function drawPlaster(pixels: Uint8Array): void {
   }
 }
 
-export function drawFacades(anisotropy: number): DataArrayTexture {
-  const canvas = document.createElement('canvas');
-  canvas.width = SIZE;
-  canvas.height = SIZE;
-  const context = canvas.getContext('2d', { willReadFrequently: true })!;
+/** The pictures, one after another. Runs in a worker, see src/workshop/. */
+export function paintFacades(): Uint8Array<ArrayBuffer> {
+  const context = canvasFor(SIZE, SIZE);
   const data = new Uint8Array(SIZE * SIZE * 4 * FACADES.length);
   FACADES.forEach((f, layer) => {
     const { name } = f;
@@ -1477,7 +1476,12 @@ export function drawFacades(anisotropy: number): DataArrayTexture {
     // The bars of a glass wall stand in front of it, so there every bar counts as wall.
     markOpenings(data.subarray(layer * SIZE * SIZE * 4, (layer + 1) * SIZE * SIZE * 4), 'tinted' in f ? 0 : BAR / f.width, 'tinted' in f ? 0 : BAR / f.height);
   });
-  const texture = new DataArrayTexture(data, SIZE, SIZE, FACADES.length);
+  return data;
+}
+
+/** `fill` gives it its pictures. Until then it has none and must not be drawn. */
+export function createFacadeTexture(anisotropy: number): { texture: DataArrayTexture; fill(data: Uint8Array<ArrayBuffer>): void } {
+  const texture = new DataArrayTexture(null, SIZE, SIZE, FACADES.length);
   texture.format = RGBAFormat;
   texture.type = UnsignedByteType;
   texture.wrapS = RepeatWrapping;
@@ -1486,7 +1490,12 @@ export function drawFacades(anisotropy: number): DataArrayTexture {
   texture.minFilter = LinearMipmapLinearFilter;
   texture.generateMipmaps = true;
   texture.anisotropy = anisotropy;
-  texture.needsUpdate = true;
-  freePicture(texture);
-  return texture;
+  return {
+    texture,
+    fill(data) {
+      texture.image.data = data;
+      texture.needsUpdate = true;
+      freePicture(texture);
+    },
+  };
 }

@@ -196,13 +196,13 @@ export function sloped(mesh: Mesh, ring: Ring, y0: number, level: (x: number, z:
   mesh.floor(ring, level, cover);
 }
 
-const DRIVE = 4.2;
+export const DRIVE = 4.2;
 /** Just above the highest ground surface, so that lawn never shows inside. */
 const PAVED = 0.14;
-interface Drive { points: [number, number, number][]; half: number }
+export interface Drive { points: [number, number, number][]; half: number }
 
 /** Streets that run in under a tower, such as drop-offs and car park ramps, in tile metres. */
-function drivesThrough(site: Site, glass: Ring): Drive[] {
+export function drivesThrough(site: Site, glass: Ring): Drive[] {
   const [cx, cz] = centroid(glass);
   const reach = Math.max(...glass.map(([x, z]) => Math.hypot(x - cx, z - cz)));
   return site.city.streetsNear(cx - site.dx, cz - site.dz, reach + 260).filter((s) => s.level === 0).map((s) => {
@@ -220,7 +220,7 @@ function drivesThrough(site: Site, glass: Ring): Drive[] {
 }
 
 /** Plain walls and a ceiling along the part of a driveway that is under the building. */
-function tunnel(mesh: Mesh, glass: Ring, d: Drive, all: Drive[], y: number): void {
+export function tunnel(mesh: Mesh, glass: Ring, d: Drive, all: Drive[], y: number): void {
   const wall = paint('#a9a79f');
   for (let i = 0; i + 1 < d.points.length; i++) {
     const [ax, , az] = d.points[i]!;

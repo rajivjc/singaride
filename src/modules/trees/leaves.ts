@@ -1,3 +1,4 @@
+import { canvasFor } from '../../look/canvas.ts';
 import { freePicture } from '../../look/free.ts';
 import {
   DataTexture, LinearFilter, LinearMipmapLinearFilter, RGBAFormat, SRGBColorSpace, UnsignedByteType,
@@ -172,16 +173,17 @@ function shrink(from: Uint8Array, width: number, height: number, cover: number[]
   return out;
 }
 
-export function paintLeaves(): DataTexture {
+interface Level { data: Uint8Array<ArrayBuffer>; width: number; height: number }
+
+/** The picture and its smaller copies. Runs in a worker, see src/workshop/. */
+export function paintLeafPixels(): Level[] {
   const width = CELL * COLUMNS;
   const height = CELL * ROWS;
   const pixels = new Uint8Array(width * height * 4);
   const cover: number[] = [];
 
   SPRITES.forEach((sprite, i) => {
-    const canvas = document.createElement('canvas');
-    canvas.width = canvas.height = CELL;
-    const c = canvas.getContext('2d', { willReadFrequently: true })!;
+    const c = canvasFor(CELL, CELL);
     PAINTERS[sprite](c, random(i + 11));
     const { data } = c.getImageData(0, 0, CELL, CELL);
     const mean = [0, 0, 0];
@@ -207,7 +209,6 @@ export function paintLeaves(): DataTexture {
     }
   });
 
-  const texture = new DataTexture(pixels, width, height, RGBAFormat, UnsignedByteType);
   const mipmaps = [{ data: pixels, width, height }];
   for (let w = width, h = height, data: Uint8Array<ArrayBuffer> = pixels; w > 1 || h > 1; ) {
     data = w > 1 && h > 1 ? shrink(data, w, h, cover) : data.slice(0, 4 * Math.max(1, w >> 1));
@@ -215,13 +216,24 @@ export function paintLeaves(): DataTexture {
     h = Math.max(1, h >> 1);
     mipmaps.push({ data, width: w, height: h });
   }
-  texture.mipmaps = mipmaps;
+  return mipmaps;
+}
+
+/** `fill` gives it its picture. Until then it has none and must not be drawn. */
+export function createLeafTexture(): { texture: DataTexture; fill(levels: Level[]): void } {
+  const texture = new DataTexture(null, CELL * COLUMNS, CELL * ROWS, RGBAFormat, UnsignedByteType);
   texture.generateMipmaps = false;
   texture.minFilter = LinearMipmapLinearFilter;
   texture.magFilter = LinearFilter;
   texture.colorSpace = SRGBColorSpace;
   texture.anisotropy = 4;
-  texture.needsUpdate = true;
-  freePicture(texture);
-  return texture;
+  return {
+    texture,
+    fill(levels) {
+      texture.image.data = levels[0]!.data;
+      texture.mipmaps = levels;
+      texture.needsUpdate = true;
+      freePicture(texture);
+    },
+  };
 }

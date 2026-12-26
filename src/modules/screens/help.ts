@@ -30,11 +30,15 @@ const THUMBS: [thumb: string, does: string][] = [
   ['Right thumb', 'Drag on the right to look around. The buttons brake, ring the bell and change the view.'],
   ['Standing still', 'Drag sideways anywhere to look all the way round. Tap to look ahead again, or just ride off.'],
 ];
+const SIDEWAYS = {
+  button: 'Turn the phone for a wider view. The two arrows at the top fill the whole screen, also when the phone is set to stay upright.',
+  turn: 'Turn the phone for a wider view. If nothing changes, switch off its rotation lock, or open this page in Safari or Chrome.',
+};
 
-/** `softer` is the choice of softer sounds, to stand with the others for people who find the ride too much. */
-export function createHelp(app: AppContext, touch: boolean, softer: HTMLElement): { toggle(): void; comfort(): void } {
+/** `full` is whether there is a button for the whole screen. `softer` is the choice of softer sounds, to stand with the others for people who find the ride too much. */
+export function createHelp(app: AppContext, touch: boolean, full: boolean, softer: HTMLElement): { toggle(): void; comfort(): void } {
   const controls = touch
-    ? element('dl', 'screens-thumbs', {}, ...THUMBS.flatMap(([thumb, does]) => [
+    ? element('dl', 'screens-thumbs', {}, ...[...THUMBS, ['Sideways', full ? SIDEWAYS.button : SIDEWAYS.turn] as const].flatMap(([thumb, does]) => [
         element('dt', '', { textContent: thumb }), element('dd', '', { textContent: does }),
       ]))
     : element('dl', 'screens-keys', {}, ...KEYS.flatMap(([keys, does]) => [
@@ -55,7 +59,7 @@ export function createHelp(app: AppContext, touch: boolean, softer: HTMLElement)
     app, 'screens-help', 'How to ride',
     // A phone shows only the first of the two without scrolling.
     ...(touch ? [controls, comfort] : [comfort, controls]),
-    element('p', '', { textContent: touch ? 'Tap the small map to find a place and ride from there. The sun at the top changes the time of day, the speaker turns the music or the city off or softer, and the camera takes photos and makes links. When you stop, you can open a card of your ride and your kopi passport, which gets a stamp at each place you ride past.' : 'A game controller works too: left stick to steer, right trigger to pedal, left trigger to brake.' }),
+    element('p', '', { textContent: touch ? 'Tap the small map to find a place and ride from there. The sun at the top changes the time of day, the speaker turns the music or the city off or softer, and the camera takes photos and makes links. The patterned tile shows the stories you have found, and the cup opens your kopi passport, which gets a stamp at each place you ride past. When you stop, you can open a card of your ride.' : 'A game controller works too: left stick to steer, right trigger to pedal, left trigger to brake.' }),
     element('p', '', { textContent: 'The streets, parks and buildings come from real map data. Shop names are made up.' }),
     element('p', '', { textContent: 'Patterned tiles stand beside the paths. Ride up to one to read a small true story about that spot.' }),
     credits,

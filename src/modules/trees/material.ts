@@ -1,6 +1,6 @@
 import { DoubleSide, MeshLambertMaterial, NoToneMapping, ShaderChunk, Vector3, type ToneMapping } from 'three';
 import { RESORT } from './catalogue.ts';
-import { ALPHA_TEST, paintLeaves } from './leaves.ts';
+import { ALPHA_TEST, createLeafTexture } from './leaves.ts';
 
 export interface PlantMaterial {
   material: MeshLambertMaterial;
@@ -10,6 +10,8 @@ export interface PlantMaterial {
   sun: { value: Vector3 };
   /** Where the rider is, as x and z, and how near simpler models start compared with usual. */
   rider: { value: Vector3 };
+  /** Gives it its picture. It must not be drawn before that. */
+  fill: ReturnType<typeof createLeafTexture>['fill'];
 }
 
 /**
@@ -37,8 +39,9 @@ export function createPlantMaterial(toneMapping: ToneMapping): PlantMaterial {
   const sun = { value: new Vector3(0, 1, 0) };
   const rider = { value: new Vector3(0, 0, 1) };
   const { light, colour } = toneMapping === NoToneMapping ? PLAIN : TONED;
+  const leaves = createLeafTexture();
   const material = new MeshLambertMaterial({
-    name: 'plants', map: paintLeaves(), vertexColors: true, side: DoubleSide, alphaTest: ALPHA_TEST,
+    name: 'plants', map: leaves.texture, vertexColors: true, side: DoubleSide, alphaTest: ALPHA_TEST,
   });
   material.onBeforeCompile = (shader) => {
     shader.uniforms.plantTime = time;
@@ -77,5 +80,5 @@ export function createPlantMaterial(toneMapping: ToneMapping): PlantMaterial {
       .replace('#include <color_fragment>', `#include <color_fragment>
         diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722))), diffuseColor.rgb, ${colour.toFixed(3)}) * ${light.toFixed(3)};`);
   };
-  return { material, time, sun, rider };
+  return { material, time, sun, rider, fill: leaves.fill };
 }

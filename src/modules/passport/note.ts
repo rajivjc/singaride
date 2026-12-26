@@ -9,7 +9,7 @@ import { paintStamp } from './stamp.ts';
 const STAYS = 5;
 const LEAVES = 0.6;
 /** Where a story's card and a note would lie on top of each other. */
-const LOW = matchMedia('(max-height: 46rem) and (orientation: portrait) and (pointer: coarse)');
+const LOW = matchMedia('(max-height: 46rem) and (orientation: portrait) and (pointer: coarse), (max-height: 30rem) and (pointer: coarse)');
 
 /** The round tile that stands for a finished page. */
 export function badge(page: Area, earned: boolean): HTMLElement {
