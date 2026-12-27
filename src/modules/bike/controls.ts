@@ -60,6 +60,8 @@ function isForPage(e: KeyboardEvent): boolean {
  */
 export class Controls {
   private readonly keys = new Set<string>();
+  /** Pressed since the last frame. While pictures come slowly, a quick tap can start and end between two of them. */
+  private readonly tapped = new Set<string>();
   private readonly abort = new AbortController();
   private stick: { id: number; x: number; y: number; dx: number; dy: number } | null = null;
   private looking: { id: number; x: number; y: number } | null = null;
@@ -99,6 +101,7 @@ export class Controls {
       input.sprint ||= up > 1.6;
       input.back ||= up < -0.4;
     }
+    this.tapped.clear();
     this.readGamepad(input);
     input.steer = clamp(input.steer, -1, 1);
     return input;
@@ -109,11 +112,12 @@ export class Controls {
   }
 
   private held(key: HeldKey): boolean {
-    return HELD_KEYS[key].some((code) => this.keys.has(code));
+    return HELD_KEYS[key].some((code) => this.keys.has(code) || this.tapped.has(code));
   }
 
   private release(): void {
     this.keys.clear();
+    this.tapped.clear();
     this.stick = null;
     this.looking = null;
     this.undecided = null;
@@ -127,6 +131,7 @@ export class Controls {
       // Riding off leaves any clicked button, so that Space brakes again.
       if (e.target instanceof HTMLElement) e.target.blur();
       this.keys.add(key);
+      if (!e.repeat) this.tapped.add(key);
       // Otherwise Space and the arrows scroll the page.
       e.preventDefault();
     }
