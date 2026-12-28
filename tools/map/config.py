@@ -42,9 +42,11 @@ AREAS = {
     "katong": (128, 119, 156, 129),
     # Changi Airport with Jewel, the roads north of it, and Changi Village with its beach. It touches no other area.
     "changi": (170, 137, 182, 162),
+    # The former naval base's houses, Sembawang Park and the shore to Sungei Simpang Kiri. It touches no other area.
+    "sembawang": (106, 188, 113, 193),
 }
 # The ones with HDB estates, where estates.py lays the ground between blocks.
-TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru", "botanic-gardens", "sentosa-harbourfront", "labrador", "katong", "changi"}
+TOWNS = {"toa-payoh", "little-india", "orchard", "novena", "tiong-bahru", "botanic-gardens", "sentosa-harbourfront", "labrador", "katong", "changi", "sembawang"}
 # Of those, the ones where flats stand among shophouses, malls and houses. Only the ground round flats is lawn.
 MIXED = TOWNS - {"toa-payoh"}
 

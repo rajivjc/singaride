@@ -178,7 +178,9 @@ const joined = ((): Set<number> => {
   return all;
 })();
 
-const spots = new Map(STORIES.map((s) => {
+// Only the stories that a ride goes to. Others may stand in an area that no road joins to the rest, such as Sembawang.
+const visited = new Set<string>(RIDES.flatMap(({ finds }) => finds));
+const spots = new Map(STORIES.filter(({ id }) => visited.has(id)).map((s) => {
   const { e, n } = wgs84ToSvy21(s.lat, s.lon);
   const { x, z } = svy21ToWorld(e, n);
   const y = city.world.groundAt(x, z, s.y ?? -Infinity)!.height;

@@ -15,6 +15,11 @@ const GROUND = 'ground';
 /** The loaded part of Singapore: what is drawn, ridden on and bumped into. */
 export class TiledWorld implements World {
   readonly streamer: Streamer;
+  /**
+   * Reads one tile again. Those in the scene give up their numbers once the graphics card has them,
+   * and something that needs the shape of the walls may come along later.
+   */
+  readonly read: (layer: string, id: string, signal?: AbortSignal) => Promise<Tile>;
   private ground = new GroundIndex();
   private blockers = new BlockerIndex();
   private sources = new Set<BlockerSource>();
@@ -30,9 +35,10 @@ export class TiledWorld implements World {
     this.events = events;
     const prepare = createPreparer();
     const files = filesOf(base);
+    this.read = async (layer, id, signal) => prepare(await files.file(layer, id, { signal }));
     this.streamer = new Streamer({
       fetchIndex: (layer) => files.index(layer),
-      fetchTile: async (layer, id, signal) => prepare(await files.file(layer, id, { signal })),
+      fetchTile: this.read,
       sourceOf: (layer, id) => files.source(layer, id),
       onLoad: (tile) => this.load(tile),
       onUnload: (layer, tx, ty) => this.unload(layer, tx, ty),
@@ -46,6 +52,12 @@ export class TiledWorld implements World {
       await this.streamer.addLayer(l);
       this.streamer.fetchAhead(x, z);
     }));
+  }
+
+  /** The tiles of a layer that are in the scene now. */
+  loaded(layer: string): string[] {
+    const start = `${layer}/`;
+    return [...this.groups.keys()].filter((key) => key.startsWith(start)).map((key) => key.slice(start.length));
   }
 
   groundAt(x: number, z: number, y: number): GroundHit | null {

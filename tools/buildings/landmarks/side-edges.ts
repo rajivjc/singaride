@@ -1,6 +1,6 @@
 /**
  * Hoarding along the open edges of Little India, the Botanic Gardens, Orchard Road, Tiong Bahru,
- * HarbourFront, Labrador, Sentosa, Katong and Changi, so that the streets that end there don't run out into
+ * HarbourFront, Labrador, Sentosa, Katong, Changi and Sembawang, so that the streets that end there don't run out into
  * the sea. Nothing like it stands there. When tiles join on one side, take that side out of `SIDES`:
  * nothing else knows about it.
  */
@@ -57,6 +57,9 @@ const SIDES: { name: string; tiles: string[]; line: P[] }[] = [
   { name: 'Changi, south edge', tiles: row(137, 170, 182), line: SOUTH },
   { name: 'Changi, east edge', tiles: column(182, 137, 156), line: EAST },
   { name: 'Changi, east edge at the beach', tiles: ['182_157'], line: east(2, 256) },
+  { name: 'Sembawang, west edge', tiles: column(106, 188, 191), line: WEST },
+  { name: 'Sembawang, south edge', tiles: row(188, 106, 113), line: SOUTH },
+  { name: 'Sembawang, east edge', tiles: column(113, 188, 191), line: EAST },
 ];
 
 export default {

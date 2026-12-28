@@ -312,6 +312,7 @@ def main():
                    "import type { HillFile } from '../hills.ts';\n\nexport default " + json.dumps({
         "name": SRC["name"], "west": SRC["box"][0], "north": SRC["box"][3], "columns": E.shape[1], "rows": E.shape[0], "step": STEP, "scale": 1 / SCALE,
         "platforms": [{"name": p["name"], "lift": p["lift"], "ring": p["ring"]} for p in SRC["platforms"]],
+        **({"openings": SRC["openings"]} if "openings" in SRC else {}),
         "heights": base64.b64encode(small.astype("<i2").tobytes()).decode(),
     }, separators=(",", ":")) + " satisfies HillFile;\n")
     print(f"top {lift.max():.1f} m, {OUT.stat().st_size / 1000:.0f} kB")

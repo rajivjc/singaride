@@ -48,8 +48,10 @@ const NO_CEILING = 1000;
 const HEADROOM = 2.2;
 
 /** Layers of tiles that keep the sky out. Trees let much of it through, and are left out. */
-const COVERS = /^(buildings|transit|river)\//;
+const COVERS = /^(buildings|transit|river|tunnels)\//;
 const GROUND = /^ground\//;
+/** Floors that lie under the ground. Where one is, it counts instead of the hill above. */
+const BELOW = 'tunnel-floor';
 
 const area = new SharedVector4(0, 0, 1, 0);
 const target = (size: number, options: object): WebGLRenderTarget =>
@@ -226,7 +228,7 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
     }`);
 
   /** Draws without the shadow maps being touched, and puts everything back. */
-  const draw = (what: Scene, to: WebGLRenderTarget, clear: readonly [colour: number, depth: number] | null): void => {
+  const draw = (what: Scene, to: WebGLRenderTarget, clear: readonly [colour: number | null, depth: number] | null): void => {
     const { autoClear, shadowMap } = renderer;
     const { autoUpdate } = shadowMap;
     shadowMap.autoUpdate = false;
@@ -234,7 +236,7 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
     renderer.setRenderTarget(to);
     if (clear) {
       const gl = renderer.getContext() as WebGL2RenderingContext;
-      gl.clearBufferfv(gl.COLOR, 0, [clear[0], 0, 0, 1]);
+      if (clear[0] !== null) gl.clearBufferfv(gl.COLOR, 0, [clear[0], 0, 0, 1]);
       gl.clearBufferfv(gl.DEPTH, 0, [clear[1]]);
     }
     try {
@@ -253,12 +255,12 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
   let since = 0;
   let waited = 0;
 
-  const drawPart = (things: Object3D[], to: WebGLRenderTarget, first: boolean): void => {
+  const drawPart = (things: Object3D[], to: WebGLRenderTarget, first: boolean, over = false): void => {
     // Tiles may have left since.
     part.children = things.filter((o) => o.parent?.parent === scene);
     const under = to === ceilings;
     part.overrideMaterial = under ? lowest : highest;
-    draw(part, to, !first ? null : under ? [NO_CEILING, 0] : [NOTHING, 1]);
+    draw(part, to, !first ? null : over ? [null, 1] : under ? [NO_CEILING, 0] : [NOTHING, 1]);
     part.children = [];
   };
 
@@ -268,7 +270,7 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
     middle.set(Math.round(x / block) * block, Math.round(z / block) * block);
     const at = middle.clone();
     changed = false;
-    const found: Record<'cover' | 'ground', Mesh[]> = { cover: [], ground: [] };
+    const found: Record<'cover' | 'ground' | 'below', Mesh[]> = { cover: [], ground: [], below: [] };
     for (const tile of scene.children) {
       const list = COVERS.test(tile.name) ? found.cover : GROUND.test(tile.name) ? found.ground : null;
       if (!list || !tile.visible) continue;
@@ -280,7 +282,7 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
         const { boundingSphere: ball } = o.geometry;
         // Tiles only ever shift, so their shapes need no turning.
         const away = ball ? Math.max(Math.abs(tile.position.x + ball.center.x - at.x), Math.abs(tile.position.z + ball.center.z - at.y)) - ball.radius : 0;
-        if (away < REACH) list.push(o);
+        if (away < REACH) (name === BELOW ? found.below : list).push(o);
       }
     }
     camera.position.set(at.x, 600, at.y);
@@ -290,6 +292,7 @@ export function createOpenness(renderer: WebGLRenderer, scene: Scene): Openness 
       slices(list, triangles, SLICE).map((some, i) => () => drawPart(some, to, i === 0));
     steps = [
       ...parts(found.ground, ground),
+      ...(found.below.length ? [() => drawPart(found.below, ground, true, true)] : []),
       ...parts(found.cover, tops),
       // Needs the ground, to know what is overhead.
       ...parts(found.cover, ceilings),

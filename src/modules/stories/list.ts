@@ -10,6 +10,7 @@ export const DISTRICTS = {
   chinatown: 'Chinatown',
   toapayoh: 'Toa Payoh',
   labrador: 'Labrador Park',
+  sembawang: 'Sembawang',
 } as const;
 export type District = keyof typeof DISTRICTS;
 
@@ -463,13 +464,38 @@ export const STORIES: readonly Story[] = [
   {
     id: 'lost-tunnels', district: 'labrador', lat: 1.26626, lon: 103.80333, turn: 60,
     title: 'Forgotten tunnels',
-    text: 'After the war, plants hid the tunnels in this hill and people forgot them. Park staff found them by accident in 2001. Two of them, 46 and 63 metres long, opened in 2005.',
-    hint: 'Before a wall of creepers with two shut doors.',
+    text: 'Plants hid the tunnels in this hill and people forgot them, until park staff found them by accident in 2001. Inside, this one is partly imagined. The real one is shut.',
+    hint: 'Before a wall of creepers with two doors.',
   },
   {
     id: 'dragons-tooth', district: 'labrador', lat: 1.26254, lon: 103.80523, turn: 330,
     title: 'The Dragon’s Tooth',
     text: 'A rock like a tooth once stood in the water here and guided sailors, until it was blown up in 1848 to widen the strait. This copy, 7.5 metres tall, was put up in 2005.',
     hint: 'By a tall red rock at the tip of Labrador Park.',
+  },
+  // Sembawang
+  {
+    id: 'beaulieu-house', district: 'sembawang', lat: 1.46368, lon: 103.83692, turn: 20,
+    title: 'A beautiful place',
+    text: 'The businessman Joseph Brooke David built this holiday house in the 1910s. Its name is French for “beautiful place”. Since 1981 it has been a restaurant.',
+    hint: 'On the path between the jetty and a white house in Sembawang Park.',
+  },
+  {
+    id: 'two-builders', district: 'sembawang', lat: 1.46399, lon: 103.83705, turn: 20,
+    title: 'Two builders, one jetty',
+    text: 'The British began this jetty in the early 1940s. It was finished by the Japanese, during the Occupation of Singapore.',
+    hint: 'Where Sembawang’s jetty leaves the shore.',
+  },
+  {
+    id: 'the-jacksons', district: 'sembawang', lat: 1.45805, lon: 103.83473, turn: 0,
+    title: 'The Jacksons',
+    text: 'The houses around this wood, from 1929, are the oldest black-and-white ones in Sembawang. Engineers of Sir John Jackson Limited lived in them, which gave them the name.',
+    hint: 'On a path that ends at an old shelter under a big tree.',
+  },
+  {
+    id: 'dockyard-theatre', district: 'sembawang', lat: 1.45717, lon: 103.83428, turn: 50,
+    title: 'Plays and badminton',
+    text: 'One of the houses here was destroyed in the Second World War, and this low hall took its place. After the war, people came for concerts and played badminton in it.',
+    hint: 'By a long white hall with a porch, on Gibraltar Crescent.',
   },
 ];

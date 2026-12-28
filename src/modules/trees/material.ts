@@ -1,4 +1,4 @@
-import { DoubleSide, MeshLambertMaterial, NoToneMapping, ShaderChunk, Vector3, type ToneMapping } from 'three';
+import { DoubleSide, MathUtils, MeshLambertMaterial, NoToneMapping, ShaderChunk, Vector3, type Material, type ToneMapping } from 'three';
 import { RESORT } from './catalogue.ts';
 import { ALPHA_TEST, createLeafTexture } from './leaves.ts';
 
@@ -26,6 +26,30 @@ const QUICK_SHADOW = `
   }
 #endif`;
 
+/** Metres around the camera that are kept free of leaves. */
+const leafless = { value: 0 };
+const materials = new Set<MeshLambertMaterial>();
+
+/** The same material as it will be after `clearLeaves`, to get its shader ready before that. */
+export function leaflessCopy(material: Material): Material {
+  return Object.assign(Object.create(material) as Material, { uuid: MathUtils.generateUUID(), defines: { ...material.defines, LEAFLESS: '' } });
+}
+
+/**
+ * Keeps so many metres around the camera free of leaves, for whoever flies through the crowns. With 0,
+ * the shader has no trace of it: leaves cover a good part of the screen many times over, so even a small
+ * test for each dot would cost every ride.
+ */
+export function clearLeaves(metres: number): void {
+  leafless.value = metres;
+  for (const material of materials) {
+    const { LEAFLESS, ...others } = material.defines ?? {};
+    if ((LEAFLESS !== undefined) === metres > 0) continue;
+    material.defines = metres > 0 ? { ...others, LEAFLESS: '' } : others;
+    material.needsUpdate = true;
+  }
+}
+
 /** A model turns into the next one over this share of its range, and is done before the two change over. */
 const TURNING = 0.35;
 
@@ -47,6 +71,7 @@ export function createPlantMaterial(toneMapping: ToneMapping): PlantMaterial {
     shader.uniforms.plantTime = time;
     shader.uniforms.towardsSun = sun;
     shader.uniforms.plantRider = rider;
+    shader.uniforms.leafless = leafless;
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>
         uniform float plantTime;
@@ -73,6 +98,14 @@ export function createPlantMaterial(toneMapping: ToneMapping): PlantMaterial {
         #endif
         #include <shadowmap_vertex>`);
     shader.fragmentShader = shader.fragmentShader
+      .replace('#include <common>', `#include <common>
+        #ifdef LEAFLESS
+          uniform float leafless;
+        #endif`)
+      .replace('#include <map_fragment>', `#include <map_fragment>
+        #ifdef LEAFLESS
+          if (length(vViewPosition) < leafless) discard;
+        #endif`)
       .replace('#include <shadowmap_pars_fragment>', `#include <shadowmap_pars_fragment>\n${QUICK_SHADOW}`)
       .replace('#include <lights_fragment_begin>', () => ShaderChunk.lights_fragment_begin.replace(/\b(soft|crisp)Shadow\(/g, 'quickShadow('))
       // Cards are lit by the shape of the crown, so their back must not flip the normal.
@@ -80,5 +113,6 @@ export function createPlantMaterial(toneMapping: ToneMapping): PlantMaterial {
       .replace('#include <color_fragment>', `#include <color_fragment>
         diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722))), diffuseColor.rgb, ${colour.toFixed(3)}) * ${light.toFixed(3)};`);
   };
+  materials.add(material);
   return { material, time, sun, rider, fill: leaves.fill };
 }

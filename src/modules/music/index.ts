@@ -11,6 +11,12 @@ let arrived = false;
 /** True during a piece, and false in the rests between them. */
 export const musicPlaying = (): boolean => band?.sounding ?? false;
 
+let elsewhere = false;
+/** For something with music of its own: the ride's stays quiet meanwhile. */
+export const quietMusic = (on: boolean): void => {
+  elsewhere = on;
+};
+
 /** Calm music for the ride: a piece each for morning, dusk and night, with quiet in between. */
 export default {
   id: 'music',
@@ -38,7 +44,7 @@ export default {
   update(_dt, { sound, time }) {
     // The first view comes first. After that, there is room to fetch music.
     if (!band || !arrived || context?.state !== 'running') return;
-    const wanted = !sound.muted && sound.parts.music;
+    const wanted = !sound.muted && sound.parts.music && !elsewhere;
     if (wanted && !band.active) band.start(time.now, 1.5);
     else if (!wanted && band.active) band.stop(1);
     band.update();

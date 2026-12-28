@@ -234,6 +234,9 @@ export const AREA_CHANGES: Record<string, Partial<AreaPlan> | null> = {
   ...Object.fromEntries(['A', 'B', 'C', 'D', 'E', 'F', 'G'].map((zone) => [`East Coast Park (Zone ${zone})`, SEASIDE])),
   // Casuarinas along the sand and wide rain trees behind them, with open lawn between.
   'Changi Beach Park': { spacing: 9, cover: 0.6, trees: { casuarina: 5, rain: 3, seaApple: 2, coconut: 1, angsana: 1 }, lawnsToo: true },
+  // Photos of Beaulieu House show old, broad green trees behind it and open lawn in front. Fewer of them than in
+  // other parks, as the wood of Gibraltar Crescent is in the same view.
+  'Sembawang Park': { spacing: 11.5, cover: 0.45, trees: { rain: 5, angsana: 2, seaApple: 2, mahogany: 1, yellowFlame: 0.7, coconut: 0.5 } },
   // Photos show old, broad green trees round open lawns, and few in flower.
   'Singapore Botanic Gardens': GARDENS,
   'Singapore Botanic Gardens Gallop Extension': GARDENS,

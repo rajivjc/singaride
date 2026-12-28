@@ -30,6 +30,7 @@ export const LANDMARKS: readonly Landmark[] = [
   landmark('tan-teng-niah', 'House of Tan Teng Niah', 'morning', 'The House of Tan Teng Niah in Little India, painted in every colour'),
   landmark('fort-canning', 'Fort Canning', 'morning', 'The white Fort Canning Centre above the open lawn of Fort Canning Hill'),
   landmark('labrador-park', 'Labrador Park', 'morning', 'An old six-inch gun and the figures of its crew, among the trees of Labrador Park'),
+  landmark('sembawang', 'Sembawang shelters', 'morning', 'An old air-raid shelter with a big tree growing on its roof, in a wood at Sembawang'),
   landmark('orchard-road', 'Orchard Road', 'dusk', 'Shopping centres along Orchard Road at dusk'),
   landmark('dragon-playground', 'Toa Payoh Dragon Playground', 'morning', 'The orange dragon playground among the flats of Toa Payoh'),
   landmark('old-changi-hospital', 'Old Changi Hospital', 'morning', 'The empty white blocks of Old Changi Hospital beside a green slope'),

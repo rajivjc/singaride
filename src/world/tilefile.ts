@@ -75,6 +75,8 @@ export interface TileBlockers<T = Float32Array, I = Uint32Array | Uint16Array> {
 export interface TileGround<T = Float32Array, U = Uint8Array> {
   height: T; // 65 x 65 samples, 4 m apart, row by row from the north-west
   surface: U; // 256 x 256 surface ids, 1 m cells, row by row from the north-west
+  /** Convex rings without ground, where a tunnel goes into a hill. Worked out on loading, never stored. */
+  openings?: [number, number][][];
 }
 
 /** Rideable triangles above the ground, such as bridges and underpass floors. */

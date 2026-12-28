@@ -30,11 +30,17 @@ const LAYERS: Layer[] = [
     outputs: ['public/tiles/sports/index.json'],
   },
   {
+    name: 'tunnel tiles',
+    command: 'tools/tunnels/build.ts',
+    sources: ['tools/tunnels', 'public/tiles/ground', 'src/world/grid.ts', 'src/world/ground.ts', 'src/world/hills.ts', 'src/world/hills', 'src/world/surfaces.ts', 'src/world/tilefile.ts'],
+    outputs: ['public/tiles/tunnels/index.json'],
+  },
+  {
     name: 'building tiles',
-    after: ['sports tiles'],
+    after: ['sports tiles', 'tunnel tiles'],
     command: 'tools/buildings/build.ts',
     sources: [
-      'tools/buildings', 'data/map/buildings', 'data/heights', 'data/fences', 'tools/hdb', 'tools/hawker', 'tools/tiong-bahru', 'src/modules/murals/list.ts', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
+      'tools/buildings', 'tools/tunnels/labrador.ts', 'data/map/buildings', 'data/heights', 'data/fences', 'tools/hdb', 'tools/hawker', 'tools/tiong-bahru', 'src/modules/murals/list.ts', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
       'tools/shopfronts/catalogue.ts', 'tools/shopfronts/goods.ts', 'tools/shopfronts/kit.ts', 'tools/shopfronts/mesh.ts', 'tools/shopfronts/stalls.ts', 'public/tiles/street', 'tools/shopfronts/widths.ts', 'src/modules/shopfronts/atlas.ts',
       'src/world/grid.ts', 'src/world/hills.ts', 'src/world/hills', 'src/world/surfaces.ts', 'src/world/tilefile.ts', 'package-lock.json',
       'tools/merlion/merlion.bin', 'src/modules/merlion/place.ts', 'src/modules/merlion/surface.ts',

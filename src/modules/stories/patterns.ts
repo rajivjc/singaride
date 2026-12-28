@@ -247,6 +247,17 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     star(c, '#c98f3a', 4, 30, 9, Math.PI / 4);
     disc(c, CREAM, 6);
   },
+  /** Black and white, as on the old houses, round a red tiled roof seen from above. */
+  sembawang(c) {
+    corners(c, () => ['#2f3336', CREAM, '#2f3336', CREAM].forEach((colour, i) => disc(c, colour, 80 - i * 15)));
+    round(c, 8, () => petal(c, '#2f3336', 44, 124, 20, 0.45));
+    round(c, 8, () => petal(c, CREAM, 58, 108, 7, 0.45));
+    disc(c, '#a4553a', 58);
+    star(c, '#c67a55', 4, 56, 15);
+    star(c, CREAM, 4, 34, 9, Math.PI / 4);
+    disc(c, '#5d7a3c', 12);
+    disc(c, CREAM, 5);
+  },
   /** Roses in pink and green, as on the old terrace houses of Katong. */
   katong(c) {
     corners(c, () => {
@@ -281,7 +292,7 @@ const PAINT: Record<Area, (c: Pen) => void> = {
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63', sentosa: '#7d4a10', katong: '#8a2a52', changi: '#33475c', labrador: '#3c5130',
+  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63', sentosa: '#7d4a10', katong: '#8a2a52', changi: '#33475c', sembawang: '#2b2f38', labrador: '#3c5130',
 };
 const BAND_WIDE = 17;
 

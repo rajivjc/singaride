@@ -1,0 +1,413 @@
+import { PerspectiveCamera } from 'three';
+import { describe, expect, it, vi } from 'vitest';
+import type { Tile } from '../src/world/tilefile.ts';
+import { tileOrigin, worldToTile } from '../src/world/grid.ts';
+import { SURFACES } from '../src/world/surfaces.ts';
+import { readFileSync } from 'node:fs';
+import { NoToneMapping } from 'three';
+import { createEmitter } from '../src/core/events.ts';
+import { City } from '../src/modules/swing/city.ts';
+import { clearLeaves, createPlantMaterial } from '../src/modules/trees/material.ts';
+import { Perches } from '../src/modules/swing/perches.ts';
+import { SwingCamera } from '../src/modules/swing/camera.ts';
+import { SwingPhysics } from '../src/modules/swing/physics.ts';
+import type { Perch } from '../src/modules/swing/perches.ts';
+import { Lesson } from '../src/modules/swing/lesson.ts';
+import { Missions } from '../src/modules/swing/missions.ts';
+import { Score } from '../src/modules/swing/score.ts';
+import { Pilot } from '../src/modules/swing/pilot.ts';
+import { Solid, type Hit } from '../src/modules/swing/solid.ts';
+
+const [tx, ty] = [120, 115];
+const o = tileOrigin(tx, ty);
+const road = SURFACES.find((s) => s.name === 'road')!;
+const flat = { groundAt: () => ({ height: 3, surface: road, nx: 0, ny: 1, nz: 0, deck: false }) };
+
+/** Upright boxes from x0 to x1 and z0 to z1, in metres from the corner of the tile. */
+function city(boxes: [x0: number, x1: number, z0: number, z1: number, top: number][]): Solid {
+  const position: number[] = [];
+  const index: number[] = [];
+  for (const [x0, x1, z0, z1, top] of boxes) {
+    const at = position.length / 3;
+    for (const y of [3, top]) for (const [x, z] of [[x0, z0], [x1, z0], [x1, z1], [x0, z1]] as const) position.push(x, y, z);
+    const quad = (a: number, b: number, c: number, d: number): void => void index.push(at + a, at + b, at + c, at + a, at + c, at + d);
+    for (let i = 0; i < 4; i++) quad(i, (i + 1) % 4, 4 + ((i + 1) % 4), 4 + i);
+    quad(4, 5, 6, 7);
+  }
+  const solid = new Solid();
+  solid.add({ layer: 'buildings', tx, ty, meshes: [{ material: 'facade', position: new Float32Array(position), index: new Uint32Array(index) }] } as unknown as Tile);
+  while (solid.prepare(o.x + 128, o.z + 128) > 0);
+  return solid;
+}
+/** A street that runs north between two rows of towers. */
+const street = (): Solid => city([[90, 115, 5, 250, 70], [141, 166, 5, 250, 70]]);
+
+describe('swinging', () => {
+  it('finds walls and roofs where they are drawn', () => {
+    expect(worldToTile(o.x + 1, o.z + 1)).toEqual({ tx, ty });
+    const solid = street();
+    const hit: Hit = { x: 0, y: 0, z: 0, nx: 0, ny: 0, nz: 0, distance: 0 };
+    expect(solid.ray(o.x + 128, 20, o.z + 100, 1, 0, 0, 60, hit)).toBe(true);
+    expect(hit.distance).toBeCloseTo(13, 3);
+    expect(hit.nx).toBeCloseTo(-1, 5);
+    expect(solid.ray(o.x + 150, 90, o.z + 100, 0, -1, 0, 60, hit)).toBe(true);
+    expect(hit.y).toBeCloseTo(70, 3);
+    solid.remove('buildings', tx, ty);
+    expect(solid.ray(o.x + 128, 20, o.z + 100, 1, 0, 0, 60, hit)).toBe(false);
+  });
+
+  it('swings the length of a street without touching it or a wall', () => {
+    const physics = new SwingPhysics(flat, street());
+    physics.place(o.x + 128, 3, o.z + 240, 0);
+    const pilot = new Pilot([[o.x + 128, o.z + 20]]);
+    const seen: string[] = [];
+    physics.onHappening = (what) => seen.push(what);
+    let time = 0;
+    let highest = 0;
+    for (; time < 20 && !pilot.done; time += 1 / 60) {
+      physics.update(1 / 60, pilot.steer(physics));
+      expect(Math.abs(physics.position.x - o.x - 128)).toBeLessThan(13);
+      highest = Math.max(highest, physics.height);
+    }
+    expect(pilot.done).toBe(true);
+    expect(time).toBeLessThan(12);
+    expect(seen.filter((s) => s === 'tie').length).toBeGreaterThan(1);
+    // High enough to see the city between two swings.
+    expect(highest).toBeGreaterThan(30);
+    expect(seen).not.toContain('land');
+  });
+
+  it('gets whole swings out of short taps', () => {
+    const physics = new SwingPhysics(flat, street());
+    physics.place(o.x + 128, 3, o.z + 240, 0);
+    let [catches, highest] = [0, 0];
+    physics.onHappening = (what) => { if (what === 'catch') catches++; };
+    for (let i = 0; i < 9 * 60; i++) {
+      physics.update(1 / 60, { x: 0, z: 0, hold: i % 60 < 12 });
+      highest = Math.max(highest, physics.height);
+    }
+    expect(catches).toBeGreaterThan(1);
+    expect(highest).toBeGreaterThan(15);
+  });
+
+  it('turns right round with the stick pulled back', () => {
+    const physics = new SwingPhysics(flat, new Solid());
+    physics.drop(o.x + 128, 60, o.z + 128, 0);
+    for (let i = 0; i < 90; i++) physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    expect(physics.gliding).toBe(true);
+    // The camera turns along, so back is always against the flight.
+    let time = 0;
+    for (; time < 3 && physics.velocity.z < 10; time += 1 / 60) physics.update(1 / 60, { x: -Math.sin(physics.heading), z: Math.cos(physics.heading), hold: true });
+    expect(time).toBeLessThan(2);
+    expect(physics.height).toBeGreaterThan(35);
+  });
+
+  it('is pulled up over trees where there are no walls', () => {
+    const trees: Perch[] = [];
+    for (let i = 0; i < 12; i++) trees.push({ x: o.x + (i % 2 ? 120 : 136), y: 14, z: o.z + 240 - i * 20 });
+    const physics = new SwingPhysics(flat, new Solid(), { near: (_x, _z, _reach, found) => trees.forEach(found) });
+    physics.place(o.x + 128, 3, o.z + 250, 0);
+    const pilot = new Pilot([[o.x + 128, o.z + 40]]);
+    let ties = 0;
+    let highest = 0;
+    physics.onHappening = (what) => { if (what === 'tie') ties++; };
+    for (let t = 0; t < 15 && !pilot.done; t += 1 / 60) {
+      physics.update(1 / 60, pilot.steer(physics));
+      highest = Math.max(highest, physics.height);
+    }
+    expect(pilot.done).toBe(true);
+    expect(ties).toBeGreaterThan(0);
+    // Well above the tops, not through the leaves.
+    expect(highest).toBeGreaterThan(22);
+  });
+
+  it('walks where the stick points without leaving the ground', () => {
+    const physics = new SwingPhysics(flat, street());
+    physics.place(o.x + 128, 3, o.z + 240, 0);
+    for (let i = 0; i < 120; i++) {
+      physics.update(1 / 60, { x: 0, z: -0.3, hold: false });
+      expect(physics.mode).toBe('ground');
+    }
+    expect(o.z + 240 - physics.position.z).toBeGreaterThan(4);
+    expect(o.z + 240 - physics.position.z).toBeLessThan(6);
+  });
+
+  it('turns the same way on the string and off it, further the further the stick goes', () => {
+    const turned = (rope: boolean, stick: number): number => {
+      const physics = new SwingPhysics(flat, new Solid(), rope ? { near: (x, z, _reach, found) => found({ x: x + 4, y: 100, z: z - 24 }) } : null);
+      physics.place(o.x + 128, 60, o.z + 128, 0);
+      physics.update(1 / 60, { x: 0, z: 0, hold: false });
+      physics.mode = 'air';
+      physics.velocity.set(0, 0, -18);
+      for (let i = 0; i < 48; i++) {
+        const h = Math.atan2(physics.velocity.x, -physics.velocity.z);
+        physics.update(1 / 60, { x: Math.cos(h) * stick, z: Math.sin(h) * stick, hold: rope });
+      }
+      expect(physics.rope !== null).toBe(rope);
+      return Math.atan2(physics.velocity.x, -physics.velocity.z);
+    };
+    for (const rope of [false, true]) {
+      expect(turned(rope, 1)).toBeGreaterThan(0.7);
+      expect(turned(rope, 0.4)).toBeGreaterThan(0.2);
+      expect(turned(rope, 0.4)).toBeLessThan(turned(rope, 1) * 0.65);
+      expect(turned(rope, -1)).toBeLessThan(-0.7);
+    }
+  });
+
+  it('has nothing to hold on to in the open', () => {
+    const physics = new SwingPhysics(flat, new Solid());
+    physics.place(o.x + 128, 3, o.z + 128, 0);
+    physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    for (let i = 0; i < 240; i++) {
+      physics.update(1 / 60, { x: 0, z: 0, hold: true });
+      expect(physics.rope).toBeNull();
+    }
+    // It jumps once and then runs.
+    expect(o.z + 128 - physics.position.z).toBeGreaterThan(20);
+  });
+
+  it('lands on a roof and stands still there', () => {
+    const physics = new SwingPhysics(flat, street());
+    physics.place(o.x + 153, 80, o.z + 100, 0);
+    physics.mode = 'air';
+    for (let i = 0; i < 180; i++) physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    expect(physics.mode).toBe('ground');
+    expect(physics.position.y).toBeCloseTo(70.95, 1);
+    expect(physics.speed).toBeLessThan(0.1);
+  });
+
+  it('swims, leaps along and climbs out at the other side', () => {
+    const water = SURFACES.find((s) => s.name === 'water')!;
+    const wet = (x: number): boolean => x > o.x + 130 && x < o.x + 200;
+    const bay = { groundAt: (x: number) => ({ height: wet(x) ? 0.8 : 3, surface: wet(x) ? water : road, nx: 0, ny: 1, nz: 0, deck: false }) };
+    const physics = new SwingPhysics(bay, new Solid());
+    physics.place(o.x + 125, 3, o.z + 128, Math.PI / 2);
+    const seen: string[] = [];
+    physics.onHappening = (what) => seen.push(what);
+    for (let i = 0; i < 600 && physics.position.x < o.x + 215; i++) {
+      physics.update(1 / 60, { x: 1, z: 0, hold: true });
+      expect(physics.position.y).toBeGreaterThan(0);
+    }
+    expect(seen).toContain('splash');
+    expect(seen).toContain('leap');
+    expect(physics.position.x).toBeGreaterThan(o.x + 214);
+  });
+
+  it('runs up a wall and over its edge for as long as one holds on', () => {
+    const physics = new SwingPhysics(flat, city([[140, 190, 5, 250, 70]]));
+    physics.place(o.x + 136, 3, o.z + 128, Math.PI / 2);
+    for (let i = 0; i < 600 && physics.position.y < 70.5; i++) physics.update(1 / 60, { x: 1, z: 0, hold: true });
+    expect(physics.position.y).toBeGreaterThan(70);
+    for (let i = 0; i < 120; i++) physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    expect(physics.mode).toBe('ground');
+    expect(physics.position.y).toBeCloseTo(70.95, 1);
+  });
+
+  it('climbs out of a courtyard after a single tap at the wall', () => {
+    const court = city([[90, 118, 60, 200, 40], [138, 166, 60, 200, 40], [118, 138, 60, 118, 40], [118, 138, 138, 200, 40]]);
+    const physics = new SwingPhysics(flat, court);
+    physics.place(o.x + 128, 3, o.z + 121, 0);
+    for (let i = 0; i < 6 * 60; i++) physics.update(1 / 60, { x: 0, z: i < 60 ? -1 : 0, hold: i > 5 && i < 20 });
+    expect(physics.position.y).toBeGreaterThan(40);
+  });
+
+  it('leaps off a wall with the stick pulled back', () => {
+    const physics = new SwingPhysics(flat, city([[90, 166, 60, 100, 70]]));
+    physics.place(o.x + 128, 3, o.z + 102, 0);
+    for (let i = 0; i < 90; i++) physics.update(1 / 60, { x: 0, z: i < 30 ? -1 : 0, hold: i > 5 && i < 20 });
+    expect(physics.mode).toBe('wall');
+    for (let i = 0; i < 40; i++) physics.update(1 / 60, { x: 0, z: 1, hold: false });
+    expect(physics.mode).toBe('air');
+    expect(physics.position.z - o.z).toBeGreaterThan(104);
+  });
+
+  it('jumps where one looks from a stand', () => {
+    const physics = new SwingPhysics(flat, city([]));
+    physics.place(o.x + 128, 3, o.z + 128, 0);
+    for (let i = 0; i < 40; i++) physics.update(1 / 60, { x: 0, z: 0, hold: i > 5 && i < 12, look: Math.PI / 2 });
+    expect(physics.position.x - o.x).toBeGreaterThan(129);
+    expect(physics.position.z - o.z).toBeCloseTo(128, 1);
+  });
+
+  it('shows the next kopi to someone who stands still, and leaves the view alone while it is dragged', () => {
+    const solid = city([]);
+    const physics = new SwingPhysics(flat, solid);
+    physics.place(o.x + 128, 3, o.z + 128, 0);
+    vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: () => {} }));
+    const view = new SwingCamera(new PerspectiveCamera(), solid);
+    view.snap(physics);
+    const behind = { x: o.x + 128, z: o.z + 400 };
+    for (let i = 0; i < 60; i++) {
+      view.look(1, 0);
+      view.update(1 / 60, physics, 3, behind);
+    }
+    expect(view.turned).toBe(true);
+    expect(view.yaw).toBeCloseTo(0.3, 2);
+    for (let i = 0; i < 180; i++) view.update(1 / 60, physics, 3, behind);
+    expect(Math.cos(view.yaw)).toBeLessThan(-0.98);
+  });
+
+  it('sees the otter from the first moment, also with a wall right behind it', () => {
+    const solid = city([[90, 160, 121, 160, 70]]);
+    const physics = new SwingPhysics(flat, solid);
+    physics.place(o.x + 125, 3, o.z + 120, 0);
+    const camera = new PerspectiveCamera();
+    const view = new SwingCamera(camera, solid);
+    view.snap(physics);
+    view.update(1 / 60, physics, 3);
+    expect(view.cramped).toBe(false);
+    expect(camera.position.distanceTo(physics.position)).toBeGreaterThan(3);
+  });
+
+  it('moves evenly at any frame rate', () => {
+    for (const rate of [30, 59.94, 60, 90, 144]) {
+      const physics = new SwingPhysics(flat, new Solid());
+      physics.place(o.x + 128, 60, o.z + 128, 0);
+      physics.mode = 'air';
+      physics.velocity.set(20, 0, 0);
+      let before = physics.position.x;
+      for (let i = 0; i < 20; i++) {
+        physics.update(1 / rate, { x: 0, z: 0, hold: false });
+        expect((physics.position.x - before) * rate).toBeCloseTo(20, 0);
+        before = physics.position.x;
+      }
+    }
+  });
+
+  it('turns over in the air, and not on the ground or on the string', () => {
+    const physics = new SwingPhysics(flat, street());
+    physics.place(o.x + 128, 3, o.z + 240, 0);
+    expect(physics.whirl(0.7)).toBe(false);
+    physics.drop(o.x + 128, 40, o.z + 240, 0);
+    physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    expect(physics.whirl(0.7)).toBe(true);
+    for (let i = 0; i < 30; i++) {
+      physics.update(1 / 60, { x: 0, z: 0, hold: true });
+      expect(physics.rope).toBe(null);
+    }
+    for (let i = 0; i < 240 && !physics.rope; i++) physics.update(1 / 60, { x: 0, z: 0, hold: true });
+    expect(physics.rope).not.toBe(null);
+    expect(physics.whirl(0.7)).toBe(false);
+  });
+
+  it('counts tricks in a row for more, until the next landing', () => {
+    const ended: number[][] = [];
+    const score = new Score(200, { show: () => {}, ended: (streak, run, best) => ended.push([streak, run, Number(best)]) });
+    const physics = new SwingPhysics(flat, street());
+    score.trick('somersault');
+    score.trick('twist');
+    score.trick('twist');
+    expect(score.points).toBe(100 + 240 + 180);
+    score.happening('land', physics);
+    expect(ended).toEqual([[3, 520, 1]]);
+    expect(score.streak).toBe(0);
+  });
+
+  it('spills kopi on a hard landing and not on a soft one, and pays for what is left', () => {
+    const goals = [{ name: 'A', x: 0, z: 0, y: 3 }, { name: 'B', x: 350, z: 0, y: 3 }];
+    let [given, to] = [0, ''];
+    const missions = new Missions(goals, { say: () => {}, send: (goal) => { to = goal?.name ?? ''; }, give: (points) => { given += points; }, cheer: () => {} });
+    const physics = new SwingPhysics(flat, street());
+    physics.position.set(0, 3, 0);
+    expect(missions.got(goals[0]!, physics.position)).toBe(true);
+    expect([missions.kind, to]).toEqual(['spill', 'B']);
+    physics.impact = 10;
+    missions.happening('land', physics);
+    expect(missions.full).toBe(1);
+    physics.impact = 40;
+    missions.happening('land', physics);
+    expect(missions.full).toBeCloseTo(0.85, 5);
+    // What comes right after it is the same bump.
+    missions.happening('land', physics);
+    expect(missions.full).toBeCloseTo(0.85, 5);
+    expect(missions.got(goals[1]!, physics.position)).toBe(true);
+    expect(given).toBeCloseTo(550 * 0.85, -1);
+    expect([missions.kind, to]).toEqual([null, '']);
+  });
+
+  it('never tells anyone to walk who is up in the air', () => {
+    vi.stubGlobal('document', { body: { classList: { toggle: () => {} } } });
+    const said: string[] = [];
+    const lesson = new Lesson(true, { show: (words) => said.push(String(words[0])), learned: () => {}, finish: () => {} });
+    lesson.start();
+    const physics = new SwingPhysics(flat, street());
+    physics.drop(o.x + 128, 60, o.z + 240, 0);
+    physics.update(1 / 60, { x: 0, z: 0, hold: false });
+    lesson.update(1 / 60, physics, { aside: 0 } as never);
+    expect(said.at(-1)).toBe('Now hold the button down to swing');
+    vi.unstubAllGlobals();
+  });
+});
+
+describe('coming off the bike', () => {
+  const tileAt = (x: number, y: number): Tile => ({ layer: 'buildings', tx: x, ty: y, meshes: [{
+    material: 'facade', position: new Float32Array([10, 3, 10, 10, 60, 10, 200, 3, 10]), index: new Uint32Array([0, 1, 2]),
+  }] } as unknown as Tile);
+  const wallAt = (solid: Solid, x: number, y: number): boolean => {
+    const at = tileOrigin(x, y);
+    return solid.ray(at.x + 30, 10, at.z + 30, 0, 0, -1, 40, {} as Hit);
+  };
+
+  it('reads the walls that were there first, hears of new ones, and forgets them all afterwards', async () => {
+    const events = createEmitter();
+    const solid = new Solid();
+    const asked: string[] = [];
+    const world = {
+      loaded: (layer: string) => (layer === 'buildings' ? [`${tx + 1}_${ty}`, `${tx}_${ty}`] : []),
+      read: async (_layer: string, id: string) => {
+        asked.push(id);
+        return tileAt(...(id.split('_').map(Number) as [number, number]));
+      },
+    };
+    const around = new City(world, events, solid, new Perches());
+    const ready = async (): Promise<void> => {
+      for (let i = 0; i < 50 && around.prepare(o.x + 20, o.z + 20, 600) > 0; i++) await Promise.resolve();
+    };
+    around.open();
+    expect(around.prepare(o.x + 20, o.z + 20, 90)).toBeGreaterThan(0);
+    await ready();
+    expect(asked).toEqual([`${tx}_${ty}`, `${tx + 1}_${ty}`]);
+    expect(wallAt(solid, tx, ty)).toBe(true);
+    events.emit('tile-loaded', tileAt(tx, ty + 1));
+    await ready();
+    expect(wallAt(solid, tx, ty + 1)).toBe(true);
+    events.emit('tile-unloaded', { layer: 'buildings', tx, ty });
+    expect(wallAt(solid, tx, ty)).toBe(false);
+    around.close();
+    expect(wallAt(solid, tx + 1, ty)).toBe(false);
+    events.emit('tile-loaded', tileAt(tx, ty));
+    expect(around.prepare(o.x + 20, o.z + 20)).toBe(0);
+    expect(wallAt(solid, tx, ty)).toBe(false);
+  });
+
+  it('carries on without a tile that can’t be read', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const world = { loaded: () => [`${tx}_${ty}`], read: () => Promise.reject(new Error('gone')) };
+    const around = new City(world, createEmitter(), new Solid(), new Perches());
+    around.open();
+    for (let i = 0; i < 50 && around.prepare(o.x, o.z) > 0; i++) await Promise.resolve();
+    expect(around.prepare(o.x, o.z)).toBe(0);
+    expect(warn).toHaveBeenCalled();
+    warn.mockRestore();
+  });
+
+  it('leaves the plants’ shader as it was on the bike', () => {
+    vi.stubGlobal('document', { createElement: () => ({ getContext: () => null }) });
+    const { material } = createPlantMaterial(NoToneMapping);
+    vi.unstubAllGlobals();
+    const { version } = material;
+    clearLeaves(0);
+    expect(material.version).toBe(version);
+    clearLeaves(5);
+    expect(material.defines).toHaveProperty('LEAFLESS');
+    clearLeaves(0);
+    expect(material.defines).not.toHaveProperty('LEAFLESS');
+    expect(material.version).toBeGreaterThan(version);
+  });
+
+  it('loads nothing of the game with the ride', () => {
+    const text = readFileSync(new URL('../src/modules/swing/index.ts', import.meta.url), 'utf8');
+    const own = [...text.matchAll(/^import (?!type).*'(\.\/[^']+)'/gm)].map((found) => found[1]);
+    expect(own).toEqual(['./way.css']);
+  });
+});

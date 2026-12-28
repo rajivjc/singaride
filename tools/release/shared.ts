@@ -20,7 +20,7 @@ const STAMPS = join(ROOT, 'node_modules/.cache/tiles');
 /** What tools/fresh.ts makes. */
 const FOLDERS = [
   'public/screens/map',
-  ...['sports', 'buildings', 'building-details', 'shopfronts', 'shop-goods', 'river', 'river-details', 'promenade', 'promenade-details', 'markings', 'trees'].map((l) => `public/tiles/${l}`),
+  ...['sports', 'tunnels', 'buildings', 'building-details', 'shopfronts', 'shop-goods', 'river', 'river-details', 'promenade', 'promenade-details', 'markings', 'trees'].map((l) => `public/tiles/${l}`),
 ];
 
 /** What each shared layer was made from, by its name. Empty if there is nothing to take. */

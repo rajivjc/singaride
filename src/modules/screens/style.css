@@ -467,6 +467,11 @@ body.screens-own-credits #credits-open {
   margin-top: 1.1rem;
 }
 
+/* What is in it lines up with the buttons around it. */
+.screens-ways {
+  display: contents;
+}
+
 .screens-go {
   min-width: 13.5rem;
   min-height: 3.4rem;

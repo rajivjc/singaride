@@ -133,7 +133,18 @@ describe.each(HILLS)('$name', ({ hill, on, beside, top }) => {
     };
     for (const id of on) {
       const [flat, raised] = [await read('ground', id), await raise(await read('ground', id))];
-      flat.meshes!.forEach((mesh, i) => expect(Math.abs(areaOf(raised.meshes![i]!) - areaOf(mesh)), `${id} ${mesh.material}`).toBeLessThan(0.5 + areaOf(mesh) * 2e-4));
+      // Where a tunnel goes in, the ground has a hole, and nothing but that is missing.
+      const hole = (raised.ground!.openings ?? []).reduce((sum, ring) => sum + Math.abs(ring.reduce((twice, [x, z], i) => {
+        const [u, v] = ring[(i + 1) % ring.length]!;
+        return twice + x * v - u * z;
+      }, 0)) / 2, 0);
+      const lost = flat.meshes!.map((mesh, i) => areaOf(mesh) - areaOf(raised.meshes![i]!));
+      flat.meshes!.forEach((mesh, i) => {
+        const near = 0.5 + areaOf(mesh) * 2e-4;
+        expect(lost[i], `${id} ${mesh.material}`).toBeGreaterThan(-near);
+        expect(lost[i], `${id} ${mesh.material}`).toBeLessThan(near + hole);
+      });
+      if (hole) expect(lost.reduce((sum, v) => sum + v, 0)).toBeGreaterThan(hole * 0.9);
       expect(raised.meshes!.reduce((n, m) => n + m.index.length / 3, 0)).toBeLessThan(50_000);
     }
   });

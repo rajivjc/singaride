@@ -92,6 +92,7 @@ Tile files are made for flat land, also where there is a hill, so nobody who bui
 - Buildings named in `data/hills/` are lifted as one, by one height. Everything else on the hill stands on benches that the hill has for paths.
 - `ground.height` has 129 × 129 samples there, 2 m apart, with two flat triangles between them, split from north-east to south-west. `HEIGHT_SAMPLES` is right only elsewhere: use `sampleGround`, or take the root of the array's length.
 - Whatever lies wholly below 2.75 m, such as tunnels, stays where it is.
+- A tunnel goes into a hill through `openings` in `data/hills/<hill>.json`: `raise` cuts these rings out of the ground, and something else has to cover the hole. The layer `tunnels` (`tools/tunnels`) holds the passage with its real heights, so `raise` leaves it alone. Its floor is a deck and uses the material `tunnel-floor`, which tells `src/look/openness.ts` that the hill above is not the ground there.
 - In code, never take 3 m for the height of the land. Ask `world.groundAt`.
 - Landmark files that must stay level on a slope use `rigid` in `tools/buildings/landmarks/fort-canning.ts`, or for any other hill the one in `hill-kit.ts` or `hill-frame.ts` beside it. It takes the hill's lift off beforehand, so **after a change to the hill, build the buildings and trees again**.
 

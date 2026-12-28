@@ -28,6 +28,11 @@
         // again, past what the browser remembers, and loads the page once they are all there.
         var WAITS = [0, 3000, 6000, 12000];
         var mending = false;
+        // The scripts and styles that the page itself names. What comes later, such as the otter, the ride can do without.
+        var own = null;
+        document.addEventListener('readystatechange', function () {
+          own = own || [].slice.call(document.querySelectorAll('script[src], link[href]'));
+        });
         function mend(turn) {
           var mended = 0;
           try {
@@ -62,7 +67,7 @@
           if (e.error instanceof SyntaxError) return giveUp(true);
           // Only our own files matter. Ad blockers stop the visitor counter that Cloudflare adds.
           var file = e.target && (e.target.tagName === 'SCRIPT' ? e.target.src : e.target.tagName === 'LINK' ? e.target.href : '');
-          if (!file || file.indexOf(location.origin + '/') !== 0 || mending) return;
+          if (!file || file.indexOf(location.origin + '/') !== 0 || mending || (own && own.indexOf(e.target) < 0)) return;
           mending = true;
           mend(0);
         }, true);
@@ -109,6 +114,13 @@
       <p>The code is open source under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT License</a>, © 2026 Rajiv Cheriyan.</p>
       <form method="dialog"><button>Close</button></form>
     </dialog>
+    <script>
+      // The otter always starts among the towers, wherever the bike was left.
+      if (/[?&]swing\b/.test(location.search) && !/[?&]paused\b/.test(location.search)) {
+        const rest = location.search.replace(/&(at|heading)=[^&]*/g, '').replace(/\?(at|heading)=[^&]*&/g, '?');
+        history.replaceState(null, '', location.pathname + rest + '&at=1.27850,103.84966&heading=30');
+      }
+    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

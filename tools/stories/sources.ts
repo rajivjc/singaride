@@ -1,3 +1,6 @@
+/** The National Heritage Board's companion guide to the Sembawang Heritage Trail, pages 28, 29, 50 and 51. */
+const GUIDE = 'https://www.roots.gov.sg/api/media/0e5fddde-e977-4533-ac95-074a6446ccdf/NHB_Semb%20HT%20Companion%20Guide.pdf';
+
 /**
  * Where each story in src/modules/stories/list.ts was checked, best source first.
  * A story without a source here fails the tests. Where sources disagree, the story
@@ -254,6 +257,18 @@ export const SOURCES: Record<string, readonly string[]> = {
   ],
   'dragons-tooth': [
     'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+  ],
+  'beaulieu-house': [
+    GUIDE,
+  ],
+  'two-builders': [
+    GUIDE,
+  ],
+  'the-jacksons': [
+    GUIDE,
+  ],
+  'dockyard-theatre': [
+    GUIDE,
   ],
 };
 
@@ -710,6 +725,30 @@ export const READ: Record<string, { on: string; pages: readonly string[] }> = {
     on: '2026-12-28',
     pages: [
       'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+    ],
+  },
+  'beaulieu-house': {
+    on: '2026-12-28',
+    pages: [
+      GUIDE,
+    ],
+  },
+  'two-builders': {
+    on: '2026-12-28',
+    pages: [
+      GUIDE,
+    ],
+  },
+  'the-jacksons': {
+    on: '2026-12-28',
+    pages: [
+      GUIDE,
+    ],
+  },
+  'dockyard-theatre': {
+    on: '2026-12-28',
+    pages: [
+      GUIDE,
     ],
   },
 };

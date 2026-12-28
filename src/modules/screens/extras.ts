@@ -9,6 +9,8 @@ export const extras = {
   atlas: element('div', 'screens-atlas-extras'),
   /** On the start screen, above its buttons. */
   start: element('div', 'screens-start-extras'),
+  /** On the start screen, right after its start button: other ways to set off. */
+  ways: element('div', 'screens-ways'),
   /** Takes the rider somewhere behind a cover, from the start screen too. Null until that can work. */
   travel: null as ((to: Place | Spot) => void) | null,
 };

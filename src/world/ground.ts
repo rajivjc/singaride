@@ -98,10 +98,22 @@ export class GroundIndex {
   }
 }
 
+/** Whether a point is in one of these convex rings. */
+export function inOpening(openings: readonly [number, number][][], x: number, z: number): boolean {
+  return openings.some((ring) => {
+    let sides = 0;
+    ring.forEach(([ax, az], i) => {
+      const [bx, bz] = ring[(i + 1) % ring.length]!;
+      sides += Math.sign((bx - ax) * (z - az) - (bz - az) * (x - ax));
+    });
+    return Math.abs(sides) === ring.length;
+  });
+}
+
 export function sampleGround(ground: TileGround, lx: number, lz: number): GroundHit | null {
   const cell = Math.min(255, Math.floor(lz)) * TILE_SIZE + Math.min(255, Math.floor(lx));
   const id = ground.surface[cell]!;
-  if (id === HOLE) return null;
+  if (id === HOLE || (ground.openings && inOpening(ground.openings, lx, lz))) return null;
   const surface = SURFACES[id] ?? SURFACES[0]!;
 
   const hill = ground.height.length === HILL_SAMPLES ** 2;

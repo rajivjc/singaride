@@ -1,0 +1,34 @@
+/* The otter's button on the start screen. This is all the styling that a ride on the bike loads. */
+.screens-start .swing-way {
+  min-width: 0;
+  background: #d92e63;
+  color: #fff;
+}
+
+.screens-start .swing-way:hover {
+  background: #e8447a;
+}
+
+/* On a phone, two halves of one row. */
+@media (max-width: 34rem) {
+  .screens-start .screens-start-buttons:has(.swing-way) > .screens-go,
+  .screens-start .swing-way {
+    flex: 1 1 8rem;
+    min-width: 0;
+    padding-inline: 0.5rem;
+    font-size: 1.1rem;
+  }
+}
+
+/* On its side, everything stays on one line. */
+@media (max-height: 30rem) and (min-width: 34rem) {
+  .screens-start .screens-start-panel:has(.swing-way) {
+    max-width: 44rem;
+  }
+
+  .screens-start .screens-start-buttons:has(.swing-way) .screens-go {
+    min-width: 0;
+    padding-inline: 1.1rem;
+    font-size: 1.15rem;
+  }
+}

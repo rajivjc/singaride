@@ -7,7 +7,8 @@
  * of a thing by the height below it leaves it straight. Runs in the worker and in Node.
  */
 import { TILE_SIZE } from './grid.ts';
-import type { Tile, TileBlockers, TileDeck, TileInstances, TileMesh } from './tilefile.ts';
+import { inOpening } from './ground.ts';
+import type { Tile, TileBlockers, TileDeck, TileGround, TileInstances, TileMesh } from './tilefile.ts';
 
 /** As written by tools/hills. Lengths are metres, places are SVY21. */
 export interface HillFile {
@@ -23,6 +24,8 @@ export interface HillFile {
   heights: string;
   /** Buildings and what belongs to them are lifted by one height, whatever the ground beside them does. */
   platforms: { name: string; lift: number; ring: [number, number][] }[];
+  /** Holes in the ground where a tunnel goes in, each a convex ring. What closes them comes from tools/tunnels. */
+  openings?: { name: string; ring: [number, number][] }[];
 }
 
 /** Which tiles a hill touches, west, south, east and north, both ends included. */
@@ -47,6 +50,8 @@ const LARGEST_FACET = 16;
 const BELOW = 2.75;
 /** Layers that lie on the ground, so they have to bend with it. */
 const LYING = new Set(['ground', 'markings']);
+/** Layers made for the hill itself, with their real heights. */
+const ON_THE_HILL = new Set(['tunnels']);
 /** Metres from a building's outline that still belong to it, such as its steps and awnings. */
 const MARGIN = 1.5;
 /** Longest straight piece of a line or of a wall that stops the bike. */
@@ -82,6 +87,8 @@ export class Slope {
   private readonly platforms: Platform[];
   private static readonly WIDE = CELLS + 3;
   readonly flat: boolean;
+  /** The hill's openings that touch the tile, in its own metres. */
+  readonly openings: [number, number][][];
   /** For each square, how many squares wide the largest facet is that it lies in. See `findFacets`. */
   private readonly facets = new Uint8Array(CELLS * CELLS).fill(1);
 
@@ -101,6 +108,9 @@ export class Slope {
       const [xs, zs] = [local.map(([x]) => x), local.map(([, z]) => z)];
       return { lift, ring: local, west: Math.min(...xs) - MARGIN, east: Math.max(...xs) + MARGIN, north: Math.min(...zs) - MARGIN, south: Math.max(...zs) + MARGIN };
     });
+    this.openings = (hill.openings ?? [])
+      .map(({ ring }) => ring.map(([e, n]): [number, number] => [e - tx * TILE_SIZE, (ty + 1) * TILE_SIZE - n]))
+      .filter((ring) => [0, 1].every((k) => Math.min(...ring.map((p) => p[k]!)) < TILE_SIZE && Math.max(...ring.map((p) => p[k]!)) > 0));
     this.flat = this.lifts.every((v) => v === 0);
     if (!this.flat) this.findFacets(hill.scale * 1.05);
   }
@@ -232,6 +242,54 @@ function split(polygon: Corner[], side: (c: Corner) => number): [Corner[], Corne
     }
   }
   return parts;
+}
+
+/** Takes what lies inside a convex ring out of a mesh. */
+function cutOut(mesh: TileMesh, ring: readonly [number, number][]): TileMesh {
+  const { position: p, uv, color, index } = mesh;
+  const middle = [0, 1].map((k) => ring.reduce((sum, at) => sum + at[k]!, 0) / ring.length) as [number, number];
+  /** How far a corner is inside each side of the ring. */
+  const sides = ring.map(([ax, az], i) => {
+    const [bx, bz] = ring[(i + 1) % ring.length]!;
+    const long = Math.hypot(bx - ax, bz - az);
+    const inside = (x: number, z: number): number => ((bx - ax) * (z - az) - (bz - az) * (x - ax)) / long;
+    const turned = Math.sign(inside(...middle));
+    return (c: Corner): number => inside(c[0]!, c[2]!) * turned;
+  });
+  const kept: number[] = [];
+  const added: Corner[] = [];
+  const count = p.length / 3;
+  for (let i = 0; i < index.length; i += 3) {
+    const triangle = [index[i]!, index[i + 1]!, index[i + 2]!];
+    let inside: Corner[] = triangle.map((v) => [
+      p[v * 3]!, p[v * 3 + 1]!, p[v * 3 + 2]!,
+      ...(uv ? [uv[v * 2]!, uv[v * 2 + 1]!] : []),
+      ...(color ? [color[v * 3]!, color[v * 3 + 1]!, color[v * 3 + 2]!] : []),
+    ]);
+    const outside: Corner[][] = [];
+    for (const side of sides) {
+      const [out, rest] = split(inside, side);
+      if (out.length > 2) outside.push(out);
+      inside = rest;
+      if (inside.length < 3) break;
+    }
+    if (inside.length < 3) {
+      kept.push(...triangle);
+      continue;
+    }
+    for (const polygon of outside) {
+      const first = count + added.length;
+      added.push(...polygon);
+      for (let k = 2; k < polygon.length; k++) kept.push(first, first + k - 1, first + k);
+    }
+  }
+  if (!added.length && kept.length === index.length) return mesh;
+  const join = (old: Float32Array, from: number, to: number): Float32Array => Float32Array.from([...old, ...added.flatMap((c) => c.slice(from, to))]);
+  const after = uv ? 5 : 3;
+  return {
+    material: mesh.material, position: join(p, 0, 3), index: Uint32Array.from(kept),
+    ...(uv ? { uv: join(uv, 3, 5) } : {}), ...(color ? { color: join(color, after, after + 3) } : {}),
+  };
 }
 
 /** The number between two others that can be halved most often, the most central one if there are more. `by` is 0 if there is none. */
@@ -528,16 +586,28 @@ function raiseHeights(height: Float32Array, slope: Slope): Float32Array<ArrayBuf
   return out;
 }
 
+/** Leaves the openings out of what is ridden on. Nothing grows in them either. */
+function openGround(ground: TileGround, openings: [number, number][][]): void {
+  ground.openings = openings;
+  for (let z = 0; z < TILE_SIZE; z++) {
+    for (let x = 0; x < TILE_SIZE; x++) if (inOpening(openings, x + 0.5, z + 0.5)) ground.surface[z * TILE_SIZE + x] = 0;
+  }
+}
+
 /** Lifts everything in a tile onto its hill. Tiles without one come back untouched. */
 export async function raise(tile: Tile): Promise<Tile> {
+  if (ON_THE_HILL.has(tile.layer)) return tile;
   const slope = await slopeIn(tile.tx, tile.ty);
   if (!slope) return tile;
-  if (LYING.has(tile.layer)) tile.meshes = tile.meshes?.map((m) => drape(m, slope));
+  if (LYING.has(tile.layer)) tile.meshes = tile.meshes?.map((m) => drape(slope.openings.reduce(cutOut, m), slope));
   else tile.meshes?.forEach((m) => lift(m, slope));
   tile.instances?.forEach((i) => liftInstances(i, slope));
   tile.decks = tile.decks?.map((d) => drapeDeck(d, slope));
   if (tile.blockers) liftBlockers(tile.blockers, slope);
-  if (tile.ground) tile.ground.height = raiseHeights(tile.ground.height, slope);
+  if (tile.ground) {
+    tile.ground.height = raiseHeights(tile.ground.height, slope);
+    if (slope.openings.length) openGround(tile.ground, slope.openings);
+  }
   if (tile.data) liftData(tile.data, slope);
   return tile;
 }

@@ -116,6 +116,7 @@ export function createStartScreen(): StartScreen {
       element(
         'div', 'screens-start-buttons', {},
         button,
+        extras.ways,
         map,
         help,
       ),

@@ -1,7 +1,7 @@
 /**
  * What is left of Fort Pasir Panjang, the battery on the hill of Labrador Nature Reserve: the brick walls at its
  * entrance, two gun positions on the crest, the gun on show and its crew, the store of 1892, the lookout, the memorial
- * court with its rows of plaques, and the doors of its two tunnels, which are shut.
+ * court with its rows of plaques, and the doors of its two tunnels. One can be ridden through (tools/tunnels), the other is shut.
  *
  * Known from the map: where the paths and steps run, and where the signs about the battery, the guns and the tunnel stand.
  * From photos of 2006: what each piece looks like. Guessed: which piece stands on which path, all
@@ -9,6 +9,7 @@
  *
  * Positions are SVY21 metres, east then north.
  */
+import { CROWN, DOORS, HALF } from '../../tunnels/labrador.ts';
 import { lettering } from '../../hdb/kit.ts';
 import type { Site } from '../generic.ts';
 import type { Mesh, Paint, V3 } from '../mesh.ts';
@@ -38,7 +39,6 @@ const GUN_LIGHT = paint('#555a5d');
 const FIGURE = paint('#2f3133');
 const WHITE = paint('#dcdbd4');
 const BARS = paint('#a6a9a7');
-const DOOR = paint('#4a3021');
 const JOINT = paint('#9a8a68');
 const LEAVES = paint('#3f5f2c', 'planting', 'planting');
 const IVY = paint('#324f27', 'planting', 'planting');
@@ -486,52 +486,72 @@ function secondTunnel(site: Site): void {
   });
 }
 
-/** The first tunnel: two doors in a tall wall covered in creepers, beside the road. They are shut. */
+/** The first tunnel: two doors in a tall wall covered in creepers, beside the road. In the app they stand open, and tools/tunnels makes what is behind them. */
 function firstTunnel(site: Site): void {
   stand(site, '96_107', [24654, 27628], [24660.9, 27632], (f) => {
     const { mesh, details } = site;
     const { p, y } = f;
     const [half, high] = [10, 5];
     const front = new Face(mesh, p(0, half), p(0, -half));
-    const doors: [number, number, Paint][] = [[11.6, 1, DOOR], [15.8, 1.15, DOOR]];
-    const shutters: P[] = [[7.6, 1.1], [13.4, 1]];
+    // Where this wall is in the numbers of the tunnel behind it.
+    const doors = DOORS.map(({ along, wide, high: tall }) => [half + along, wide, tall] as const);
+    const shutters: P[] = [[7.6, 1.1], [13.2, 0.7]];
+    const above = (c: number, s: number): number => hill.above(site, '96_107', f.at, front.spot(c, -s)) - y;
     // The road beside it falls, and the doors with it.
-    const foot = (c: number): number => hill.above(site, '96_107', f.at, front.spot(c, 1)) - y;
-    const holes = [...doors.map(([c, w]) => [c - w / 2, c + w / 2, foot(c), foot(c) + 2.15, true] as const), ...shutters.map(([c, w]) => [c - w / 2, c + w / 2, foot(c) + 1.05, foot(c) + 1.95, false] as const)].sort((a, b) => a[0] - b[0]);
+    const foot = (c: number): number => above(c, -0.1);
+    const holes = [...doors.map(([c, w, tall]) => [c - w / 2, c + w / 2, foot(c), foot(c) + tall, true] as const), ...shutters.map(([c, w]) => [c - w / 2, c + w / 2, foot(c) + 1.05, foot(c) + 1.95, false] as const)].sort((a, b) => a[0] - b[0]);
     let from = 0;
     for (const [a, b, low, top, door] of holes) {
       front.flat(from, a, y - 3, y + high, 0, IVY);
       front.flat(a, b, y - 3, y + low, 0, IVY);
       front.flat(a, b, y + top, y + high, 0, IVY);
-      front.block(a, b, y + low, y + top, -0.4, -0.3, door ? DOOR : paint('#8a7354', 'louvred'));
-      for (const [c, turned] of [[a, false], [b, true]] as const) {
+      if (!door) {
+        front.flat(a, b, y + low, y + top, -0.12, paint('#6b5840'));
+        for (let k = 0; k < 7; k++) details.box(...front.spot((a + b) / 2, -0.09), front.ux, front.uz, b - a, 0.05, y + low + 0.03 + k * 0.127, y + low + 0.1 + k * 0.127, paint('#8a7354'));
+      }
+      for (const [c, turned] of [[a, true], [b, false]] as const) {
         const q: [V3, V3, V3, V3] = [front.at(c, y + low, -0.4), front.at(c, y + low, 0), front.at(c, y + top, 0), front.at(c, y + top, -0.4)];
         mesh.panel(...(turned ? [q[1], q[0], q[3], q[2]] as typeof q : q), MOSSY);
       }
-      mesh.panel(front.at(a, y + top, 0), front.at(a, y + top, -0.4), front.at(b, y + top, -0.4), front.at(b, y + top, 0), MOSSY);
-      if (door) details.box(...front.spot(b - 0.14, -0.25), front.ux, front.uz, 0.04, 0.08, y + low + 0.95, y + low + 1.15, BARS);
+      mesh.panel(front.at(b, y + top, 0), front.at(b, y + top, -0.4), front.at(a, y + top, -0.4), front.at(a, y + top, 0), MOSSY);
       from = b;
     }
     front.flat(from, front.length, y - 3, y + high, 0, IVY);
     // Buttresses under the leaves, and the top of the bank.
-    for (const c of [2.2, 9.6, 14.6, 18.9]) {
+    for (const c of [2.2, 9.6, 14.25, 18.9]) {
       front.block(c - 0.65, c + 0.65, y - 3, y + high - 0.3, 0, 0.55, IVY);
       ball(details, front.at(c, y + high - 0.3, 0.3), [0.95, 0.45, 0.6], IVY, c, 9);
     }
     const top = orient([front.spot(0), front.spot(front.length), front.spot(front.length, -4), front.spot(0, -4)]);
     mesh.floor(top, y + high, LEAVES);
-    mesh.wall(front.spot(front.length, -4), front.spot(0, -4), y - 3, y + high, IVY);
-    for (const [c, s] of [[0, 1], [front.length, -1]] as const) {
-      const [a, b] = s > 0 ? [front.spot(c, -4), front.spot(c)] : [front.spot(c), front.spot(c, -4)];
-      mesh.wall(a, b, y - 3, y + high, IVY);
+    // Behind, it slopes down to the lawn, and covers the hole that the tunnel leaves in the hill.
+    const BACK = 8.6;
+    const lawn = (c: number): number => above(c, BACK) - 0.25;
+    const pieces = 8;
+    for (let k = 0; k < pieces; k++) {
+      const [a, b] = [(front.length * k) / pieces, (front.length * (k + 1)) / pieces];
+      mesh.panel(front.at(a, y + high, -4), front.at(b, y + high, -4), front.at(b, y + lawn(b), -BACK), front.at(a, y + lawn(a), -BACK), LEAVES);
+    }
+    for (const c of [0, front.length]) {
+      const q: [V3, V3, V3, V3] = [front.at(c, y - 3, 0), front.at(c, y - 3, -4), front.at(c, y + high, -4), front.at(c, y + high, 0)];
+      const back: [V3, V3, V3, V3] = [front.at(c, y - 3, -4), front.at(c, y - 3, -BACK), front.at(c, y + lawn(c), -BACK), front.at(c, y + high, -4)];
+      for (const [q0, q1, q2, q3] of [q, back]) mesh.panel(...((c ? [q0, q1, q2, q3] : [q1, q0, q3, q2]) as typeof q), IVY);
     }
     for (let k = 0; k < 14; k++) {
       const c = 0.8 + k * 1.42;
       ball(mesh, front.at(c, y + high, -0.4), [1, 0.4, 0.7], LEAVES, k, 8);
       if (!doors.some(([d]) => Math.abs(d - c) < 1.2)) ball(details, front.at(c, y + foot(c) + 0.1, 1.1), [0.85, 0.45, 0.6], LEAVES, k + 20, 9);
     }
-    solid(site, top, y - 3, y + high);
-    });
+    // Solid on either side of the two passages, and over them.
+    const piece = (a: number, b: number, bottom: number): void => solid(site, [front.spot(a), front.spot(b), front.spot(b, -7.2), front.spot(a, -7.2)], bottom, y + high);
+    let side = 0;
+    for (const [c] of doors) {
+      piece(side, c - HALF - 0.1, y - 3);
+      piece(c - HALF - 0.1, c + HALF + 0.1, y + foot(c) + CROWN);
+      side = c + HALF + 0.1;
+    }
+    piece(side, front.length, y - 3);
+  });
   // Broken slabs, laid in a pattern of their own on the ground as it falls.
   const here = inTile('96_107');
   const [at, to] = [here([24654, 27628]), here([24660.9, 27632])];
@@ -546,7 +566,10 @@ function firstTunnel(site: Site): void {
     site.details.floor(stone, groundAt(site, ...c) + 0.17, paint(['#c9ba96', '#bba67c', '#cfc4a8', '#b89f78'][Math.floor((r(14) + 0.5) * 3.99)]!));
   }
   const sign = p(5.4, -7.6);
-  hill.rigid(site, '96_107', sign, () => board(site, sign, [-u[0], -u[1]], groundAt(site, ...sign)));
+  hill.rigid(site, '96_107', sign, () => {
+    board(site, sign, [-u[0], -u[1]], groundAt(site, ...sign));
+    solid(site, rectangle(...sign, ...v, 1, 0.1), groundAt(site, ...sign) - 0.5, groundAt(site, ...sign) + 1.55);
+  });
   // Air for the tunnel comes in through a small round roof on the lawn above.
   stand(site, '96_107', [24628.5, 27631], [24635, 27635], ({ at, u, y }) => {
     site.mesh.box(...at, ...u, 0.95, 0.95, y - 0.5, y + 0.75, BARE);
@@ -568,7 +591,7 @@ export default {
     model('rows of plaques', '95_108', plaques),
     model('entrance of the old fort', '96_108', entrance),
     model('store of 1892', '96_107', store),
-    model('first tunnel, shut', '96_107', firstTunnel),
+    { ...model('first tunnel', '96_107', firstTunnel), under: true },
     model('second tunnel, shut', '96_108', secondTunnel),
   ],
 } satisfies Landmark;

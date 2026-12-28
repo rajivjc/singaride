@@ -154,6 +154,14 @@ const PAGES: Record<Area, Entry[]> = {
     ['labrador-jetty', 'Labrador Jetty', 1.26590, 103.80040, 130, 'A jetty on round piles, where people come to fish.'],
     ['dragons-tooth', 'Dragon’s Tooth Gate', 1.26258, 103.80519, 60, 'A tall red rock by the sea, in memory of one that ships once steered by.'],
     ['berlayer-creek', 'Berlayer Creek', 1.26826, 103.80443, 70, 'A creek between mangroves, with a boardwalk along it.'],
+    ],
+  sembawang: [
+    ['banyan-shelter', 'Banyan shelter', 1.45822, 103.83476, 50, 'An old air-raid shelter in a small wood, with a big tree on its roof. The door is shut.'],
+    ['shelter-mound', 'Malta Crescent shelter', 1.45917, 103.83522, 50, 'A long grass mound with an air-raid shelter inside.'],
+    ['beaulieu-house', 'Beaulieu House', 1.46345, 103.83689, 60, 'A white house by the sea from the 1910s, with black bands and iron railings.'],
+    ['beaulieu-jetty', 'Beaulieu Jetty', 1.46419, 103.83713, 60, 'A jetty with green railings, where people come to fish.'],
+    ['dockyard-theatre', 'Dockyard Theatre', 1.45727, 103.83441, 60, 'A long white hall among black-and-white houses, also called the Japanese Theatre.'],
+    ['petempatan-melayu', 'Masjid Petempatan Melayu', 1.45905, 103.84175, 80, 'A mosque with green roofs, in the forest by the river.'],
   ],
   katong: [
     ['koon-seng', 'Koon Seng Road', 1.31030, 103.90260, 70, 'Two rows of terrace houses in soft colours, with glazed tiles and small front yards.'],

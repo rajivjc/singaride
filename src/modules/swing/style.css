@@ -1,0 +1,372 @@
+.swing-welcome {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  overflow: auto;
+  padding: 1rem;
+  background: linear-gradient(#04271de0, #04271de0), var(--screens-tile) 0 0 / 6rem;
+  color: #fff;
+  font: 500 1.05rem/1.45 var(--screens-font);
+  pointer-events: auto;
+  transition: opacity 0.4s;
+}
+
+.swing-welcome.swing-leaving {
+  opacity: 0;
+}
+
+.swing-card {
+  display: grid;
+  gap: 1.1rem;
+  justify-items: center;
+  box-sizing: border-box;
+  width: min(36rem, 100%);
+  margin: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.swing-card img {
+  width: 100%;
+  max-height: 38vh;
+  border-radius: 0.8rem;
+  object-fit: cover;
+}
+
+.swing-card .screens-sign {
+  font-size: clamp(1.6rem, 6vw, 2.3rem);
+}
+
+.swing-card p {
+  margin: 0;
+}
+
+.swing-card .swing-small {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Low screens, such as a phone held sideways: the picture goes beside the words. */
+@media (max-height: 44rem) and (orientation: landscape) {
+  .swing-card {
+    grid-template-columns: 2fr 3fr;
+    gap: 0.6rem 1.4rem;
+    width: min(54rem, 100%);
+  }
+
+  .swing-card > * {
+    grid-column: 2;
+  }
+
+  .swing-card img {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    height: 100%;
+    max-height: calc(100vh - 2rem);
+  }
+}
+
+@media (max-height: 26rem) and (orientation: landscape) {
+  .swing-card .screens-sign {
+    font-size: 1.3rem;
+  }
+
+  .swing-card .swing-small {
+    display: none;
+  }
+}
+
+/* The bike's buttons. Its thumb stick stays, and walks and steers. */
+.swing-on .screens-thumb-buttons {
+  display: none;
+}
+
+.swing-on .screens-stick.screens-sprint i {
+  background: #ffffffd9;
+}
+
+/* One big button for the right thumb. */
+.swing-button {
+  display: none;
+  place-items: center;
+  width: 7rem;
+  height: 7rem;
+  margin: 0 0.4rem 0.6rem 0;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #f0487ae6;
+  box-shadow: 0 3px 14px #0006;
+  color: #fff;
+  font: 800 1.35rem/1 var(--screens-font);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  transition: scale 0.1s, background 0.1s;
+}
+
+.swing-on .swing-button {
+  display: grid;
+}
+
+.swing-button.swing-held {
+  scale: 0.9;
+  background: #b81f50;
+}
+
+/* Beside it, while there is room for a trick. */
+.swing-trick {
+  display: none;
+  position: absolute;
+  right: 6.9rem;
+  bottom: 0.4rem;
+  place-items: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--screens-gold);
+  box-shadow: 0 3px 14px #0006;
+  color: #221a00;
+  font: 800 1.05rem/1 var(--screens-font);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.swing-on .swing-trick.swing-ready {
+  display: grid;
+}
+
+.swing-trick:active {
+  scale: 0.9;
+}
+
+/* What the first minute is talking about beats. */
+.swing-mark-button .swing-button:not(.swing-held),
+.swing-mark-stick .screens-stick:not(.screens-held) {
+  opacity: 1;
+  animation: swing-beat 1.1s ease-out infinite;
+}
+
+.swing-mark-stick .screens-stick:not(.screens-held) i {
+  animation: swing-nudge 1.8s ease-in-out infinite;
+}
+
+@keyframes swing-beat {
+  from {
+    outline: 0 solid #ffd23fe0;
+  }
+
+  to {
+    outline: 1.6rem solid #ffd23f00;
+  }
+}
+
+@keyframes swing-nudge {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  40%,
+  70% {
+    translate: 0 -34px;
+  }
+}
+
+#hud .screens-reminder.swing-lesson {
+  padding: 0.8rem 1.2rem 0.7rem;
+  background: #fff;
+  box-shadow: 0 3px 14px #0005;
+  color: #12211c;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#hud .screens-reminder.swing-done {
+  background: var(--screens-green);
+  color: #fff;
+}
+
+.swing-done::after {
+  content: ' \2713';
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swing-mark-button .swing-button,
+  .swing-mark-stick .screens-stick,
+  .swing-mark-stick .screens-stick i {
+    animation: none !important;
+    outline: 6px solid #ffd23f;
+  }
+}
+
+/* The way to the next kopi. */
+.swing-goal {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: max-content;
+  max-width: min(94vw, 100%);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.45rem 0.9rem 0.35rem 0.6rem;
+  border-radius: 2rem;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 700 1rem/1.2 var(--screens-font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* A long name gives way before the metres do. */
+.swing-goal > span:first-of-type {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.swing-goal[hidden] {
+  display: none;
+}
+
+.swing-arrow {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-top: -0.1rem;
+}
+
+.swing-arrow .screens-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke-width: 3.4;
+}
+
+/* How a mission is going. */
+.swing-badge {
+  margin: -0.15rem -0.35rem -0.05rem 0.1rem;
+  padding: 0.2rem 0.55rem 0.1rem;
+  border-radius: 1rem;
+  background: #221a00;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.swing-badge.swing-low {
+  background: #b3202c;
+}
+
+.swing-badge[hidden],
+.swing-score[hidden],
+.swing-score [hidden] {
+  display: none;
+}
+
+.swing-score {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  color: #fff;
+  font: 800 1.25rem/1.2 var(--screens-font);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 4px #000c, 0 0 2px #000;
+  white-space: nowrap;
+}
+
+.swing-score b {
+  color: var(--screens-gold);
+}
+
+.swing-score i {
+  font-size: 1rem;
+  font-style: normal;
+  animation: swing-pop 0.35s ease-out;
+}
+
+@keyframes swing-pop {
+  from {
+    scale: 1.5;
+    opacity: 0;
+  }
+}
+
+/* Clear of the buttons, and of the otter. */
+@media (max-width: 75rem) {
+  .swing-on:not(.screens-touch) .swing-goal {
+    margin-top: 3.5rem;
+  }
+
+  .swing-on:not(.screens-touch) .screens-reminder {
+    margin-top: 0;
+  }
+
+  .swing-on:not(.screens-touch) .swing-goal[hidden] ~ .swing-help {
+    margin-top: 3.5rem;
+  }
+}
+
+.swing-on.screens-touch .screens-second {
+  display: none;
+}
+
+@media (orientation: portrait) {
+  .swing-on.screens-touch #hud > .slot.top {
+    top: calc(8.75rem + env(safe-area-inset-top));
+    width: 94vw;
+    max-width: none;
+  }
+
+  .swing-on.screens-touch .screens-reminder {
+    padding: 0.5rem 0.8rem 0.4rem;
+    font-size: 0.95rem;
+  }
+}
+
+.swing-on.screens-touch .screens-where .screens-sign {
+  display: none;
+}
+
+@media (orientation: landscape) {
+  .swing-on.screens-touch #hud > .slot.top {
+    /* Between the map and the round buttons. */
+    top: max(0.75rem, env(safe-area-inset-top));
+    right: calc(13.6rem + env(safe-area-inset-right));
+    left: calc(8.6rem + env(safe-area-inset-left));
+    max-width: none;
+    margin-top: 0;
+    transform: none;
+  }
+
+  .swing-on.screens-touch .swing-goal {
+    font-size: 0.95rem;
+  }
+
+  .swing-on.screens-touch .screens-reminder {
+    max-width: min(21rem, 100%);
+    padding: 0.4rem 0.8rem 0.3rem;
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+}
+
+.swing-bike[hidden] {
+  display: none;
+}
+
+/* What the ride says about the bike. */
+.swing-on .screens-reminder:not(.swing-help) {
+  display: none;
+}
+
+/* These are about the bike's ride too, and nobody rides now. */
+.swing-on :is(.screens-atlas-extras, .today-strip, .ride-stop) {
+  display: none !important;
+}
