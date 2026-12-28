@@ -2,7 +2,7 @@
  * The ordinary buildings round Changi Village: white barracks, chalets and houses with red hipped
  * roofs among the trees of Netheravon Road, and pale works and sheds south of the village. Photos
  * of 2023 from Netheravon Road, Loyang Avenue and Telok Paku Road show the kinds. Which building is
- * of which kind follows from its size and place, so single ones may be wrong. Heights are the ones of data/heights. None has a shop.
+ * of which kind follows from its size and place, so single ones may be wrong. Heights are the ones of data/heights. Old Changi Hospital has a file of its own. None has a shop.
  */
 import type { Correction } from '../city.ts';
 import { TERRACOTTA, hash, pick, type Look } from '../look.ts';
@@ -10,11 +10,11 @@ import type { Landmark } from './index.ts';
 
 /** Long white blocks of three storeys with galleries. */
 const BARRACKS = `
-  007cc3bf 01306d6d 0379f89f 03982ff9 091475c4 0bd10974 0f7d6570 1cbb4278 23fd7fe9 2afb5515 2c6652b1 3577958b 3d462495 3f3fc046
+  007cc3bf 01306d6d 0379f89f 03982ff9 091475c4 0bd10974 0f7d6570 1cbb4278 23fd7fe9 2afb5515 2c6652b1 3577958b 3f3fc046
   427f715e 4baaacf7 4beea99c 4c6e6df3 5467cc8e 59a5e78e 5bef3ca2 5daa3d34 5e096c64 6035d87b 62e5ee00 6596ee50 69029630 76838744
   781cddf2 7915afcd 7d835240 85c0fd10 8c14f2e9 91b8f331 954f9355 98955454 a1a612e7 a423872b a4b5de07 a5cee089 a7e4bf90 ada2599b
   b65ca218 bb413b3f bc46c05a c28d7878 c45d15cd cc79973d cc994c7d cdb9d798 cfb49651 d149e619 d2412cdf d2e7c4a7 d7efcb57 db089c4b
-  e352cad1 e5a270fa e67dae77 e7e5debc ec5a2984 f2f9fb4f f365595e f6605f78 fa6b011a fb239d36 fc4711b7 fde8ee3f fecb731b
+  e67dae77 e7e5debc ec5a2984 f2f9fb4f f365595e f6605f78 fa6b011a fb239d36 fc4711b7 fde8ee3f fecb731b
 `;
 /** Houses and chalets of two storeys. */
 const HOUSES = `

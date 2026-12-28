@@ -12,6 +12,7 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ARCHING, ARCHING_NAME, KINDS, KIND_IDS, TRUNK_STOP, YELLOW_NAME } from '../../src/modules/trees/catalogue.ts';
 import { parseTileId, tileId, tileOrigin } from '../../src/world/grid.ts';
+import { slopeIn } from '../../src/world/hills.ts';
 import { TILE_VERSION, packTile, unpackTile, type LayerIndex, type Tile, type TileInput } from '../../src/world/tilefile.ts';
 import { obstacles } from './obstacles.ts';
 import { LOOK_AHEAD, Planter, type Source } from './plant.ts';
@@ -46,9 +47,11 @@ await Promise.all(ground.tiles.filter((id) => within(id, LOOK_AHEAD + 1)).map(as
   const tile = await read(layer('ground', `${id}.tile`));
   tile.blockers = undefined;
   const around = await Promise.all(others.map((name) => layer(name, `${id}.tile`)).filter(existsSync).map(read));
+  const { tx, ty } = parseTileId(id);
+  const slope = await slopeIn(tx, ty);
   sources.set(id, {
     ground: tile, buildings: features('map/buildings', id), areas: features('trees/areas', id), trees: features('map/trees', id),
-    around: obstacles(tile, around),
+    around: obstacles(tile, around), hill: slope ? (x, z) => slope.ground(x, z) : undefined,
   });
 }));
 

@@ -34,6 +34,8 @@ interface Place {
 /** Each is a file of its own, so that a visit elsewhere never downloads it. */
 const PLACES: readonly Place[] = [
   { tiles: [114, 118, 116, 121], load: () => import('./hills/fort-canning.ts') },
+  { tiles: [172, 160, 174, 162], load: () => import('./hills/old-changi-hospital.ts') },
+  { tiles: [94, 106, 97, 109], load: () => import('./hills/labrador.ts') },
 ];
 
 /** Metres between two heights in a tile on a hill. Elsewhere they are 4 m apart. */

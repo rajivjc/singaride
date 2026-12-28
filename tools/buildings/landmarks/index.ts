@@ -15,6 +15,8 @@ export interface Model {
   /** The tile it belongs to. Its model uses this tile's metres: x east, z south. */
   tile: string;
   build(site: Site): void;
+  /** Nothing drawn here stops the bike by itself, only the blockers that the model adds. For what stands under a bridge or a jetty. */
+  under?: true;
 }
 
 /** What a file in this folder exports as its default. */

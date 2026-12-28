@@ -36,11 +36,11 @@ Building heights are worked out by [`tools/heights`](../tools/heights/README.md)
 | [Google Open Buildings 2.5D Temporal](https://sites.research.google/gr/open-buildings/temporal/) | Heights of buildings the map has none for | CC BY 4.0 | Google Open Buildings 2.5D Temporal |
 | Master Plan 2025 on [data.gov.sg](https://data.gov.sg/): Landed Housing Area, Building Height Control, Conserved Building, Land Use, Planning Area Boundary | How tall a building may be where it stands | [Singapore Open Data Licence](https://data.gov.sg/open-data-licence) | Urban Redevelopment Authority, data.gov.sg |
 
-Hills are worked out by [`tools/hills`](../tools/hills/README.md), accessed on 27 December 2026.
+Hills are worked out by [`tools/hills`](../tools/hills/README.md), accessed on 27 and 28 December 2026.
 
 | Source | Used for | Licence | Credit |
 | --- | --- | --- | --- |
-| [National Map Line](https://data.gov.sg/datasets/d_10480c0b59e65663dfae1028ff4aa8bb/view) | The 20 m and 40 m contour lines of Fort Canning Hill | [Singapore Open Data Licence](https://data.gov.sg/open-data-licence) | Singapore Land Authority, data.gov.sg |
+| [National Map Line](https://data.gov.sg/datasets/d_10480c0b59e65663dfae1028ff4aa8bb/view) | The contour lines of Fort Canning Hill, of the hill of Old Changi Hospital and of the hill in Labrador Park | [Singapore Open Data Licence](https://data.gov.sg/open-data-licence) | Singapore Land Authority, data.gov.sg |
 | [Copernicus GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) | Looked at to judge where the hill begins. None of it is in the app | [Free, full and open](https://dataspace.copernicus.eu/terms-and-conditions) | © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under Copernicus by the European Union and ESA |
 
 **What ODbL asks for:** show the credit in the app, and offer any database made from the data under ODbL too. The files in `data/` and `public/tiles/` are such a database, so they are ODbL 1.0, and so are the map files that the website serves. The code is a separate work, under the [MIT License](../LICENSE), which does not cover the map data. The credits in the app link to a page that offers them as a download. The build makes it, see [`tools/release/README.md`](../tools/release/README.md).

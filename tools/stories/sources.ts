@@ -243,6 +243,18 @@ export const SOURCES: Record<string, readonly string[]> = {
     'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
     'https://www.activesgcircle.gov.sg/facilities/toa-payoh-sport-centre',
   ],
+  'labrador-villa': [
+    'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+  ],
+  'turned-guns': [
+    'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+  ],
+  'lost-tunnels': [
+    'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+  ],
+  'dragons-tooth': [
+    'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+  ],
 };
 
 /** What the sources disagree on, or what is often told and isn't so. */
@@ -674,6 +686,30 @@ export const READ: Record<string, { on: string; pages: readonly string[] }> = {
     on: '2026-12-24',
     pages: [
       'https://www.roots.gov.sg/places/places-landing/Places/landmarks/toa-payoh-heritage-trail/toa-payoh-sports-complex',
+    ],
+  },
+  'labrador-villa': {
+    on: '2026-12-28',
+    pages: [
+      'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+    ],
+  },
+  'turned-guns': {
+    on: '2026-12-28',
+    pages: [
+      'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+    ],
+  },
+  'lost-tunnels': {
+    on: '2026-12-28',
+    pages: [
+      'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
+    ],
+  },
+  'dragons-tooth': {
+    on: '2026-12-28',
+    pages: [
+      'https://www.nlb.gov.sg/main/article-detail?cmsuuid=df3045a2-5d3c-4594-b2a3-f4b7b1549bbd',
     ],
   },
 };

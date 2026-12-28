@@ -15,6 +15,10 @@ const DRAWN_ELSEWHERE: [number, number, string][] = [
   [26522, 27619, 'Along the top of the wall at HarbourFront station: tools/buildings/landmarks/harbourfront-station.ts'],
   [26677, 27602, 'Behind the coach stand at Marang Road: tools/buildings/landmarks/marang-road.ts'],
 ];
+/** Bollards on LTA's map that photos show are gone, as a point and a reach in metres. */
+const GONE_BOLLARDS: [number, number, number, string][] = [
+  [26513.4, 27615.2, 6.5, 'In the walking line east of the bus stop at HarbourFront station'],
+];
 /**
  * LTA's lamps stand along roads only. Cycling paths with these names get park lamps on
  * the side of the sea, as in photos of East Coast Park. The spacing in metres is a guess.
@@ -457,6 +461,7 @@ export class Placer {
 
   private small(found: Found, world: <T extends [number, number, ...unknown[]]>(l: T[] | undefined) => T[], id: string, out: Placed, put: Put): void {
     for (const [x, z] of world(found.bollards)) {
+      if (GONE_BOLLARDS.some(([e, north, reach]) => Math.hypot(x + ORIGIN_E - e, ORIGIN_N - z - north) < reach)) continue;
       const s = this.stand(x, z, 0, 2, 1);
       if (s && !out.objects.some((b) => b.kind.startsWith('bollard') && Math.hypot(b.x - s.x, b.z - s.z) < 0.8)) put(out.stops.some((b) => Math.hypot(b[0] - s.x, b[2] - s.z) < 14) ? 'bollard-stop' : 'bollard', s.x, s.y, s.z, 0);
     }

@@ -31,6 +31,7 @@ KINDS = {
     "lawn": {"grass", "village_green", "recreation_ground", "golf_course"},
     "field": {"meadow", "greenfield", "grassland", "brownfield"},
     "park": {"park", "garden", "nature_reserve", "allotments"},
+    "mangrove": {"wetland"},
     "wood": {"wood", "forest", "scrub"},
     "open": {
         "pitch", "playground", "construction", "track", "stadium", "fairway", "green", "tee", "bunker",

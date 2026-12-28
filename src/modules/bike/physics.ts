@@ -55,6 +55,8 @@ const STEP = 1 / 120;
 const MAX_FRAME = 0.1;
 /** How far from the asked-for spot a spawn may end up, in metres. */
 const SPAWN_SEARCH = 200;
+/** How fast the bike settles after a change of slope, per second. */
+const SETTLE = 25;
 /** How hard a car's shove feels, as the speed of a knock against a wall. */
 const SHOVE = 3;
 const POSE_KEYS = ['x', 'y', 'z', 'heading', 'pitch', 'lean', 'steer', 'speed', 'yawRate'] as const;
@@ -109,6 +111,15 @@ export class BikePhysics {
   private fallSpeed = 0;
   /** Decaying height error that turns kerbs into bumps instead of jumps. */
   private bump = 0;
+  private previousBump = 0;
+  /**
+   * How far the bike rides above the ground where the slope has just changed. Tyres and knees round off such a
+   * break: the bike keeps its climb for a moment, and then settles.
+   */
+  private float = 0;
+  private floatSpeed = 0;
+  /** Metres a second up, along the ground. */
+  private climb = 0;
   private groundRear = 0;
   private groundFront = 0;
 
@@ -146,6 +157,7 @@ export class BikePhysics {
     while (this.accumulator >= STEP) {
       this.accumulator -= STEP;
       copyPose(this.previous, this.pose);
+      this.previousBump = this.bump + this.float;
       this.step(STEP, input);
     }
   }
@@ -155,7 +167,8 @@ export class BikePhysics {
     for (const key of POSE_KEYS) {
       this.rendered[key] = this.previous[key] + (this.pose[key] - this.previous[key]) * t;
     }
-    this.rendered.y += this.bump;
+    // Between two steps like the height itself, or the bike would leap by the whole kerb for one frame.
+    this.rendered.y += this.previousBump + (this.bump + this.float - this.previousBump) * t;
     return this.rendered;
   }
 
@@ -439,6 +452,7 @@ export class BikePhysics {
     const ground = rear.y;
     if (this.airborne || p.y - ground > T.fallDrop) {
       this.airborne = true;
+      this.climb = 0;
       this.fallSpeed += T.gravity * dt;
       p.y -= this.fallSpeed * dt;
       if (p.y <= ground) {
@@ -452,8 +466,14 @@ export class BikePhysics {
       // More than the slope under the wheels accounts for, so it is a kerb: ease over it.
       const step = change - p.speed * dt * Math.sin(p.pitch);
       if (Math.abs(step) > 0.03) this.bump = clamp(this.bump - step, -T.maxStepUp, T.fallDrop);
+      else {
+        this.floatSpeed += this.climb - change / dt;
+        this.climb = change / dt;
+      }
       p.y = ground;
     }
+    this.floatSpeed -= (SETTLE * SETTLE * this.float + 2 * SETTLE * this.floatSpeed) * dt;
+    this.float = clamp(this.float + this.floatSpeed * dt, -0.04, 0.04);
     this.bump *= Math.exp(-16 * dt);
     this.groundRear = p.y;
     this.groundFront = front.y;
@@ -501,7 +521,7 @@ export class BikePhysics {
     this.steerInput = 0;
     this.fallSpeed = 0;
     this.airborne = false;
-    this.bump = 0;
+    this.bump = this.previousBump = this.float = this.floatSpeed = this.climb = 0;
     this.sinceTrail = 0;
     const [fx, fz] = this.along(1);
     this.groundRear = y;

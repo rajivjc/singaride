@@ -147,6 +147,14 @@ const PAGES: Record<Area, Entry[]> = {
     ['fort-siloso', 'Fort Siloso', 1.25945, 103.80926, 130, 'An old fort on the western tip of Sentosa, with big guns that face the sea.'],
     ['rope-bridge', 'Palawan Rope Bridge', 1.24839, 103.82175, 100, 'A bridge of ropes and planks that sways on the way to a small island with two lookouts.'],
   ],
+  labrador: [
+    ['labrador-gun', 'Labrador gun', 1.26516, 103.80372, 60, 'A big gun on the hill, with four figures who load it.'],
+    ['old-battery', 'Labrador Battery', 1.26692, 103.80196, 60, 'Old gun positions on the hill, black with rain and moss.'],
+    ['shut-tunnel', 'Labrador tunnels', 1.26614, 103.80325, 50, 'A wall of creepers with two doors, and a tunnel behind it. The doors are shut.'],
+    ['labrador-jetty', 'Labrador Jetty', 1.26590, 103.80040, 130, 'A jetty on round piles, where people come to fish.'],
+    ['dragons-tooth', 'Dragon’s Tooth Gate', 1.26258, 103.80519, 60, 'A tall red rock by the sea, in memory of one that ships once steered by.'],
+    ['berlayer-creek', 'Berlayer Creek', 1.26826, 103.80443, 70, 'A creek between mangroves, with a boardwalk along it.'],
+  ],
   katong: [
     ['koon-seng', 'Koon Seng Road', 1.31030, 103.90260, 70, 'Two rows of terrace houses in soft colours, with glazed tiles and small front yards.'],
     ['senpaga', 'Senpaga Vinayagar Temple', 1.30562, 103.90246, 70, 'A Hindu temple on Ceylon Road, with a pale yellow tower over its door.'],

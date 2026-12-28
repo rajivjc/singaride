@@ -3,6 +3,7 @@
  * ride it with the app's own bike. A ride that can't be ridden makes the command fail.
  *
  *     node tools/today/routes.ts          plans, rides and writes src/modules/today/routes.json
+ *     node tools/today/routes.ts old-hill dates   the same for these rides only, the others stay as they are
  *     node tools/today/routes.ts --check  rides the ones that are written already
  *
  * Planning takes about five minutes, a check about one. Plan after changing a ride or a story, and use --check after the streets or buildings change.
@@ -419,8 +420,11 @@ if (process.argv.includes('--check')) {
       ...rough.filter(({ stuck }) => stuck.length > ROUGH_BUMPS).map(({ name, stuck }) => `\n    worth a look: ${stuck.length} times for someone who steers ${name}, first ${stuck[0]}`));
   }
 } else {
-  const routes: Record<string, DayRoute> = {};
-  for (const { id, finds } of RIDES) {
+  const only = process.argv.slice(2);
+  const unknown = only.filter((id) => !RIDES.some((r) => r.id === id));
+  if (unknown.length) throw new Error(`There is no ride called ${unknown.join(' or ')}`);
+  const routes: Record<string, DayRoute> = only.length ? JSON.parse(await readFile(FILE, 'utf8')) : {};
+  for (const { id, finds } of RIDES.filter((r) => !only.length || only.includes(r.id))) {
     const plans = TIGHT.map((tight) => {
       const { route, faults } = plan(id, finds, tight);
       const bumps = Object.values(RIDERS).map((rider) => {

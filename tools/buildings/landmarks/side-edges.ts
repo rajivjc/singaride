@@ -1,6 +1,6 @@
 /**
  * Hoarding along the open edges of Little India, the Botanic Gardens, Orchard Road, Tiong Bahru,
- * HarbourFront, Sentosa, Katong and Changi, so that the streets that end there don't run out into
+ * HarbourFront, Labrador, Sentosa, Katong and Changi, so that the streets that end there don't run out into
  * the sea. Nothing like it stands there. When tiles join on one side, take that side out of `SIDES`:
  * nothing else knows about it.
  */
@@ -34,8 +34,10 @@ const SIDES: { name: string; tiles: string[]; line: P[] }[] = [
   { name: 'Tiong Bahru, west edge', tiles: column(105, 114, 119), line: WEST },
   { name: 'Tiong Bahru, south edge', tiles: row(112, 109, 112), line: SOUTH },
   { name: 'HarbourFront, north edge', tiles: row(113, 97, 104), line: NORTH },
-  { name: 'HarbourFront, west edge', tiles: column(97, 107, 113), line: WEST },
-  { name: 'HarbourFront, west shore', tiles: ['97_106'], line: west(0, 170) },
+  { name: 'HarbourFront, west edge', tiles: column(97, 112, 113), line: WEST },
+  { name: 'Labrador, west edge', tiles: column(94, 109, 111), line: WEST },
+  { name: 'Labrador, west shore', tiles: ['94_108'], line: west(0, 14) },
+  { name: 'Labrador, north edge', tiles: row(111, 94, 96), line: NORTH },
   { name: 'Port, east edge', tiles: column(108, 109, 111), line: EAST },
   { name: 'Port, wharf', tiles: ['108_108'], line: east(0, 135) },
   { name: 'Pulau Brani, north shore', tiles: ['108_106'], line: east(31, 256) },

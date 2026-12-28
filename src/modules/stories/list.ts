@@ -9,6 +9,7 @@ export const DISTRICTS = {
   downtown: 'Raffles Place and Telok Ayer',
   chinatown: 'Chinatown',
   toapayoh: 'Toa Payoh',
+  labrador: 'Labrador Park',
 } as const;
 export type District = keyof typeof DISTRICTS;
 
@@ -444,5 +445,31 @@ export const STORIES: readonly Story[] = [
     title: 'As it used to be',
     text: 'The real sports centre has closed and is being rebuilt. Here you ride through it as it was, with the round hall, the pools and the stadium still open.',
     hint: 'By a round hall that stands on slanting legs.',
+  },
+
+  // Labrador Park
+  {
+    id: 'labrador-villa', district: 'labrador', lat: 1.26909, lon: 103.80184, turn: 150,
+    title: 'Named after a house',
+    text: 'Labrador is a long way from Singapore. The park has its name from Labrador Villa, the house that George John Mansfield, who supplied ships, built in 1881.',
+    hint: 'Beside a name stone, where the road to the park forks.',
+  },
+  {
+    id: 'turned-guns', district: 'labrador', lat: 1.26530, lon: 103.80392, turn: 45,
+    title: 'Turned round',
+    text: 'Two large guns here faced the sea, where an attack was expected. In February 1942 it came by land. The guns were turned almost right round to help the Malay Regiment.',
+    hint: 'By an old gun on the hill of Labrador Park.',
+  },
+  {
+    id: 'lost-tunnels', district: 'labrador', lat: 1.26626, lon: 103.80333, turn: 60,
+    title: 'Forgotten tunnels',
+    text: 'After the war, plants hid the tunnels in this hill and people forgot them. Park staff found them by accident in 2001. Two of them, 46 and 63 metres long, opened in 2005.',
+    hint: 'Before a wall of creepers with two shut doors.',
+  },
+  {
+    id: 'dragons-tooth', district: 'labrador', lat: 1.26254, lon: 103.80523, turn: 330,
+    title: 'The Dragon’s Tooth',
+    text: 'A rock like a tooth once stood in the water here and guided sailors, until it was blown up in 1848 to widen the strait. This copy, 7.5 metres tall, was put up in 2005.',
+    hint: 'By a tall red rock at the tip of Labrador Park.',
   },
 ];

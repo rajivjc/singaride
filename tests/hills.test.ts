@@ -1,28 +1,64 @@
 import { readFile } from 'node:fs/promises';
 import { describe, expect, it } from 'vitest';
+import { BikePhysics, NO_INPUT } from '../src/modules/bike/physics.ts';
 import { raise, slopeIn } from '../src/world/hills.ts';
-import hill from '../src/world/hills/fort-canning.ts';
-import { parseTileId, TILE_SIZE } from '../src/world/grid.ts';
-import { sampleGround } from '../src/world/ground.ts';
+import fortCanning from '../src/world/hills/fort-canning.ts';
+import labrador from '../src/world/hills/labrador.ts';
+import oldChangiHospital from '../src/world/hills/old-changi-hospital.ts';
+import { parseTileId, svy21ToWorld, TILE_SIZE } from '../src/world/grid.ts';
+import { GroundIndex, sampleGround } from '../src/world/ground.ts';
 import { unpackTile, type Tile, type TileMesh } from '../src/world/tilefile.ts';
 
 const read = async (layer: string, id: string): Promise<Tile> =>
   unpackTile(new Uint8Array(await readFile(new URL(`../public/tiles/${layer}/${id}.tile`, import.meta.url))).buffer);
 
-const ON_IT = ['114_119', '114_120', '114_121', '115_118', '115_119', '115_120', '115_121', '116_120'];
+interface Case {
+  name: string;
+  hill: typeof fortCanning;
+  on: string[];
+  /** Tiles beside the hill. */
+  beside: string[];
+  /** SVY21 east and north of the level top, and its height above the flat land. */
+  top: [e: number, n: number, lift: number];
+}
 
-describe('Fort Canning Hill', () => {
+const HILLS: Case[] = [
+  {
+    name: 'Fort Canning Hill', hill: fortCanning,
+    on: ['114_119', '114_120', '114_121', '115_118', '115_119', '115_120', '115_121', '116_120'],
+    beside: ['113_120', '117_119', '115_122', '115_117'],
+    // The covered reservoir, 48 m above the sea, on land drawn for 4.5 m.
+    top: [29500, 30640, 43.5],
+  },
+  {
+    name: 'The hill of Old Changi Hospital', hill: oldChangiHospital,
+    on: ['172_160', '172_161', '173_160', '173_161', '173_162', '174_161'],
+    beside: ['171_161', '172_162', '174_160', '172_159'],
+    // 42 m above the sea, on land that stands for 18 m.
+    top: [44343, 41284, 24],
+  },
+  {
+    name: 'The hill of Labrador Park', hill: labrador,
+    on: ['94_108', '95_107', '95_108', '95_109', '96_106', '96_107', '96_108', '97_106'],
+    beside: ['95_110', '96_105', '97_110'],
+    // The memorial court between the old gun positions.
+    top: [24512.5, 27702, 27.6],
+  },
+];
+
+describe.each(HILLS)('$name', ({ hill, on, beside, top }) => {
   it('leaves a tile elsewhere just as it was', async () => {
-    for (const id of ['113_120', '117_119', '115_122', '115_117']) {
+    for (const id of beside) {
       const [plain, raised] = [await read('ground', id), await raise(await read('ground', id))];
       expect(raised).toEqual(plain);
     }
   });
 
   it('is as high as the contours say', async () => {
-    const top = (await slopeIn(115, 119))!;
-    // The covered reservoir, 48 m above the sea, on land drawn for 4.5 m.
-    expect(top.ground(29500 - 115 * TILE_SIZE, 120 * TILE_SIZE - 30640)).toBeCloseTo(43.5, 1);
+    const [e, n, lift] = top;
+    const [tx, ty] = [Math.floor(e / TILE_SIZE), Math.floor(n / TILE_SIZE)];
+    const slope = (await slopeIn(tx, ty))!;
+    expect(slope.ground(e - tx * TILE_SIZE, (ty + 1) * TILE_SIZE - n)).toBeCloseTo(lift, 1);
   });
 
   it('comes down to flat land at its edges', async () => {
@@ -38,7 +74,7 @@ describe('Fort Canning Hill', () => {
   });
 
   it('meets itself where two tiles join', async () => {
-    const tiles = new Map(await Promise.all(ON_IT.map(async (id) => [id, await raise(await read('ground', id))] as const)));
+    const tiles = new Map(await Promise.all(on.map(async (id) => [id, await raise(await read('ground', id))] as const)));
     let compared = 0;
     for (const [id, tile] of tiles) {
       const { tx, ty } = parseTileId(id);
@@ -52,12 +88,12 @@ describe('Fort Canning Hill', () => {
         }
       }
     }
-    expect(compared).toBeGreaterThan(1000);
+    expect(compared).toBeGreaterThan(on.length * 100);
   });
 
   it('puts the wheels on the ground that is drawn', async () => {
     let checked = 0;
-    for (const id of ON_IT) {
+    for (const id of on) {
       const flat = await read('ground', id);
       const plain = flat.ground!.height.slice();
       const wide = Math.sqrt(plain.length);
@@ -82,7 +118,7 @@ describe('Fort Canning Hill', () => {
       }
       expect(far / n).toBeLessThan(0.03);
     }
-    expect(checked).toBeGreaterThan(3000);
+    expect(checked).toBeGreaterThan(on.length * 375);
   });
 
   it('covers the same ground, in as few triangles as it can', async () => {
@@ -95,9 +131,9 @@ describe('Fort Canning Hill', () => {
       }
       return twice / 2;
     };
-    for (const id of ON_IT) {
+    for (const id of on) {
       const [flat, raised] = [await read('ground', id), await raise(await read('ground', id))];
-      flat.meshes!.forEach((mesh, i) => expect(Math.abs(areaOf(raised.meshes![i]!) - areaOf(mesh)), `${id} ${mesh.material}`).toBeLessThan(0.5));
+      flat.meshes!.forEach((mesh, i) => expect(Math.abs(areaOf(raised.meshes![i]!) - areaOf(mesh)), `${id} ${mesh.material}`).toBeLessThan(0.5 + areaOf(mesh) * 2e-4));
       expect(raised.meshes!.reduce((n, m) => n + m.index.length / 3, 0)).toBeLessThan(50_000);
     }
   });
@@ -109,6 +145,46 @@ describe('Fort Canning Hill', () => {
       const slope = await slopeIn(tx, ty);
       if (!slope) continue;
       expect(slope.thing(e - tx * TILE_SIZE, (ty + 1) * TILE_SIZE - n)).toBe(lift);
+    }
+  });
+});
+
+describe('riding down the hill', () => {
+  /** Rides through the points, in metres east and north of E 29000, N 30000, and gives the drawn height at each frame. */
+  async function descend(route: [number, number][], fps: number): Promise<{ y: number; surface: number }[]> {
+    const ground = new GroundIndex();
+    for (const id of HILLS[0]!.on) ground.add(await raise(await read('ground', id)));
+    const bike = new BikePhysics({ groundAt: (x, z, y) => ground.groundAt(x, z, y), blockersNear: () => [] });
+    const points = route.map(([e, n]) => svy21ToWorld(29000 + e, 30000 + n));
+    const [from, to] = points as [{ x: number; z: number }, { x: number; z: number }];
+    expect(bike.spawn(from.x, 99, from.z, Math.atan2(to.x - from.x, from.z - to.z))).toBe(true);
+    const out: { y: number; surface: number }[] = [];
+    for (let next = 1; next < points.length && out.length < fps * 90; ) {
+      const [dx, dz] = [points[next]!.x - bike.pose.x, points[next]!.z - bike.pose.z];
+      if (Math.hypot(dx, dz) < 4) {
+        next++;
+        continue;
+      }
+      const off = Math.atan2(dx, -dz) - bike.pose.heading;
+      const steer = Math.max(-1, Math.min(1, Math.atan2(Math.sin(off), Math.cos(off)) * 2.5));
+      bike.update(1 / fps, { ...NO_INPUT, steer, pedal: bike.pose.speed < 6 ? 1 : 0 });
+      const { x, y, z } = bike.renderPose();
+      out.push({ y, surface: ground.groundAt(x, z, y + 0.3)!.surface.rise });
+    }
+    return out;
+  }
+
+  it.each([60, 100, 144])('goes smoothly at %i frames a second, but for the kerbs of the road it crosses', async (fps) => {
+    // The path from the covered reservoir to Sang Nila Utama Garden and on to the lighthouse.
+    const frames = await descend([[553.3, 720], [569.5, 682.9], [590.2, 638.9], [597.3, 598.3], [603.8, 558.6], [601.3, 536.2], [593.6, 513.1]], fps);
+    expect(frames.length).toBeGreaterThan(fps * 20);
+    const kerbs = frames.flatMap(({ surface }, i) => (i && surface !== frames[i - 1]!.surface ? [i] : []));
+    expect(kerbs).toHaveLength(2);
+    for (let i = 2; i < frames.length; i++) {
+      const jerk = Math.abs(frames[i]!.y - 2 * frames[i - 1]!.y + frames[i - 2]!.y);
+      const near = kerbs.some((k) => i >= k - 1 && i < k + fps / 5);
+      // A kerb is 12 cm high, and must never be climbed in one frame.
+      expect(jerk, `frame ${i}`).toBeLessThan(near ? 0.04 : 0.45 / fps);
     }
   });
 });

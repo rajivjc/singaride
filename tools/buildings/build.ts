@@ -74,7 +74,7 @@ for (const id of [...wanted].sort()) {
     // A model of HDB blocks is a whole tile of them, and tiles have limits of their own.
     if ((walls > BUDGET.walls || small > BUDGET.details) && !landmark.name.startsWith('HDB blocks')) heavy.push(`${landmark.name} (${walls} and ${small} close up)`);
     const drawn = [...mesh.drawn(from), ...carved.drawn(carvedFrom)];
-    blockModel(drawn, site);
+    if (!landmark.under) blockModel(drawn, site);
     shade.shape(drawn);
   }
   finishing.push(finish());

@@ -85,7 +85,7 @@ Units in `blockers`: `bottom` and `top` are heights above sea level, not above t
 
 ### Hills
 
-Tile files are made for flat land, also where there is a hill, so nobody who builds a layer has to think of slopes. `prepareTile` calls `raise` from `src/world/hills.ts` right after a tile is read, before anything else looks at it. Fort Canning (tiles 114 to 116 by 118 to 121) is the only hill so far, and tiles elsewhere come back untouched.
+Tile files are made for flat land, also where there is a hill, so nobody who builds a layer has to think of slopes. `prepareTile` calls `raise` from `src/world/hills.ts` right after a tile is read, before anything else looks at it. The hills so far are Fort Canning (tiles 114 to 116 by 118 to 121), Old Changi Hospital (172 to 174 by 160 to 162) and Labrador Park (94 to 97 by 106 to 109), and tiles elsewhere come back untouched.
 
 - `raise` lifts every field of a tile: meshes, instances, decks, blockers, `ground.height` and the lists in `data` that it knows. **If you add a list with heights to `data`, add it to `ROWS` or `RUNS` there.** Tools that read tiles themselves have to call `raise` too, as the robot does.
 - `ground` and `markings` are cut so that they bend with the hill. In every other layer each corner is lifted by the ground below it, so a layer that lies flat over many metres needs corners in between.
@@ -93,7 +93,7 @@ Tile files are made for flat land, also where there is a hill, so nobody who bui
 - `ground.height` has 129 × 129 samples there, 2 m apart, with two flat triangles between them, split from north-east to south-west. `HEIGHT_SAMPLES` is right only elsewhere: use `sampleGround`, or take the root of the array's length.
 - Whatever lies wholly below 2.75 m, such as tunnels, stays where it is.
 - In code, never take 3 m for the height of the land. Ask `world.groundAt`.
-- Landmark files that must stay level on a slope use `rigid` in `tools/buildings/landmarks/fort-canning.ts`. It takes the hill's lift off beforehand, so **after a change to the hill, build the buildings and trees again**.
+- Landmark files that must stay level on a slope use `rigid` in `tools/buildings/landmarks/fort-canning.ts`, or for any other hill the one in `hill-kit.ts` or `hill-frame.ts` beside it. It takes the hill's lift off beforehand, so **after a change to the hill, build the buildings and trees again**.
 
 ### Street lines
 

@@ -7,7 +7,7 @@ import { AREAS, type Area } from './list.ts';
  */
 export const CELL = 256;
 /** Tiles across and down the sheet. `--stories-sheet` has the same numbers in the styles, here and in the passport. */
-export const SHEET = { across: 4, down: 4 } as const;
+export const SHEET = { across: 4, down: 5 } as const;
 
 const ORDER = Object.keys(AREAS) as Area[];
 /** Where a district's tile is on the sheet, counted from the top left. */
@@ -236,6 +236,17 @@ const PAINT: Record<Area, (c: Pen) => void> = {
     round(c, 8, () => petal(c, '#d9603b', 10, 40, 9, 0.6));
     disc(c, CREAM, 9);
   },
+  /** Forest leaves round a compass, with waves at the corners. */
+  labrador(c) {
+    corners(c, () => ['#2f6f7d', CREAM, '#7fb0b4', CREAM, '#2f6f7d'].forEach((colour, i) => disc(c, colour, 84 - i * 16)));
+    round(c, 8, () => petal(c, '#3f6f3c', 40, 124, 22, 0.45));
+    round(c, 8, () => petal(c, '#93b56a', 54, 110, 7, 0.45));
+    disc(c, '#a4553a', 56);
+    disc(c, CREAM, 47);
+    star(c, '#35506a', 4, 45, 11);
+    star(c, '#c98f3a', 4, 30, 9, Math.PI / 4);
+    disc(c, CREAM, 6);
+  },
   /** Roses in pink and green, as on the old terrace houses of Katong. */
   katong(c) {
     corners(c, () => {
@@ -270,7 +281,7 @@ const PAINT: Record<Area, (c: Pen) => void> = {
 const BAND: Record<Area, string> = {
   bay: '#174f7d', gardens: '#235c3e', civic: '#263a5c', hill: '#8f3022',
   glam: '#0b5f66', river: '#174f57', downtown: '#8f3226', chinatown: '#a32438', toapayoh: '#0f544e',
-  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63', sentosa: '#7d4a10', katong: '#8a2a52', changi: '#33475c',
+  littleindia: '#7a2168', orchard: '#4c5a1c', tiongbahru: '#5a3320', botanic: '#4a2a63', sentosa: '#7d4a10', katong: '#8a2a52', changi: '#33475c', labrador: '#3c5130',
 };
 const BAND_WIDE = 17;
 

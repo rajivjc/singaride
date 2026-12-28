@@ -187,8 +187,8 @@ export interface Undergrowth {
   tall: number;
 }
 
-/** Metres into a wood from where it is thinner, and the share of trees left there. */
-export const DEEP_IN_WOODS = { from: 16, share: 0.07 };
+/** Metres into a wood from where it is thinner, and the share of trees left there. On a hillside the crowns further up stay in view, so more are left. */
+export const DEEP_IN_WOODS = { from: 16, share: 0.07, onHills: 0.45 };
 
 /** Photos show rows of slim coconut palms where the lawn meets the sand, and wide rain trees on open lawn behind, with darker trees among them. */
 const SEASIDE: Partial<AreaPlan> = {
@@ -201,6 +201,11 @@ export const AREAS: Record<string, AreaPlan | null> = {
   wood: {
     spacing: 6.5, cover: 1, trees: { angsana: 3, seaApple: 4, mahogany: 3, rain: 1 },
     undergrowth: { plants: { shrub: 14, travellers: 0.4 }, deep: 6, spacing: 2, tall: 2 },
+  },
+  /** Low, dark trees close together on the mud, with fan palms along the way through. */
+  mangrove: {
+    spacing: 6, cover: 1, trees: { seaApple: 6, angsana: 2, mahogany: 1 },
+    undergrowth: { plants: { shrub: 12, lowFanPalm: 3, travellers: 0.5 }, deep: 7, spacing: 2, tall: 1.9 },
   },
   park: { spacing: 9, cover: 0.55, trees: { rain: 4, angsana: 2, yellowFlame: 2, trumpet: 2, frangipani: 2, seaApple: 1, travellers: 0.5, mahogany: 1, coconut: 0.5 } },
   lawn: { spacing: 13, cover: 0.3, trees: { angsana: 2, yellowFlame: 2, trumpet: 1, rain: 1, seaApple: 1 } },

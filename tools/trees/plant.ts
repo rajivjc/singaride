@@ -40,6 +40,8 @@ export interface Source {
   trees: MappedTree[];
   /** What the other layers have put here. */
   around?: Around;
+  /** Metres that a hill adds to the height of the ground. */
+  hill?: (x: number, z: number) => number;
 }
 export type Sources = (tx: number, ty: number) => Source | undefined;
 
@@ -583,7 +585,8 @@ export function suggest(tx: number, ty: number, sources: Sources, requests: Requ
     // Thin the grid out to the area's own spacing, and leave glades open.
     if (hash(wx * 8, wz * 8, 22) > ((closest * 0.8) / plan.spacing) ** 2 * 1.6) return;
     // Nobody sees far into a wood, so it is thinner there.
-    if (plan.cover === 1 && site.depth(cell) > DEEP_IN_WOODS.from && hash(wx * 8, wz * 8, 24) > DEEP_IN_WOODS.share) return;
+    const left = (source.hill?.(x, z) ?? 0) > 2 ? DEEP_IN_WOODS.onHills : DEEP_IN_WOODS.share;
+    if (plan.cover === 1 && site.depth(cell) > DEEP_IN_WOODS.from && hash(wx * 8, wz * 8, 24) > left) return;
     if (noise(wx, wz, 38) * 0.7 + noise(wx, wz, 15) * 0.3 > 0.25 + plan.cover * 0.55 && plan.cover < 1) return;
     plantFrom(plan.trees, hash(wx * 8, wz * 8, 23), x, z, site.room(cell), 3, plan.tall);
   });

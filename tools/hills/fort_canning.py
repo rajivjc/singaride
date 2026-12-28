@@ -1,8 +1,8 @@
-"""Works out the shape of Fort Canning Hill, and writes src/world/hills/fort-canning.ts.
+"""Works out the shape of a hill, and writes it to src/world/hills/. Without --hill it is Fort Canning.
 
-    .venv/bin/python tools/hills/fort_canning.py [--picture hill.png]
+    .venv/bin/python tools/hills/fort_canning.py [--hill fort-canning] [--picture hill.png]
 
-Run it again after the paths of the ground tiles in and round the park have changed. See README.md.
+Run it again after the paths of the ground tiles in and round the hill have changed. See README.md.
 """
 
 import argparse
@@ -19,9 +19,14 @@ from shapely.geometry import LineString, Point, Polygon
 from shapely.strtree import STRtree
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "data/hills/fort-canning.json"
-CONTOURS = ROOT / "data/hills/fort-canning-contours.json"
-OUT = ROOT / "src/world/hills/fort-canning.ts"
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--hill", default="fort-canning")
+parser.add_argument("--picture")
+args = parser.parse_args()
+
+CONTOURS = ROOT / f"data/hills/{args.hill}-contours.json"
+OUT = ROOT / f"src/world/hills/{args.hill}.ts"
 
 STEP = 2.0
 SCALE = 64
@@ -45,6 +50,12 @@ def grid(box):
     return np.meshgrid(xs, ys)
 
 
+def foot_of():
+    """Where the hill ends. It can have several parts, such as a knoll beside it."""
+    foot = SRC["foot"]
+    return shapely.MultiPolygon([Polygon(f) for f in foot]) if isinstance(foot[0][0], list) else Polygon(foot)
+
+
 def inside(shape, E, N):
     return shapely.contains_xy(shape, E, N)
 
@@ -55,7 +66,8 @@ def buildings():
     out = []
     for tx in range(west, east + 1):
         for ty in range(south, north + 1):
-            for b in json.loads((ROOT / f"data/map/buildings/{tx}_{ty}.json").read_text()):
+            file = ROOT / f"data/map/buildings/{tx}_{ty}.json"
+            for b in json.loads(file.read_text()) if file.exists() else []:
                 if b["id"][:8] not in SRC["buildings"]:
                     continue
                 for (ring, *_) in b["polygons"]:
@@ -82,12 +94,12 @@ def solve(matrix, right, fixed, values):
 def land(E, N):
     """The bare hill, before paths and buildings are cut into it."""
     known = np.full(E.shape, np.nan)
-    foot = Polygon(SRC["foot"])
+    foot = foot_of()
     for c in json.loads(CONTOURS.read_text()):
         line = LineString(c["line"])
         for d in np.arange(0, line.length, 0.8):
             p = line.interpolate(d)
-            if not foot.buffer(-6).contains(p):
+            if not foot.buffer(-SRC.get("rim", 6)).contains(p):
                 continue
             i, j = round((N[0, 0] - p.y) / STEP), round((p.x - E[0, 0]) / STEP)
             low = c["height"] - SRC["below"]
@@ -118,7 +130,7 @@ def sample(field, e, n, E, N):
 
 def profile(lines, bare, E, N):
     """A height for points along every way: close to the land, never too steep, and the same where ways meet."""
-    foot = Polygon(SRC["foot"])
+    foot = foot_of()
     at, edges, half, kinds, runs = [], [], [], [], []
     ends = {}
     for line in lines:
@@ -240,7 +252,7 @@ def bench(bare, lines, paved, E, N):
         here = inside(Polygon(top["area"]), E, N) & ~fixed
         values[here] = top["lift"]
         fixed |= here
-    outside = ~inside(Polygon(SRC["foot"]), E, N)
+    outside = ~inside(foot_of(), E, N)
     values[outside] = 0
     fixed |= outside
     L = laplace(E.shape)
@@ -281,9 +293,6 @@ def facets(lift, fixed, west, north):
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--picture")
-    args = parser.parse_args()
     E, N = grid(SRC["box"])
     bare = land(E, N)
     lines, paved = ways()
@@ -299,7 +308,7 @@ def main():
     small = np.diff(np.diff(whole, axis=0, prepend=0), axis=1, prepend=0)
     assert np.abs(small).max() < 32768
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text("// Written by tools/hills/fort_canning.py. Change data/hills/fort-canning.json instead.\n"
+    OUT.write_text(f"// Written by tools/hills/fort_canning.py. Change data/hills/{args.hill}.json instead.\n"
                    "import type { HillFile } from '../hills.ts';\n\nexport default " + json.dumps({
         "name": SRC["name"], "west": SRC["box"][0], "north": SRC["box"][3], "columns": E.shape[1], "rows": E.shape[0], "step": STEP, "scale": 1 / SCALE,
         "platforms": [{"name": p["name"], "lift": p["lift"], "ring": p["ring"]} for p in SRC["platforms"]],
@@ -317,7 +326,7 @@ def main():
         Image.fromarray(rgb.astype(np.uint8)).resize((E.shape[1] * 5, E.shape[0] * 5), 0).save(args.picture)
 
 
-SRC = json.loads(SOURCE.read_text())
+SRC = json.loads((ROOT / f"data/hills/{args.hill}.json").read_text())
 
 if __name__ == "__main__":
     main()

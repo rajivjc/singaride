@@ -36,7 +36,7 @@ const LAYERS: Layer[] = [
     sources: [
       'tools/buildings', 'data/map/buildings', 'data/heights', 'data/fences', 'tools/hdb', 'tools/hawker', 'tools/tiong-bahru', 'src/modules/murals/list.ts', 'src/modules/hawker/kinds.ts', 'data/map/hdb', 'data/map/playgrounds', 'public/tiles/ground', 'src/modules/buildings/facades.ts', 'src/modules/fronts/format.ts',
       'tools/shopfronts/catalogue.ts', 'tools/shopfronts/goods.ts', 'tools/shopfronts/kit.ts', 'tools/shopfronts/mesh.ts', 'tools/shopfronts/stalls.ts', 'public/tiles/street', 'tools/shopfronts/widths.ts', 'src/modules/shopfronts/atlas.ts',
-      'src/world/grid.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts', 'package-lock.json',
+      'src/world/grid.ts', 'src/world/hills.ts', 'src/world/hills', 'src/world/surfaces.ts', 'src/world/tilefile.ts', 'package-lock.json',
       'tools/merlion/merlion.bin', 'src/modules/merlion/place.ts', 'src/modules/merlion/surface.ts',
       'tools/sports/kit.ts', 'src/modules/sports/layout.ts',
     ],
@@ -85,7 +85,7 @@ const LAYERS: Layer[] = [
     command: 'tools/trees/build.ts',
     sources: [
       'tools/trees', 'data/trees', 'data/map/buildings', 'data/map/trees', 'src/modules/trees/catalogue.ts', 'src/modules/trees/random.ts',
-      'src/world/grid.ts', 'src/world/ground.ts', 'src/world/surfaces.ts', 'src/world/tilefile.ts',
+      'src/world/grid.ts', 'src/world/ground.ts', 'src/world/hills.ts', 'src/world/hills', 'src/world/surfaces.ts', 'src/world/tilefile.ts',
     ],
     allLayersBut: ['trees', 'massing', 'markings'],
     outputs: ['public/tiles/trees/index.json'],

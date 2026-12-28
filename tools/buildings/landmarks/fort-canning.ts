@@ -21,6 +21,8 @@ import { circle, orient, rectangle, type P, type Ring } from '../shape.ts';
 import type { Landmark } from './index.ts';
 import { ball, groundAt, mix, paint, pediment, steps } from './kit.ts';
 
+/** The old plaster of the gate, weathered to grey and pink. */
+const GATE_WALL = paint('#a08a7c', 'plaster');
 const PLASTER = paint('#d9d4c6', 'plaster');
 const TRIM = paint('#ece8dc');
 const STAINED = paint('#c3bcab', 'plaster');
@@ -115,7 +117,7 @@ function centre(site: Site): void {
   const [sw, se, ne, nw] = [[29498.6, 30795.0], [29518.3, 30798.9], [29499.1, 30891.6], [29479.4, 30887.6]].map((p) => here(p as P)) as [P, P, P, P];
   const main = groundAt(site, ...se);
   const [low, upper, eaves] = [main - 3.8, main + 4.5, main + 8.5];
-  const WALL = paint('#e2dbc3');
+  const WALL = paint('#e4d6ac');
   const INSIDE = paint('#b9977f');
   const PANES = paint('#4d6a58', 'colonial');
   const GREEN = paint('#38584a');
@@ -229,7 +231,7 @@ function centre(site: Site): void {
     const v = (p: P, y: number): V3 => [p[0], y, p[1]];
     const [a, b, d, e] = [c(inner, 1.5), c(outer, 1.5), c(outer, -21.6), c(inner, -21.6)];
     const [r0, r1] = [c(inner, -10.05), c(outer - s * 9, -10.05)];
-    const slope = (...q: [V3, V3, V3, V3]): void => mesh.panel(...(s < 0 ? q : ([q[1], q[0], q[3], q[2]] as [V3, V3, V3, V3])), TERRACOTTA);
+    const slope = (...q: [V3, V3, V3, V3]): void => mesh.panel(...(s < 0 ? q : ([q[1], q[0], q[3], q[2]] as [V3, V3, V3, V3])), paint('#a4533b', 'tiles'));
     slope(v(b, y0), v(a, y0), v(r0, high), v(r1, high));
     slope(v(e, y0), v(d, y0), v(r1, high), v(r0, high));
     slope(v(d, y0), v(b, y0), v(r1, high), v(r1, high));
@@ -314,17 +316,28 @@ function fortGate(site: Site): void {
       const [a, b] = s > 0 ? [p(long / 2, half), p(long / 2, -half)] : [p(-long / 2, -half), p(-long / 2, half)];
       const f = new Face(mesh, a, b);
       const fine = f.on(details);
-      f.storey(y - 1.5, top, { bays: 1, from: half - open - 0.3, to: half + open + 0.3, wide: open * 2, low: y - 1.4, high: spring + open, deep: 0.6, wall: STAINED, glass: null, arch: true });
-      f.flat(0, half - open - 0.3, y - 1.5, top, 0, STAINED);
-      f.flat(half + open + 0.3, half * 2, y - 1.5, top, 0, STAINED);
-      for (const u0 of [0.05, 1.45, half * 2 - 2.1, half * 2 - 0.7]) {
-        f.block(u0, u0 + 0.65, y - 1.5, y + 5.5, 0, 0.32, PLASTER);
-        fine.block(u0 - 0.08, u0 + 0.73, y + 5.2, y + 5.5, 0, 0.42, PLASTER);
-        fine.block(u0 - 0.08, u0 + 0.73, y - 0.2, y + 0.5, 0, 0.42, PLASTER);
+      f.storey(y - 1.5, top, { bays: 1, from: half - open - 0.3, to: half + open + 0.3, wide: open * 2, low: y - 1.4, high: spring + open, deep: 0.6, wall: GATE_WALL, glass: null, arch: true });
+      f.flat(0, half - open - 0.3, y - 1.5, top, 0, GATE_WALL);
+      f.flat(half + open + 0.3, half * 2, y - 1.5, top, 0, GATE_WALL);
+      // The wall stands forward on both sides of the arch, up to a moulding below the parapet.
+      for (const [from, to] of [[0, half - open - 0.45], [half + open + 0.45, half * 2]] as const) {
+        f.block(from, to, y - 1.5, top, 0, 0.38, GATE_WALL);
+        f.block(from - 0.08, to + 0.08, y + 2.5, y + 2.68, 0, 0.5, PLASTER);
+        f.block(from - 0.12, to + 0.12, y + 5.3, y + 5.62, 0, 0.62, PLASTER);
+        f.block(from - 0.08, to + 0.08, top - 0.16, top + 0.12, 0, 0.5, PLASTER);
+        for (const t of [0.3, 0.7]) fine.block(mix(from, to, t) - 0.07, mix(from, to, t) + 0.07, y + 6.05, y + 6.6, 0.3, 0.39, IRON);
       }
-      f.block(-0.1, half * 2 + 0.1, y + 5.5, y + 5.85, 0, 0.4, PLASTER);
-      f.block(-0.2, half * 2 + 0.2, y + 5.85, y + 6.15, 0, 0.62, PLASTER);
-      f.block(0, half * 2, top - 0.12, top + 0.1, 0, 0.16, PLASTER);
+      f.block(half - open - 0.45, half + open + 0.45, top - 0.16, top + 0.1, 0, 0.14, PLASTER);
+      for (let k = 0; k < 6; k++) fine.block(half - 1.65 + k * 0.66 - 0.07, half - 1.65 + k * 0.66 + 0.07, y + 6.05, y + 6.6, -0.05, 0.02, IRON);
+      fine.block(half - 0.32, half + 0.32, spring + open + 0.05, spring + open + 0.95, 0, 0.12, PLASTER);
+      // Low stones with rounded tops line the way in.
+      for (const o of [-1, 1]) for (let k = 0; k < 4; k++) {
+        const c = p(s * (long / 2 + 0.9 + k * 0.78), o * (open + 0.4 + k * 0.22));
+        const g = groundAt(site, ...c);
+        mesh.prism(rectangle(...c, ...u, 0.34, 0.26), g - 1, g + 1.02, GATE_WALL);
+        mesh.prism(rectangle(...c, ...u, 0.22, 0.16), g + 1.02, g + 1.2, GATE_WALL);
+        blockers.circles.push([...c, 0.4, g - 1, g + 1.2]);
+      }
       // Stones round the arch.
       for (let k = 0; k < 11; k++) {
         const [t0, t1] = [Math.PI * (k / 11), Math.PI * ((k + 0.93) / 11)];
@@ -340,7 +353,7 @@ function fortGate(site: Site): void {
     }
     for (const s of [-1, 1]) {
       const [a, b] = s > 0 ? [p(-long / 2, half), p(long / 2, half)] : [p(long / 2, -half), p(-long / 2, -half)];
-      new Face(mesh, a, b).flat(0, long, y - 1.5, top, 0, STAINED);
+      new Face(mesh, a, b).flat(0, long, y - 1.5, top, 0, GATE_WALL);
       band(mesh, [a, b], y + 5.85, y + 6.15, 0.3, PLASTER, false);
       // Inside the passage.
       const [c, d] = s > 0 ? [p(long / 2, open), p(-long / 2, open)] : [p(-long / 2, -open), p(long / 2, -open)];
@@ -348,14 +361,13 @@ function fortGate(site: Site): void {
       const solid = orient([p(-long / 2, s * open), p(long / 2, s * open), p(long / 2, s * half), p(-long / 2, s * half)]);
       blockers.rings.push({ points: solid, bottom: y - 1, top });
     }
-    const vault = steps(10).map((t): P => [Math.cos(Math.PI * t) * open, Math.sin(Math.PI * t) * open]);
+    const vault = steps(10).map((t): P => [Math.cos(Math.PI * t) * (open + 0.09), Math.sin(Math.PI * t) * (open + 0.09)]);
     for (let i = 0; i < 10; i++) {
       const [a, b] = [vault[i]!, vault[i + 1]!];
       const v = (d: number, [o, h]: P): V3 => [...[p(d, o)[0], spring + h, p(d, o)[1]]] as V3;
-      mesh.panel(v(-long / 2 + 0.5, b), v(-long / 2 + 0.5, a), v(long / 2 - 0.5, a), v(long / 2 - 0.5, b), PLASTER);
+      mesh.panel(v(long / 2 - 0.05, b), v(long / 2 - 0.05, a), v(-long / 2 + 0.05, a), v(-long / 2 + 0.05, b), PLASTER);
     }
     mesh.floor(rectangle(...at, ...u, long / 2, half), top, CONCRETE);
-    mesh.box(...at, ...u, long - 5, half * 2 - 2.4, top, top + 0.7, PLASTER, CONCRETE);
   });
 }
 
@@ -515,7 +527,7 @@ function oldWall(site: Site): void {
 /** The two cupolas: round white shelters with a dome. */
 function cupolas(site: Site): void {
   const tile = '115_120';
-  for (const p of [[29589.2, 30823.6], [29595.6, 30812.4]] as P[]) {
+  for (const p of [[29589.2, 30823.6], [29594.1, 30825.2]] as P[]) {
     const at = inTile(tile)(p);
     rigid(site, tile, at, () => {
       const { mesh, details } = site;
@@ -526,7 +538,7 @@ function cupolas(site: Site): void {
       const curve = (q: number, h: number, t0: number, t1: number, n = 6): V3[] => steps(n).map((t): V3 => [at[0] + Math.cos(mix(t0, t1, t)) * q, h, at[1] - Math.sin(mix(t0, t1, t)) * q]);
       for (let k = 0; k < 4; k++) {
         const mid = (k + 0.5) * (Math.PI / 2);
-        const [t0, t1] = [mid - 0.42, mid + 0.42];
+        const [t0, t1] = [mid - 0.24, mid + 0.24];
         mesh.sheet([curve(r, floor, t0, t1), curve(r, rim, t0, t1)], WHITE);
         mesh.sheet([curve(r - 0.32, floor, t1, t0), curve(r - 0.32, rim, t1, t0)], WHITE);
         for (const t of [t0, t1]) {
@@ -866,11 +878,26 @@ function terraceFountain(site: Site): void {
   rigid(site, tile, at, () => {
     const { mesh, details, blockers } = site;
     const y = groundAt(site, ...at);
-    mesh.turned(...at, [[3.2, y - 2], [3.2, y + 0.5], [2.85, y + 0.5], [2.8, y + 0.2]], 28, STAINED);
-    mesh.prism(circle(...at, 2.85, 28), y, y + 0.36, paint('#5f8486'));
-    mesh.turned(...at, [[0.4, y + 0.3], [0.22, y + 0.6], [0.2, y + 1.15], [0.95, y + 1.4], [1, y + 1.52], [0.85, y + 1.46], [0.15, y + 1.42], [0.14, y + 1.9], [0.45, y + 2.02], [0.46, y + 2.1], [0.02, y + 2.08]], 20, STAINED);
-    details.turned(...at, [[0.03, y + 2.05], [0.06, y + 2.5], [0.02, y + 2.62]], 6, paint('#d5e2e3'));
-    blockers.circles.push([...at, 3.2, y - 1, y + 2]);
+    const away = dir(at, inTile(tile)([29640, 30440]));
+    const across: P = [-away[1], away[0]];
+    // Two round steps, a paved ring and a low basin with jets in it.
+    mesh.turned(...at, [[5.4, y - 2], [5.4, y + 0.16], [4.95, y + 0.17]], 40, GRANITE);
+    mesh.turned(...at, [[4.95, y + 0.16], [4.95, y + 0.34], [4.8, y + 0.35]], 40, GRANITE);
+    mesh.turned(...at, [[4.8, y + 0.35], [2.5, y + 0.42]], 40, paint('#b39a75'));
+    mesh.turned(...at, [[2.5, y + 0.4], [2.5, y + 0.98], [2.56, y + 1], [2.56, y + 1.1], [2.1, y + 1.11], [2.08, y + 0.8]], 36, PLASTER);
+    mesh.prism(circle(...at, 2.1, 28), y + 0.4, y + 0.95, paint('#4d5a58'));
+    // The name stands in the basin, to be read from the path below and from the house.
+    mesh.box(...at, ...across, 2.9, 0.4, y + 0.9, y + 1.2, paint('#3a3532'));
+    for (const s of [-1, 1]) ['RAFFLES', 'GARDEN'].forEach((word, i) => {
+      const c = move(at, away, s * 0.12);
+      lettering(details, word, c[0], c[1], { nx: away[0] * s, nz: away[1] * s }, y + 2.0 - i * 0.55, 0.5, paint('#3a3532'));
+    });
+    for (let k = 0; k < 8; k++) {
+      const a = (k / 8) * Math.PI * 2;
+      const c: P = [at[0] + Math.cos(a) * 1.55, at[1] - Math.sin(a) * 1.55];
+      details.turned(...c, [[0.03, y + 0.95], [0.07, y + 1.2], [0.05, y + 1.42], [0.01, y + 1.5]], 6, paint('#d5e2e3'));
+    }
+    blockers.circles.push([...at, 2.6, y - 1, y + 1.2]);
   });
 }
 
@@ -909,7 +936,7 @@ function rafflesHouse(site: Site): void {
   }
   const walk = rectangle(...at, ...u, 8, 5.2);
   for (const [a, b] of [[0, 1], [2, 3]] as const) railing(details, [walk[a]!, walk[b]!], floor, { post: WHITE, rail: WHITE, gap: 1.1, high: 0.85, cables: 3 });
-  hip(mesh, at, u, 18.6, 12.9, eave, eave + 1.5 + 2.2, BROWN_TILES, WHITE, 0.24);
+  hip(mesh, at, u, 18.6, 12.9, eave, eave + 1.5 + 2.2, paint('#b0573a', 'tiles'), WHITE, 0.24);
   for (const s of [-1, 1]) for (let k = 0; k < 3; k++) mesh.box(...p(s * (8.6 + k * 0.32), 0), ...v, 2.6, 0.34, y - 1, floor - (k + 1) * 0.15, PAVING);
   blockers.rings.push({ points: orient(rectangle(...at, ...u, 8.4, 5.5)), bottom: y - 2, top: eave + 3 });
 }
@@ -921,8 +948,10 @@ function lighthouse(site: Site): void {
   const at = inTile(tile)([29608, 30500.2]);
   const y = groundAt(site, ...at);
   mesh.prism(circle(...at, 3.4, 32), y - 1, y + 0.35, GRANITE, PAVING);
-  mesh.prism(circle(...at, 2.6, 32), y + 0.35, y + 0.6, PAVING);
-  const [low, deck] = [y + 0.6, y + 9.2];
+  // It stands on a dark plinth with a pale edge.
+  mesh.prism(circle(...at, 2.6, 32), y + 0.35, y + 1.9, paint('#4d3a35'), PAVING);
+  mesh.turned(...at, [[2.6, y + 1.9], [2.72, y + 1.95], [2.72, y + 2.15], [0.01, y + 2.16]], 32, PLASTER);
+  const [low, deck] = [y + 2.15, y + 8.9];
   const legs = Array.from({ length: 6 }, (_, k) => (k / 6) * Math.PI * 2);
   const spot = (a: number, h: number): V3 => {
     const r = mix(2.05, 1.05, (h - low) / (deck - low));
@@ -941,18 +970,23 @@ function lighthouse(site: Site): void {
       details.tube([spot(b, h), spot(a, up)], 0.03, 4, WHITE);
     });
   }
-  mesh.turned(...at, [[0.55, low], [0.55, deck]], 16, WHITE);
-  // The gallery, the lantern and its red cap.
-  mesh.turned(...at, [[0.9, deck - 0.5], [1.75, deck], [1.75, deck + 0.14], [0.8, deck + 0.15]], 24, WHITE);
-  const rail = [...circle(...at, 1.65, 16)];
-  railing(details, [...rail, rail[0]!], deck + 0.14, { post: WHITE, rail: WHITE, gap: 0.7, high: 0.95, cables: 3 });
-  mesh.turned(...at, [[0.95, deck + 0.14], [0.95, deck + 0.8]], 16, WHITE);
-  mesh.turned(...at, [[0.9, deck + 0.8], [0.9, deck + 2.3]], 16, { ...LANTERN, facade: 'plain' });
-  for (let k = 0; k < 8; k++) {
-    const a = (k / 8) * Math.PI * 2;
-    details.box(at[0] + Math.cos(a) * 0.92, at[1] - Math.sin(a) * 0.92, Math.cos(a), -Math.sin(a), 0.06, 0.06, deck + 0.8, deck + 2.3, WHITE);
+  mesh.turned(...at, [[0.5, low], [0.5, deck - 0.7]], 16, WHITE);
+  // A closed drum that narrows down to the shaft, the gallery round it, and the lantern under its white dome.
+  const drum = deck + 2.3;
+  mesh.turned(...at, [[0.56, deck - 0.75], [1.1, deck], [1.12, drum - 0.3], [1.72, drum - 0.12], [1.78, drum], [1.78, drum + 0.12], [0.98, drum + 0.13]], 28, WHITE);
+  for (let k = 0; k < 4; k++) {
+    const a = (k / 4 + 0.1) * Math.PI * 2;
+    details.box(at[0] + Math.cos(a) * 1.1, at[1] - Math.sin(a) * 1.1, Math.cos(a), -Math.sin(a), 0.06, 0.3, deck + 0.9, deck + 1.3, IRON);
   }
-  mesh.turned(...at, [[1.12, deck + 2.3], [1.12, deck + 2.42], [0.75, deck + 2.95], [0.2, deck + 3.3], [0.16, deck + 3.55], [0.02, deck + 3.7]], 16, RED);
+  const rail = circle(...at, 1.68, 16);
+  railing(details, [...rail, rail[0]!], drum + 0.12, { post: WHITE, rail: WHITE, gap: 0.7, high: 0.95, cables: 3 });
+  mesh.turned(...at, [[0.98, drum + 0.12], [0.98, drum + 0.4]], 20, WHITE);
+  mesh.turned(...at, [[0.94, drum + 0.4], [0.94, drum + 1.75]], 20, { ...LANTERN, facade: 'plain' });
+  for (let k = 0; k < 12; k++) {
+    const a = (k / 12) * Math.PI * 2;
+    details.box(at[0] + Math.cos(a) * 0.95, at[1] - Math.sin(a) * 0.95, Math.cos(a), -Math.sin(a), 0.05, 0.05, drum + 0.4, drum + 1.75, WHITE);
+  }
+  mesh.turned(...at, [[1.02, drum + 1.75], [1.02, drum + 1.85], [0.88, drum + 2.25], [0.55, drum + 2.6], [0.4, drum + 2.68], [0.4, drum + 2.95], [0.46, drum + 3], [0.3, drum + 3.12], [0.01, drum + 3.16]], 24, WHITE);
   blockers.circles.push([...at, 2.6, y - 1, deck]);
 }
 
@@ -971,6 +1005,7 @@ function flagstaff(site: Site): void {
   const y1: P = dir([0, 0], [1, 0.6]);
   const tip = (s: number, d: number, h: number): V3 => [at[0] + y1[0] * d * s, h, at[1] + y1[1] * d * s];
   mesh.tube([tip(-1, 4.4, y + 12), tip(0, 0, y + 12), tip(1, 4.4, y + 12)], (t) => mix(0.1, 0.04, Math.abs(t - 0.5) * 2), 8, WHITE);
+  mesh.tube([tip(-1, 2.8, y + 15.6), tip(0, 0, y + 15.6), tip(1, 2.8, y + 15.6)], (t) => mix(0.07, 0.03, Math.abs(t - 0.5) * 2), 8, WHITE);
   for (let k = 0; k < 6; k++) {
     const a = (k / 6) * Math.PI * 2;
     details.tube([[at[0] + Math.cos(a) * 3.6, y + 0.3, at[1] - Math.sin(a) * 3.6], [at[0], y + 11.9, at[1]]], 0.018, 3, GREY_STEEL);
@@ -1103,5 +1138,5 @@ export default {
     { name: 'Fort Canning, flagstaff and time ball', tile: '115_119', build: flagstaff },
     ...Object.keys(FLIGHTS).map((tile) => ({ name: `Fort Canning, steps in ${tile}`, tile, build: flights(tile) })),
   ],
-  corrections: { ...hidden('6381c1fa', 'f0694023', 'bbc1731b', '97ce4565', '5315676d', '6d030493', '7cb3d4c0', '13600b4e', 'f906fc01', '3c35980e', 'ff1db523', '5f4620cd', '0fb6d18d', '17cef0fd', '752d16cd', '75c8f5f1', '712647bf', 'f6cc1e97', 'e7658d06', '40aec6c6', '34f819b8', '1367708b', '22d7da4d', 'a53c494b') },
+  corrections: { ...hidden('6381c1fa', 'efeb87da', 'f0694023', 'bbc1731b', '97ce4565', '5315676d', '6d030493', '7cb3d4c0', '13600b4e', 'f906fc01', '3c35980e', 'ff1db523', '5f4620cd', '0fb6d18d', '17cef0fd', '752d16cd', '75c8f5f1', '712647bf', 'f6cc1e97', 'e7658d06', '40aec6c6', '34f819b8', '1367708b', '22d7da4d', 'a53c494b') },
 } satisfies Landmark;
