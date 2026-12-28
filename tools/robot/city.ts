@@ -6,6 +6,7 @@ import type { Blocker, World } from '../../src/core/module.ts';
 import { BlockerIndex } from '../../src/world/blockers.ts';
 import { TILE_SIZE, svy21ToWgs84, tileId, tileOrigin, worldToSvy21, worldToTile } from '../../src/world/grid.ts';
 import { GroundIndex } from '../../src/world/ground.ts';
+import { raise } from '../../src/world/hills.ts';
 import { unpackTile, type Tile } from '../../src/world/tilefile.ts';
 
 export const TILES = join(import.meta.dirname, '../../public/tiles');
@@ -133,7 +134,7 @@ export class Drawn {
 
   private triangle(layer: number, t: number[]): void {
     // Nobody rides 40 m up.
-    if (Math.min(t[1]!, t[4]!, t[7]!) > 40) return;
+    if (Math.min(t[1]!, t[4]!, t[7]!) > 55) return;
     if (this.size === this.source.length) {
       const [corners, source] = [new Float32Array(this.corners.length * 2), new Uint8Array(this.size * 2)];
       corners.set(this.corners);
@@ -385,7 +386,7 @@ export async function readCity(folder = TILES, options?: { pictures?: boolean })
   for (const layer of (await readdir(folder)).sort()) {
     if (!existsSync(join(folder, layer, 'index.json'))) continue;
     for (const file of (await readdir(join(folder, layer))).filter((f) => f.endsWith('.tile'))) {
-      tiles.push(await unpackTile(new Uint8Array(await readFile(join(folder, layer, file))).buffer));
+      tiles.push(await raise(await unpackTile(new Uint8Array(await readFile(join(folder, layer, file))).buffer)));
     }
   }
   return assemble(tiles, options);

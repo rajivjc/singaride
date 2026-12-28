@@ -440,6 +440,8 @@ def test_a_look_has_to_be_a_known_material(monkeypatch, tmp_path):
     (tmp_path / "a.json").write_text('[{"look": "brick", "circle": [1.28, 103.85, 9]}]')
     [(material, where)] = places.looks({})
     assert material == "brick" and where.area == pytest.approx(np.pi * 81, rel=0.01)
+    (tmp_path / "a.json").write_text('[{"look": "greybrick", "circle": [1.28, 103.85, 9]}]')
+    assert places.looks({})[0][0] == "greybrick"
     (tmp_path / "a.json").write_text('[{"look": "marble", "circle": [1.28, 103.85, 9]}]')
     with pytest.raises(ValueError):
         places.looks({})
@@ -447,3 +449,11 @@ def test_a_look_has_to_be_a_known_material(monkeypatch, tmp_path):
 
 def test_a_footway_that_is_asked_to_stay_does(monkeypatch):
     assert footways(monkeypatch, ((0, 7), (40, 7)), asked=[{"ways": ["aabbccdd"], "do": "stay"}])["pa"][0] == pytest.approx([0, 7])
+
+
+def test_a_path_asked_for_after_turf_is_laid_on_it():
+    square, strip, away = shapely.box(0, 0, 9, 9), shapely.box(2, 0, 4, 9), shapely.box(20, 0, 30, 9)
+    turf = (square, {"footpath", "plaza"}, "grass", None, 0)
+    path, other = (strip, {"grass", "land"}, "footpath", None, 0), (away, {"grass"}, "footpath", None, 0)
+    assert tiles.after_paving([turf, path, other]) == [turf, path]
+    assert tiles.after_paving([path, turf]) == [turf]

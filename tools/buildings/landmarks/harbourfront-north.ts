@@ -1,14 +1,13 @@
 /**
  * The north side of Telok Blangah Road at HarbourFront, from street photos: the wall of
- * creepers with stairs below Seah Im food centre, the planted shelter and the grey station
- * building beside it, the open shed for coaches, and the rail works opposite the mall.
+ * creepers with stairs below Seah Im food centre, the open shed for coaches, and the rail works
+ * opposite the mall. The station beside them is in harbourfront-station.ts.
  *
  * In life the food centre stands on a terrace some three metres above the road. The land here
  * is level, so the wall stands in front of it instead, with a walk along its top.
  * Guessed: the backs of everything, and where things stand inside the works.
  */
 import { lettering } from '../../hdb/kit.ts';
-import { dice } from '../../shopfronts/kit.ts';
 import type { Site } from '../generic.ts';
 import type { V3 } from '../mesh.ts';
 import { orient, tidy, type P, type Ring } from '../shape.ts';
@@ -19,7 +18,7 @@ import { streetBy } from './marina-kit.ts';
 import { curve } from './orchard-kit.ts';
 import { railing } from './sentosa-kit.ts';
 
-const IVY = paint('#5f7f48', 'planting', 'moss');
+const IVY = paint('#93b870', 'planting', 'moss');
 const CONCRETE = paint('#aaa69b');
 const RED = paint('#a8503f', 'metal');
 const STEEL = paint('#b9bdbd', 'metal');
@@ -27,7 +26,7 @@ const YELLOW = paint('#e0a020', 'metal');
 const WHITE = paint('#dfe0dd', 'metal');
 const DARK = paint('#33373a');
 const NET = paint('#4f8a78');
-const HEDGE = paint('#6a8a44', 'planting', 'moss');
+const HEDGE = paint('#93b870', 'planting', 'moss');
 
 /** A box between two distances along a wall, `near` and `far` metres out from it. */
 function block(site: Site, s: Side, from: number, to: number, near: number, far: number, low: number, high: number, p: ReturnType<typeof paint>, cap = p): void {
@@ -115,64 +114,6 @@ function terrace(site: Site): void {
     const [x, z] = spot(s, at(v), 1.75);
     const sag = Math.sin((((v - 2) % 9) / 9) * Math.PI) * 0.35;
     details.turned(x, z, [[0.06, y + 7.5 - sag], [0.06, y + 7.62 - sag]], 5, lamp);
-  }
-}
-
-/** A low shelter with creepers over its edge, and behind it the grey building with louvres. */
-function station(site: Site): void {
-  const { mesh, details } = site;
-  const ring = tidy(site.city.outline('103_107', '39c515a2'), 0.4);
-  const y = lowest(site, ring);
-  const front = sides(ring).reduce((a, b) => (b.n[1] * b.length > a.n[1] * a.length ? b : a));
-  const slab = ring;
-  mesh.prism(slab, y + 2.9, y + 3.35, CONCRETE, HEDGE, true);
-  // The dark room stands back from the edge.
-  const room = orient([spot(front, 0.5, -3), spot(front, front.length - 0.5, -3), spot(front, front.length - 0.5, -11.5), spot(front, 0.5, -11.5)]);
-  mesh.walls(room, y - 0.2, y + 2.95, DARK);
-  for (let u = 0.6; u < front.length; u += 2.9) {
-    const [x, z] = spot(front, u, -0.35);
-    if (streetBy(site, [x, z], 0.4)) continue;
-    mesh.box(x, z, front.t[0], front.t[1], 0.22, 0.22, y - 0.2, y + 2.95, CONCRETE);
-  }
-  const roll = dice('hbf/creeper');
-  for (let u = 0.4, i = 0; u < front.length; u += 0.85, i++) {
-    const [x, z] = spot(front, u, 0.05);
-    ball(details, [x, y + 3.1 - roll(i) * 0.35, z], [0.65, 0.4 + roll(i + 50) * 0.3, 0.4], LEAVES, i, 6);
-  }
-}
-
-/** Three floors of grey panels and car park openings, with a tower of louvres at one end. */
-function plant(site: Site): void {
-  const { mesh } = site;
-  const ground = lowest(site, [[192, 198], [224, 208]]);
-  const grey = paint('#a9aeb1', 'tiles', 'aluminium', 6);
-  const [x0, x1, z0, z1] = [192, 216, 198, 208];
-  const box: Ring = orient([[x0, z0], [x1, z0], [x1, z1], [x0, z1]]);
-  mesh.walls(box, ground - 0.2, ground + 11, grey);
-  mesh.floor(box, ground + 11, paint('#8f9496', 'roof'));
-  for (const h of [4.2, 7.8]) mesh.wall([x0 + 1, z1 + 0.05], [x1 - 1, z1 + 0.05], ground + h, ground + h + 1.5, DARK);
-  const tower: Ring = orient([[x1, z0 + 0.5], [x1 + 8, z0 + 0.5], [x1 + 8, z1 - 0.5], [x1, z1 - 0.5]]);
-  mesh.walls(tower, ground - 0.2, ground + 12.5, paint('#c3c7c8', 'louvred', 'aluminium', 2));
-  mesh.floor(tower, ground + 12.5, paint('#8f9496', 'roof'));
-}
-
-/** The curved shed where coaches wait, on posts striped yellow and black. */
-function coaches(site: Site): void {
-  const { mesh, details, blockers } = site;
-  const ring = tidy(site.city.outline('104_107', '3a81e7e5'), 0.5);
-  const y = lowest(site, ring);
-  const [x0, x1, z0, z1] = [31, 60, 32, 42.5];
-  const lift = (t: number): number => y + 4.1 + Math.sin((0.12 + t * 0.75) * Math.PI) * 1.1;
-  const roof = (more: number): V3[][] => steps(6).map((t) => [x0, x1].map((x): V3 => [x, lift(t) + more, z1 + (z0 - z1) * t]));
-  mesh.sheet(roof(0.12), paint('#7c868c', 'metal'), [9, 4]);
-  mesh.sheet(roof(0).map((row) => [...row].reverse()), paint('#a7adae', 'metal'), [9, 4]);
-  for (const x of steps(5).map((t) => x0 + 0.6 + t * (x1 - x0 - 1.2))) {
-    details.tube(steps(6).map((t): V3 => [x, lift(t) - 0.12, z1 + (z0 - z1) * t]), 0.1, 5, DARK);
-    for (const z of [z0 + 1.2, z1 - 1.2]) {
-      if (streetBy(site, [x, z], 0.5)) continue;
-      for (let i = 0; i < 9; i++) mesh.turned(x, z, [[0.13, y - 0.1 + i * 0.5], [0.13, y + 0.4 + i * 0.5]], 7, i % 2 ? DARK : YELLOW);
-      blockers.circles.push([x, z, 0.16, y - 0.5, y + 4]);
-    }
   }
 }
 
@@ -321,18 +262,12 @@ const WORKS = {
 export default {
   models: [
     { name: 'Wall of creepers below Seah Im food centre', tile: '103_108', build: terrace },
-    { name: 'Grey station building behind HarbourFront', tile: '103_108', build: plant },
-    { name: 'Planted shelter at HarbourFront station', tile: '103_107', build: station },
-    { name: 'Coach shed at HarbourFront', tile: '104_107', build: coaches },
     { name: 'Front of HarbourLights', tile: '104_107', build: flats },
     { name: 'Vent building below the flyover', tile: '104_107', build: vents },
     { name: 'Rail works opposite the mall', tile: '104_107', build: works },
   ],
   corrections: {
     ...Object.fromEntries(Object.values(WORKS).flat().map((id) => [id, { hide: true, why: 'A cabin inside the rail works, modelled by hand in harbourfront-north.ts' }])),
-    '39c515a2': { hide: true, why: 'A planted shelter, modelled by hand in harbourfront-north.ts' },
-    '3a81e7e5': { hide: true, why: 'An open shed for coaches, modelled by hand in harbourfront-north.ts' },
-    '8b015fc5': { hide: true, why: 'Part of the grey station building in harbourfront-north.ts' },
     '771116a6': { height: 3.4, floors: 1, look: { kind: 'block', wall: 'plain', colour: '#d6d6d0', accent: 'aluminium', street: null, roof: 'flat', roofColour: '#4f8a78', banners: false }, why: 'A low site office in the photos from the flyover' },
     e3b0b778: { height: 3.4, floors: 1, look: { kind: 'block', wall: 'plain', colour: '#d6d6d0', accent: 'aluminium', street: null, roof: 'flat', roofColour: '#6f8fae', banners: false }, why: 'A low site office in the photos from the flyover' },
   },

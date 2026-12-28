@@ -814,7 +814,7 @@ def draw_tile(tile, coarser):
         left = polygonal(shapely.difference(left, shape, grid_size=GRID))
     ground["land"] = polygonal(left)
     # Turf by the kerb waits until the gaps along buildings are paved, or it would change how they are.
-    turf = [r for r in S["repaint"] if is_turf(r) and r[0].intersects(around_svy)]
+    turf = [r for r in after_paving(S["repaint"]) if r[0].intersects(around_svy)]
     for area, old, new, near_what, within in S["repaint"]:
         if not area.intersects(around_svy) or is_turf((area, old, new)):
             continue
@@ -832,8 +832,9 @@ def draw_tile(tile, coarser):
         beside = local(area)
         if near_what:
             beside = beside.intersection(ground.get(near_what, Polygon()).buffer(within, quad_segs=3))
-        # Paved where people step off the kerb to cross.
-        repaint(ground, beside.difference(unary_union([c.buffer(1) for c in crossings])), old, new)
+        if new == "grass":  # paved where people step off the kerb to cross
+            beside = beside.difference(unary_union([c.buffer(1) for c in crossings]))
+        repaint(ground, beside, old, new)
     if town:
         yards = [local(town["yards"][i]) for i in town["yard_tree"].query(around_svy, predicate="intersects")]
         estates.lay_lawns(ground, unary_union(blocks), repaint, unary_union(yards))
@@ -950,6 +951,11 @@ def draw_tile(tile, coarser):
 def is_turf(request):
     """Whether a request lays grass where there is pavement."""
     return request[2] == "grass" and "footpath" in request[1]
+
+
+def after_paving(requests):
+    """Requests that lay turf over pavement, and those listed after one that change part of that turf again."""
+    return [r for i, r in enumerate(requests) if is_turf(r) or "grass" in r[1] and any(is_turf(t) and t[0].intersects(r[0]) for t in requests[:i])]
 
 
 def repaint(ground, area, old, new):

@@ -75,8 +75,6 @@ const HEDGES: { line: [number, number][]; deep: number; high: number; red: numbe
   { line: [[26955, 27085], [26953, 27120], [26952.5, 27208], [26954.5, 27290]], deep: 2.8, high: 3.8, red: 0.55 },
   { line: [[26977, 27373], [26976.5, 27399]], deep: 2.8, high: 4, red: 0.5 },
   { line: [[26947, 26990], [26946.5, 27020], [26944.5, 27052]], deep: 5, high: 5.4, red: 0.35 },
-  // Climbers and bushes on the small roundabout by Palawan Beach.
-  { line: [[27060.4, 25541.8], [27067.6, 25546.6]], deep: 6.4, high: 6.6, red: 0.05 },
   // On the outer side of the bend of Beach View, and further up below the station.
   { line: [[26388.6, 26112], [26382.5, 26125]], deep: 1.6, high: 4.2, red: 0.3 },
   { line: [[26374.5, 26132], [26372.8, 26141], [26368.6, 26162]], deep: 1.6, high: 4.2, red: 0.3 },

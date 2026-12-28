@@ -2,6 +2,7 @@
  * Everything a tile needs before it can go into the scene that three.js is not
  * needed for. It runs in a worker, so that a tile arriving does not hold up a frame.
  */
+import { raise } from './hills.ts';
 import { joinGround } from './joinground.ts';
 import { splitPools } from './pools.ts';
 import { SMALLEST_MESH, sortIntoBlocks } from './detail.ts';
@@ -67,7 +68,7 @@ function finish(mesh: TileMesh): void {
 
 /** Reads a .tile file and gets it ready to draw. */
 export async function prepareTile(file: ArrayBuffer): Promise<Tile> {
-  const tile = await unpackTile(file);
+  const tile = await raise(await unpackTile(file));
   tile.meshes = tile.meshes?.flatMap((m) => (m.material === 'water' ? splitPools(m) : [m]));
   tile.meshes?.forEach(finish);
   if (tile.layer === 'ground' && tile.meshes) {

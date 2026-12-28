@@ -10,6 +10,11 @@ const MAIN = new Set(['motorway', 'trunk', 'primary', 'secondary']);
 const TURN = Math.PI * 2;
 /** Room for a bike beside the line it follows, in metres. */
 const LANE = 0.65;
+/** Covered walkways on LTA's map that a landmark draws itself, by a point near their middle in SVY21. */
+const DRAWN_ELSEWHERE: [number, number, string][] = [
+  [26522, 27619, 'Along the top of the wall at HarbourFront station: tools/buildings/landmarks/harbourfront-station.ts'],
+  [26677, 27602, 'Behind the coach stand at Marang Road: tools/buildings/landmarks/marang-road.ts'],
+];
 /**
  * LTA's lamps stand along roads only. Cycling paths with these names get park lamps on
  * the side of the sea, as in photos of East Coast Park. The spacing in metres is a guess.
@@ -554,6 +559,10 @@ export class Placer {
       const ring = flat.map((v, i) => v + (i % 2 ? o.z : o.x));
       const n = ring.length / 2;
       const [cx, cz] = [0, 1].map((k) => ring.filter((_, i) => i % 2 === k).reduce((s, v) => s + v, 0) / n) as [number, number];
+      if (DRAWN_ELSEWHERE.some(([e, north]) => Math.hypot(cx + ORIGIN_E - e, ORIGIN_N - cz - north) < 6)) {
+        this.count('walkways left out');
+        continue;
+      }
       const grounds = Array.from({ length: n }, (_, i) => this.city.at(ring[i * 2]!, ring[i * 2 + 1]!));
       if (grounds.some((g) => !g) || this.city.hasDeck(cx, cz, 3.2)) {
         this.count('walkways left out');

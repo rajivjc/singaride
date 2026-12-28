@@ -21,7 +21,7 @@ from geo import project
 
 FOLDER = Path(__file__).parent / "places"
 KEYS = {"ways", "raised", "do", "width", "railing", "area", "from", "to", "near", "within", "circle", "open", "closed", "gap", "along", "slope", "points", "solid", "level", "look", "why"}
-LOOKS = {"brick"}  # materials of the ground that are not surfaces of their own
+LOOKS = {"brick", "greybrick", "road"}  # materials that paving can have without being ridden differently
 
 
 def requests():

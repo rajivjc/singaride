@@ -16,7 +16,7 @@ Points are latitude, longitude. Lengths are metres.
 | `{"area": [[1.28, 103.85], ...], "from": ["land"], "to": "plaza"}` | Changes the surface inside an outline |
 | `{"circle": [1.28, 103.85, 9], "from": ["plaza"], "to": "water"}` | The same, for a circle with a radius |
 | `{"ways": ["f8217011"], "do": "stay"}` | Leaves a footway on the road's edge, where the pavement beside it has posts or a hedge in the way |
-| `{"look": "brick", "area": [...]}` | Footpaths and plazas in the outline, or `along` a street, look like red brick. For riding they stay what they are |
+| `{"look": "brick", "area": [...]}` | Footpaths and plazas in the outline, or `along` a street, look like red brick (`brick`), grey herringbone brick (`greybrick`) or asphalt (`road`). For riding they stay what they are. Where two looks meet, the one listed first wins |
 | `{"along": ["Haji Lane"], "within": 9, "from": ["land"], "to": "plaza"}` | The same, for everything near the named ways. With `"road"` in `from`, the lane gets no kerb across its mouth |
 | `"to": "water", "level": 2.5` | Fills a pond to a height of its own. Land is at 3, and the sea and the rivers at 0.8 |
 | `"near": "water", "within": 30` | Added to an `area`, limits it to what is near another surface |

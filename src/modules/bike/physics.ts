@@ -449,8 +449,9 @@ export class BikePhysics {
       }
     } else {
       const change = ground - p.y;
-      // Steeper than any road at this speed, so it is a kerb: ease over it.
-      if (Math.abs(change) > 0.03) this.bump = clamp(this.bump - change, -T.maxStepUp, T.fallDrop);
+      // More than the slope under the wheels accounts for, so it is a kerb: ease over it.
+      const step = change - p.speed * dt * Math.sin(p.pitch);
+      if (Math.abs(step) > 0.03) this.bump = clamp(this.bump - step, -T.maxStepUp, T.fallDrop);
       p.y = ground;
     }
     this.bump *= Math.exp(-16 * dt);

@@ -8,12 +8,44 @@ import { BufferAttribute, BufferGeometry } from 'three';
  */
 type V = [number, number, number];
 
+/** The way a quad faces, from its diagonals, because two corners can be one. Null when it has no size. */
+function facing(a: V, b: V, c: V, d: V): V | null {
+  const u = [c[0] - a[0], c[1] - a[1], c[2] - a[2]] as V;
+  const v = [d[0] - b[0], d[1] - b[1], d[2] - b[2]] as V;
+  const n: V = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+  const l = Math.hypot(...n);
+  return l > 1e-9 ? [n[0] / l, n[1] / l, n[2] / l] : null;
+}
+
+/** Pulls a point of a circle in to where a shape with `sides` corners has its edge. The first corner is at angle 0. */
+function squash(x: number, y: number, sides: number): [number, number] {
+  const step = (Math.PI * 2) / sides;
+  const a = Math.atan2(y, x);
+  const off = a - Math.floor(a / step + 1e-6) * step - step / 2;
+  const k = Math.cos(step / 2) / Math.cos(off);
+  return [x * k, y * k];
+}
+
 class Shape {
   private position: number[] = [];
   private normal: number[] = [];
   private colour: number[] = [];
   private blend: number[] = [];
+  private rest: number[] = [];
+  private restNormal: number[] = [];
   private fineness: [V, number] = [[1, 1, 1], 0];
+  private plain: { at: ((p: V, corners: V[]) => V) | null; shade: V | null } = { at: null, shade: null };
+
+  /**
+   * How what follows looks in the plain model. A fine model starts from there and grows into its own
+   * shape, so that nothing changes in one step. `at` says where a corner of a quad starts, `shade` which shade it has.
+   */
+  grown(at: ((p: V, corners: V[]) => V) | null, shade: number | V | null, fn: () => void): void {
+    const before = this.plain;
+    this.plain = { at, shade: typeof shade === 'number' ? [shade, shade, shade] : shade };
+    fn();
+    this.plain = before;
+  }
 
   /**
    * What follows is detail about `size` metres across, and `mean` is its average shade.
@@ -33,17 +65,21 @@ class Shape {
 
   /** Corners anticlockwise from the front. */
   quad(a: V, b: V, c: V, d: V, shade: number | V = 1): void {
-    // From the diagonals, because two corners can be one, as in the middle of a disc.
-    const u = [c[0] - a[0], c[1] - a[1], c[2] - a[2]] as V;
-    const v = [d[0] - b[0], d[1] - b[1], d[2] - b[2]] as V;
-    const n: V = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
-    const l = Math.hypot(...n) || 1;
-    const s = typeof shade === 'number' ? [shade, shade, shade] : shade;
-    for (const p of [a, b, c, a, c, d]) {
+    const n = facing(a, b, c, d) ?? [0, 0, 0];
+    const s: V = typeof shade === 'number' ? [shade, shade, shade] : shade;
+    const { at, shade: before } = this.plain;
+    const from = at ? ([a, b, c, d].map((p, _, all) => at(p, all)) as [V, V, V, V]) : null;
+    // What starts without any size has no side to face.
+    const old = (from && facing(...from)) ?? n;
+    const mean = this.fineness[1] ? this.fineness[0] : (before ?? s);
+    for (const i of [0, 1, 2, 0, 2, 3]) {
+      const p = [a, b, c, d][i]!;
       this.position.push(...p);
-      this.normal.push(n[0] / l, n[1] / l, n[2] / l);
+      this.normal.push(...n);
       this.colour.push(...s);
-      this.blend.push(...this.fineness[0], this.fineness[1]);
+      this.blend.push(...mean, this.fineness[1]);
+      this.rest.push(...(from ? from[i]! : p));
+      this.restNormal.push(...old);
     }
   }
 
@@ -112,6 +148,8 @@ class Shape {
     g.setAttribute('normal', new BufferAttribute(new Float32Array(this.normal), 3));
     g.setAttribute('color', new BufferAttribute(new Float32Array(this.colour), 3));
     g.setAttribute('blend', new BufferAttribute(new Float32Array(this.blend), 4));
+    g.setAttribute('rest', new BufferAttribute(new Float32Array(this.rest), 3));
+    g.setAttribute('restNormal', new BufferAttribute(new Float32Array(this.restNormal), 3));
     return g;
   }
 }
@@ -136,14 +174,17 @@ export function createParts() {
   const slab = draw((s) => s.box(-0.5, 0.5, 0, 1, 0, 1));
   /** Hinged on the left at x = 0, one wide and one tall, facing z. */
   const leaf = draw((s) => {
-    const t = 0.045;
-    s.box(0, 0.13, 0, 1, 0, t, 1, true);
-    s.box(0.87, 1, 0, 1, 0, t, 1, true);
-    for (const [a, b] of [[0, 0.05], [0.3, 0.345], [0.95, 1]] as const) s.box(0.13, 0.87, a, b, 0, t, 0.96, true);
-    // A solid panel below and slats above.
-    s.quad([0.13, 0.05, 0.02], [0.87, 0.05, 0.02], [0.87, 0.3, 0.02], [0.13, 0.3, 0.02], 0.8);
-    s.box(0.24, 0.76, 0.09, 0.26, 0.02, 0.032, 0.95);
-    s.slats(0.13, 0.87, 0.345, 0.95, 0.03, 13);
+    // Flat, with a front and a back.
+    s.grown(([x, y], all) => [x, y, all.some((p) => p[2] > 0.01) ? 0.045 : 0], 0.86, () => {
+      const t = 0.045;
+      s.box(0, 0.13, 0, 1, 0, t, 1, true);
+      s.box(0.87, 1, 0, 1, 0, t, 1, true);
+      for (const [a, b] of [[0, 0.05], [0.3, 0.345], [0.95, 1]] as const) s.box(0.13, 0.87, a, b, 0, t, 0.96, true);
+      // A solid panel below and slats above.
+      s.quad([0.13, 0.05, 0.02], [0.87, 0.05, 0.02], [0.87, 0.3, 0.02], [0.13, 0.3, 0.02], 0.8);
+      s.box(0.24, 0.76, 0.09, 0.26, 0.02, 0.032, 0.95);
+      s.slats(0.13, 0.87, 0.345, 0.95, 0.03, 13);
+    });
     // The back, seen when a leaf stands open.
     s.quad([0.87, 0.05, 0.008], [0.13, 0.05, 0.008], [0.13, 0.95, 0.008], [0.87, 0.95, 0.008], 0.62);
   });
@@ -153,11 +194,17 @@ export function createParts() {
   });
   /** A frame around an opening one wide and one tall, with its sill and a hood. */
   const frame = draw((s) => {
-    s.box(-0.59, -0.5, 0, 1, 0, 0.09);
-    s.box(0.5, 0.59, 0, 1, 0, 0.09);
-    s.run([[0, 1], [0.09, 1], [0.09, 1.025], [0.13, 1.04], [0.13, 1.06], [0, 1.065]], -0.64, 0.64);
-    s.run([[0, -0.055], [0.1, -0.045], [0.17, -0.035], [0.17, -0.005], [0, 0.005]], -0.66, 0.66);
-    for (const x of [-0.52, 0.52]) s.box(x - 0.045, x + 0.045, -0.12, -0.05, 0, 0.09, 0.95);
+    for (const x of [-0.59, 0.5]) s.grown(([u, y]) => [u, y, 0.09], null, () => s.box(x, x + 0.09, 0, 1, 0, 0.09));
+    const [head, sill] = [0.12, 0.16];
+    s.grown(([x, y, z]) => [Math.sign(x) * 0.62, y > 1.05 ? 1.06 : y > 1.01 ? y : 1, z && head], null, () => {
+      s.run([[0, 1], [0.09, 1], [0.09, 1.025], [0.13, 1.04], [0.13, 1.06], [0, 1.065]], -0.64, 0.64);
+    });
+    s.grown(([x, y, z]) => [Math.sign(x) * 0.64, y > -0.02 ? 0 : -0.05, z && sill], null, () => {
+      s.run([[0, -0.055], [0.1, -0.045], [0.17, -0.035], [0.17, -0.005], [0, 0.005]], -0.66, 0.66);
+    });
+    s.grown(([x, , z]) => [x, -0.05, z], null, () => {
+      for (const x of [-0.52, 0.52]) s.box(x - 0.045, x + 0.045, -0.12, -0.05, 0, 0.09, 0.95);
+    });
   });
   const frameFar = draw((s) => {
     for (const x of [-0.59, 0.5]) s.quad([x, 0, 0.09], [x + 0.09, 0, 0.09], [x + 0.09, 1, 0.09], [x, 1, 0.09]);
@@ -170,12 +217,12 @@ export function createParts() {
     s.quad([-0.5, 0.72, 0.03], [0.5, 0.72, 0.03], [0.5, 1, 0.03], [-0.5, 1, 0.03], 0.55);
   });
   const bars = draw((s) => {
-    s.box(-0.03, 0.03, 0, 1, 0.03, 0.055);
-    for (const y of [0.33, 0.66]) s.box(-0.5, 0.5, y - 0.01, y + 0.01, 0.03, 0.048);
+    s.grown(([, y, z]) => [0, y, z], null, () => s.box(-0.03, 0.03, 0, 1, 0.03, 0.055));
+    for (const y of [0.33, 0.66]) s.grown(([x, , z]) => [x, y, z], null, () => s.box(-0.5, 0.5, y - 0.01, y + 0.01, 0.03, 0.048));
   });
   /** The strip of small panes over a rectangular window. */
   const transom = draw((s) => {
-    s.box(-0.5, 0.5, 0, 0.09, 0.02, 0.08);
+    s.grown(([x, y]) => [x, y, 0.08], null, () => s.box(-0.5, 0.5, 0, 0.09, 0.02, 0.08));
     s.fine(0.05, [0.36, 0.47, 0.45], () => {
       for (let i = 0; i < 3; i++) {
         const x = -0.5 + i / 3;
@@ -194,45 +241,58 @@ export function createParts() {
   /** A half-round fanlight, one wide and half as tall, with coloured glass and a moulded arch. */
   const fan = (n: number, rich: boolean): BufferGeometry => draw((s) => {
     const glass: V[] = [[0.2, 0.36, 0.34], [0.52, 0.34, 0.1], [0.2, 0.36, 0.34], [0.16, 0.26, 0.36], [0.52, 0.34, 0.1]];
+    /** Onto the arch of the plain model, which has five straight sides. */
+    const angular = (x: number, y: number, z: number): V => {
+      const [u, v] = squash(x, y - 0.03, 10);
+      return [u, v + 0.03, z];
+    };
     if (rich) {
-      s.fine(0.06, [0.4, 0.42, 0.34], () => {
+      s.grown(([x, y]) => angular(x, y, 0.035), null, () => s.fine(0.06, [0.4, 0.42, 0.34], () => {
         for (let i = 0; i < 5; i++) {
           const [a, b] = [(i / 5) * Math.PI, ((i + 1) / 5) * Math.PI];
           s.arc(0, 0.03, 0.15, 0.47, 0.035, a + 0.03, b - 0.03, 2, glass[i]!);
           if (i) s.arc(0, 0.03, 0.12, 0.47, 0.06, a - 0.04, a + 0.04, 1);
         }
         s.arc(0, 0.03, 0, 0.15, 0.06, 0, Math.PI, 6);
-      });
-    } else s.arc(0, 0.03, 0, 0.47, 0.035, 0, Math.PI, n, [0.4, 0.42, 0.34]);
-    s.arc(0, 0.03, 0.46, 0.56, 0.1, 0, Math.PI, n, 1, rich ? 0.1 : 0);
+      }));
+    } else s.fine(0.06, [0.4, 0.42, 0.34], () => s.arc(0, 0.03, 0, 0.47, 0.035, 0, Math.PI, n, [0.4, 0.42, 0.34]));
+    s.grown(([x, y]) => angular(x, y, 0.1), null, () => s.arc(0, 0.03, 0.46, 0.56, 0.1, 0, Math.PI, n, 1, rich ? 0.1 : 0));
     if (rich) {
-      s.fine(0.05, 1, () => s.arc(0, 0.03, 0.56, 0.62, 0.05, 0, Math.PI, n, 0.95, 0.05));
+      s.grown(([x, y, z]) => {
+        const k = 0.56 / Math.hypot(x, y - 0.03);
+        return angular(x * k, (y - 0.03) * k + 0.03, z);
+      }, null, () => s.fine(0.05, 1, () => s.arc(0, 0.03, 0.56, 0.62, 0.05, 0, Math.PI, n, 0.95, 0.05)));
       // Keystone
-      s.quad([-0.055, 0.46, 0.13], [0.055, 0.46, 0.13], [0.08, 0.68, 0.13], [-0.08, 0.68, 0.13]);
-      s.quad([-0.055, 0.46, 0], [-0.055, 0.46, 0.13], [-0.08, 0.68, 0.13], [-0.08, 0.68, 0]);
-      s.quad([0.055, 0.46, 0.13], [0.055, 0.46, 0], [0.08, 0.68, 0], [0.08, 0.68, 0.13]);
+      s.grown(() => [0, 0.5, 0.1], null, () => {
+        s.quad([-0.055, 0.46, 0.13], [0.055, 0.46, 0.13], [0.08, 0.68, 0.13], [-0.08, 0.68, 0.13]);
+        s.quad([-0.055, 0.46, 0], [-0.055, 0.46, 0.13], [-0.08, 0.68, 0.13], [-0.08, 0.68, 0]);
+        s.quad([0.055, 0.46, 0.13], [0.055, 0.46, 0], [0.08, 0.68, 0], [0.08, 0.68, 0.13]);
+      });
     }
     s.box(-0.5, 0.5, -0.03, 0.03, 0, 0.1);
   });
   /** A flat pillar on the wall: base, fluted shaft and a leafy capital. One wide, one tall, one deep. */
   const pilaster = draw((s) => {
-    s.box(-0.62, 0.62, 0, 0.035, 0, 1.25);
-    s.box(-0.56, 0.56, 0.035, 0.055, 0, 1.12);
-    s.box(-0.5, 0.5, 0.055, 0.87, 0, 0.75, 0.94);
-    s.fine(0.03, 0.98, () => {
-      for (const x of [-0.5, -0.17, 0.16]) s.box(x + 0.02, x + 0.32, 0.075, 0.855, 0.75, 1, 1);
+    // Base, flutes and leaves all start as one square shaft.
+    s.grown(([x, y, z]) => [Math.max(-0.5, Math.min(0.5, x)), y, z && 1], 1, () => {
+      s.box(-0.62, 0.62, 0, 0.035, 0, 1.25);
+      s.box(-0.56, 0.56, 0.035, 0.055, 0, 1.12);
+      s.box(-0.5, 0.5, 0.055, 0.87, 0, 0.75, 0.94);
+      s.fine(0.03, 0.98, () => {
+        for (const x of [-0.5, -0.17, 0.16]) s.box(x + 0.02, x + 0.32, 0.075, 0.855, 0.75, 1, 1);
+      });
+      s.box(-0.55, 0.55, 0.87, 0.885, 0, 1.15);
+      s.fine(0.05, 0.93, () => {
+        for (let i = 0; i < 5; i++) {
+          const x = -0.5 + i * 0.2;
+          const tall = i % 2 ? 0.945 : 0.925;
+          s.quad([x, 0.885, 0.95], [x + 0.2, 0.885, 0.95], [x + 0.19, tall, 1.45], [x + 0.01, tall, 1.45], i % 2 ? 1 : 0.88);
+          s.quad([x + 0.01, tall, 1.45], [x + 0.19, tall, 1.45], [x + 0.17, 0.95, 1], [x + 0.03, 0.95, 1], 0.9);
+        }
+      });
+      s.box(-0.5, 0.5, 0.885, 0.955, 0, 0.94, 0.82);
     });
-    s.box(-0.55, 0.55, 0.87, 0.885, 0, 1.15);
-    s.fine(0.05, 0.93, () => {
-      for (let i = 0; i < 5; i++) {
-        const x = -0.5 + i * 0.2;
-        const tall = i % 2 ? 0.945 : 0.925;
-        s.quad([x, 0.885, 0.95], [x + 0.2, 0.885, 0.95], [x + 0.19, tall, 1.45], [x + 0.01, tall, 1.45], i % 2 ? 1 : 0.88);
-        s.quad([x + 0.01, tall, 1.45], [x + 0.19, tall, 1.45], [x + 0.17, 0.95, 1], [x + 0.03, 0.95, 1], 0.9);
-      }
-    });
-    s.box(-0.5, 0.5, 0.885, 0.955, 0, 0.94, 0.82);
-    s.box(-0.66, 0.66, 0.955, 1, 0, 1.5);
+    s.grown(([x, y, z]) => [Math.sign(x) * 0.62, y < 1 ? 0.9 : 1, z && 1.4], null, () => s.box(-0.66, 0.66, 0.955, 1, 0, 1.5));
   });
   /** Without the flutes: for far off, and for strips too narrow to have any. */
   const pilasterFar = draw((s) => {
@@ -240,9 +300,13 @@ export function createParts() {
     s.plate(-0.62, 0.62, 0.9, 1, 1.4);
   });
   /** Mouldings between floors and under the eaves. One long, with a height and depth of one. */
-  const course = draw((s) => s.run([[0.3, 0], [0.42, 0.12], [0.42, 0.3], [0.72, 0.52], [0.9, 0.66], [1, 0.72], [1, 0.95], [0, 1]], -0.5, 0.5));
+  const course = draw((s) => {
+    const slope = (y: number): number => 0.42 + ((y - 0.3) / 0.4) * 0.58;
+    const plain = ([x, y, z]: V): V => (!z || y > 0.9 ? [x, y, z] : y > 0.7 ? [x, 0.7, 1] : [x, y, y > 0.3 ? slope(y) : 0.42]);
+    s.grown(plain, null, () => s.run([[0.3, 0], [0.42, 0.12], [0.42, 0.3], [0.72, 0.52], [0.9, 0.66], [1, 0.72], [1, 0.95], [0, 1]], -0.5, 0.5));
+  });
   const courseFar = draw((s) => s.run([[0.42, 0], [0.42, 0.3], [1, 0.7], [1, 0.95], [0, 1]], -0.5, 0.5));
-  const dentil = draw((s) => s.box(-0.5, 0.5, 0, 1, 0, 1, 0.97));
+  const dentil = draw((s) => s.grown(([x, , z]) => [x, 1, z], null, () => s.box(-0.5, 0.5, 0, 1, 0, 1, 0.97)));
   /** A plaster swag of flowers hung between two rosettes. */
   const swag = draw((s) => {
     const n = 8;
@@ -253,21 +317,23 @@ export function createParts() {
       for (let k = 0; k < 6; k++) {
         const [a, b] = [(k / 6) * Math.PI * 2, ((k + 1) / 6) * Math.PI * 2];
         const p = (t: number): V => [x + Math.cos(t) * r, y + Math.sin(t) * r * 2.4, 0.02];
-        s.fine(0.08, 0.93, () => s.quad(p(a), p(b), [x, y, 0.09], [x, y, 0.09], i % 2 ? 1 : 0.86));
+        s.grown(() => [x, y, 0], null, () => s.fine(0.08, 0.93, () => s.quad(p(a), p(b), [x, y, 0.09], [x, y, 0.09], i % 2 ? 1 : 0.86)));
       }
     }
-    for (const x of [-0.46, 0.46]) s.arc(x, 0.8, 0, 0.055, 0.08, 0, Math.PI * 2, 6, 1, 0.08);
+    for (const x of [-0.46, 0.46]) s.grown(() => [x, 0.8, 0], null, () => s.arc(x, 0.8, 0, 0.055, 0.08, 0, Math.PI * 2, 6, 1, 0.08));
   });
   /** An air vent: a dark slot shaped like a bat, for luck, with a plaster edge. */
   const vent = draw((s) => {
-    s.fine(0.16, 0.63, () => {
+    s.grown(([, , z]) => [0, 0, z], null, () => s.fine(0.16, 0.63, () => {
       s.arc(0, 0, 0.2, 0.3, 0.05, 0, Math.PI * 2, 8, 1, 0.05);
       s.arc(0, 0, 0, 0.2, 0.025, 0, Math.PI * 2, 8, DARK);
-    });
+    }));
     s.fine(0.08, 0.67, () => {
       for (const side of [-1, 1]) {
-        s.arc(side * 0.36, 0.02, 0.1, 0.16, 0.05, 0, Math.PI * 2, 6, 1, 0.05);
-        s.arc(side * 0.36, 0.02, 0, 0.1, 0.025, 0, Math.PI * 2, 6, DARK);
+        s.grown(([, , z]) => [side * 0.36, 0.02, z], null, () => {
+          s.arc(side * 0.36, 0.02, 0.1, 0.16, 0.05, 0, Math.PI * 2, 6, 1, 0.05);
+          s.arc(side * 0.36, 0.02, 0, 0.1, 0.025, 0, Math.PI * 2, 6, DARK);
+        });
       }
     });
   });
@@ -308,17 +374,30 @@ export function createParts() {
   /** An outdoor cooling unit on its bracket: 0.85 m wide, with a round grille. */
   const cooler = draw((s) => {
     s.box(-0.42, 0.42, 0.06, 0.64, 0.1, 0.42, 0.98, true);
-    s.arc(-0.1, 0.35, 0, 0.23, 0.425, 0, Math.PI * 2, 12, 0.18);
-    for (const r of [0.09, 0.225]) s.arc(-0.1, 0.35, r, r + 0.014, 0.435, 0, Math.PI * 2, 12, 0.75);
-    for (let i = 0; i < 6; i++) s.box(0.2, 0.37, 0.14 + i * 0.075, 0.165 + i * 0.075, 0.42, 0.428, 0.5);
+    // The plain one has a square for the fan.
+    const square = ([x, y]: V): V => {
+      const k = Math.hypot(x + 0.1, y - 0.35) / Math.max(Math.abs(x + 0.1), Math.abs(y - 0.35), 1e-6);
+      return [-0.1 + (x + 0.1) * k, 0.35 + (y - 0.35) * k, 0.45];
+    };
+    s.grown(square, 0.3, () => {
+      s.arc(-0.1, 0.35, 0, 0.23, 0.425, 0, Math.PI * 2, 12, 0.18);
+      for (const r of [0.09, 0.225]) s.arc(-0.1, 0.35, r, r + 0.014, 0.435, 0, Math.PI * 2, 12, 0.75);
+    });
+    s.grown(([, y, z]) => [0.2, y, z], null, () => {
+      for (let i = 0; i < 6; i++) s.box(0.2, 0.37, 0.14 + i * 0.075, 0.165 + i * 0.075, 0.42, 0.428, 0.5);
+    });
     for (const x of [-0.32, 0.32]) {
-      s.box(x - 0.02, x + 0.02, 0.02, 0.06, 0, 0.46, 0.4);
-      s.quad([x, -0.24, 0], [x, 0.02, 0.42], [x, 0.06, 0.42], [x, -0.18, 0], 0.4);
-      s.quad([x, -0.18, 0], [x, 0.06, 0.42], [x, 0.02, 0.42], [x, -0.24, 0], 0.4);
+      s.grown(([, , z]) => [x, 0.06, z], null, () => {
+        s.box(x - 0.02, x + 0.02, 0.02, 0.06, 0, 0.46, 0.4);
+        s.quad([x, -0.24, 0], [x, 0.02, 0.42], [x, 0.06, 0.42], [x, -0.18, 0], 0.4);
+        s.quad([x, -0.18, 0], [x, 0.06, 0.42], [x, 0.02, 0.42], [x, -0.24, 0], 0.4);
+      });
     }
     // Wrapped pipes going back into the wall.
-    s.box(0.42, 0.47, 0.12, 0.17, 0.02, 0.3, 0.86, true);
-    s.box(0.42, 0.47, 0.12, 0.95, 0, 0.05, 0.86);
+    s.grown(([, y, z]) => [0.42, y, z], null, () => {
+      s.box(0.42, 0.47, 0.12, 0.17, 0.02, 0.3, 0.86, true);
+      s.box(0.42, 0.47, 0.12, 0.95, 0, 0.05, 0.86);
+    });
   });
   const coolerFar = draw((s) => {
     s.box(-0.42, 0.42, 0.06, 0.64, 0.1, 0.42, 0.98, true);
@@ -361,18 +440,23 @@ export function createParts() {
   /** The little tiled roof over the five-foot way. One long, one tall at the wall and one deep. */
   const ledge = draw((s) => {
     const n = 20;
-    for (let i = 0; i < n; i++) {
-      const [x0, x1, x2, x3] = [i / n - 0.5, (i + 0.32) / n - 0.5, (i + 0.64) / n - 0.5, (i + 1) / n - 0.5];
-      const shade = 0.86 + ((i * 7) % 5) * 0.06;
-      // A round tile, a lit side and a darker one, with the hollow of the next row beside it.
-      s.quad([x0, 0.04, 1], [x1, 0.24, 1], [x1, 1.1, 0], [x0, 0.92, 0], shade * 1.15);
-      s.quad([x1, 0.24, 1], [x2, 0.04, 1], [x2, 0.92, 0], [x1, 1.1, 0], shade * 0.8);
-      s.quad([x2, 0.04, 1], [x3, 0.04, 1], [x3, 0.92, 0], [x2, 0.92, 0], shade * 0.45);
-      // The glazed cap at its end.
-      s.quad([x0, -0.12, 1.01], [x2, -0.12, 1.01], [x1 + 0.1 / n, 0.24, 1.01], [x1 - 0.1 / n, 0.24, 1.01], shade);
-    }
-    s.quad([-0.5, -0.08, 1], [0.5, -0.08, 1], [0.5, 0.06, 1], [-0.5, 0.06, 1], 0.4);
-    s.quad([-0.5, 0, 0], [0.5, 0, 0], [0.5, -0.08, 1], [-0.5, -0.08, 1], 0.4);
+    // Rows and hollows start as one smooth slope.
+    s.grown(([x, , z]) => [x, 1 - 0.94 * Math.min(z, 1), Math.min(z, 1)], 0.8, () => {
+      for (let i = 0; i < n; i++) {
+        const [x0, x1, x2, x3] = [i / n - 0.5, (i + 0.32) / n - 0.5, (i + 0.64) / n - 0.5, (i + 1) / n - 0.5];
+        const shade = 0.86 + ((i * 7) % 5) * 0.06;
+        // A round tile, a lit side and a darker one, with the hollow of the next row beside it.
+        s.quad([x0, 0.04, 1], [x1, 0.24, 1], [x1, 1.1, 0], [x0, 0.92, 0], shade * 1.15);
+        s.quad([x1, 0.24, 1], [x2, 0.04, 1], [x2, 0.92, 0], [x1, 1.1, 0], shade * 0.8);
+        s.quad([x2, 0.04, 1], [x3, 0.04, 1], [x3, 0.92, 0], [x2, 0.92, 0], shade * 0.45);
+        // The glazed cap at its end.
+        s.quad([x0, -0.12, 1.01], [x2, -0.12, 1.01], [x1 + 0.1 / n, 0.24, 1.01], [x1 - 0.1 / n, 0.24, 1.01], shade);
+      }
+    });
+    s.grown(([x, , z]) => [x, z ? 0.06 : -0.1, z], 0.5, () => {
+      s.quad([-0.5, -0.08, 1], [0.5, -0.08, 1], [0.5, 0.06, 1], [-0.5, 0.06, 1], 0.4);
+      s.quad([-0.5, 0, 0], [0.5, 0, 0], [0.5, -0.08, 1], [-0.5, -0.08, 1], 0.4);
+    });
   });
   const ledgeFar = draw((s) => {
     s.quad([-0.5, 0.06, 1], [0.5, 0.06, 1], [0.5, 1, 0], [-0.5, 1, 0], 0.8);

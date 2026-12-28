@@ -28,6 +28,7 @@ export const LANDMARKS: readonly Landmark[] = [
   landmark('pagoda-street', 'Pagoda Street', 'morning', 'Shophouses along Pagoda Street in Chinatown'),
   landmark('sultan-mosque', 'Sultan Mosque', 'morning', 'The golden domes of Sultan Mosque at the end of Bussorah Street'),
   landmark('tan-teng-niah', 'House of Tan Teng Niah', 'morning', 'The House of Tan Teng Niah in Little India, painted in every colour'),
+  landmark('fort-canning', 'Fort Canning', 'morning', 'The white Fort Canning Centre above the open lawn of Fort Canning Hill'),
   landmark('orchard-road', 'Orchard Road', 'dusk', 'Shopping centres along Orchard Road at dusk'),
   landmark('dragon-playground', 'Toa Payoh Dragon Playground', 'morning', 'The orange dragon playground among the flats of Toa Payoh'),
 ];

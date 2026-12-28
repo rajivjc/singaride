@@ -54,8 +54,10 @@ const BUILDINGS = [
   { text: 'Building footprints: Microsoft Global ML Building Footprints', url: 'https://github.com/microsoft/GlobalMLBuildingFootprints', licence: 'ODbL 1.0' },
   { text: 'Building footprints: Esri Community Maps contributors', url: 'https://communitymaps.arcgis.com/home/', licence: 'CC BY 4.0' },
 ];
+/** Heights of hills. See tools/hills. */
+const HILLS = { text: 'Contains information from National Map Line accessed on 27 December 2026 from data.gov.sg, made available under the Singapore Open Data Licence', url: 'https://data.gov.sg/datasets/d_10480c0b59e65663dfae1028ff4aa8bb/view', licence: 'Singapore Open Data Licence' };
 const CREDITS: Record<string, LayerIndex['attribution']> = {
-  ground: [OSM, OVERTURE, LTA, { text: 'Some road data from TomTom, through Overture Maps', url: 'https://docs.overturemaps.org/attribution', licence: 'ODbL 1.0' }, ...BUILDINGS],
+  ground: [OSM, OVERTURE, LTA, { text: 'Some road data from TomTom, through Overture Maps', url: 'https://docs.overturemaps.org/attribution', licence: 'ODbL 1.0' }, ...BUILDINGS, HILLS],
 };
 const FEATURES = ['buildings', 'trees', 'street'];
 

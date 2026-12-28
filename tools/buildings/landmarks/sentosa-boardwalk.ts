@@ -173,10 +173,13 @@ function walk(site: Site): void {
   }
 }
 
+/** The long roof of the interchange, without the office at its west end, which is in seah-im-road.ts. */
+const INTERCHANGE: Ring = [[126, 233.2], [16.5, 151.8], [10.6, 159.6], [19.5, 170.9], [71.4, 210.1], [117.6, 244.4], [121.3, 239.3]];
+
 /** Pitched roofs over an open floor, cut to the outline. The ridge runs along the longest side. */
-function shed(site: Site, tile: string, id: string, eaves: number, rise: number, roofs: number, stalls: boolean): void {
+function shed(site: Site, tile: string, id: string, eaves: number, rise: number, roofs: number, stalls: boolean, own?: Ring): void {
   const { mesh, details, blockers } = site;
-  const ring = tidy(site.city.outline(tile, id), 1);
+  const ring = own ? orient(own) : tidy(site.city.outline(tile, id), 1);
   const y = lowest(site, ring);
   const long = sides(ring).reduce((a, b) => (b.length > a.length ? b : a));
   const n = long.n;
@@ -255,7 +258,7 @@ function shed(site: Site, tile: string, id: string, eaves: number, rise: number,
 export default {
   models: [
     { name: 'Sentosa Boardwalk', tile: '105_105', build: walk },
-    { name: 'HarbourFront bus interchange', tile: '103_108', build: (site) => shed(site, '103_108', 'f518963d', 5.2, 1.6, 1, false) },
+    { name: 'HarbourFront bus interchange', tile: '103_108', build: (site) => shed(site, '103_108', 'f518963d', 5.2, 1.6, 1, false, INTERCHANGE) },
     { name: 'Seah Im food centre', tile: '103_108', build: (site) => shed(site, '103_108', 'abbdbe5c', 4.6, 3.2, 2, true) },
   ],
   corrections: {

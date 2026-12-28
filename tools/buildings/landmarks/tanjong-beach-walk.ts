@@ -1,7 +1,7 @@
 /**
  * Tanjong Beach Walk on Sentosa: a thin slatted roof over the footpath, on brown posts along the
- * forest; the long shelter and the bus stop under brown tiles; and the beach club behind a wall of
- * turquoise and white stripes, with white frames above it. Checked against photos taken along the
+ * forest; the bus stop under brown tiles; and the beach club behind walls of turquoise and white
+ * stripes, with white frames above them. The long shelters are in palawan-junction.ts. Checked against photos taken along the
  * whole road. Guessed: the sides of the club away from the road, and how far each post stands from the next.
  */
 import { svy21ToWorld } from '../../../src/world/grid.ts';
@@ -81,12 +81,12 @@ const WHITE = paint('#e6e8e4');
 const FRAME = paint('#e3e4df', 'metal');
 const TURQUOISE = paint('#1f9ea3');
 
-/** The beach club: a wall of stripes with plants along its top, under open white frames with slatted gables. */
-function club(site: Site): void {
-  const { mesh, details, blockers } = site;
-  const ring = orient([[182.4, 95], [195.4, 117.5], [215, 118.5], [199.8, 92.1]]);
+/** A house of the beach club: a wall of stripes with plants along its top, under open white frames with slatted gables. */
+function striped(site: Site, corners: P[], tall: number, longest: number): void {
+  const { mesh, details } = site;
+  const ring = orient(corners);
   const y = lowest(site, ring);
-  const top = y + 4.2;
+  const top = y + tall;
   mesh.prism(ring, y - 0.2, top, WHITE, paint('#a9aba8', 'roof'));
   sides(ring).forEach((s, side) => {
     const n = Math.max(1, Math.round(s.length / 1.1));
@@ -98,12 +98,12 @@ function club(site: Site): void {
     }
   });
   // Bays of about six metres along the road, each with a gable of slats.
-  const inner = sides(inset(ring, 0.8)).filter((s) => s.length > 18);
+  const inner = sides(inset(ring, 0.8)).filter((s) => s.length > longest);
   for (const s of inner) {
     const n = Math.max(1, Math.round(s.length / 6.4));
     const w = s.length / n;
     const deep = 5;
-    const high = y + 7;
+    const high = top + 2.8;
     for (let i = 0; i <= n; i++) for (const back of [0, -deep]) {
       const [x, z] = spot(s, i * w, back);
       mesh.box(x, z, s.t[0], s.t[1], 0.22, 0.22, top - 0.1, high, FRAME);
@@ -117,29 +117,52 @@ function club(site: Site): void {
       }
     }
   }
+}
+
+const LILAC = paint('#b9b7dc');
+const SLATE = paint('#5d6371');
+
+/** The two houses, the painted board between them and the gate to the garden. */
+function club(site: Site): void {
+  const { mesh, details, blockers } = site;
+  striped(site, [[182.4, 95], [195.4, 117.5], [215, 118.5], [199.8, 92.1]], 4.6, 18);
+  striped(site, [[181.92, 81.25], [169.91, 71.52], [163.48, 79.36], [175.49, 89.09]], 6, 13);
+  const y = lowest(site, [[176, 86], [190, 88]]);
+  // A tall slate board with a pale palm and a turquoise foot faces the road.
+  const board = sides(orient([[182, 80.1], [184.2, 81.9], [183.85, 82.33], [181.65, 80.53]]));
+  mesh.prism(board.map((s) => s.a), y - 0.2, y + 7.4, SLATE);
+  blockers.rings.push({ points: board.map((s) => s.a), bottom: y - 0.5, top: y + 7.4 });
+  for (const s of board.filter((b) => b.length > 1)) {
+    const v = (u: number, h: number): V3 => { const [x, z] = spot(s, u * s.length, 0.03); return [x, y + h, z]; };
+    patch(details, s, 0.02, s.length - 0.02, y, y + 2.1, 0.02, TURQUOISE);
+    const heart: P = [0.5, 5.3];
+    for (const [u, h] of [[0.04, 4.1], [0.02, 5.4], [0.14, 6.6], [0.46, 7.2], [0.82, 6.7], [0.98, 5.6], [0.94, 4.2], [0.62, 3.4], [0.3, 3.3]] as const) {
+      const [du, dh] = [(u - heart[0]) * 2.8, h - heart[1]];
+      const l = Math.hypot(du, dh);
+      const [a, b] = [(-dh / l) * 0.2, (du / l) * 0.2];
+      const [mu, mh] = [(u + heart[0]) / 2, (h + heart[1]) / 2 + 0.12];
+      const leaf = [v(...heart), v(mu + a / 2.8, mh + b), v(u, h), v(mu - a / 2.8, mh - b)] as const;
+      details.quad(leaf[0], leaf[1], leaf[2], leaf[3], LILAC);
+      details.quad(leaf[3], leaf[2], leaf[1], leaf[0], LILAC);
+    }
+  }
   // The gate to the garden, a frame of its own beside the wall.
-  for (const [x, z] of [[176, 86], [180.5, 93.5], [185.5, 80.5], [190, 88]] as const) {
+  const [a, b, c, d]: [P, P, P, P] = [[177.5, 89.4], [181.4, 94.6], [184.5, 84.2], [188.4, 89.4]];
+  for (const [x, z] of [a, b, c, d]) {
     if (streetBy(site, [x, z], 0.4)) continue;
-    mesh.box(x, z, 0.86, 0.5, 0.2, 0.2, y - 0.2, y + 5.6, FRAME);
+    mesh.box(x, z, 0.8, 0.6, 0.2, 0.2, y - 0.2, y + 5.6, FRAME);
     blockers.circles.push([x, z, 0.16, y - 0.5, y + 5]);
   }
-  mesh.quad([176, y + 5.6, 86], [180.5, y + 5.6, 93.5], [185.2, y + 6.9, 90.7], [180.7, y + 6.9, 83.2], FRAME, [0, 0, 2, 1]);
-  mesh.quad([180.7, y + 6.9, 83.2], [185.2, y + 6.9, 90.7], [190, y + 5.6, 88], [185.5, y + 5.6, 80.5], FRAME, [0, 0, 2, 1]);
-  mesh.quad([180.7, y + 6.8, 83.2], [185.2, y + 6.8, 90.7], [180.5, y + 5.5, 93.5], [176, y + 5.5, 86], FRAME, [0, 0, 2, 1]);
-  mesh.quad([185.5, y + 5.5, 80.5], [190, y + 5.5, 88], [185.2, y + 6.8, 90.7], [180.7, y + 6.8, 83.2], FRAME, [0, 0, 2, 1]);
+  const over = ([x, z]: P, h: number): V3 => [x, y + h, z];
+  const [m, n]: [P, P] = [[(a[0] + c[0]) / 2, (a[1] + c[1]) / 2], [(b[0] + d[0]) / 2, (b[1] + d[1]) / 2]];
+  mesh.quad(over(a, 5.6), over(b, 5.6), over(n, 6.9), over(m, 6.9), FRAME, [0, 0, 2, 1]);
+  mesh.quad(over(m, 6.9), over(n, 6.9), over(d, 5.6), over(c, 5.6), FRAME, [0, 0, 2, 1]);
+  mesh.quad(over(m, 6.8), over(n, 6.8), over(b, 5.5), over(a, 5.5), FRAME, [0, 0, 2, 1]);
+  mesh.quad(over(c, 5.5), over(d, 5.5), over(n, 6.8), over(m, 6.8), FRAME, [0, 0, 2, 1]);
 }
 
 const MAROON = paint('#6e2c2f', 'metal');
 const TILES = paint('#6b5148', 'roof');
-
-/** The long shelter by the roundabout, with two drinks machines at its end. */
-function shelter(site: Site): void {
-  const [a, b]: [P, P] = [[158.6, 57], [184.6, 73.2]];
-  const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
-  const t: P = [(b[0] - a[0]) / l, (b[1] - a[1]) / l];
-  const w = 1.9;
-  pavilion(site, { corners: [a, b, b, a].map(([x, z], i): P => { const o = i < 2 ? -w : w; return [x - t[1] * o, z + t[0] * o]; }), high: 2.8, post: MAROON, thick: [0.16, 0.14], bay: 4.4, beam: MAROON, tiles: TILES });
-}
 
 function stop(site: Site): void {
   // Eight metres along the road and four and a half deep.
@@ -153,7 +176,6 @@ const why = 'Modelled by hand in tanjong-beach-walk.ts';
 
 export default {
   models: [
-    { name: 'Tanjong Beach Walk: shelter by the roundabout', tile: '105_99', build: shelter },
     { name: 'Tanjong Beach Walk: beach club', tile: '105_99', build: club },
     { name: 'Tanjong Beach Walk: bus stop', tile: '106_99', build: stop },
     ...['105_99', '106_99', '106_98'].map((tile) => {
@@ -161,5 +183,5 @@ export default {
       return { name: `Tanjong Beach Walk: roof over the footpath in ${tile}`, tile, build: (site: Site) => walk(site, tx, ty) };
     }),
   ],
-  corrections: { '4384fdfb': { hide: true, why }, e1024ebe: { hide: true, why } },
+  corrections: { '4384fdfb': { hide: true, why }, a6ab385b: { hide: true, why }, e1024ebe: { hide: true, why: 'Modelled by hand in palawan-junction.ts' } },
 } satisfies Landmark;

@@ -38,6 +38,32 @@ export const GRASS_COLOUR_GLSL = `
     return c * (0.62 + 0.76 * tuft);
   }`;
 
+/** Laid bricks, whatever their colour. */
+const HERRINGBONE = `
+    // Clay bricks of 25 by 12.5 cm in a herringbone, each two squares long.
+    vec2 square = at * 8.0;
+    vec2 cell = floor(square);
+    vec2 part = square - cell;
+    float turn = mod(cell.x - cell.y, 4.0);
+    vec2 id = turn < 1.5 ? vec2(cell.x - turn, cell.y) : vec2(cell.x, cell.y + turn - 3.0);
+    vec2 on = turn < 1.5 ? vec2(part.x + turn, part.y) : vec2(part.y + 3.0 - turn, part.x);
+    float near = 1.0 - smoothstep(10.0, 40.0, view);
+    float tint = fract(sin(dot(mod(id, 512.0), vec2(12.9898, 78.233))) * 43758.5453);
+    // Some were fired darker, and some have gone grey.
+    c *= 1.0 + (tint - 0.5) * 0.34 * near;
+    c = mix(c, vec3(dot(c, vec3(0.33))) * vec3(1.12, 1.0, 0.92), step(0.86, tint) * 0.4 * near);
+    float edge = min(min(on.x, 2.0 - on.x), min(on.y, 1.0 - on.y));
+    float soften = max(fwidth(square.x) + fwidth(square.y), 0.01);
+    float joint = (1.0 - smoothstep(0.03, 0.05 + soften, edge)) * min(1.0, 0.09 / soften);
+    // Sand in the joints, green where it stays damp.
+    c = mix(c, mix(vec3(0.075, 0.06, 0.048), vec3(0.05, 0.062, 0.03), smoothstep(0.45, 0.75, area)), 0.7 * joint);
+    c *= 0.82 + 0.2 * soft + 0.16 * broad;
+    c = mix(c, c * vec3(0.76, 0.8, 0.8), smoothstep(0.5, 0.78, area));
+    c *= 1.0 - 0.2 * smoothstep(0.70, 0.86, spot);
+    c *= 0.84 + 0.32 * grain;
+    sheen = 0.4;
+    rough = 0.14;`;
+
 const LOOKS: Record<GroundName, Look> = {
   road: {
     colour: '#6d6b66',
@@ -95,34 +121,9 @@ const LOOKS: Record<GroundName, Look> = {
       sheen = 0.45;
       rough = 0.12;`,
   },
-  brick: {
-    // A look only: riding treats it as a plaza.
-    colour: '#98685a',
-    paint: `
-      // Clay bricks of 25 by 12.5 cm in a herringbone, each two squares long.
-      vec2 square = at * 8.0;
-      vec2 cell = floor(square);
-      vec2 part = square - cell;
-      float turn = mod(cell.x - cell.y, 4.0);
-      vec2 id = turn < 1.5 ? vec2(cell.x - turn, cell.y) : vec2(cell.x, cell.y + turn - 3.0);
-      vec2 on = turn < 1.5 ? vec2(part.x + turn, part.y) : vec2(part.y + 3.0 - turn, part.x);
-      float near = 1.0 - smoothstep(10.0, 40.0, view);
-      float tint = fract(sin(dot(mod(id, 512.0), vec2(12.9898, 78.233))) * 43758.5453);
-      // Some were fired darker, and some have gone grey.
-      c *= 1.0 + (tint - 0.5) * 0.34 * near;
-      c = mix(c, vec3(dot(c, vec3(0.33))) * vec3(1.12, 1.0, 0.92), step(0.86, tint) * 0.4 * near);
-      float edge = min(min(on.x, 2.0 - on.x), min(on.y, 1.0 - on.y));
-      float soften = max(fwidth(square.x) + fwidth(square.y), 0.01);
-      float joint = (1.0 - smoothstep(0.03, 0.05 + soften, edge)) * min(1.0, 0.09 / soften);
-      // Sand in the joints, green where it stays damp.
-      c = mix(c, mix(vec3(0.075, 0.06, 0.048), vec3(0.05, 0.062, 0.03), smoothstep(0.45, 0.75, area)), 0.7 * joint);
-      c *= 0.82 + 0.2 * soft + 0.16 * broad;
-      c = mix(c, c * vec3(0.76, 0.8, 0.8), smoothstep(0.5, 0.78, area));
-      c *= 1.0 - 0.2 * smoothstep(0.70, 0.86, spot);
-      c *= 0.84 + 0.32 * grain;
-      sheen = 0.4;
-      rough = 0.14;`,
-  },
+  // Looks only: riding treats both as a plaza.
+  brick: { colour: '#98685a', paint: HERRINGBONE },
+  greybrick: { colour: '#97928a', paint: HERRINGBONE },
   boardwalk: {
     colour: '#8d745c',
     paint: `
@@ -177,10 +178,16 @@ const VARYINGS = `
 /** All of them in one, for tiles whose surfaces are drawn together. The corners say which is which. */
 function joined(): Look {
   const colours = GROUND.map((name) => `vec3(${new Color(LOOKS[name].colour).toArray().map((v) => v.toFixed(6)).join(', ')})`);
-  const paint = GROUND.map((name, i) => `${i ? 'else ' : ''}if (kind == ${i}) {
-    c = ${colours[i]};
-    ${LOOKS[name].paint}
-  }`).join('\n');
+  // Surfaces with the same pattern share it.
+  const patterns = [...new Set(GROUND.map((name) => LOOKS[name].paint))];
+  const paint = patterns.map((pattern, i) => {
+    const kinds = GROUND.flatMap((name, k) => (LOOKS[name].paint === pattern ? [k] : []));
+    const colour = kinds.slice(1).reduce((c, k) => `kind == ${k} ? ${colours[k]} : ${c}`, colours[kinds[0]!]!);
+    return `${i ? 'else ' : ''}if (${kinds.map((k) => `kind == ${k}`).join(' || ')}) {
+    c = ${colour};
+    ${pattern}
+  }`;
+  }).join('\n');
   return { colour: '#ffffff', paint: `int kind = int(vKind + 0.5);\n${paint}` };
 }
 

@@ -35,6 +35,7 @@ export const PLACES: readonly Place[] = [
   place('Pagoda Street', 'The middle of Chinatown, lined with shophouses', 1.28348, 103.84421, 120),
   place('Duxton Hill', 'A quiet street of restored shophouses', 1.27943, 103.84370, 275),
   place('National Museum', 'A white dome at the foot of Fort Canning Hill', 1.29701, 103.84915, 230),
+  place('Fort Canning', 'A steep green hill in the middle of the city, with an old fort gate, a shrine and a lighthouse', 1.29509, 103.84761, 264),
   place('Raffles Hotel', 'White verandas and palm trees since 1887', 1.29458, 103.85490, 340),
   place('Haji Lane', 'A narrow lane of small shops and painted walls', 1.30104, 103.85888, 142),
   place('Sultan Mosque', 'Golden domes at the end of Bussorah Street', 1.30147, 103.85971, 325),

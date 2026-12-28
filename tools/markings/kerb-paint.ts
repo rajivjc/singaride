@@ -10,7 +10,9 @@ const PAINTED = new Set(['trunk', 'primary', 'secondary']);
 /** Big, but plain in the photos: the shopping belt and the old civic centre. */
 const PLAIN_ROADS = new Set(['Orchard Road', 'Bras Basah Road', 'Stamford Road', 'Esplanade Drive']);
 /** Small, but painted in the photos. */
-const PAINTED_ROADS = new Set(['Bencoolen Link', 'Handy Road', 'Zubir Said Drive', 'Temasek Boulevard', 'Waterloo Link', 'Koon Seng Road', 'Changi Village Road', 'Lorong Bekukong', 'Netheravon Road', 'Telok Paku Road', 'Nicoll Drive', 'Loyang Avenue', 'Changi Coast Road']);
+const PAINTED_ROADS = new Set(['Bencoolen Link', 'Handy Road', 'Zubir Said Drive', 'Temasek Boulevard', 'Waterloo Link', 'Koon Seng Road', 'Changi Village Road', 'Lorong Bekukong', 'Netheravon Road', 'Telok Paku Road', 'Nicoll Drive', 'Loyang Avenue', 'Changi Coast Road', 'Tanjong Beach Walk', 'Artillery Avenue South']);
+/** Islands and corners painted in the photos, whose roads have no name: easting, northing and metres around. */
+const PAINTED_PLACES = [[27063.7, 25544.2, 14]] as const;
 /** Painted only north of this SVY21 northing. */
 const PAINTED_NORTH_OF = new Map([['Queen Street', 31180]]);
 
@@ -69,6 +71,7 @@ export class KerbPaint {
   }
 
   at(p: Point): boolean {
+    if (PAINTED_PLACES.some(([e, n, r]) => Math.hypot(p[0] + 29952 - e, 29952 - p[1] - n) < r)) return true;
     let best = REACH;
     let road: RoadLine | undefined;
     for (const piece of this.cells.get(`${Math.floor(p[0] / CELL)},${Math.floor(p[1] / CELL)}`) ?? []) {

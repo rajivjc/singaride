@@ -12,6 +12,7 @@ import { Painter } from './paint.ts';
 import { pathLines } from './paths.ts';
 import { Roads } from './road.ts';
 import { Sheet } from './sheet.ts';
+import { sentosaPaint } from './sentosa.ts';
 import { readSurvey } from './survey.ts';
 import { Wearer } from './wear.ts';
 
@@ -21,6 +22,7 @@ const OUT = join(ROOT, 'public/tiles/markings');
 const [roads, survey] = await Promise.all([Roads.load(join(ROOT, 'public/tiles/ground')), readSurvey(join(ROOT, 'data/markings'))]);
 survey.lines.push(...airportLines(roads, survey.lines));
 const lanes = findLanes(survey.lines);
+sentosaPaint(survey);
 
 // Drawn in this order, each over the one before.
 const concrete = new Sheet('road-kerb', 1 / 160);

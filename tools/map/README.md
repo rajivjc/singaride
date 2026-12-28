@@ -49,7 +49,7 @@ To add an area: name it in `config.py`, then run `build.py --area`, `tools/hdb/f
 
 The source leaves these out, so treat them as stand-ins:
 
-- **Land height:** flat, 3 m above the sea. Fort Canning is not a hill yet.
+- **Land height:** flat, 3 m above the sea. Hills are added when a tile is read, see [`tools/hills`](../hills/README.md). Fort Canning is the only one so far.
 - **Road widths:** real where LTA has a kerb line, which covers 59% of road length here. Most of the rest is private roads, tunnels and expressways, where the width is set by road class.
 - **Road heights:** LTA's lines have none.
 - **Turf and gardens:** LTA surveys one line per pavement, at its back. Beside land that the map calls residential, all but the last 1.5 m before that line becomes turf, and so does the plot itself, apart from drives and a strip round each building. Where a front stands right on the pavement, nothing changes. Turf that photos show elsewhere is asked for in `places/verges.json`.

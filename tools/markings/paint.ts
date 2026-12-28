@@ -81,6 +81,8 @@ const STROKES: Record<string, Stroke[]> = {
   X: one(WHITE, 0.15),
   Y: one(YELLOW, 0.15),
   Z: one(WHITE, 0.15),
+  // Not LTA's: a square of the chequers beside a zebra crossing on Sentosa, see sentosa.ts.
+  'YELLOW SQUARE': one(YELLOW, 0.5),
 };
 
 /** What the words mean for how they are drawn. A few entries in the survey name shapes, not words. */

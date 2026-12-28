@@ -7,6 +7,8 @@ export default defineConfig({
   // A missing tile must be a 404, not index.html.
   appType: 'mpa',
   plugins: [socialTags(), landmarkPages()],
+  // The worker loads a hill only where there is one, so it has to come in more than one file.
+  worker: { format: 'es' },
   build: { target: 'es2023', chunkSizeWarningLimit: 1200 },
   test: { include: ['tests/**/*.test.ts'] },
 });

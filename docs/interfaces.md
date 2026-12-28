@@ -73,7 +73,7 @@ The bytes, for anyone reading a file without the code: the file is gzipped. Insi
 - `height`: 65 × 65 samples, 4 m apart, row by row from the north-west. Edge samples are shared, so they must equal the neighbour's.
 - `surface`: 256 × 256 cells of 1 m, row by row from the north-west, holding an id from `surfaces.ts`.
 - Each surface has a `rise`, such as 0.12 m for a footpath. **The visible mesh must sit at height + rise**, because that is where the wheels go.
-- `brick` is only a look: a mesh with the material `brick` shows red clay paving. In the `surface` raster it is a `plaza` (5), so riding, walking and planting treat it the same.
+- `brick` and `greybrick` are only looks: a mesh with one of these materials shows red clay or grey herringbone paving. In the `surface` raster it is a `plaza` (5), so riding, walking and planting treat it the same.
 - Water is a surface. Set `height` there to the water level. Add `walls` for shorelines with railings.
 - Decks are cut at the tile edge, like the ground.
 - Surface 9, `none`, is a hole: no ground there, only decks. Use it over the open part of a ramp down to an underpass, and leave the same gap in the visible mesh.
@@ -82,6 +82,18 @@ The bytes, for anyone reading a file without the code: the file is gzipped. Insi
 A `ring` is solid all the way through. For a building with a courtyard, use `walls` along every edge instead.
 
 Units in `blockers`: `bottom` and `top` are heights above sea level, not above the ground.
+
+### Hills
+
+Tile files are made for flat land, also where there is a hill, so nobody who builds a layer has to think of slopes. `prepareTile` calls `raise` from `src/world/hills.ts` right after a tile is read, before anything else looks at it. Fort Canning (tiles 114 to 116 by 118 to 121) is the only hill so far, and tiles elsewhere come back untouched.
+
+- `raise` lifts every field of a tile: meshes, instances, decks, blockers, `ground.height` and the lists in `data` that it knows. **If you add a list with heights to `data`, add it to `ROWS` or `RUNS` there.** Tools that read tiles themselves have to call `raise` too, as the robot does.
+- `ground` and `markings` are cut so that they bend with the hill. In every other layer each corner is lifted by the ground below it, so a layer that lies flat over many metres needs corners in between.
+- Buildings named in `data/hills/` are lifted as one, by one height. Everything else on the hill stands on benches that the hill has for paths.
+- `ground.height` has 129 × 129 samples there, 2 m apart, with two flat triangles between them, split from north-east to south-west. `HEIGHT_SAMPLES` is right only elsewhere: use `sampleGround`, or take the root of the array's length.
+- Whatever lies wholly below 2.75 m, such as tunnels, stays where it is.
+- In code, never take 3 m for the height of the land. Ask `world.groundAt`.
+- Landmark files that must stay level on a slope use `rigid` in `tools/buildings/landmarks/fort-canning.ts`. It takes the hill's lift off beforehand, so **after a change to the hill, build the buildings and trees again**.
 
 ### Street lines
 

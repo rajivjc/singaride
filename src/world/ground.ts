@@ -4,7 +4,8 @@ import { HOLE, SURFACES } from './surfaces.ts';
 import type { Tile, TileDeck, TileGround } from './tilefile.ts';
 
 export const HEIGHT_SAMPLES = 65;
-const HEIGHT_STEP = TILE_SIZE / (HEIGHT_SAMPLES - 1);
+/** On a hill there are more of them, and the ground between them is two triangles, as it is drawn. See hills.ts. */
+const HILL_SAMPLES = 129;
 /** How far above the rider a surface can be and still be ridden onto. */
 const STEP_UP = 0.6;
 const DECK_CELL = 16;
@@ -97,26 +98,34 @@ export class GroundIndex {
   }
 }
 
-function sampleGround(ground: TileGround, lx: number, lz: number): GroundHit | null {
+export function sampleGround(ground: TileGround, lx: number, lz: number): GroundHit | null {
   const cell = Math.min(255, Math.floor(lz)) * TILE_SIZE + Math.min(255, Math.floor(lx));
   const id = ground.surface[cell]!;
   if (id === HOLE) return null;
   const surface = SURFACES[id] ?? SURFACES[0]!;
 
-  const gx = Math.min(HEIGHT_SAMPLES - 2, Math.floor(lx / HEIGHT_STEP));
-  const gz = Math.min(HEIGHT_SAMPLES - 2, Math.floor(lz / HEIGHT_STEP));
-  const fx = lx / HEIGHT_STEP - gx;
-  const fz = lz / HEIGHT_STEP - gz;
-  const i = gz * HEIGHT_SAMPLES + gx;
-  const nw = ground.height[i]!;
+  const hill = ground.height.length === HILL_SAMPLES ** 2;
+  const samples = hill ? HILL_SAMPLES : HEIGHT_SAMPLES;
+  const step = TILE_SIZE / (samples - 1);
+  const gx = Math.min(samples - 2, Math.floor(lx / step));
+  const gz = Math.min(samples - 2, Math.floor(lz / step));
+  const fx = lx / step - gx;
+  const fz = lz / step - gz;
+  const i = gz * samples + gx;
+  let nw = ground.height[i]!;
   const ne = ground.height[i + 1]!;
-  const sw = ground.height[i + HEIGHT_SAMPLES]!;
-  const se = ground.height[i + HEIGHT_SAMPLES + 1]!;
+  const sw = ground.height[i + samples]!;
+  let se = ground.height[i + samples + 1]!;
+  if (hill) {
+    // The corner across the diagonal has no say.
+    if (fx + fz <= 1) se = ne + sw - nw;
+    else nw = ne + sw - se;
+  }
 
   const north = nw + (ne - nw) * fx;
   const south = sw + (se - sw) * fx;
-  const dx = ((ne - nw) * (1 - fz) + (se - sw) * fz) / HEIGHT_STEP;
-  const dz = (south - north) / HEIGHT_STEP;
+  const dx = ((ne - nw) * (1 - fz) + (se - sw) * fz) / step;
+  const dz = (south - north) / step;
   const len = Math.hypot(dx, 1, dz);
   return {
     height: north + (south - north) * fz + surface.rise,

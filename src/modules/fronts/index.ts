@@ -1,8 +1,9 @@
 import { STREET } from '../buildings/street.ts';
 import {
-  Color, DynamicDrawUsage, InstancedBufferAttribute, InstancedMesh, Matrix4, MeshStandardMaterial, Quaternion, Vector3, DoubleSide,
+  Color, DynamicDrawUsage, Group, InstancedBufferAttribute, InstancedMesh, Matrix4, MeshStandardMaterial, Quaternion, Vector3, DoubleSide,
 } from 'three';
 import type { AppModule, QualityLevel } from '../../core/module.ts';
+import { castTogether } from '../../look/cast.ts';
 import { NO_FAR_SHADOW } from '../../world/build.ts';
 import { TILE_SIZE, tileId, tileOrigin } from '../../world/grid.ts';
 import { View } from '../../world/view.ts';
@@ -27,6 +28,11 @@ const SHARPEN = 0.8;
 
 /** Only what stands well clear of the wall is worth drawing again for its shadow. */
 const SHADOWS = new Set<PartName>(['ledge', 'leaf', 'course', 'hood', 'cooler', 'stair', 'bin']);
+/**
+ * Metres within which they cast shadows, in plain shape too. That is as far as the maps with small things in
+ * them reach, so a shadow is there long before the fine model comes.
+ */
+const SHADOWS_WITHIN = 90;
 
 /** How much nearer than the wall everything is drawn, in steps of a 24-bit depth buffer. The wall itself can come 6 nearer. */
 const NEARER = 12;
@@ -54,6 +60,8 @@ function weather(material: MeshStandardMaterial): void {
       .replace('#include <common>', `#include <common>
         attribute vec4 blend;
         attribute float since;
+        attribute vec3 rest;
+        attribute vec3 restNormal;
         uniform float clock;
         varying float vPlain;
         varying vec3 vSpot;
@@ -67,10 +75,14 @@ function weather(material: MeshStandardMaterial): void {
           varying vec3 vFromEye;
           varying vec3 vOutward;
         #endif`)
+      // A fine model starts in the shape of the plain one and grows into its own.
+      .replace('#include <beginnormal_vertex>', `
+        vPlain = 1.0 - smoothstep(0.0, ${SHARPEN.toFixed(2)}, clock - since);
+        vec3 objectNormal = mix(normal, restNormal, vPlain);`)
+      .replace('#include <begin_vertex>', 'vec3 transformed = mix(position, rest, vPlain);')
       .replace('#include <project_vertex>', `#include <project_vertex>
         vSpot = (modelMatrix * instanceMatrix * vec4(transformed, 1.0)).xyz;
         vBlend = blend;
-        vPlain = 1.0 - smoothstep(0.0, ${SHARPEN.toFixed(2)}, clock - since);
         vPaint = instanceColor;
         vFacing = normalMatrix * instanceMatrix[2].xyz;
         // Far away, 3 cm in front of the wall is too little to stay there.
@@ -82,7 +94,9 @@ function weather(material: MeshStandardMaterial): void {
           float glass = step(0.028, position.z) * step(position.z, 0.037);
           vRoom = vec3(step(0.5, room), fract(room * 17.0), glass);
         #elif defined( GLASS )
-          vPane = step(0.028, position.z) * step(position.z, 0.037);
+          vec2 depth = vec2(position.z, rest.z);
+          vec2 pane = step(0.028, depth) * step(depth, vec2(0.037));
+          vPane = mix(pane.x, pane.y, vPlain);
           vFromEye = vSpot - cameraPosition;
           vOutward = mat3(modelMatrix) * instanceMatrix[2].xyz;
         #endif`);
@@ -114,8 +128,9 @@ function weather(material: MeshStandardMaterial): void {
       .replace('#include <color_fragment>', `#include <color_fragment>
         // How many metres of wall this pixel covers. Detail finer than that gives way to its average.
         float cover = max(length(dFdx(vSpot)), length(dFdy(vSpot)));
-        float blur = vBlend.w > 0.0 ? max(vPlain, smoothstep(0.4, 1.2, cover / vBlend.w)) : 0.0;
-        diffuseColor.rgb = mix(diffuseColor.rgb, vPaint * vBlend.rgb, blur);
+        float small = vBlend.w > 0.0 ? smoothstep(0.4, 1.2, cover / vBlend.w) : 0.0;
+        float blur = vBlend.w > 0.0 ? max(vPlain, small) : 0.0;
+        diffuseColor.rgb = mix(diffuseColor.rgb, vPaint * vBlend.rgb, vBlend.w == 0.0 ? vPlain : blur);
         // Slats: the share of this pixel that falls in the dark gaps, which are the last fifth of every step.
         float slat = step(vBlend.w, -0.5);
         float gap = 0.0;
@@ -134,13 +149,13 @@ function weather(material: MeshStandardMaterial): void {
         diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(0.62, 0.6, 0.54), wet);`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
         #if defined( GLASS ) && ! defined( FOG_EXP2 )
-          float mirror = vPane * (1.0 - blur);
+          float mirror = vPane * (1.0 - small);
           roughnessFactor = mix(roughnessFactor, 0.07, mirror);
         #endif`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
         normal = normalize(mix(normal, faceforward(normalize(vFacing), -vViewPosition, normalize(vFacing)), blur));
         // Each slat leans back at the top, and the gap under it leans the other way.
-        normal = normalize(normal + slat * mix(0.42, -0.5, gap) * viewMatrix[1].xyz);`)
+        normal = normalize(normal + slat * (1.0 - vPlain) * mix(0.42, -0.5, gap) * viewMatrix[1].xyz);`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
         #if defined( GLASS ) && defined( FOG_EXP2 )
           // A lamp somewhere inside, behind curtains that let through more in some places than in others.
@@ -219,6 +234,12 @@ export default {
     const last = new Vector3(Infinity, 0, 0);
     const sight = new View();
     let stale = false;
+    // Shops go from plain to fine models while a shadow map is being drawn.
+    const group = new Group();
+    group.name = 'fronts';
+    group.matrixAutoUpdate = false;
+    castTogether(group);
+    app.scene.add(group);
     /**
      * A fine model of a new kind stays out of the picture until its shaders are ready: see core/arrivals.ts.
      * Until then the plain ones stand in for it. Counts the frames since it came.
@@ -241,7 +262,7 @@ export default {
       for (const name of names) {
         const geometry = parts[name][level];
         if (!geometry) continue;
-        const casts = level === 'near' && SHADOWS.has(name);
+        const casts = SHADOWS.has(name);
         const inSight = cells.flatMap((c) => c.parts.get(name) ?? []);
         const lists = casts ? [...inSight, ...unseen.flatMap((c) => c.parts.get(name) ?? [])] : inSight;
         const from = (casts ? [...cells, ...unseen] : cells).filter((c) => c.parts.has(name));
@@ -253,7 +274,7 @@ export default {
         if (!mesh && !count) continue;
         if (!mesh || mesh.instanceMatrix.count < count) {
           if (mesh) {
-            app.scene.remove(mesh);
+            group.remove(mesh);
             mesh.dispose();
             geometry.dispose();
           }
@@ -271,7 +292,7 @@ export default {
           mesh.receiveShadow = true;
           if (level === 'near' && !meshes.has(key)) waiting = 1;
           meshes.set(key, mesh);
-          app.scene.add(mesh);
+          group.add(mesh);
         }
         const since = level === 'near' ? (geometry.getAttribute('since') as InstancedBufferAttribute) : null;
         let at = 0;
@@ -308,7 +329,7 @@ export default {
       const [fine, plain] = app.quality.pick(REACH);
       const near: Cell[] = [];
       const far: Cell[] = [];
-      const unseen: Cell[] = [];
+      const unseen: Record<'near' | 'far', Cell[]> = { near: [], far: [] };
       let made = false;
       stale = false;
       for (const tile of tiles.values()) {
@@ -329,13 +350,14 @@ export default {
           const seen = sight.has(cell.x, cell.z);
           if (d >= fine) cell.fineSince = null;
           else cell.fineSince ??= clock.value;
-          if (d < fine) (seen ? near : unseen).push(cell);
+          if (d < fine) (seen ? near : unseen.near).push(cell);
           else if (d < plain && seen) far.push(cell);
+          else if (d < Math.min(plain, SHADOWS_WITHIN)) unseen.far.push(cell);
         }
       }
       last.set(x, 0, z);
-      fill('near', near, unseen);
-      fill('far', waiting ? [...near, ...far] : far, []);
+      fill('near', near, unseen.near);
+      fill('far', waiting ? [...near, ...far] : far, unseen.far);
     };
   },
   update(dt) {
