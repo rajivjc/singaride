@@ -2,11 +2,12 @@ import type { AppContext } from '../../core/module.ts';
 import type { Vector3 } from 'three';
 import { keyOf } from '../../core/keys.ts';
 import { element, icon } from '../screens/element.ts';
-import { extras } from '../screens/extras.ts';
+import { BY_BIKE, extras } from '../screens/extras.ts';
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
 import type { TiledWorld } from '../../world/world.ts';
 import { quietMusic } from '../music/index.ts';
 import { AimView } from './aim.ts';
+import { arrivalHeight, findArrival, type Arrival } from './arrival.ts';
 import { SwingCamera } from './camera.ts';
 import { City } from './city.ts';
 import { GOALS, Goals } from './goals.ts';
@@ -36,8 +37,8 @@ const TIP_TIME = 6;
 const TRICK = 0.72;
 const TRICK_WAITS = 0.6;
 const BEST = 'swing-best';
-/** Metres above a place picked on the map. */
-const ARRIVE = 45;
+/** What the big map says instead of riding. */
+const BY_STRING = { go: 'Swing from here', hint: 'to swing from there', pin: 'The otter comes in above the pin' };
 /** Metres. The otter is about as far from the camera, so no leaf ever hides it. */
 const LEAFLESS = 5.5;
 /** Walls this near have to be there before anyone lets go of the ground. */
@@ -122,6 +123,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   /** From the start screen: goes where it begins, once that can work. */
   let travels = false;
   let card: Welcome | null = null;
+  /** Up in the air over a new place, until there is something to see. */
+  let arriving: Arrival | null = null;
   /** The first minute is over. After a while on the bike nobody has to do it again. */
   let taught = paused;
 
@@ -227,11 +230,14 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     leaves.clear(LEAFLESS);
     document.body.classList.add('swing-on');
     quietMusic(true);
+    extras.words = BY_STRING;
     onStart();
   };
   const stop = (): void => {
     if (!active) return;
     active = false;
+    arriving = null;
+    extras.words = BY_BIKE;
     otter.group.visible = rope.group.visible = wake.group.visible = aim.group.visible = false;
     goals.show(false);
     missions.stop();
@@ -303,14 +309,18 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     aim.update(dt, physics.rope ? null : target, otter.grip, app.camera.position);
   };
 
+  const comeIn = ({ x, y, z, heading }: Arrival): void => {
+    physics.drop(x, y, z, heading);
+    view.snap(physics);
+    otter.reset();
+  };
   app.events.on('spawn', ({ x, y, z, heading }) => {
     if (!active) return;
     // From the map one arrives from above, with the place in view and room to swing, not down in a narrow lane.
     missions.stop();
     score.end();
-    physics.drop(x, y + ARRIVE, z, heading);
-    view.snap(physics);
-    otter.reset();
+    arriving = { x, y: y + arrivalHeight(x, z), z, heading };
+    comeIn(arriving);
   });
   const handle: SwingHandle = {
     physics, view, otter, pilot: null, Pilot, place, start, stop,
@@ -375,9 +385,15 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     if (!active) wait(dt);
     // The first picture is already the otter's own.
     if (!active) return;
+    if (arriving && !covered()) {
+      // Only now the walls around are known.
+      comeIn(findArrival(solid, floorAt, arriving));
+      arriving = null;
+    }
     if (!app.still) {
       const input = handle.pilot?.steer(physics) ?? read();
-      if (dt > 0) physics.update(dt, input);
+      if (arriving) city.prepare(physics.position.x, physics.position.z);
+      else if (dt > 0) physics.update(dt, input);
       lesson.update(dt, physics, controls);
       controls.show(physics.mode, physics.gliding);
       wanted -= dt;

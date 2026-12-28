@@ -6,6 +6,7 @@ import { SURFACES } from '../src/world/surfaces.ts';
 import { readFileSync } from 'node:fs';
 import { NoToneMapping } from 'three';
 import { createEmitter } from '../src/core/events.ts';
+import { arrivalHeight, findArrival } from '../src/modules/swing/arrival.ts';
 import { City } from '../src/modules/swing/city.ts';
 import { clearLeaves, createPlantMaterial } from '../src/modules/trees/material.ts';
 import { Perches } from '../src/modules/swing/perches.ts';
@@ -15,6 +16,7 @@ import type { Perch } from '../src/modules/swing/perches.ts';
 import { Lesson } from '../src/modules/swing/lesson.ts';
 import { Missions } from '../src/modules/swing/missions.ts';
 import { Score } from '../src/modules/swing/score.ts';
+import { PLACES } from '../src/modules/screens/places.ts';
 import { Pilot } from '../src/modules/swing/pilot.ts';
 import { Solid, type Hit } from '../src/modules/swing/solid.ts';
 
@@ -257,6 +259,24 @@ describe('swinging', () => {
     view.update(1 / 60, physics, 3);
     expect(view.cramped).toBe(false);
     expect(camera.position.distanceTo(physics.position)).toBeGreaterThan(3);
+  });
+
+  it('comes in where there is something to see, and stays put where that is so already', () => {
+    const at = { x: o.x + 125, y: 48, z: o.z + 120, heading: 0 };
+    const open = city([[10, 20, 10, 20, 30]]);
+    expect(findArrival(open, () => 3, at)).toEqual(at);
+    // A tower right ahead.
+    const blocked = city([[100, 150, 70, 100, 90]]);
+    const found = findArrival(blocked, () => 3, at);
+    expect(found).not.toEqual(at);
+    const hit = {} as Hit;
+    expect(blocked.ray(found.x, found.y, found.z, Math.sin(found.heading), 0, -Math.cos(found.heading), 60, hit)).toBe(false);
+  });
+
+  it('comes in under the glass of Jewel, not through it', () => {
+    const jewel = PLACES.find(({ name }) => name === 'Jewel')!;
+    expect(arrivalHeight(jewel.x, jewel.z)).toBeLessThan(25);
+    expect(arrivalHeight(o.x, o.z)).toBe(45);
   });
 
   it('moves evenly at any frame rate', () => {

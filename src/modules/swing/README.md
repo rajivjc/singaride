@@ -35,7 +35,7 @@ Whoever only rides the bike pays for a button:
 - Short taps are enough. A swing that has begun goes on past its lowest point, and a tap that comes a little too early still counts (`PATIENT`).
 - The stick pulled back turns the otter right round in the air.
 - A string that has the otter hanging still, for example over a roof, is let go by itself (`SLACK`).
-- A place picked on the map is reached from above, on the spread towel (`drop`), with the place in view and room to swing.
+- A place picked on the map is reached from above, on the spread towel (`drop`), with the place in view and room to swing. The otter waits up there until the cover has gone. Then `arrival.ts` looks for a clear way: at that spot, or else a little higher, further back or turned. Under Jewel's glass it begins much lower.
 - With something right behind it the camera looks from higher up, or goes round to the side while the otter stands. With no room at all the otter isn't drawn. Awnings aren't solid, so one can still be in the way.
 - Leaves close to the camera are not drawn while the otter is out (`clearLeaves` in `trees/material.ts`).
 - The string ties itself to a real wall ahead, on the side one steers to. A ring and dots show where (`aim.ts`). Where walls are missing it takes a tree, a Supertree or the rim of the Flyer (`perches.ts`).

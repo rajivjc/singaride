@@ -45,10 +45,9 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
 
   // Over the map: what to do, and once something is chosen, the button that goes there.
   const press = touch ? 'Tap' : 'Click';
-  const hint = `${press} anywhere on the map to ride from there`;
   const title = element('b', '');
   const about = element('span', 'screens-about');
-  const ride = element('button', 'screens-go', { type: 'button', textContent: 'Ride from here', onclick: () => {
+  const ride = element('button', 'screens-go', { type: 'button', onclick: () => {
     if (!chosen) return;
     dialog.close();
     go(chosen);
@@ -86,6 +85,7 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
     chosen = place;
     light(place);
     title.textContent = place.name;
+    ride.textContent = extras.words.go;
     about.textContent = detail;
     choice.classList.remove('screens-hint');
     // Made again each time, so that it is seen to drop.
@@ -134,7 +134,7 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
     const beside = street && street.away < BESIDE ? street : null;
     choose(
       { name: known?.nameOf(x, z) ?? 'This spot', about: '', x, z, y: beside && beside.away < 3 ? beside.y : undefined, heading: beside ? facing(beside.heading, x, z) : app.rider.heading, spare: spareFor(x, z) },
-      'Your ride starts at the pin',
+      extras.words.pin,
     );
   };
 
@@ -298,7 +298,7 @@ export function createAtlas(app: AppContext, index: MapIndex, touch: boolean, go
       void ready();
       leaveSearch();
       showMarks();
-      say(hint);
+      say(`${press} anywhere on the map ${extras.words.hint}`);
       const { position: { x, z }, heading } = app.rider;
       view.pin(you, x, z);
       arrow.style.rotate = `${heading}rad`;
