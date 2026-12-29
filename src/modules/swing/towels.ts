@@ -12,7 +12,7 @@ export interface TowelLook {
 
 export const STARS: Record<Medal, number> = { gold: 3, silver: 2, bronze: 1 };
 
-function cloth(c: Pen, colour: string): void {
+export function cloth(c: Pen, colour: string): void {
   c.fillStyle = colour;
   c.fillRect(0, 0, 256, 512);
   // Terry cloth.

@@ -6,9 +6,10 @@ import { element, icon } from '../screens/element.ts';
 import { remark } from './boss.ts';
 import type { Missions, Records, Result } from './missions.ts';
 import { starsIn } from './records.ts';
-import { challenge, clock, medalFor, MEDALS, RUNS, task, worded, better, type Medal, type Run, type RunKind } from './runs.ts';
+import { challenge, clock, medalFor, MEDALS, RUNS, task, worded, better, type Dare, type Medal, type Run, type RunKind } from './runs.ts';
 import { COMBOS } from './score.ts';
 import { STARS, TOWELS, type TowelLook } from './towels.ts';
+import type { Trail } from './trail.ts';
 
 const touch = matchMedia('(pointer: coarse)').matches;
 const NS = 'http://www.w3.org/2000/svg';
@@ -71,9 +72,6 @@ export interface BoardOn {
   worn: () => string;
 }
 
-/** What a friend's link asks to beat. */
-export interface Dare { run: Run; beat: number | null }
-
 /** All there is to see of the missions: the list, how one is going, and how it went. */
 export class Board {
   /** Opens the list. */
@@ -89,6 +87,8 @@ export class Board {
   /** All of it, at the top. */
   readonly bar: HTMLElement;
   dare: Dare | null = null;
+  /** The way of the round that has just ended. */
+  trail: Trail = [];
   private readonly records: Records;
   private readonly on: BoardOn;
   private readonly list: ReturnType<typeof createDialog>;
@@ -103,12 +103,14 @@ export class Board {
   private readonly found = element('p', 'swing-found');
   private readonly me = element('i', 'swing-me');
   private readonly rival = element('i', 'swing-rival', {}, kindIcon('bus'));
+  /** The friend's otter, or the best round's. */
+  private readonly other = element('i', 'swing-other', { hidden: true });
   private readonly filled = element('i', 'swing-filled');
 
   constructor(app: AppContext, records: Records, on: BoardOn) {
     this.records = records;
     this.on = on;
-    this.track.append(this.filled, this.rival, this.me);
+    this.track.append(this.filled, this.other, this.rival, this.me);
     const giveUp = element('button', 'swing-giveup', { type: 'button', title: 'Give up this mission', onclick: () => on.giveUp() }, icon('close'));
     giveUp.setAttribute('aria-label', 'Give up this mission');
     this.status = element('div', 'swing-run', { hidden: true }, element('p', '', {}, this.coin, this.time, this.aim), giveUp);
@@ -185,8 +187,8 @@ export class Board {
     this.found.hidden = found === '';
   }
 
-  /** Each frame. `near` goes from 0 at the start to 1 where it ends. */
-  update(missions: Readonly<Missions>, near: number, large: boolean): void {
+  /** Each frame. `near` goes from 0 at the start to 1 where it ends, and so does `other`, that otter's. */
+  update(missions: Readonly<Missions>, near: number, large: boolean, other: number | null = null): void {
     const { run } = missions;
     this.button.hidden = !large;
     this.status.hidden = this.track.hidden = run === null;
@@ -223,6 +225,8 @@ export class Board {
     }
     this.status.classList.toggle('swing-low', low);
     const { bus } = missions;
+    this.other.hidden = other === null || this.me.hidden;
+    if (other !== null) this.other.style.left = `${100 * other}%`;
     this.me.hidden = run.kind === 'show' || run.kind === 'spill';
     this.rival.hidden = !bus;
     this.me.style.left = `${near * 100}%`;
@@ -333,7 +337,7 @@ export class Board {
   private share({ run }: Result, value: number, picture: HTMLCanvasElement | null): HTMLElement {
     const note = element('p', 'ride-note');
     note.setAttribute('role', 'status');
-    const url = challenge(run, value, `${location.origin}${location.pathname}`);
+    const url = challenge(run, value, `${location.origin}${location.pathname}`, this.trail);
     const text = `${run.title}: ${worded(run, value)} as an otter swinging through Singapore. Can you beat that?`;
     const dare = element('button', 'swing-dare', { type: 'button', textContent: 'Challenge a friend' });
     const copy = (): void => {
@@ -367,6 +371,7 @@ export class Board {
         giver.button.hidden = true;
       });
     }
+    if (url.includes('&way=')) note.textContent = 'Your otter flies along in the link, so they race you.';
     box.append(note);
     return box;
   }

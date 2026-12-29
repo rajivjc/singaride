@@ -273,6 +273,25 @@
   grid-row: 1 / span 2;
 }
 
+/* Right above the friend's otter, in the colour of its cape. */
+.swing-ghost {
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  padding: 0.12rem 0.45rem 0.02rem;
+  border-radius: 0.7rem;
+  background: #7f2ff0;
+  color: #fff;
+  font: 700 0.72rem/1.25 var(--screens-font);
+  white-space: nowrap;
+  pointer-events: none !important;
+}
+
+.swing-ghost[hidden] {
+  display: none;
+}
+
 /* In the city, above the place to go. */
 .swing-pin {
   position: fixed;
@@ -541,6 +560,7 @@
 }
 
 .swing-me,
+.swing-other,
 .swing-rival {
   display: grid;
   place-items: center;
@@ -549,6 +569,11 @@
   margin: -0.24rem 0 0 -0.35rem;
   border-radius: 50%;
   background: #ff5d8c;
+}
+
+.swing-other {
+  background: #7f2ff0;
+  box-shadow: 0 0 0 1.5px #fff;
 }
 
 .swing-rival {

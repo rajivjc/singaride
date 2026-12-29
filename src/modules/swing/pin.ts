@@ -7,6 +7,8 @@ const CLEAR = { top: 118, side: 52, bottom: 0.4 };
 const FLAT = { height: 480, top: 84, bottom: 0.45 };
 /** Pixels that the large button for the missions takes below the card. */
 const BUTTON = 48;
+/** Half its height with its tip and a little air, in pixels. */
+const HALF = 24;
 /** From this far round, in radians, the other side is just as near. Then it stays on its side. */
 const BEHIND = 2.6;
 
@@ -22,6 +24,8 @@ export class Pin {
   private readonly tip = element('i', '');
   private readonly on = new Vector3();
   private side = 1;
+  /** How far it has moved out of the friend's way: 0 not at all, 1 all the way. */
+  private moved = 0;
 
   constructor() {
     this.element = element('p', 'swing-pin', { hidden: true }, this.tip, this.far);
@@ -32,8 +36,8 @@ export class Pin {
     this.element.hidden = true;
   }
 
-  /** `turn` is how far round from the way ahead it is, clockwise. `large` is whether the button for the missions is there. */
-  update(camera: PerspectiveCamera, place: Readonly<Vector3>, away: number, turn: number, large: boolean): void {
+  /** `turn` is how far round from the way ahead it is, clockwise. `large` is whether the button for the missions is there, `other` the friend's otter on the screen. */
+  update(camera: PerspectiveCamera, place: Readonly<Vector3>, away: number, turn: number, large: boolean, other: { x: number; top: number; bottom: number } | null): void {
     const [w, h] = [innerWidth, innerHeight];
     const flat = h < FLAT.height;
     const [top, bottom] = [(flat ? FLAT.top : CLEAR.top) + (large ? BUTTON : 0), h * (1 - (flat ? FLAT.bottom : CLEAR.bottom))];
@@ -56,6 +60,13 @@ export class Pin {
       if (y < top - 40) points = 0;
       y = top;
     } else y = Math.min(y, bottom);
+    // The friend is often on the way to the same place. Both have to be seen, so it goes above them, or else below.
+    let clear = y;
+    if (other && points !== 0 && Math.abs(other.x - x) < 80 && y > other.top - HALF && y < other.bottom + HALF) {
+      clear = other.top - HALF >= top ? other.top - HALF : other.bottom + HALF;
+    }
+    this.moved = clear === y ? 0 : this.moved + (1 - this.moved) * 0.3;
+    y += (clear - y) * this.moved;
     const words = metres(away);
     if (words !== this.far.textContent) this.far.textContent = words;
     this.element.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, -50%)`;

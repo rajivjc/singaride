@@ -1,6 +1,7 @@
 import type { Records } from './missions.ts';
 import { medalFor, RUNS } from './runs.ts';
 import { STARS } from './towels.ts';
+import { packTrail, readTrail, type Trail } from './trail.ts';
 
 /** Reads and keeps small things in this browser. Both fail where it is set to block that. */
 export const kept = {
@@ -36,6 +37,10 @@ export function readRecords(): Records {
   return records;
 }
 export const keepRecords = (records: Records): void => kept.set(KEY, JSON.stringify(records));
+
+/** The way of the best round, to fly against. */
+export const readWay = (id: string): Trail | null => readTrail(kept.get(`swing-way-${id}`));
+export const keepWay = (id: string, trail: Trail): void => kept.set(`swing-way-${id}`, packTrail(trail));
 
 /** All stars so far. */
 export function starsIn(records: Records): number {

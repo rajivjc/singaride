@@ -1,4 +1,4 @@
-import { PerspectiveCamera } from 'three';
+import { PerspectiveCamera, Vector3 } from 'three';
 import { describe, expect, it, vi } from 'vitest';
 import type { Tile } from '../src/world/tilefile.ts';
 import { tileOrigin, worldToTile } from '../src/world/grid.ts';
@@ -22,6 +22,7 @@ import { TOWELS } from '../src/modules/swing/towels.ts';
 import { Score } from '../src/modules/swing/score.ts';
 import { PLACES } from '../src/modules/screens/places.ts';
 import { Pilot } from '../src/modules/swing/pilot.ts';
+import { packTrail, readTrail, Recorder, type Step } from '../src/modules/swing/trail.ts';
 import { Solid, type Hit } from '../src/modules/swing/solid.ts';
 
 const [tx, ty] = [120, 115];
@@ -446,8 +447,8 @@ describe('swinging', () => {
     expect(starsIn(records)).toBe(3);
     const link = new URL(challenge(run, 41.26));
     expect(link.searchParams.has('swing')).toBe(true);
-    expect(challengeIn(link.searchParams)).toEqual({ run, beat: 41.3 });
-    expect(challengeIn(new URLSearchParams('run=merlion&beat=lots'))).toEqual({ run, beat: null });
+    expect(challengeIn(link.searchParams)).toEqual({ run, beat: 41.3, trail: null });
+    expect(challengeIn(new URLSearchParams('run=merlion&beat=lots'))).toEqual({ run, beat: null, trail: null });
     expect(challengeIn(new URLSearchParams('run=nothing'))).toBe(null);
   });
 
@@ -561,5 +562,36 @@ describe('knowing where to go', () => {
         expect(words.length).toBeLessThanOrEqual(48);
       }
     }
+  });
+});
+
+describe("the friend's otter", () => {
+  const { from } = RUNS[0]!;
+  const flown: Step[] = Array.from({ length: 50 }, (_, i) => ({ x: Math.round(from.x + i * 21), y: 40 + ((i * 7) % 30), z: Math.round(from.z - i * 17), doing: (['rope', 'air', 'glide', 'wall', 'ground', 'swim'] as const)[i % 6]! }));
+
+  it('takes the same way that was flown, out of a link that is not too long', () => {
+    expect(readTrail(packTrail(flown))).toEqual(flown);
+    const link = new URL(challenge(RUNS[0]!, 49.2, undefined, flown));
+    expect(link.href.length).toBeLessThan(600);
+    expect(challengeIn(link.searchParams)?.trail).toEqual(flown);
+  });
+
+  it('stays out of a link that would be cut, and of a mission that starts somewhere else', () => {
+    const long = Array.from({ length: 12 }, () => flown).flat();
+    expect(challenge(RUNS[0]!, 400, undefined, long)).not.toContain('way=');
+    const link = new URL(challenge(RUNS[1]!, 90, undefined, flown));
+    expect(challengeIn(link.searchParams)).toMatchObject({ beat: 90, trail: null });
+  });
+
+  it('is nobody when a link holds nonsense', () => {
+    for (const text of [null, '', '1', '1A', '2AAAA', '1!!!!', '1zzzzzzzzzzzzzzzz', `1${'A'.repeat(9000)}`, packTrail([flown[0]!, { ...flown[1]!, x: 1e5 }])]) expect(readTrail(text)).toBe(null);
+  });
+
+  it('is written down once a second', () => {
+    const recorder = new Recorder();
+    const at = { position: new Vector3(1, 2, 3), mode: 'air', gliding: true } as const;
+    for (let t = 0; t < 3.05; t += 1 / 30) recorder.update(t, at);
+    expect(recorder.trail).toHaveLength(4);
+    expect(recorder.trail[0]).toEqual({ x: 1, y: 2, z: 3, doing: 'glide' });
   });
 });

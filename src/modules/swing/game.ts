@@ -14,9 +14,10 @@ import { Board, kindIcon } from './board.ts';
 import { sendOff } from './boss.ts';
 import { Buses } from './buses.ts';
 import { GOALS, Goals } from './goals.ts';
+import { Ghost } from './ghost.ts';
 import { Missions, type Result } from './missions.ts';
-import { keepRecords, kept, readRecords, starsIn } from './records.ts';
-import { challengeIn, SHENTON, task, worded, type Run } from './runs.ts';
+import { keepRecords, keepWay, kept, readRecords, readWay, starsIn } from './records.ts';
+import { better, challengeIn, SHENTON, task, worded, type Run } from './runs.ts';
 import { LASTS, MOST, Score, type Trick } from './score.ts';
 import { TOWELS, type TowelLook } from './towels.ts';
 import { Hud } from './hud.ts';
@@ -31,6 +32,7 @@ import { RopeView } from './rope.ts';
 import { Solid } from './solid.ts';
 import { SwingSound } from './sound.ts';
 import { Otter } from './otter.ts';
+import { Recorder } from './trail.ts';
 import { Wake } from './wake.ts';
 import { Welcome } from './welcome.ts';
 
@@ -157,6 +159,25 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   let whole = 1;
   let stars = starsIn(records);
   const buses = new Buses();
+  const recorder = new Recorder();
+  /** Made for the first one, as most rounds have none. */
+  let ghost: Ghost | null = null;
+  /** The friend from the link, until beaten, and then the best round so far. Gives what is said about it. */
+  const callGhost = (run: Run): string | null => {
+    ghost?.stop();
+    if (run.kind === 'show') return null;
+    const best = records[run.id];
+    const friend = dare?.run === run && dare.trail && (best === undefined || dare.beat === null || !better(run, best, dare.beat));
+    const trail = friend ? dare.trail : best === undefined ? null : readWay(run.id);
+    if (!trail) return null;
+    if (!ghost) {
+      ghost = new Ghost();
+      app.scene.add(ghost.group);
+      app.hud.prepend(ghost.name);
+    }
+    ghost.start(trail, friend ? 'Your friend' : 'Your best');
+    return friend ? 'The purple cape is your friend. Go, chase!' : 'The purple cape is your best round. Beat it!';
+  };
   const missions = new Missions(records, {
     say,
     send: (to) => {
@@ -170,7 +191,11 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     },
     over: (result) => {
       ended = { result, stars, wait: SAVOUR };
-      if (result.best) keepRecords(records);
+      missionBoard.trail = recorder.trail;
+      if (result.best) {
+        keepRecords(records);
+        keepWay(result.run.id, recorder.trail);
+      }
       stars = starsIn(records);
       if (result.medal) sound.fanfare();
       goals.show(true);
@@ -319,6 +344,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     goals.show(false);
     marks.goal = null;
     pin.hide();
+    ghost?.stop();
     missions.stop();
     buses.rest();
     score.end();
@@ -491,9 +517,11 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         score.points = 0;
         missions.begin(pending);
         goals.show(pending.kind !== 'show');
+        recorder.clear();
+        const rival = callGhost(pending);
         const beat = dare?.run === pending && dare.beat !== null ? ` Your friend did ${worded(pending, dare.beat)}.` : '';
         const how = touch ? 'Hold the big button to swing, and steer with your left thumb.' : 'Hold Space to swing, and steer with A and D.';
-        say(hurried ? how : `${sendOff(pending.id)}${beat}`, hurried ? 2 * TIP_TIME : TIP_TIME);
+        say(hurried ? how : `${rival ?? sendOff(pending.id)}${beat}`, hurried ? 2 * TIP_TIME : TIP_TIME);
         hurried = false;
         pending = null;
       }
@@ -506,6 +534,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         buses.update(dt, missions.bus, physics.position);
         physics.moveDecks(buses.decks);
         if (!missions.waits) physics.update(dt, input);
+        if (missions.run && !missions.waits) recorder.update(missions.time, physics);
         if (!physics.carrier && buses.buzz(physics.position, physics.speed)) score.buzz();
       }
       lesson.update(dt, physics, controls);
@@ -527,7 +556,10 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       const flies = mode !== 'ground' && mode !== 'swim';
       const large = hud.update(dt, { flies, still: !flies && physics.speed < 0.5 && !physics.carrier, fresh: stars === 0, runs: missions.run !== null, learns: lesson.active });
       const { target: end } = missions;
-      missionBoard.update(missions, end ? Math.min(1, Math.max(0, 1 - Math.hypot(end.x - physics.position.x, end.z - physics.position.z) / whole)) : 0, large && arriving === null && ended === null);
+      const near = ({ x, z }: { x: number; z: number }): number => (end ? Math.min(1, Math.max(0, 1 - Math.hypot(end.x - x, end.z - z) / whole)) : 0);
+      // On a way with several places it may be bound for another one.
+      const other = ghost?.flies && missions.run?.through.length === 1 ? near(ghost.position) : null;
+      missionBoard.update(missions, near(physics.position), large && arriving === null && ended === null, other);
       bar.hidden = !goals.shown && missions.run === null;
       if (ended && dt > 0 && (ended.wait -= dt) <= 0) {
         const { result, stars: before } = ended;
@@ -542,13 +574,17 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       otter.group.visible = !view.cramped;
       follow(dt);
       if (dt > 0) showAim(dt, input);
+      if (ghost?.flies) {
+        if (missions.run && !arriving) ghost.update(dt, missions.time, physics.position, app.camera);
+        else ghost.stop();
+      }
       wake.update(dt, physics.position, physics.mode === 'swim');
       goals.update(dt, physics.position, view.yaw);
       const to = goals.shown ? goals.current : undefined;
       marks.goal = to ?? null;
       const { run } = missions;
       missionBoard.point(to ? goals.turn : null, run ? task(run, missions.target) : to ? `Fetch the kopi at ${to.name}` : '', run ? '' : `${goals.found} of ${GOALS.length} found`);
-      if (to && !arriving) pin.update(app.camera, goals.top, goals.away, goals.turn, !missionBoard.button.hidden);
+      if (to && !arriving) pin.update(app.camera, goals.top, goals.away, goals.turn, !missionBoard.button.hidden, ghost?.screen ?? null);
       else pin.hide();
       rope.update(dt, otter.grip, physics.rope?.anchor ?? null, physics.rope?.age ?? 1, app.camera.position);
       sound.update(physics.mode === 'ground' ? 0 : physics.speed, dt, physics.mode !== 'ground' && physics.mode !== 'swim' || physics.speed > 6);

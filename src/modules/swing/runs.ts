@@ -1,6 +1,7 @@
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
 import { PLACES } from '../screens/places.ts';
 import type { Goal } from './goals.ts';
+import { packTrail, readTrail, type Trail } from './trail.ts';
 
 /** `clock` is there in time, `bus` is there before the bus, `spill` brings a drink, `show` is points for tricks. */
 export type RunKind = 'clock' | 'bus' | 'spill' | 'show';
@@ -78,12 +79,23 @@ export function worded(run: Run, value: number): string {
   return `${Math.floor(tenths / 600)}:${String(Math.floor((tenths % 600) / 10)).padStart(2, '0')}.${tenths % 10}`;
 }
 
+/** What a friend's link asks to beat, and the way that friend took. */
+export interface Dare { run: Run; beat: number | null; trail: Trail | null }
+/** Metres from the start of a mission to where someone's way through it may begin. */
+const BEGINS = 150;
+/** Letters. A way that takes more stays out of the link, which some apps would cut. */
+const MOST = 1800;
+
 /** From an address such as ?swing&run=orchard&beat=83.4, sent by a friend. */
-export function challengeIn(params: URLSearchParams): { run: Run; beat: number | null } | null {
+export function challengeIn(params: URLSearchParams): Dare | null {
   const run = runCalled(params.get('run'));
   if (!run) return null;
   const beat = Number(params.get('beat') || NaN);
-  return { run, beat: Number.isFinite(beat) && beat > 0 && beat < 1e7 ? beat : null };
+  const trail = readTrail(params.get('way'));
+  const fits = trail && Math.hypot(trail[0]!.x - run.from.x, trail[0]!.z - run.from.z) < BEGINS;
+  return { run, beat: Number.isFinite(beat) && beat > 0 && beat < 1e7 ? beat : null, trail: fits ? trail : null };
 }
-export const challenge = (run: Run, value: number, site = 'https://singaride.com/'): string =>
-  `${site}?swing&run=${run.id}&beat=${run.kind === 'show' ? Math.round(value) : run.kind === 'spill' ? value.toFixed(2) : value.toFixed(1)}`;
+export function challenge(run: Run, value: number, site = 'https://singaride.com/', trail: Trail = []): string {
+  const way = trail.length > 1 ? packTrail(trail) : '';
+  return `${site}?swing&run=${run.id}&beat=${run.kind === 'show' ? Math.round(value) : run.kind === 'spill' ? value.toFixed(2) : value.toFixed(1)}${way && way.length <= MOST ? `&way=${way}` : ''}`;
+}
