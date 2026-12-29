@@ -354,7 +354,7 @@ export const STORIES: readonly Story[] = [
     hint: 'Beside an iron market with a clock tower.',
   },
   {
-    id: 'no-nails', district: 'downtown', lat: 1.28098, lon: 103.84766, turn: 29,
+    id: 'no-nails', district: 'downtown', lat: 1.28098, lon: 103.84772, turn: 29,
     title: 'Not one nail',
     text: 'This temple began as a prayer house on the shore, where people gave thanks for a safe voyage from China. It was built without a single nail.',
     hint: 'On Telok Ayer Street, at a temple with dragons on its roof.',

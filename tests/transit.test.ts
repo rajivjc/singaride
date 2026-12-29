@@ -110,7 +110,7 @@ describe('station entrances', () => {
     }
     expect(entrances.length).toBeGreaterThan(50);
     expect(failed).toEqual([]);
-  });
+  }, 30_000); // a ride down every entrance on the map
 
   it('have a plain name and a line code for their sign', () => {
     for (const e of entrances) {

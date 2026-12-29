@@ -1,4 +1,5 @@
-import { Group, type Object3D } from 'three';
+import { Group, Mesh, type Object3D } from 'three';
+import { loading } from '../../core/loading.ts';
 
 /** One thing drawn at different levels of detail. `upTo` is in metres from its edge. */
 export interface Place {
@@ -29,6 +30,8 @@ export class Detail {
   readonly mirrored = new Group();
   readonly plain = new Group();
   private slots: Slot[] = [];
+  /** Whoever waits for the view waits until everything here is made and can be drawn. */
+  private release: (() => void) | null = null;
 
   constructor() {
     this.mirrored.name = 'buildings/gardens';
@@ -53,7 +56,14 @@ export class Detail {
       }
       this.show(slot, level);
     }
-    if (!nearest) return false;
+    if (!nearest) {
+      if (this.release && !this.unprepared()) {
+        this.release();
+        this.release = null;
+      }
+      return false;
+    }
+    this.release ??= loading.hold();
     const { slot, level } = nearest;
     const object = slot.place.levels[level]!.make();
     object.traverse((o) => {
@@ -64,6 +74,17 @@ export class Detail {
     object.updateMatrixWorld(true);
     this.show(slot, level);
     return true;
+  }
+
+  /** Whether anything is still out of the picture while its shaders are prepared. See src/core/arrivals.ts. */
+  private unprepared(): boolean {
+    let some = false;
+    for (const group of [this.mirrored, this.plain]) {
+      group.traverseVisible((o) => {
+        if (o instanceof Mesh && o.layers.mask === 0) some = true;
+      });
+    }
+    return some;
   }
 
   private show(slot: Slot, level: number): void {

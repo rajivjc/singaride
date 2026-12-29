@@ -39,6 +39,8 @@ const LONGEST_FIRST = 8;
 const QUIET = 0.6;
 const LONGEST_HANG = 30;
 const LONGEST_JUMP_WAIT = 5000;
+/** The same for what isn't a tile, such as Jewel's roof. It is made in the browser and always gets done. */
+const LONGEST_HELD_WAIT = 10_000;
 /** Seconds. After a ride cut short everything is loaded again, which takes longer than a jump. */
 const LONGEST_RETURN = 20;
 /** After so many seconds of landing, tell how to skip the rest if that is still longer than `WORTH_SKIPPING`. */
@@ -257,8 +259,12 @@ function createTravel(app: AppContext): (place: Place | Spot) => void {
       }
       arrive = null;
       const since = performance.now();
+      // What is still to be made at the new place is only known after a frame there.
+      const { frame } = app.renderer.info.render;
       const timer = setInterval(() => {
-        if (loaded(app) < 0.85 && performance.now() - since < LONGEST_JUMP_WAIT) return;
+        const waited = performance.now() - since;
+        if (loaded(app) < 0.85 && waited < LONGEST_JUMP_WAIT) return;
+        if ((loading.held || app.renderer.info.render.frame < frame + 2) && waited < LONGEST_HELD_WAIT) return;
         clearInterval(timer);
         // Another jump has started since.
         if (arrive || !release) return;
