@@ -212,15 +212,22 @@ for (const [ax, az, bx, bz] of edges as [number, number, number, number][]) {
     if (k >= 0) map[k] = BLOCKED;
   }
 }
-const queue: number[] = [];
+// The whole map has more squares to visit than an ordinary list can hold.
+let queue = new Int32Array(1 << 20);
+let waiting = 0;
 const reach = (k: number): void => {
   if (k < 0 || map[k] !== OPEN) return;
   map[k] = REACHED;
-  queue.push(k);
+  if (waiting === queue.length) {
+    const longer = new Int32Array(queue.length * 2);
+    longer.set(queue);
+    queue = longer;
+  }
+  queue[waiting++] = k;
 };
 for (const [x, z] of streets) reach(cellAt(x, z));
-while (queue.length) {
-  const k = queue.pop()!;
+while (waiting) {
+  const k = queue[--waiting]!;
   const [i, j] = [k % wide, Math.floor(k / wide)];
   if (i < 2 || j < 2 || i > wide - 3 || j > deep - 3) continue;
   for (const step of [1, -1, wide, -wide]) reach(k + step);

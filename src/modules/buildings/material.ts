@@ -348,7 +348,11 @@ const FRAGMENT = `
   }
   // Poster cases are lit from behind.
   if (kind == ${facadeId('posters')} || kind == ${facadeId('more-posters')} || kind == ${facadeId('dishes')}) roomLight = diffuseColor.rgb * 0.6;
-  if (vKind.z > ${ACCENT.lamp - 0.5}) roomLight += paint * light * (vKind.z > ${ACCENT.floodlit - 0.5} ? 0.36 : 2.4);
+  if (vKind.z > ${ACCENT.lamp - 0.5}) {
+    // The colour of a pane is what it shows by day, so its room has a light of its own.
+    if (vKind.z > ${ACCENT.window - 0.5}) roomLight += vec3(0.2, 0.125, 0.06) * light;
+    else roomLight += paint * light * (vKind.z > ${ACCENT.floodlit - 0.5} ? 0.36 : 2.4);
+  }
 #endif
 
   glassTint = tinted;

@@ -150,11 +150,12 @@ export const ACCENTS = [
   '#3f5a2e', // moss
   '#dedacd', // lamp: trim white, and the paint itself shines after dark
   '#dedacd', // floodlit: trim white, and the paint is lit from below after dark
+  '#dedacd', // window: trim white, and a warm room shines through after dark
 ] as const;
 
 export const ACCENT = {
   white: 0, green: 1, blue: 2, timber: 3, oxblood: 4, turquoise: 5,
-  ochre: 6, charcoal: 7, planting: 8, mauve: 9, aluminium: 10, coral: 11, olive: 12, moss: 13, lamp: 14, floodlit: 15,
+  ochre: 6, charcoal: 7, planting: 8, mauve: 9, aluminium: 10, coral: 11, olive: 12, moss: 13, lamp: 14, floodlit: 15, window: 16,
 } as const;
 
 /**

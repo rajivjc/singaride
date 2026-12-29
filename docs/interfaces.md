@@ -210,6 +210,7 @@ Rojak sets up the renderer and the camera's near and far planes. Kacang owns the
 Dusk and night have shaders of their own, so the morning pays nothing for them. `scene.fog` is a `Fog` in the morning and a `FogExp2` in the evening, and three.js makes another version of each material for that.
 
 - **Most things need nothing.** Any lit material gets the evening's sky, the moon and the light of every lamp around it.
+- **Windows of a hand-made landmark:** plain glass stays dark at night. Wrap its paint in `lit(...)` from `tools/buildings/landmarks/kit.ts`: by day nothing changes, and after dark a warm room shows. `someoneIn` picks a share of the windows.
 - **Something that glows:** in `onBeforeCompile`, add to `totalEmissiveRadiance` between `#ifdef FOG_EXP2` and `#endif`, after `#include <emissivemap_fragment>`. `eveningFacts.x` goes from 0 at dusk to 1 at night, and `eveningFacts.y` counts seconds. Unlit materials keep their full colour in the dark, so make them darker in the same way.
 - **A lamp that lights its surroundings:** don't use three.js lights. Each one costs time in every pixel. Add a pool to `lamps` in `src/look/lamps.ts`, or for a landmark a line to `FLOODS` in `src/modules/night/places.ts`. All lamps are painted into one picture seen from above, so hundreds cost about the same as one.
 - **The glow around a lamp** is a `Halo` in `src/look/halos.ts`. Thousands are one draw, and water mirrors them.

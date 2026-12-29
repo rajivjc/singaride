@@ -74,6 +74,8 @@ export interface Opening {
   depth?: number;
   /** What fills it. `none` leaves it open. */
   fill?: 'glass' | 'louvres' | 'door' | 'dark' | 'none';
+  /** What shows behind a `dark` one, if not plain grey. */
+  behind?: Paint;
   /** Glazing bars: panes across and up. */
   bars?: P;
   frame?: Paint;
@@ -256,7 +258,7 @@ export class Face {
     const seed = (serial = (serial * 73 + 41) % 128);
     const frame = o.frame ?? paint('#d9d6cb');
     const p: Paint = kind === 'glass' ? paint(GLASS, 'punched', 'white', seed)
-      : kind === 'louvres' ? { ...frame, facade: 'shutters' } : kind === 'door' ? DOOR : paint('#3a3a37');
+      : kind === 'louvres' ? { ...frame, facade: 'shutters' } : kind === 'door' ? DOOR : o.behind ?? paint('#3a3a37');
     // For glass, keep to a clean part of the pattern, away from its own window frame.
     const uv = (x: number, y: number): P => kind === 'glass'
       ? [0.125 + ((x - l) / (r - l)) * 0.105, 0.14 + ((y - o.sill) / (o.head - o.sill)) * 0.14]

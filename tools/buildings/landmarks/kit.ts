@@ -5,6 +5,14 @@ import { centroid, circle, inset, scaled, type P, type Ring } from '../shape.ts'
 export const paint = (colour: string, facade: Paint['facade'] = 'plain', accent: Paint['accent'] = 'white', seed = 0): Paint =>
   ({ colour, facade, accent, seed });
 
+/** Glass drawn as a plain surface: looks the same by day, and has a lit room behind it after dark. */
+export const lit = (p: Paint): Paint => ({ ...p, accent: 'window' });
+/** Whether someone is in the room behind a window, for a share of the windows. The same window always gets the same answer. */
+export const someoneIn = ([x, y, z]: V3, share: number): boolean => {
+  const n = Math.sin(Math.round(x * 4) * 12.9898 + Math.round(y * 4) * 37.719 + Math.round(z * 4) * 78.233) * 43758.5453;
+  return n - Math.floor(n) < share;
+};
+
 export const WHITE = paint('#dedbd1');
 export const STONE = paint('#d8d0bf');
 export const STEEL = paint('#d6d9da');
