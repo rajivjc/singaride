@@ -5,10 +5,12 @@ import { createDialog } from '../screens/dialog.ts';
 import { element, icon } from '../screens/element.ts';
 import { remark } from './boss.ts';
 import type { Missions, Records, Result } from './missions.ts';
+import { PUPS, type Pup, type Pups } from './pups.ts';
 import { starsIn } from './records.ts';
 import { challenge, clock, medalFor, MEDALS, RUNS, task, worded, better, type Dare, type Medal, type Run, type RunKind } from './runs.ts';
 import { COMBOS } from './score.ts';
-import { STARS, TOWELS, type TowelLook } from './towels.ts';
+import { GRABS } from './thief.ts';
+import { mayWear, STARS, TOWELS, type TowelLook } from './towels.ts';
 import type { Trail } from './trail.ts';
 
 const touch = matchMedia('(pointer: coarse)').matches;
@@ -26,6 +28,7 @@ const LINES: Record<RunKind, string> = {
   clock: 'M12 5.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15Zm0 3.5v4l2.5 2M9.5 2.5h5',
   bus: 'M5 4.5h14a1 1 0 0 1 1 1v12H4v-12a1 1 0 0 1 1-1Zm-1 7h16M12 4.5v7M7 17.5v2.5m10-2.5v2.5M7 14.5h.1m9.8 0h.1',
   spill: 'M6 7.5h12l-1.6 13H7.6L6 7.5Zm.6 5h10.8M13 7.5l2-5h3',
+  chase: 'M3.5 13.5c3-1 5-4.5 8.5-4.5 1-2.5 3-4 5-4 1.7 0 3 1 3.3 2.5l1.7 1-2 .8c-.5 4.7-4 8.2-9 8.2-3 0-5.5-1.5-7.5-4Zm6 3.8-1 3.2m4.5-3.2 1 3.2M17.2 7.8h.1',
   show: 'm12 3.5 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.9l1.2-6-4.5-4.1 6-.7L12 3.5Z',
 };
 export const kindIcon = (kind: RunKind): SVGSVGElement => drawing('screens-icon', '0 0 24 24', `<path d="${LINES[kind]}"/>`);
@@ -42,6 +45,16 @@ const boss = (): SVGSVGElement => drawing('swing-boss', '0 0 64 64', `
   <path d="m32 17 13 3" stroke="#1c1d21" stroke-width="3.5" stroke-linecap="round"/>
   <path d="M22 41c5 8 15 9 22 1" fill="none" stroke="#d7263d" stroke-width="2.5"/>
   <rect x="29" y="47" width="11" height="6.5" rx="3" fill="#ffc72c"/>`);
+
+/** The face of a pup, with its scarf. */
+const pupFace = (colour: string): SVGSVGElement => drawing('swing-pup', '0 0 40 40', `
+  <ellipse cx="6" cy="14" rx="2.6" ry="3.2" fill="#5d3d2a"/><ellipse cx="34" cy="14" rx="2.6" ry="3.2" fill="#5d3d2a"/>
+  <path d="M5 18C5 9 11 6 20 6s15 3 15 12-6 14-15 14S5 27 5 18Z" fill="#7a543b"/>
+  <ellipse cx="20" cy="23.5" rx="11" ry="6.8" fill="#ead8b8"/>
+  <circle cx="12.5" cy="15.5" r="2.2" fill="#17110e"/><circle cx="27.5" cy="15.5" r="2.2" fill="#17110e"/>
+  <ellipse cx="20" cy="19" rx="3.8" ry="2.4" fill="#17110e"/>
+  <path d="M20 21.5v2.5m-3.5 1.5c1.5 1.5 3 1.200 3.5-1.5.5 2.700 2 3 3.5 1.5M9 22l-7-1.5M9 25l-6.5 1.5M31 22l7-1.5M31 25l6.5 1.5" fill="none" stroke="#5d3d2a" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M8 30c7 4.5 17 4.5 24 0l1.5 5c-9 5-18 5-27 0z" fill="${colour}"/>`);
 
 const NAMES: Record<Medal, string> = { gold: 'Gold', silver: 'Silver', bronze: 'Bronze' };
 /** A coin with its stars said for whoever can't see the colour. */
@@ -65,6 +78,8 @@ const CARD_WAITS = 500;
 const GO = 0.7;
 
 export interface BoardOn {
+  /** Goes to look for a pup, or no longer. */
+  seek: (pup: Pup | null) => void;
   start: (run: Run) => void;
   giveUp: () => void;
   wear: (look: TowelLook) => void;
@@ -87,9 +102,12 @@ export class Board {
   /** All of it, at the top. */
   readonly bar: HTMLElement;
   dare: Dare | null = null;
+  /** Films the best swing of the round, or null if there is none to film. */
+  film: (() => void) | null = null;
   /** The way of the round that has just ended. */
   trail: Trail = [];
   private readonly records: Records;
+  private readonly pups: Pups;
   private readonly on: BoardOn;
   private readonly list: ReturnType<typeof createDialog>;
   private readonly listBody = element('div', 'swing-list');
@@ -107,8 +125,9 @@ export class Board {
   private readonly other = element('i', 'swing-other', { hidden: true });
   private readonly filled = element('i', 'swing-filled');
 
-  constructor(app: AppContext, records: Records, on: BoardOn) {
+  constructor(app: AppContext, records: Records, pups: Pups, on: BoardOn) {
     this.records = records;
+    this.pups = pups;
     this.on = on;
     this.track.append(this.filled, this.other, this.rival, this.me);
     const giveUp = element('button', 'swing-giveup', { type: 'button', title: 'Give up this mission', onclick: () => on.giveUp() }, icon('close'));
@@ -137,7 +156,7 @@ export class Board {
   }
 
   /** The list. `words` are what the boss has to say. */
-  show(words = 'Ten jobs, one otter. Pick one.'): void {
+  show(words = `${RUNS.length} jobs, one otter. Pick one.`): void {
     const stars = starsIn(this.records);
     const next = nextRun(this.records);
     const { dare } = this;
@@ -163,10 +182,37 @@ export class Board {
     const first = dare?.run ?? next;
     // For whoever doesn't want to choose.
     const go = element('button', 'screens-go swing-first', { type: 'button', textContent: `Go: ${first.title}`, onclick: () => this.go(first) });
-    this.listBody.replaceChildren(says(words), go, element('ol', '', {}, ...rows), this.towels(stars), combos);
+    this.listBody.replaceChildren(says(words), go, this.family(), element('ol', '', {}, ...rows), this.towels(stars), combos);
     this.list.open();
     this.listBody.scrollTop = 0;
     go.focus({ preventScroll: true });
+  }
+
+  /** All ten are back. */
+  reunion(): void {
+    this.show('Ten of ten! They ate all my curry puffs already. There is a new cape for you.');
+  }
+
+  /** The ten faces, and the way to the next one. */
+  private family(): HTMLElement {
+    const { pups } = this;
+    const faces = element('div', 'swing-faces', {}, ...PUPS.map((pup) => {
+      const found = pups.found.has(pup.id);
+      return element('span', found ? '' : 'swing-lost', { title: found ? pup.name : `Still out there. ${pup.hint}` }, pupFace(pup.colour), element('small', '', { textContent: found ? pup.name : '?' }));
+    }));
+    const { seek } = pups;
+    const next = seek ?? PUPS.find(({ id }) => !pups.found.has(id));
+    const go = (pup: Pup | null): void => {
+      this.list.dialog.close();
+      this.on.seek(pup);
+    };
+    return element(
+      'section', 'swing-family', {},
+      element('h3', '', { textContent: `The otter family: ${pups.found.size} of ${PUPS.length} pups` }),
+      element('p', '', { textContent: next ? 'Ten pups ran off to see the city. Follow the arrow, then look and listen.' : 'All home. On the ground and in the water they hop out of the cape.' }),
+      faces,
+      next ? element('button', 'screens-quiet', { type: 'button', textContent: seek ? 'Stop looking' : `Look for ${next.name}`, onclick: () => go(seek ? null : next) }) : null,
+    );
   }
 
   /** Counts down in the middle. 0 is the start. */
@@ -219,7 +265,7 @@ export class Board {
       const left = run.medals[i]! - time;
       set(this.time, clock(left));
       set(this.aim, i < 2 ? `for ${within}` : run.kind === 'bus' ? 'until the bus is there' : 'for bronze');
-      this.filled.style.width = `${near * 100}%`;
+      this.filled.style.width = `${missions.thief ? (100 * missions.thief.grabbed) / GRABS : near * 100}%`;
       low = left < 6;
       this.wear(within);
     }
@@ -227,7 +273,7 @@ export class Board {
     const { bus } = missions;
     this.other.hidden = other === null || this.me.hidden;
     if (other !== null) this.other.style.left = `${100 * other}%`;
-    this.me.hidden = run.kind === 'show' || run.kind === 'spill';
+    this.me.hidden = run.kind === 'show' || run.kind === 'spill' || run.kind === 'chase';
     this.rival.hidden = !bus;
     this.me.style.left = `${near * 100}%`;
     if (bus) this.rival.style.left = `${(100 * bus.s) / bus.length}%`;
@@ -253,12 +299,22 @@ export class Board {
     parts.push(element('p', 'swing-words', { textContent: [words, this.short(run, value, medal), this.against(run, value)].filter(Boolean).join(' ') }));
     const earned = TOWELS.find(({ stars }) => stars > before && stars <= starsIn(this.records));
     if (earned) parts.push(this.gift(earned));
-    parts.push(says(remark(medal)), element('div', 'swing-buttons', {}, main, ...(medal ? [again] : []), on));
+    const { film } = this;
+    const replay = film && element('button', 'swing-replay', { type: 'button', textContent: '▶ Save my best swing', onclick: () => {
+      this.result.dialog.close();
+      film();
+    } });
+    parts.push(says(remark(medal)), element('div', 'swing-buttons', {}, main, replay, ...(medal ? [again] : []), on));
     if (medal && value !== null) parts.push(this.share(result, value, picture));
     this.resultBody.replaceChildren(...parts);
     this.result.open();
     this.resultBody.scrollTop = 0;
     main.focus({ preventScroll: true });
+  }
+
+  /** The card of the round that has just ended, once more. */
+  back(): void {
+    this.result.open();
   }
 
   /** The medal that can still be had. */
@@ -276,6 +332,7 @@ export class Board {
   private goal(run: Run): string {
     if (run.kind === 'show') return `${run.medals[2].toLocaleString('en')} points in ${clock(run.seconds)}`;
     if (run.kind === 'spill') return `${clock(run.seconds)}, and don’t spill`;
+    if (run.kind === 'chase') return `Three grabs in ${clock(run.medals[2])}`;
     return run.kind === 'bus' ? 'Be there first' : `Under ${clock(run.medals[2])}`;
   }
 
@@ -307,11 +364,11 @@ export class Board {
     const worn = this.on.worn();
     const row = element('div', 'swing-towels');
     for (const look of TOWELS) {
-      const open = stars >= look.stars;
+      const open = mayWear(look, stars, this.pups.all);
       const button = element('button', look.id === worn ? 'swing-worn' : '', { type: 'button', disabled: !open, title: look.name, onclick: () => {
         this.on.wear(look);
         for (const other of row.children) other.classList.toggle('swing-worn', other === button);
-      } }, this.swatch(look), element('small', '', { textContent: open ? look.name : `${look.stars} ★` }));
+      } }, this.swatch(look), element('small', '', { textContent: open ? look.name : look.family ? 'All pups' : `${look.stars} ★` }));
       row.append(button);
     }
     return element('section', '', {}, element('h3', '', { textContent: `Capes to earn: ${stars} of ${RUNS.length * STARS.gold} ★` }), row);

@@ -32,3 +32,37 @@
     font-size: 1.15rem;
   }
 }
+
+/* The same while riding: below the round buttons, where the otter has its Missions button. */
+.swing-back {
+  display: flex;
+  order: 1;
+  gap: 0.35rem;
+  align-items: center;
+  width: auto;
+  padding: 0 0.9rem 0 0.6rem;
+  border-radius: 2rem;
+  background: #d92e63d0;
+  font: 800 0.95rem/1 var(--screens-font);
+}
+
+.swing-back span {
+  padding-top: 0.2em;
+}
+
+:is(.swing-on, .screens-opening) .swing-back {
+  display: none;
+}
+
+/* On its side there is no room for the word. */
+@media (max-height: 30rem) {
+  .screens-touch .swing-back {
+    width: 2.75rem;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .screens-touch .swing-back span {
+    display: none;
+  }
+}

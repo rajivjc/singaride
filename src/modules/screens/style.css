@@ -1577,6 +1577,21 @@ body.screens-own-credits #credits-open {
   }
 }
 
+.screens-touch .screens-coming {
+  order: 2;
+  padding: 0.55rem 0.8rem 0.4rem;
+  font-size: 0.9rem;
+}
+
+/* Below the row, or the buttons would move away from the finger. */
+@media (max-height: 30rem) {
+  .screens-touch .screens-coming {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 4rem;
+  }
+}
+
 /* The smallest phones on their side, and very low windows. */
 @media (max-height: 21rem) {
   #hud > .screens-start {

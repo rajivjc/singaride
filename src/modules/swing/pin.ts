@@ -36,8 +36,8 @@ export class Pin {
     this.element.hidden = true;
   }
 
-  /** `turn` is how far round from the way ahead it is, clockwise. `large` is whether the button for the missions is there, `other` the friend's otter on the screen. */
-  update(camera: PerspectiveCamera, place: Readonly<Vector3>, away: number, turn: number, large: boolean, other: { x: number; top: number; bottom: number } | null): void {
+  /** `turn` is how far round from the way ahead it is, clockwise. `large` is whether the button for the missions is there, `other` the friend's otter on the screen, `say` what it says instead of the metres. */
+  update(camera: PerspectiveCamera, place: Readonly<Vector3>, away: number, turn: number, large: boolean, other: { x: number; top: number; bottom: number } | null, say: string | null = null): void {
     const [w, h] = [innerWidth, innerHeight];
     const flat = h < FLAT.height;
     const [top, bottom] = [(flat ? FLAT.top : CLEAR.top) + (large ? BUTTON : 0), h * (1 - (flat ? FLAT.bottom : CLEAR.bottom))];
@@ -67,7 +67,7 @@ export class Pin {
     }
     this.moved = clear === y ? 0 : this.moved + (1 - this.moved) * 0.3;
     y += (clear - y) * this.moved;
-    const words = metres(away);
+    const words = say ?? metres(away);
     if (words !== this.far.textContent) this.far.textContent = words;
     this.element.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, -50%)`;
     this.tip.style.transform = `rotate(${points.toFixed(2)}rad)`;

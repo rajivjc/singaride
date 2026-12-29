@@ -392,7 +392,8 @@ async function createScreens(app: AppContext): Promise<Update> {
   const pickedEarly = start?.time;
   const timeButton = roundButton('sun', 'Time of day', 'T', () => time.next());
   const coming = createComingNote();
-  app.slot('top').append(coming.element);
+  // On a phone the middle belongs to the ride, so there it is below the button that was tapped.
+  app.slot(touch ? 'top-right' : 'top').append(coming.element);
   const time = createTimeControl(app, (now, onItsWay) => {
     const { name, icon: picture } = TIME_LABELS[now];
     timeButton.replaceChildren(icon(picture));

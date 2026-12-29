@@ -1,6 +1,6 @@
 import { loading, percent } from '../../core/loading.ts';
 import { element } from '../screens/element.ts';
-import { worded, type Dare } from './runs.ts';
+import { RUNS, worded, type Dare } from './runs.ts';
 import picture from './otter.jpg';
 import './style.css';
 
@@ -26,7 +26,7 @@ export class Welcome {
         element('h1', 'screens-sign', { textContent: dare ? 'Can you beat this?' : 'Swing around Singapore' }),
         element('p', '', { textContent: dare
           ? `A friend dares you: ${dare.run.title}.${dare.beat === null ? '' : ` To beat: ${worded(dare.run, dare.beat)}.`}${dare.trail ? ' Their otter flies along.' : ''}`
-          : 'You are an otter with a ball of string. Race the bus, deliver the kopi, and show off on the way. Ten missions are waiting.' }),
+          : `You are an otter with a ball of string. Race the bus, chase a thief, and show off on the way. ${RUNS.length} missions are waiting.` }),
         this.button,
         element('p', 'swing-small', { textContent: 'The first minute shows you how.' }),
       ),

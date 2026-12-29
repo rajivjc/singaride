@@ -17,12 +17,16 @@ import { Lesson } from '../src/modules/swing/lesson.ts';
 import { sendOff } from '../src/modules/swing/boss.ts';
 import { Missions, type Records, type Result } from '../src/modules/swing/missions.ts';
 import { starsIn } from '../src/modules/swing/records.ts';
+import { Pups, PUPS, wayTo, type Pup } from '../src/modules/swing/pups.ts';
+import { placeOf } from '../src/modules/swing/raft.ts';
+import { roundOf, Thief } from '../src/modules/swing/thief.ts';
 import { challenge, challengeIn, medalFor, RUNS, runCalled, task } from '../src/modules/swing/runs.ts';
-import { TOWELS } from '../src/modules/swing/towels.ts';
+import { mayWear, TOWELS } from '../src/modules/swing/towels.ts';
 import { Score } from '../src/modules/swing/score.ts';
 import { PLACES } from '../src/modules/screens/places.ts';
 import { Pilot } from '../src/modules/swing/pilot.ts';
 import { packTrail, readTrail, Recorder, type Step } from '../src/modules/swing/trail.ts';
+import { CLIP, Playback, Reel } from '../src/modules/swing/reel.ts';
 import { Solid, type Hit } from '../src/modules/swing/solid.ts';
 
 const [tx, ty] = [120, 115];
@@ -51,7 +55,7 @@ const street = (): Solid => city([[90, 115, 5, 250, 70], [141, 166, 5, 250, 70]]
 
 function mission(records: Records = {}): { missions: Missions; over: Result[]; records: Records } {
   const over: Result[] = [];
-  return { missions: new Missions(records, { say: () => {}, send: () => {}, cheer: () => {}, count: () => {}, over: (result) => over.push(result) }), over, records };
+  return { missions: new Missions(records, { say: () => {}, send: () => {}, cheer: () => {}, grab: () => {}, count: () => {}, over: (result) => over.push(result) }), over, records };
 }
 /** Gives how many seconds it took until it was over, or all of them. */
 function wait(missions: Missions, physics: SwingPhysics, seconds: number): number {
@@ -458,7 +462,7 @@ describe('swinging', () => {
       const [gold, silver, bronze] = run.medals;
       expect([medalFor(run, gold), medalFor(run, silver), medalFor(run, bronze)]).toEqual(['gold', 'silver', 'bronze']);
       expect(sendOff(run.id)).not.toBe('');
-      expect(run.kind === 'show').toBe(run.through.length === 0);
+      expect(run.kind === 'show' || run.kind === 'chase').toBe(run.through.length === 0);
     }
     // Every cape can be earned.
     expect(TOWELS.at(-1)!.stars).toBeLessThanOrEqual(RUNS.length * 3);
@@ -554,7 +558,8 @@ describe('coming off the bike', () => {
 describe('knowing where to go', () => {
   it('says what every mission wants, and names each place of it', () => {
     for (const run of RUNS) {
-      if (run.through.length === 0) expect(task(run, null)).toBe('Show off with tricks');
+      if (run.kind === 'show') expect(task(run, null)).toBe('Show off with tricks');
+      if (run.kind === 'chase') expect([3, 2, 1].map((left) => task(run, null, left))).toEqual(['Catch the mynah', 'Grab it 2 more times', 'One more grab!']);
       for (const next of run.through) {
         const words = task(run, next);
         expect(words).toContain(next.name.replace(/^the /, ''));
@@ -562,6 +567,128 @@ describe('knowing where to go', () => {
         expect(words.length).toBeLessThanOrEqual(48);
       }
     }
+  });
+});
+
+describe('the mynah', () => {
+  const chases = RUNS.filter(({ kind }) => kind === 'chase');
+  /** Someone who flies straight at it, so fast, until it has been grabbed so often. Gives the seconds. */
+  const chase = (thief: Thief, from: Vector3, fast: number, grabs: number): number => {
+    const to = new Vector3();
+    for (let t = 0; t < 400; t += 1 / 30) {
+      to.subVectors(thief.position, from);
+      from.addScaledVector(to.normalize(), fast / 30);
+      if (thief.update(1 / 30, from) && thief.grabbed === grabs) return t;
+    }
+    return Infinity;
+  };
+
+  it('has a round for each chase that ends where it begins', () => {
+    expect(chases.length).toBeGreaterThan(0);
+    for (const run of chases) {
+      const round = roundOf(run.id);
+      expect(round.length).toBeGreaterThan(40);
+      const [first, last] = [round[0]!, round.at(-1)!];
+      expect(Math.hypot(first.x - run.from.x, first.z - run.from.z)).toBeLessThan(80);
+      expect(Math.hypot(first.x - last.x, first.z - last.z)).toBeLessThan(80);
+    }
+  });
+
+  it('can be caught by whoever swings slowly, and sooner by whoever is fast', () => {
+    for (const run of chases) {
+      const round = roundOf(run.id);
+      const start = (): Vector3 => new Vector3(round[0]!.x, round[0]!.y, round[0]!.z);
+      const [slow, fast] = [16, 26].map((v) => chase(new Thief(round), start(), v, 3)) as [number, number];
+      expect(fast).toBeLessThan(run.medals[0]);
+      expect(slow).toBeLessThan(run.medals[2]);
+      expect(fast).toBeLessThan(slow);
+    }
+  });
+
+  it('gets away after a grab, and waits for whoever is far behind', () => {
+    const round = roundOf(chases[0]!.id);
+    const thief = new Thief(round);
+    const me = thief.position.clone();
+    expect(thief.update(1 / 30, me)).toBe(true);
+    for (let t = 0; t < 2; t += 1 / 30) expect(thief.update(1 / 30, me)).toBe(false);
+    expect(thief.gap).toBeGreaterThan(40);
+    const far = new Vector3(1e4, 0, 1e4);
+    for (let t = 0; t < 1; t += 1 / 30) thief.update(1 / 30, far);
+    expect(thief.velocity.length()).toBeLessThan(10);
+  });
+
+  it('ends the mission with the third grab, or keeps the kopi', () => {
+    const physics = new SwingPhysics(flat, street());
+    const [run] = chases;
+    for (const caught of [true, false]) {
+      const { missions, over } = mission();
+      missions.begin(run!);
+      expect(missions.target).toBe(missions.thief!.goal);
+      for (let t = 0; missions.run && t < 200; t += 1 / 20) {
+        if (caught) physics.position.copy(missions.thief!.position);
+        else physics.position.set(1e4, 0, 1e4);
+        missions.update(1 / 20, physics);
+      }
+      expect(over[0]).toMatchObject(caught ? { medal: 'gold' } : { value: null, medal: null });
+      expect(missions.thief).toBe(null);
+    }
+  });
+});
+
+describe('the pups', () => {
+  const near = (pup: Pup, up = 0, aside = 0): Vector3 => new Vector3(pup.goal.x + aside, pup.goal.y + up, pup.goal.z);
+
+  it('are ten, each with a name, a hint and a place of its own', () => {
+    expect(PUPS).toHaveLength(10);
+    for (const key of ['id', 'name', 'hint', 'says', 'colour'] as const) expect(new Set(PUPS.map((pup) => pup[key])).size).toBe(10);
+    for (const { name, hint } of PUPS) {
+      // The hint doesn't give the name away, and fits a phone.
+      expect(hint).not.toContain(name);
+      expect(hint.length).toBeLessThanOrEqual(52);
+    }
+  });
+
+  it('squeak more often the closer one is, and are found once', () => {
+    const pups = new Pups();
+    const [pup] = PUPS;
+    pups.look(pup!);
+    const count = (aside: number): number => {
+      let n = 0;
+      for (let t = 0; t < 10; t += 1 / 30) pups.update(1 / 30, near(pup!, 0, aside), () => n++);
+      return n;
+    };
+    expect(count(200)).toBe(0);
+    expect(pups.hunting).toBe(false);
+    const [far, close] = [count(70), count(20)];
+    expect(far).toBeGreaterThan(0);
+    expect(close).toBeGreaterThan(far);
+    expect(pups.hunting).toBe(true);
+    // Nobody should give up: the arrow comes back.
+    count(20);
+    expect(pups.hunting).toBe(false);
+    pups.update(1 / 30, near(pup!, 40, 20), () => {});
+    expect(pups.warmth).toContain('down');
+    expect(pups.update(1 / 30, near(pup!), () => {})).toBe(pup);
+    expect(pups.seek).toBe(null);
+    expect(pups.update(1 / 30, near(pup!), () => {})).toBe(null);
+    expect(pups.next(pup!.goal)).not.toBe(pup);
+  });
+
+  it('are looked for from close by, and all of them earn a cape', () => {
+    const pups = new Pups();
+    for (const pup of PUPS) {
+      const way = wayTo(pup, { x: 1e5, z: 1e5 })!;
+      const metres = Math.hypot(way.x - pup.goal.x, way.z - pup.goal.z);
+      expect(metres).toBeGreaterThan(80);
+      expect(metres).toBeLessThan(900);
+      expect(wayTo(pup, way)).toBe(null);
+      expect(pups.all).toBe(false);
+      pups.update(1 / 30, near(pup), () => {});
+    }
+    expect(pups.all).toBe(true);
+    expect(pups.next({ x: 0, z: 0 })).toBe(null);
+    const cape = TOWELS.find(({ family }) => family)!;
+    expect([mayWear(cape, 99, false), mayWear(cape, 0, true)]).toEqual([false, true]);
   });
 });
 
@@ -593,5 +720,90 @@ describe("the friend's otter", () => {
     for (let t = 0; t < 3.05; t += 1 / 30) recorder.update(t, at);
     expect(recorder.trail).toHaveLength(4);
     expect(recorder.trail[0]).toEqual({ x: 1, y: 2, z: 3, doing: 'glide' });
+  });
+});
+
+describe('the pups that come along', () => {
+  const all = (flies: boolean): Vector3[] => PUPS.map((_, k) => placeOf(k, flies, new Vector3()));
+
+  it('leave the way ahead free in the air, and room for the thumbs on the ground', () => {
+    for (const { x, y } of all(true)) {
+      expect(y).toBeLessThan(0);
+      expect(Math.abs(x)).toBeGreaterThan(0.6);
+      expect(Math.abs(x)).toBeLessThan(2.2);
+    }
+    // Behind the otter is where the stick and the button are on a phone.
+    for (const { x, z } of all(false)) {
+      expect(z).toBeLessThanOrEqual(0);
+      expect(Math.abs(x)).toBeGreaterThan(0.5);
+    }
+  });
+
+  it('never get into each other', () => {
+    for (const flies of [true, false]) {
+      const places = all(flies);
+      places.forEach((a, i) => places.slice(i + 1).forEach((b) => expect(a.distanceTo(b)).toBeGreaterThan(0.3)));
+    }
+  });
+});
+
+describe('the clip of the best swing', () => {
+  const flight = (reel: Reel, from: number, to: number, speed = 10): void => {
+    for (let frame = Math.round(from * 60); frame < to * 60; frame++) {
+      const t = frame / 60;
+      const rope = t >= 10 && t < 11 ? { anchor: new Vector3(200, 60, 0), pivot: new Vector3(200, 60, 0), length: 30, age: t - 10 } : null;
+      reel.update(1 / 60, { position: new Vector3(t * speed, 30, 0), velocity: new Vector3(speed, 0, 0), wall: new Vector3(), heading: 0, mode: 'air', gliding: false, rope } as unknown as SwingPhysics, null);
+    }
+  };
+
+  it('keeps the seconds around the best moment', () => {
+    const reel = new Reel();
+    flight(reel, 0, 8);
+    reel.did('flip' as never);
+    reel.scored(500);
+    flight(reel, 8, 30);
+    const { takes, peak } = reel.best!;
+    expect(peak).toBeCloseTo(8, 1);
+    expect(peak - takes[0]!.t).toBeCloseTo(CLIP.before, 0);
+    expect(takes.at(-1)!.t - peak).toBeCloseTo(CLIP.after, 0);
+    expect(takes.length).toBeLessThan(260);
+  });
+
+  it('has none after a moment on the ground, and never goes on across a jump on the map', () => {
+    const reel = new Reel();
+    reel.scored(900);
+    flight(reel, 0, 1);
+    reel.jump();
+    expect(reel.best).toBeNull();
+    flight(reel, 1, 20, 40);
+    for (const [i, take] of reel.best!.takes.entries()) if (i) expect(take.position.distanceTo(reel.best!.takes[i - 1]!.position)).toBeLessThan(3);
+    reel.clear();
+    expect(reel.best).toBeNull();
+  });
+
+  it('plays it all again, with its trick and its string, and slowly at the best moment', () => {
+    const reel = new Reel();
+    flight(reel, 0, 8);
+    reel.did('flip' as never);
+    reel.scored(500);
+    flight(reel, 8, 30);
+    const cut = reel.best!;
+    const play = new Playback(cut);
+    let [tricks, ties, seconds, slowest] = [0, 0, 0, 1];
+    const last = play.now.position.clone();
+    while (!play.done && seconds < 60) {
+      slowest = Math.min(slowest, play.pace);
+      play.update(1 / 60);
+      seconds += 1 / 60;
+      if (play.trick) tricks++;
+      if (play.tied) ties++;
+      expect(play.now.position.distanceTo(last)).toBeLessThan(0.4);
+      last.copy(play.now.position);
+    }
+    expect([tricks, ties]).toEqual([1, 1]);
+    expect(slowest).toBeLessThan(0.5);
+    expect(seconds).toBeGreaterThan(play.long);
+    expect(seconds).toBeLessThan(play.long + 2);
+    expect(play.now.position.x).toBeCloseTo(cut.takes.at(-1)!.position.x, 1);
   });
 });

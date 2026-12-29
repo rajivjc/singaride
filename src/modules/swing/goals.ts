@@ -4,7 +4,7 @@ import { PLACES } from '../screens/places.ts';
 import { bigKopi } from './otter.ts';
 import { ROOF } from './runs.ts';
 
-export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true }
+export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true; /** Shows itself, and whoever sends one there says when it is found or caught. It may move. */ own?: true }
 
 /** Kopi that waits all over town, and on one roof. */
 export const GOALS: readonly Goal[] = [
@@ -100,6 +100,14 @@ export class Goals {
     const size = Math.min(60, Math.max(14, away * 0.07));
     // Some wait on a hill. A deck is higher than the ground, a roof isn't ground at all.
     const floor = goal.roof ? goal.y : Math.max(goal.y, this.floorAt(goal.x, goal.z) ?? 0);
+    this.bag.visible = this.beam.visible = !goal.own;
+    if (goal.own) {
+      // Above it or below it isn't there yet.
+      this.away = Math.hypot(away, goal.y - p.y);
+      this.top.set(goal.x, goal.y + Math.min(9, Math.max(1.8, away * 0.16)) + away * 0.03, goal.z);
+      this.turn = Math.atan2(goal.x - p.x, p.z - goal.z) - yaw;
+      return;
+    }
     const y = floor + 7 + Math.sin(this.time * 1.6) * 0.8;
     this.bag.position.set(goal.x, y + size * 0.36, goal.z);
     this.bag.rotation.y = this.time * 0.9;

@@ -4,6 +4,9 @@ import type { Medal } from './runs.ts';
 const START: Record<string, string> = {
   merlion: 'That lion has been spitting water since 1972. Bring it a kopi.',
   orchard: 'The bus captain says no otter can beat a bus. Go, prove it.',
+  thief: 'My own cousin! Always hungry. Get that kopi back.',
+  rooftops: 'Again?! This one never pays. After it!',
+  birdhunt: 'It eats three curry puffs a day. It will get tired.',
   show: 'The whole lunch crowd is watching. Don’t embarrass me.',
   bay: 'The bus must take the bridge. You, no need.',
   spill: 'Full cup, ah. I count every drop.',

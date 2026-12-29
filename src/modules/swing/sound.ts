@@ -102,6 +102,62 @@ export class SwingSound {
     this.ring(NOTES[5]!, 0.11, 0.13, 0);
   }
 
+  /** All of it once more, for a film. Null while there is no sound at all. */
+  film(): { track: MediaStreamTrack; stop: () => void } | null {
+    const { context, output, stage } = this;
+    if (!context || !output || context.state !== 'running' || this.sound.muted) return null;
+    const to = new MediaStreamAudioDestinationNode(context);
+    const from = [output, ...(stage ? [stage.gain] : [])];
+    for (const node of from) node.connect(to);
+    return {
+      track: to.stream.getAudioTracks()[0]!,
+      stop: () => {
+        for (const node of from) node.disconnect(to);
+      },
+    };
+  }
+
+  /** A pup that calls, from its side and louder the nearer it is. */
+  squeak(near: number, side: number): void {
+    const at = this.ready;
+    if (!at) return;
+    const { context, output, soft } = at;
+    const pan = new StereoPannerNode(context, { pan: side });
+    pan.connect(output);
+    for (const after of [0, 0.13]) {
+      const t = context.currentTime + after;
+      const tone = new OscillatorNode(context, { type: 'sine', frequency: 1150 });
+      tone.frequency.exponentialRampToValueAtTime(1750 + near * 250, t + 0.05);
+      tone.frequency.exponentialRampToValueAtTime(1300, t + 0.1);
+      const gain = new GainNode(context, { gain: 0 });
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime((0.025 + 0.06 * near) * soft, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.12);
+      tone.connect(gain).connect(pan);
+      tone.start(t);
+      tone.stop(t + 0.14);
+    }
+  }
+
+  /** A mynah that complains: two short whistles that slide. */
+  chirp(): void {
+    const at = this.ready;
+    if (!at) return;
+    const { context, output, soft } = at;
+    [[1700, 2500, 0], [2300, 1500, 0.12]].forEach(([from, to, after]) => {
+      const t = context.currentTime + after!;
+      const tone = new OscillatorNode(context, { type: 'sine', frequency: from });
+      tone.frequency.exponentialRampToValueAtTime(to!, t + 0.1);
+      const gain = new GainNode(context, { gain: 0 });
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(0.07 * soft, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.13);
+      tone.connect(gain).connect(output);
+      tone.start(t);
+      tone.stop(t + 0.15);
+    });
+  }
+
   /** Three, two, one, go. */
   count(go: boolean): void {
     this.ring(NOTES[go ? 5 : 2]!, 0, go ? 0.2 : 0.14, 0);

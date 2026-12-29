@@ -4,6 +4,7 @@ import buses from './buses.json' with { type: 'json' };
 import type { Goal } from './goals.ts';
 import type { Happening, SwingPhysics } from './physics.ts';
 import { better, medalFor, type Medal, type Run } from './runs.ts';
+import { GRABS, roundOf, Thief } from './thief.ts';
 
 /** What spills it: a hard landing, a jerk, a dip in the river, a trick. Shares of the bag. */
 const SPILLS = {
@@ -40,6 +41,8 @@ export interface MissionsOn {
   cheer: () => void;
   /** A second less until it starts, and then 0. */
   count: (left: number) => void;
+  /** The mynah has been grabbed, and has got away again if anything is `left`. */
+  grab: (left: number) => void;
   over: (result: Result) => void;
 }
 
@@ -50,6 +53,7 @@ export type Records = Record<string, number>;
 export class Missions {
   run: Run | null = null;
   bus: Bus | null = null;
+  thief: Thief | null = null;
   /** How much is left in the bag, from 0 to 1. */
   full = 1;
   /** Seconds since the start. Below 0 before it. */
@@ -87,7 +91,7 @@ export class Missions {
 
   /** What the arrow points to. */
   get target(): Goal | null {
-    return this.run?.through[this.next] ?? null;
+    return this.thief?.goal ?? this.run?.through[this.next] ?? null;
   }
 
   begin(run: Run): void {
@@ -105,6 +109,7 @@ export class Missions {
       const early = Math.max(0, whole - run.seconds);
       for (let t = 0; t < early; t += 0.1) this.bus.update(0.1);
     }
+    if (run.kind === 'chase') this.thief = new Thief(roundOf(run.id));
     this.on.send(this.target);
   }
 
@@ -112,7 +117,7 @@ export class Missions {
   stop(): void {
     if (!this.run) return;
     this.run = null;
-    this.bus = null;
+    this.bus = this.thief = null;
     this.on.send(null);
   }
 
@@ -175,10 +180,17 @@ export class Missions {
       was.z = v.z;
       if (!this.run) return;
     }
+    if (this.thief?.update(dt, position)) {
+      const left = GRABS - this.thief.grabbed;
+      this.on.grab(left);
+      if (left <= 0) return this.finish(this.time, 'Kopi saved. Not a feather was hurt.');
+      this.on.say(left > 1 ? 'Slippery bird! Get it again.' : 'So close! One more time.');
+    }
     this.bus?.update(dt, room);
     if (this.bus?.done) return this.fail(`The bus got there first. You had ${this.metres(position)} to go.`);
     if (this.left > 0 || run.kind === 'bus') return;
     if (run.kind === 'show') this.finish(this.points, 'Time is up. What a show!');
+    else if (this.thief) this.fail('It got away, and finished your kopi.');
     else this.fail(`Time is up. You had ${this.metres(position)} to go.`);
   }
 

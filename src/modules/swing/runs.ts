@@ -1,10 +1,11 @@
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
 import { PLACES } from '../screens/places.ts';
 import type { Goal } from './goals.ts';
+import { GRABS } from './thief.ts';
 import { packTrail, readTrail, type Trail } from './trail.ts';
 
-/** `clock` is there in time, `bus` is there before the bus, `spill` brings a drink, `show` is points for tricks. */
-export type RunKind = 'clock' | 'bus' | 'spill' | 'show';
+/** `clock` is there in time, `bus` is there before the bus, `spill` brings a drink, `show` is points for tricks, `chase` is after the mynah. */
+export type RunKind = 'clock' | 'bus' | 'spill' | 'show' | 'chase';
 
 export interface Run {
   /** In links, so it never changes. */
@@ -13,8 +14,10 @@ export interface Run {
   title: string;
   about: string;
   from: { x: number; z: number; y?: number };
-  /** Places to pass, in this order. The last one is the end. None for a show. */
+  /** Places to pass, in this order. The last one is the end. None for a show or a chase. */
   through: readonly Goal[];
+  /** Places that the mynah comes by, round and round. The start is the last one. */
+  round?: readonly Goal[];
   /** For gold, silver and bronze: seconds, or the points of a show, or how much of the drink has to be left. In a race the last one is when the bus gets there. */
   medals: readonly [gold: number, silver: number, bronze: number];
   /** Seconds until it is over. */
@@ -39,13 +42,16 @@ export const SHENTON = { name: 'Shenton Way', about: '', ...at(1.27850, 103.8496
 /** The times come from tools/swing/runs.ts, which swings each one the simplest way there is. */
 export const RUNS: readonly Run[] = [
   { id: 'merlion', kind: 'clock', title: 'Kopi for the Merlion', about: 'From Shenton Way to the bay, before it falls asleep', from: SHENTON, through: [goal('Merlion Park')], medals: [46, 58, 85], seconds: 85 },
+  { id: 'thief', kind: 'chase', title: 'Stop that bird!', about: 'A mynah took your kopi. Grab it three times', from: from('Boat Quay'), through: [], round: [goal('Merlion Park'), goal('Lau Pa Sat'), goal('Boat Quay')], medals: [45, 75, 150], seconds: 150 },
   { id: 'orchard', kind: 'bus', title: 'Beat the bus down Orchard Road', about: 'It has a head start, and stops for everyone', from: from('Orchard Road'), through: [goal('National Museum')], medals: [92, 115, 150], seconds: 150 },
   { id: 'show', kind: 'show', title: 'Show off at Boat Quay', about: 'Tricks and combos for the lunch crowd', from: from('Boat Quay'), through: [], medals: [20_000, 8000, 2500], seconds: 75 },
   { id: 'bay', kind: 'bus', title: 'Beat the bus round the bay', about: 'It takes the bridge. You have a shortcut', from: from('Esplanade'), through: [SANDS], medals: [40, 52, 75], seconds: 75 },
   { id: 'spill', kind: 'spill', title: 'Don’t spill the kopi peng', about: 'Tiong Bahru to Chinatown, with a full cup', from: from('Tiong Bahru Market'), through: [goal('Pagoda Street')], medals: [0.95, 0.75, 0.01], seconds: 150 },
+  { id: 'rooftops', kind: 'chase', title: 'The mynah strikes again', about: 'Over the red roofs of Chinatown, with your kopi', from: from('Pagoda Street'), through: [], round: [goal('Tiong Bahru Market'), goal('Duxton Hill'), goal('Pagoda Street')], medals: [45, 75, 150], seconds: 150 },
   { id: 'roof', kind: 'clock', title: 'Up to the roof', about: 'From the Supertrees to the top of Marina Bay Sands', from: from('Gardens by the Bay'), through: [ROOF], medals: [28, 40, 75], seconds: 75 },
   { id: 'india', kind: 'bus', title: 'Beat the bus to Sultan Mosque', about: 'Over the shophouses of Little India and Kampong Glam', from: from('Serangoon Road'), through: [goal('Sultan Mosque')], medals: [56, 72, 95], seconds: 95 },
   { id: 'heartland', kind: 'clock', title: 'Heartland hop', about: 'Between the flats of Toa Payoh, from the dragon to the temple', from: from('Toa Payoh Dragon Playground'), through: [goal('Shuang Lin Monastery')], medals: [19, 26, 45], seconds: 45 },
+  { id: 'birdhunt', kind: 'chase', title: 'One last feather', about: 'From Haji Lane to Little India and back. It has had practice', from: from('Haji Lane'), through: [], round: [goal('Raffles Hotel'), goal('National Museum'), goal('Serangoon Road'), goal('Haji Lane')], medals: [45, 75, 150], seconds: 150 },
   { id: 'tour', kind: 'clock', title: 'Grand tour of the bay', about: 'Merlion, Esplanade, Flyer, Gardens and up to the roof', from: from('Lau Pa Sat'), through: [goal('Merlion Park'), goal('Esplanade'), goal('Singapore Flyer'), goal('Gardens by the Bay'), ROOF], medals: [145, 180, 240], seconds: 240 },
   { id: 'katong', kind: 'spill', title: 'Home from Katong', about: 'The long way back to Lau Pa Sat, with kopi in hand', from: from('Koon Seng Road'), through: [goal('Lau Pa Sat')], medals: [0.7, 0.4, 0.01], seconds: 480 },
 ];
@@ -63,8 +69,9 @@ export const clock = (seconds: number): string => {
   const whole = Math.max(0, Math.ceil(seconds - 1e-6));
   return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
 };
-/** What there is to do now, in a few words. `next` is the place it goes to. */
-export function task({ kind, through }: Run, next: Goal | null): string {
+/** What there is to do now, in a few words. `next` is the place it goes to, `left` how often the mynah still has to be grabbed. */
+export function task({ kind, through }: Run, next: Goal | null, left = GRABS): string {
+  if (kind === 'chase') return left === GRABS ? 'Catch the mynah' : left > 1 ? `Grab it ${left} more times` : 'One more grab!';
   if (!next) return 'Show off with tricks';
   const place = next.name.replace(/^the (?!roof)/, '');
   if (kind === 'bus') return `Beat the bus to ${place}`;

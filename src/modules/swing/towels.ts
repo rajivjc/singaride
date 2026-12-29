@@ -1,3 +1,4 @@
+import { PUPS } from './pups.ts';
 import type { Medal } from './runs.ts';
 
 type Pen = CanvasRenderingContext2D;
@@ -6,6 +7,8 @@ export interface TowelLook {
   name: string;
   /** Stars that it takes: three for gold, two for silver and one for bronze. */
   stars: number;
+  /** Takes the whole family of pups instead. */
+  family?: true;
   /** On 256 by 512. */
   paint: (pen: Pen) => void;
 }
@@ -117,4 +120,24 @@ export const TOWELS: readonly TowelLook[] = [
       words(c, '#5a3208');
     },
   },
+  {
+    id: 'family', name: 'Ten little paws', stars: 0, family: true,
+    paint: (c) => {
+      cloth(c, '#bfe3dc');
+      PUPS.forEach(({ colour }, i) => {
+        const [x, y] = [70 + (i % 2) * 112, 52 + i * 46];
+        c.fillStyle = colour;
+        c.beginPath();
+        c.ellipse(x, y + 10, 21, 17, 0, 0, Math.PI * 2);
+        c.fill();
+        for (const [dx, dy] of [[-24, -9], [-9, -21], [9, -21], [24, -9]] as const) {
+          c.beginPath();
+          c.arc(x + dx, y + dy, 8, 0, Math.PI * 2);
+          c.fill();
+        }
+      });
+    },
+  },
 ];
+/** Whether somebody with so many stars, or with all pups, may wear it. */
+export const mayWear = ({ stars: takes, family }: TowelLook, stars: number, all: boolean): boolean => (family ? all : takes <= stars);

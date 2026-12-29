@@ -8,6 +8,8 @@ export interface HudOn {
   missions: () => void;
   bike: () => void;
   giveUp: () => void;
+  /** Films the best swing so far. */
+  film: () => void;
 }
 
 /** What is going on, for how much of the screen may be covered. */
@@ -21,6 +23,8 @@ export interface Scene {
   runs: boolean;
   /** The first minute is showing how. */
   learns: boolean;
+  /** There is a swing worth a clip. */
+  clip: boolean;
 }
 
 const lines = (): SVGSVGElement => {
@@ -40,6 +44,7 @@ export class Hud {
   private readonly app: AppContext;
   private readonly menu: HTMLButtonElement;
   private readonly giveUp: HTMLButtonElement;
+  private readonly film: HTMLButtonElement;
   private stood = 0;
   private release: (() => void) | null = null;
 
@@ -55,8 +60,11 @@ export class Hud {
       return button;
     };
     this.giveUp = entry('Give up this mission', icon('close'), on.giveUp);
+    const play = icon('minus');
+    play.querySelector('path')!.setAttribute('d', 'M4 6.5h11v11H4zM15 10.5l5.5-3v9l-5.5-3');
+    this.film = entry('Save my best swing as a clip', play, on.film);
     const more = element(
-      'div', 'swing-more', {}, entry('Get on the bike', icon('bike'), on.bike), this.giveUp,
+      'div', 'swing-more', {}, entry('Get on the bike', icon('bike'), on.bike), this.giveUp, this.film,
       entry('Credits', icon('link'), () => document.querySelector<HTMLElement>('#credits-open')?.click()),
     );
     app.slot('top-right').append(more, element('div', 'swing-corner', {}, this.star, this.menu));
@@ -86,13 +94,14 @@ export class Hud {
   }
 
   /** Whether the large button for the missions has room now. */
-  update(dt: number, { flies, still, fresh, runs, learns }: Scene): boolean {
+  update(dt: number, { flies, still, fresh, runs, learns, clip }: Scene): boolean {
     this.stood = still ? this.stood + dt : 0;
     const calm = this.stood > CALM;
     const { classList } = document.body;
     classList.toggle('swing-calm', calm);
     classList.toggle('swing-flies', flies);
     this.giveUp.hidden = !runs;
+    this.film.hidden = !clip || runs;
     // In the middle only for whoever doesn't know it yet.
     const large = !runs && fresh && !flies;
     this.star.hidden = runs || large || learns;

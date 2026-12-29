@@ -1,5 +1,5 @@
 import type { AppContext, AppModule } from '../../core/module.ts';
-import { element } from '../screens/element.ts';
+import { element, icon } from '../screens/element.ts';
 import { extras } from '../screens/extras.ts';
 import type { Game } from './game.ts';
 import './way.css';
@@ -74,6 +74,10 @@ function offer(app: AppContext): void {
   extras.ways.append(button('screens-go swing-way'));
   extras.atlas.append(button('screens-quiet'));
   app.slot('top').append(note);
+  // While riding too, or whoever got on the bike would have to look for the otter behind the map.
+  const back = element('button', 'screens-round swing-back', { type: 'button', title: WORDS.idle, onclick: () => void call() }, icon('otter'), element('span', '', { textContent: 'Otter' }));
+  back.setAttribute('aria-label', WORDS.idle);
+  app.slot('top-right').append(back);
 
   if (!early) return;
   const release = app.holdControls();

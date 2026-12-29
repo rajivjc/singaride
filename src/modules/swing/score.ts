@@ -20,6 +20,7 @@ const TIMING = { name: 'Well let go', worth: 50, from: 0.7 };
 const SKIM = { name: 'Street skim', worth: 60, below: 4.5, speed: 26 };
 const SKIP = { name: 'Skipping stone', worth: 60, leaps: 3 };
 const BUZZ = { name: 'Bus buzz', worth: 150 };
+const FEATHERS = { name: 'Got feathers', worth: 300 };
 const SURF = { name: 'Bus surfing', worth: 250, after: 0.8, again: 2.5 };
 /** What a soft landing adds to a run of so many tricks, as a share of it. */
 const LANDING = { name: 'Soft landing', share: 0.25, below: 14, streak: 3 };
@@ -72,6 +73,11 @@ export class Score {
   /** Close past a bus that is on the move. */
   buzz(): void {
     this.add(BUZZ.name, BUZZ.worth);
+  }
+
+  /** The mynah has been grabbed. */
+  feathers(): void {
+    this.add(FEATHERS.name, FEATHERS.worth);
   }
 
   happening(what: Happening, physics: Readonly<SwingPhysics>): void {
