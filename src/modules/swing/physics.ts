@@ -32,6 +32,12 @@ export interface Rope {
   age: number;
 }
 
+/** Share of the way back onto a deck in each frame. */
+const DRAWN_IN = 0.15;
+
+/** Something flat that moves, such as the roof of a bus. */
+export interface Deck { /** The same one is recognised by this. */ of: unknown; x: number; z: number; /** Its height above the sea. */ top: number; heading: number; length: number; width: number; speed: number }
+
 export interface Aim { anchor: Vector3; side: number; /** Too low to swing from, only to be pulled up by. Then `anchor` is its top. */ low: boolean; /** The way along the street. */ fx: number; fz: number }
 
 export type Mode = 'ground' | 'air' | 'rope' | 'wall' | 'swim';
@@ -122,6 +128,10 @@ export class SwingPhysics {
   /** How hard the last landing was, in metres a second. */
   impact = 0;
   onHappening: (what: Happening) => void = () => {};
+  /** Roofs of buses near by, as they are now. */
+  private decks: readonly Deck[] = [];
+  /** The one that the otter stands on. */
+  carrier: Deck | null = null;
 
   private readonly safe = new Vector3();
   /** The steering, without the jerks of keys and thumbs. */
@@ -175,6 +185,7 @@ export class SwingPhysics {
 
   place(x: number, y: number, z: number, heading: number): void {
     this.position.set(x, y + FEET, z);
+    this.carrier = null;
     this.safe.copy(this.position);
     this.velocity.set(0, 0, 0);
     this.heading = heading;
@@ -186,6 +197,29 @@ export class SwingPhysics {
     this.slack = 0;
     this.glided = this.fling.left = 0;
     this.wish.x = this.wish.z = this.urge = this.wanted = this.hung = this.quay = 0;
+  }
+
+  /** Where the roofs of buses are now. Whoever stands on one goes along, round its bends too. */
+  moveDecks(decks: readonly Deck[]): void {
+    const { carrier: was, position: p } = this;
+    this.decks = decks;
+    if (!was) return;
+    const now = decks.find(({ of }) => of === was.of) ?? null;
+    this.carrier = now;
+    if (!now || this.mode !== 'ground') return;
+    const turn = now.heading - was.heading;
+    const [c, s] = [Math.cos(turn), Math.sin(turn)];
+    const [dx, dz] = [p.x - was.x, p.z - was.z];
+    p.set(now.x + dx * c - dz * s, p.y + now.top - was.top, now.z + dx * s + dz * c);
+    this.heading += Math.atan2(s, c);
+    // Who landed at the very edge is drawn in, and nobody slides off in a bend. A jump leads away.
+    const [fx, fz] = [Math.sin(now.heading), -Math.cos(now.heading)];
+    const [ox, oz] = [p.x - now.x, p.z - now.z];
+    const over = (off: number, half: number): number => (off - Math.min(half, Math.max(-half, off))) * DRAWN_IN;
+    const along = over(ox * fx + oz * fz, now.length / 2 - 1.6);
+    const across = over(oz * fx - ox * fz, now.width / 2 - 0.95);
+    p.x -= along * fx - across * fz;
+    p.z -= along * fz + across * fx;
   }
 
   /** High above a place, on the spread towel. */
@@ -301,6 +335,12 @@ export class SwingPhysics {
 
   private jump(input: Readonly<SwingInput>): void {
     this.velocity.y = JUMP;
+    if (this.carrier) {
+      // Off a bus with all of its speed.
+      this.velocity.x += Math.sin(this.carrier.heading) * this.carrier.speed;
+      this.velocity.z -= Math.cos(this.carrier.heading) * this.carrier.speed;
+      this.carrier = null;
+    }
     // On the run it leaps. From a stand it goes nearly straight up.
     const flat = Math.hypot(this.velocity.x, this.velocity.z);
     if (flat < 2 && input.look !== undefined && Math.hypot(input.x, input.z) < 0.1) this.heading = input.look;
@@ -726,6 +766,18 @@ export class SwingPhysics {
     v.set(-wall.x * 5, 6, -wall.z * 5);
   }
 
+  /** The deck under a point, with a little room at its edges for those who nearly miss it. */
+  private deckAt(x: number, feet: number, z: number, reach: number): Deck | null {
+    for (const deck of this.decks) {
+      if (feet > deck.top + reach || feet < deck.top - 1.3) continue;
+      const [dx, dz] = [x - deck.x, z - deck.z];
+      const along = dx * Math.sin(deck.heading) - dz * Math.cos(deck.heading);
+      const across = dx * Math.cos(deck.heading) + dz * Math.sin(deck.heading);
+      if (Math.abs(along) < deck.length / 2 + 0.6 && Math.abs(across) < deck.width / 2 + 0.7) return deck;
+    }
+    return null;
+  }
+
   private floor(): void {
     const { position: p, velocity: v } = this;
     const ground = this.world.groundAt(p.x, p.z, p.y - FEET);
@@ -744,7 +796,12 @@ export class SwingPhysics {
     // What `bump` pushes out of a roof ends up a hair above it.
     if (water) height += AFLOAT - FEET;
     const reach = this.mode === 'ground' || this.mode === 'swim' ? 0.35 : v.y <= 0.5 ? 0.06 : 0;
-    this.roof = !water && ground !== null && height > ground.height + 4;
+    const deck = this.decks.length && v.y <= 0.5 ? this.deckAt(p.x, feet, p.z, reach) : null;
+    if (deck && deck.top > height) {
+      height = deck.top;
+      water = false;
+    } else if (deck === null) this.carrier = null;
+    this.roof = !water && ground !== null && height > ground.height + 4 && !deck;
     if (feet > height + reach) {
       if (this.mode === 'ground' || this.mode === 'swim') this.mode = 'air';
       return;
@@ -762,6 +819,7 @@ export class SwingPhysics {
       if (this.quay <= 0) p.y = Math.max(p.y, height + FEET);
       return;
     }
+    this.carrier = deck && height === deck.top ? deck : null;
     if (water) {
       this.impact = -v.y;
       this.rope = null;

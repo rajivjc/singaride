@@ -11,10 +11,14 @@ import { City } from '../src/modules/swing/city.ts';
 import { clearLeaves, createPlantMaterial } from '../src/modules/trees/material.ts';
 import { Perches } from '../src/modules/swing/perches.ts';
 import { SwingCamera } from '../src/modules/swing/camera.ts';
-import { SwingPhysics } from '../src/modules/swing/physics.ts';
+import { SwingPhysics, type Deck } from '../src/modules/swing/physics.ts';
 import type { Perch } from '../src/modules/swing/perches.ts';
 import { Lesson } from '../src/modules/swing/lesson.ts';
-import { Missions } from '../src/modules/swing/missions.ts';
+import { sendOff } from '../src/modules/swing/boss.ts';
+import { Missions, type Records, type Result } from '../src/modules/swing/missions.ts';
+import { starsIn } from '../src/modules/swing/records.ts';
+import { challenge, challengeIn, medalFor, RUNS, runCalled, task } from '../src/modules/swing/runs.ts';
+import { TOWELS } from '../src/modules/swing/towels.ts';
 import { Score } from '../src/modules/swing/score.ts';
 import { PLACES } from '../src/modules/screens/places.ts';
 import { Pilot } from '../src/modules/swing/pilot.ts';
@@ -43,6 +47,19 @@ function city(boxes: [x0: number, x1: number, z0: number, z1: number, top: numbe
 }
 /** A street that runs north between two rows of towers. */
 const street = (): Solid => city([[90, 115, 5, 250, 70], [141, 166, 5, 250, 70]]);
+
+function mission(records: Records = {}): { missions: Missions; over: Result[]; records: Records } {
+  const over: Result[] = [];
+  return { missions: new Missions(records, { say: () => {}, send: () => {}, cheer: () => {}, count: () => {}, over: (result) => over.push(result) }), over, records };
+}
+/** Gives how many seconds it took until it was over, or all of them. */
+function wait(missions: Missions, physics: SwingPhysics, seconds: number): number {
+  for (let t = 0; t < seconds; t += 1 / 20) {
+    if (!missions.run) return t;
+    missions.update(1 / 20, physics);
+  }
+  return seconds;
+}
 
 describe('swinging', () => {
   it('finds walls and roofs where they are drawn', () => {
@@ -319,30 +336,131 @@ describe('swinging', () => {
     score.trick('twist');
     expect(score.points).toBe(100 + 240 + 180);
     score.happening('land', physics);
-    expect(ended).toEqual([[3, 520, 1]]);
+    // A quarter on top for a soft landing.
+    expect(ended).toEqual([[3, 650, 1]]);
     expect(score.streak).toBe(0);
   });
 
-  it('spills kopi on a hard landing and not on a soft one, and pays for what is left', () => {
-    const goals = [{ name: 'A', x: 0, z: 0, y: 3 }, { name: 'B', x: 350, z: 0, y: 3 }];
-    let [given, to] = [0, ''];
-    const missions = new Missions(goals, { say: () => {}, send: (goal) => { to = goal?.name ?? ''; }, give: (points) => { given += points; }, cheer: () => {} });
+  it('knows which tricks go together', () => {
+    const shown: string[] = [];
+    const score = new Score(0, { show: ({ text }) => shown.push(text), ended: () => {} });
+    for (const trick of ['somersault', 'twist', 'roll'] as const) score.trick(trick);
+    // Twist and barrel roll would be one too, but the grander one counts.
+    expect(shown).toEqual(['Somersault', 'Twist', 'Barrel roll', 'Rojak']);
+    score.trick('backflip');
+    expect(shown.slice(4)).toEqual(['Backflip', 'Whole hawker centre']);
+    // That used them all up.
+    score.trick('backflip');
+    score.trick('backflip');
+    expect(shown.slice(6)).toEqual(['Backflip', 'Backflip']);
+    score.trick('backflip');
+    expect(shown.at(-1)).toBe('Kueh lapis');
+  });
+
+  it('lands on the roof of a bus, goes along with it, and jumps off with its speed', () => {
+    const physics = new SwingPhysics(flat, new Solid());
+    physics.drop(o.x + 128, 12, o.z + 200, 0);
+    physics.velocity.set(0, 0, 0);
+    const bus: Deck = { of: 'bus', x: o.x + 128, z: o.z + 200, top: 7.4, heading: 0, length: 12, width: 2.5, speed: 10 };
+    const move = (hold: boolean): void => {
+      bus.z -= bus.speed / 60;
+      physics.moveDecks([{ ...bus }]);
+      physics.update(1 / 60, { x: 0, z: 0, hold });
+    };
+    for (let i = 0; i < 200 && !physics.carrier; i++) {
+      // It waits underneath.
+      bus.z = physics.position.z + bus.speed / 60;
+      move(false);
+    }
+    expect(physics.carrier?.of).toBe('bus');
+    const ahead = physics.position.z - bus.z;
+    // At its very edge.
+    physics.position.x = bus.x + 1.8;
+    for (let i = 0; i < 120; i++) move(false);
+    expect(physics.position.z - bus.z).toBeCloseTo(ahead, 0);
+    expect(physics.position.y).toBeGreaterThan(7.4);
+    expect(physics.position.x - bus.x).toBeGreaterThan(0.25);
+    expect(physics.position.x - bus.x).toBeLessThan(0.4);
+    move(true);
+    for (let i = 0; i < 5; i++) move(false);
+    expect(physics.mode).toBe('air');
+    expect(physics.velocity.z).toBeLessThan(-8);
+  });
+
+  it('spills kopi on a hard landing and not on a soft one', () => {
+    const { missions, over } = mission();
+    const run = runCalled('spill')!;
     const physics = new SwingPhysics(flat, street());
-    physics.position.set(0, 3, 0);
-    expect(missions.got(goals[0]!, physics.position)).toBe(true);
-    expect([missions.kind, to]).toEqual(['spill', 'B']);
+    missions.begin(run);
+    expect(missions.waits).toBe(true);
+    // Nothing counts before the start.
+    physics.impact = 40;
+    missions.happening('land', physics);
+    expect(missions.full).toBe(1);
+    wait(missions, physics, 3.1);
+    expect(missions.waits).toBe(false);
     physics.impact = 10;
     missions.happening('land', physics);
     expect(missions.full).toBe(1);
     physics.impact = 40;
     missions.happening('land', physics);
-    expect(missions.full).toBeCloseTo(0.85, 5);
+    const { full } = missions;
+    expect(full).toBeLessThan(0.95);
     // What comes right after it is the same bump.
     missions.happening('land', physics);
-    expect(missions.full).toBeCloseTo(0.85, 5);
-    expect(missions.got(goals[1]!, physics.position)).toBe(true);
-    expect(given).toBeCloseTo(550 * 0.85, -1);
-    expect([missions.kind, to]).toEqual([null, '']);
+    expect(missions.full).toBe(full);
+    expect(missions.got(PLACES[0] as never)).toBe(false);
+    expect(missions.got(run.through[0]!)).toBe(true);
+    expect(over[0]).toMatchObject({ value: full, medal: 'silver', best: true });
+    expect(missions.run).toBe(null);
+  });
+
+  it('has the bus arrive when the time is up, unless something is in its way', () => {
+    const physics = new SwingPhysics(flat, street());
+    for (const run of RUNS.filter(({ kind }) => kind === 'bus')) {
+      const { missions, over } = mission();
+      missions.begin(run);
+      expect(missions.bus!.time()).toBeGreaterThan(run.medals[1]);
+      wait(missions, physics, 3);
+      const seconds = wait(missions, physics, 200);
+      expect(Math.abs(seconds - run.seconds)).toBeLessThan(2);
+      expect(over[0]).toMatchObject({ value: null, medal: null });
+    }
+    const { missions } = mission();
+    missions.begin(runCalled('bay')!);
+    for (let i = 0; i < 600; i++) missions.update(1 / 20, physics, 0);
+    expect(missions.bus!.speed).toBeLessThan(1);
+  });
+
+  it('keeps the best of each mission and says what a friend has to beat', () => {
+    const { missions, over, records } = mission({ merlion: 50 });
+    const run = runCalled('merlion')!;
+    const physics = new SwingPhysics(flat, street());
+    for (const [seconds, medal, best] of [[40, 'gold', true], [70, 'bronze', false]] as const) {
+      missions.begin(run);
+      wait(missions, physics, 3 + seconds);
+      missions.got(run.through[0]!);
+      expect(over.at(-1)).toMatchObject({ medal, best });
+    }
+    expect(records.merlion).toBeCloseTo(40, 0);
+    expect(starsIn(records)).toBe(3);
+    const link = new URL(challenge(run, 41.26));
+    expect(link.searchParams.has('swing')).toBe(true);
+    expect(challengeIn(link.searchParams)).toEqual({ run, beat: 41.3 });
+    expect(challengeIn(new URLSearchParams('run=merlion&beat=lots'))).toEqual({ run, beat: null });
+    expect(challengeIn(new URLSearchParams('run=nothing'))).toBe(null);
+  });
+
+  it('hands out missions that can be won, with medals in the right order', () => {
+    expect(new Set(RUNS.map(({ id }) => id)).size).toBe(RUNS.length);
+    for (const run of RUNS) {
+      const [gold, silver, bronze] = run.medals;
+      expect([medalFor(run, gold), medalFor(run, silver), medalFor(run, bronze)]).toEqual(['gold', 'silver', 'bronze']);
+      expect(sendOff(run.id)).not.toBe('');
+      expect(run.kind === 'show').toBe(run.through.length === 0);
+    }
+    // Every cape can be earned.
+    expect(TOWELS.at(-1)!.stars).toBeLessThanOrEqual(RUNS.length * 3);
   });
 
   it('never tells anyone to walk who is up in the air', () => {
@@ -429,5 +547,19 @@ describe('coming off the bike', () => {
     const text = readFileSync(new URL('../src/modules/swing/index.ts', import.meta.url), 'utf8');
     const own = [...text.matchAll(/^import (?!type).*'(\.\/[^']+)'/gm)].map((found) => found[1]);
     expect(own).toEqual(['./way.css']);
+  });
+});
+
+describe('knowing where to go', () => {
+  it('says what every mission wants, and names each place of it', () => {
+    for (const run of RUNS) {
+      if (run.through.length === 0) expect(task(run, null)).toBe('Show off with tricks');
+      for (const next of run.through) {
+        const words = task(run, next);
+        expect(words).toContain(next.name.replace(/^the /, ''));
+        // Two short lines of the card on a phone.
+        expect(words.length).toBeLessThanOrEqual(48);
+      }
+    }
   });
 });

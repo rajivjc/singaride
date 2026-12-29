@@ -6,6 +6,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { MOVING } from '../../look/cast.ts';
 import { FEET, THROW, type SwingPhysics } from './physics.ts';
 import type { Trick } from './score.ts';
+import { TOWELS, type TowelLook } from './towels.ts';
 
 type V3 = [number, number, number];
 /** Height, half width, half depth, then how far the middle sits forward (-) or back (+). */
@@ -216,31 +217,7 @@ export function bigKopi(): Group {
 /** A towel worn as if it were a cape. The words are ours. */
 function towelPicture(): CanvasTexture {
   const canvas = Object.assign(document.createElement('canvas'), { width: 256, height: 512 });
-  const c = canvas.getContext('2d')!;
-  c.fillStyle = '#f4f2ea';
-  c.fillRect(0, 0, 256, 512);
-  // Terry cloth.
-  for (let i = 0; i < 5000; i++) {
-    c.fillStyle = i % 2 ? '#0000000a' : '#ffffff40';
-    c.fillRect((i * 97) % 256, (i * 193) % 512, 2, 3);
-  }
-  c.fillStyle = '#2f62ab';
-  for (const x of [14, 30, 220, 236]) c.fillRect(x, 0, 7, 512);
-  c.fillStyle = '#cf2f35';
-  c.textAlign = 'center';
-  c.font = '800 66px Overpass, "Helvetica Neue", Arial, sans-serif';
-  c.fillText('KOPI', 128, 330);
-  c.font = '800 44px Overpass, "Helvetica Neue", Arial, sans-serif';
-  c.fillText('POWER', 128, 382);
-  c.lineWidth = 9;
-  c.lineCap = 'round';
-  c.strokeStyle = '#cf2f35';
-  // A cup.
-  c.fillRect(90, 200, 66, 46);
-  c.beginPath();
-  c.arc(158, 220, 14, -1.4, 1.4);
-  c.stroke();
-  c.fillRect(78, 254, 92, 8);
+  TOWELS[0]!.paint(canvas.getContext('2d')!);
   const picture = new CanvasTexture(canvas);
   picture.colorSpace = SRGBColorSpace;
   picture.anisotropy = 4;
@@ -256,6 +233,7 @@ const WING = { wide: 1.12, long: 1.05 };
 /** Cloth on a few threads, in world space. */
 class Towel {
   readonly mesh: Mesh;
+  private readonly picture = towelPicture();
   private readonly at: Vector3[] = [];
   private readonly was: Vector3[] = [];
   private fresh = true;
@@ -279,12 +257,20 @@ class Towel {
     g.setAttribute('position', new BufferAttribute(new Float32Array(this.at.length * 3), 3));
     g.setAttribute('uv', new BufferAttribute(new Float32Array(uv), 2));
     g.setIndex(index);
-    this.mesh = new Mesh(g, new MeshStandardMaterial({ map: towelPicture(), roughness: 0.95, side: DoubleSide }));
+    this.mesh = new Mesh(g, new MeshStandardMaterial({ map: this.picture, roughness: 0.95, side: DoubleSide }));
     this.mesh.frustumCulled = false;
   }
 
   reset(): void {
     this.fresh = true;
+  }
+
+  /** The same cloth with another pattern. */
+  wear(look: TowelLook): void {
+    const pen = (this.picture.image as HTMLCanvasElement).getContext('2d')!;
+    pen.clearRect(0, 0, 256, 512);
+    look.paint(pen);
+    this.picture.needsUpdate = true;
   }
 
   /** Hangs from a line across the shoulders, or between the paws once `wing` is 1. */
@@ -411,6 +397,9 @@ const damp = (rate: number, dt: number): number => 1 - Math.exp(-rate * dt);
 const X = new Vector3(1, 0, 0);
 const UP = new Vector3(0, 1, 0);
 const HANGING = new Vector3(0, -1, 0);
+/** What each trick turns about, and how often and which way. */
+const AXES: Record<Trick, Vector3> = { somersault: X, backflip: X, twist: UP, roll: new Vector3(0, 0, 1) };
+const TURNS: Record<Trick, number> = { somersault: -1, backflip: 1, twist: 2, roll: -1 };
 
 /** One of Singapore's river otters, with a towel for a cape. The rope is in the right paw and the kopi in the left. */
 export class Otter {
@@ -518,6 +507,10 @@ export class Otter {
     });
   }
 
+  wear(look: TowelLook): void {
+    this.towel.wear(look);
+  }
+
   /** Straight there, after a jump to another place. */
   reset(): void {
     this.towel.reset();
@@ -606,7 +599,7 @@ export class Otter {
 
     this.waveTail(physics, flat, dt);
     this.body.position.copy(position);
-    this.body.quaternion.copy(this.stance).multiply(this.wanted.setFromAxisAngle(this.trick === 'twist' ? UP : X, this.trick === 'somersault' ? -flip : this.trick === 'twist' ? flip * 2 : flip));
+    this.body.quaternion.copy(this.stance).multiply(this.wanted.setFromAxisAngle(AXES[this.trick], flip * TURNS[this.trick]));
     if (mode === 'ground') this.stand(dt);
     else this.drop *= Math.exp(-10 * dt);
     this.body.position.y += this.drop;
@@ -673,7 +666,7 @@ export class Otter {
       pose.neck = [0.9, 0, 0];
       return pose;
     }
-    if (mode === 'air') return this.flipping > 0.15 ? (this.trick === 'twist' ? SPIN : TUCK) : gliding ? SOAR : FLY;
+    if (mode === 'air') return this.flipping > 0.15 ? (this.trick === 'twist' || this.trick === 'roll' ? SPIN : TUCK) : gliding ? SOAR : FLY;
     if (mode === 'wall') {
       this.stride += dt * v.y * 0.62;
       return climbing(this.stride);

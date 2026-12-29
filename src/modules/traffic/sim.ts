@@ -218,10 +218,17 @@ export class Traffic {
       const stuck = v.waited > 90 && v.away > 90;
       const atEdge = !v.plan && v.s > v.path.length - v.length / 2 - 3;
       if (v.away < REACH + 40 && !gone && !stuck && !atEdge) continue;
-      v.grant?.granted.delete(v);
-      this.vehicles[i] = this.vehicles[this.vehicles.length - 1]!;
-      this.vehicles.pop();
+      this.takeAway(i);
     }
+  }
+
+  /** Off the road at once. */
+  takeAway(i: number): void {
+    const v = this.vehicles[i];
+    if (!v) return;
+    v.grant?.granted.delete(v);
+    this.vehicles[i] = this.vehicles[this.vehicles.length - 1]!;
+    this.vehicles.pop();
   }
 
   private listUsers(): void {

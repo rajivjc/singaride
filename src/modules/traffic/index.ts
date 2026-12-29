@@ -78,6 +78,9 @@ function readParked(tile: Tile): Parked[] {
   });
 }
 
+/** What drawing a vehicle takes. */
+export type Guest = Pick<Vehicle, 'kind' | 'x' | 'y' | 'z' | 'heading' | 'pitch' | 'length' | 'width' | 'height' | 'speed' | 'accel' | 'nod' | 'steer' | 'rolled' | 'signal' | 'free' | 'picture' | 'r' | 'g' | 'b' | 'away'>;
+
 class Vehicles {
   readonly net = new Network();
   readonly traffic = new Traffic(this.net, Math.floor(Math.random() * 1e9));
@@ -91,6 +94,8 @@ class Vehicles {
   private readonly patches: InstancedMesh;
   private parked = new Map<string, Parked[]>();
   private sortedAt: { x: number; z: number } | null = null;
+  /** Drawn like the others, but driven by someone else. */
+  guests: readonly Guest[] = [];
   /** The first patches belong to parked vehicles. */
   private stillPatches = 0;
   private relisted = false;
@@ -139,7 +144,7 @@ class Vehicles {
     moving.begin();
     close.begin();
     let n = this.stillPatches;
-    for (const v of this.traffic.vehicles) {
+    for (const v of this.guests.length ? [...this.traffic.vehicles, ...this.guests] : this.traffic.vehicles) {
       // Never look out from inside a vehicle.
       if (eye.y < v.y + v.height + 0.3 && eye.y > v.y && overlap({ x: eye.x, z: eye.z, heading: 0 }, POINT, v, 0.25)) continue;
       this.place(v);
@@ -162,7 +167,7 @@ class Vehicles {
   }
 
   /** The body tips a little when it brakes, and a motorbike leans into a bend. */
-  private place(v: Vehicle): void {
+  private place(v: Guest): void {
     const light = v.kind === 'motorbike';
     const lean = light ? Math.max(-0.5, Math.min(0.5, (v.steer * v.speed * v.speed) / 39)) : 0;
     stand(v.x, v.y, v.z, v.heading, v.pitch + (light ? 0 : v.nod * 0.0035), -lean, this.matrix);
@@ -190,6 +195,16 @@ let own: Vehicles | null = null;
 /** Every vehicle on the move or waiting now, for sounds and such. Read only. Each stays the same object until it leaves. */
 export function vehicles(): readonly Readonly<Vehicle>[] {
   return own?.traffic.vehicles ?? [];
+}
+
+/** Has the traffic draw vehicles that another module drives. None takes them away again. */
+export function drawGuests(guests: readonly Guest[]): void {
+  if (own) own.guests = guests;
+}
+
+/** Takes a vehicle off the road, for something that has to get past. */
+export function takeAway(vehicle: Readonly<Vehicle>): void {
+  own?.traffic.takeAway(own.traffic.vehicles.indexOf(vehicle as Vehicle));
 }
 
 const facing = new Vector3();

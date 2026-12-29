@@ -1,5 +1,7 @@
 import { loading, percent } from '../../core/loading.ts';
 import { element } from '../screens/element.ts';
+import type { Dare } from './board.ts';
+import { worded } from './runs.ts';
 import picture from './otter.jpg';
 import './style.css';
 
@@ -10,7 +12,7 @@ export class Welcome {
   private readonly stopWatching: () => void;
   private ready = false;
 
-  constructor(onStart: () => void) {
+  constructor(dare: Dare | null, onStart: () => void) {
     this.button = element('button', 'screens-go', { type: 'button', ariaDisabled: 'true' });
     this.button.onclick = () => {
       if (!this.ready) return;
@@ -22,8 +24,10 @@ export class Welcome {
       element(
         'div', 'swing-card', {},
         element('img', '', { src: picture, alt: 'An otter with a towel for a cape swings down Shenton Way on a pink string' }),
-        element('h1', 'screens-sign', { textContent: 'Swing around Singapore' }),
-        element('p', '', { textContent: 'You are an otter with a ball of string. Fly over the city and find the kopi that waits all over town, even on the roof of Marina Bay Sands.' }),
+        element('h1', 'screens-sign', { textContent: dare ? 'Can you beat this?' : 'Swing around Singapore' }),
+        element('p', '', { textContent: dare
+          ? `A friend dares you: ${dare.run.title}.${dare.beat === null ? '' : ` To beat: ${worded(dare.run, dare.beat)}.`}`
+          : 'You are an otter with a ball of string. Race the bus, deliver the kopi, and show off on the way. Ten missions are waiting.' }),
         this.button,
         element('p', 'swing-small', { textContent: 'The first minute shows you how.' }),
       ),

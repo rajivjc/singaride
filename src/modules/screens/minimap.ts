@@ -90,6 +90,19 @@ export class Minimap {
 
     c.setTransform(1, 0, 0, 1, pixels / 2, pixels * STANDS);
     const unit = pixels / side;
+    if (marks.goal) {
+      const [gx, gz] = [(marks.goal.x - x) * scale, (marks.goal.z - z) * scale];
+      const [across, down] = [gx * Math.cos(heading) + gz * Math.sin(heading), gz * Math.cos(heading) - gx * Math.sin(heading)];
+      const rim = 11 * unit;
+      const fits = Math.min(1, (pixels / 2 - rim) / Math.abs(across), (down < 0 ? pixels * STANDS - rim : pixels * (1 - STANDS) - rim) / Math.abs(down));
+      c.beginPath();
+      c.arc(across * fits, down * fits, 6.5 * unit, 0, Math.PI * 2);
+      c.fillStyle = DIAMOND;
+      c.fill();
+      c.lineWidth = 2.5 * unit;
+      c.strokeStyle = '#1d2b26';
+      c.stroke();
+    }
     c.beginPath();
     c.moveTo(0, -11 * unit);
     c.lineTo(8 * unit, 9 * unit);

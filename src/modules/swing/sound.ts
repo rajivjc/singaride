@@ -102,6 +102,17 @@ export class SwingSound {
     this.ring(NOTES[5]!, 0.11, 0.13, 0);
   }
 
+  /** Three, two, one, go. */
+  count(go: boolean): void {
+    this.ring(NOTES[go ? 5 : 2]!, 0, go ? 0.2 : 0.14, 0);
+  }
+
+  /** A medal: up the scale, and a ring at the top. */
+  fanfare(): void {
+    [0, 1, 2, 5].forEach((note, i) => this.ring(NOTES[note]!, i * 0.12, 0.16, 0));
+    this.ring(NOTES[5]! * 1.5, 0.5, 0.12, 0);
+  }
+
   /** A trick: the longer the streak, the higher it rings. */
   trick(streak: number): void {
     this.swish(700, 3400, 0.3, 0.12, 0);
