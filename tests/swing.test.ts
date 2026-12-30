@@ -1,7 +1,7 @@
 import { PerspectiveCamera, Vector3 } from 'three';
 import { describe, expect, it, vi } from 'vitest';
 import type { Tile } from '../src/world/tilefile.ts';
-import { tileOrigin, worldToTile } from '../src/world/grid.ts';
+import { parseTileId, tileOrigin, worldToTile } from '../src/world/grid.ts';
 import { SURFACES } from '../src/world/surfaces.ts';
 import { readFileSync } from 'node:fs';
 import { NoToneMapping } from 'three';
@@ -225,6 +225,19 @@ describe('swinging', () => {
     for (let i = 0; i < 120; i++) physics.update(1 / 60, { x: 0, z: 0, hold: false });
     expect(physics.mode).toBe('ground');
     expect(physics.position.y).toBeCloseTo(70.95, 1);
+  });
+
+  it.each([['left', [100, 125, 90, 140]], ['right', [131, 156, 90, 140]]] as const)('climbs the wall ahead in a corner with a wall on the %s', (_side, [x0, x1, z0, z1]) => {
+    const solid = city([[90, 170, 80, 90, 60], [x0, x1, z0, z1, 60]]);
+    const physics = new SwingPhysics(flat, solid);
+    // Right against the side wall, and in the air already.
+    physics.drop(o.x + (x1 === 125 ? 125.5 : 130.5), 12, o.z + 92, 0);
+    let top = 0;
+    for (let i = 0; i < 60 * 3; i++) {
+      physics.update(1 / 60, { x: 0, z: -1, hold: true });
+      top = Math.max(top, physics.position.y);
+    }
+    expect(top).toBeGreaterThan(40);
   });
 
   it('climbs out of a courtyard after a single tap at the wall', () => {
@@ -523,6 +536,45 @@ describe('coming off the bike', () => {
     expect(wallAt(solid, tx, ty)).toBe(false);
   });
 
+  it('stops at a wall further on that was there before the otter came out', async () => {
+    const solid = new Solid();
+    // A tower right across the way, in the tile two further on.
+    const far = { layer: 'buildings', tx, ty: ty - 2, meshes: [{
+      material: 'facade', position: new Float32Array([0, 3, 100, 256, 3, 100, 256, 200, 100, 0, 200, 100]), index: new Uint32Array([0, 1, 2, 0, 2, 3]),
+    }] } as unknown as Tile;
+    const south = tileOrigin(tx, ty - 2);
+    const north = Math.sign(south.z - o.z);
+    // Nearer ones without a building go first. All but the otter's own arrive once it is on its way.
+    let takeOff = (): void => {};
+    const flying = new Promise<void>((resolve) => { takeOff = resolve; });
+    const empty = [0, -1, 1, -2, 2].flatMap((x) => [0, -1, 1].map((y) => `${tx + x}_${ty + y}`));
+    const world = {
+      loaded: (layer: string) => (layer === 'buildings' ? [...empty, `${tx}_${ty - 2}`] : []),
+      read: async (_layer: string, id: string) => {
+        if (id !== `${tx}_${ty}`) await flying;
+        const at = parseTileId(id);
+        return id === `${tx}_${ty - 2}` ? far : { layer: 'buildings', ...at, meshes: [] } as unknown as Tile;
+      },
+    };
+    const around = new City(world, createEmitter(), solid, new Perches());
+    around.open();
+    // All that the ride waits for before it lets the otter go.
+    for (let i = 0; i < 50 && around.prepare(o.x + 128, o.z + 128, 90) > 0; i++) await Promise.resolve();
+    takeOff();
+    const physics = new SwingPhysics(flat, solid);
+    physics.drop(o.x + 128, 90, o.z + 128, north < 0 ? 0 : Math.PI);
+    const wall = south.z + 100;
+    for (let i = 0; i < 60 * 40 && physics.mode !== 'wall'; i++) {
+      physics.update(1 / 60, { x: 0, z: north, hold: true });
+      // The reading goes on between two frames.
+      await Promise.resolve();
+      expect((physics.position.z - wall) * north).toBeLessThan(0.5);
+      if ((wall - physics.position.z) * north < 3) break;
+    }
+    expect(solid.ray(o.x + 128, 90, wall - 20 * north, 0, 0, north, 40, {} as Hit)).toBe(true);
+    around.close();
+  });
+
   it('carries on without a tile that can’t be read', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     const world = { loaded: () => [`${tx}_${ty}`], read: () => Promise.reject(new Error('gone')) };
@@ -551,7 +603,7 @@ describe('coming off the bike', () => {
   it('loads nothing of the game with the ride', () => {
     const text = readFileSync(new URL('../src/modules/swing/index.ts', import.meta.url), 'utf8');
     const own = [...text.matchAll(/^import (?!type).*'(\.\/[^']+)'/gm)].map((found) => found[1]);
-    expect(own).toEqual(['./way.css']);
+    expect(own).toEqual(['./sizes.ts']);
   });
 });
 

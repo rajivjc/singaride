@@ -517,8 +517,7 @@ body.screens-own-credits #credits-open {
   min-height: 3.4rem;
 }
 
-.screens-start .screens-quiet[hidden],
-.screens-how .screens-icon {
+.screens-start .screens-quiet[hidden] {
   display: none;
 }
 
@@ -613,6 +612,71 @@ body.screens-own-credits #credits-open {
 }
 
 .screens-times label:has(:focus-visible) {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+/* Bike or otter */
+
+.screens-who {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  max-width: 28rem;
+  margin-top: 0.9rem;
+}
+
+.screens-who label {
+  position: relative;
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  min-height: 3.6rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.7rem;
+  background: #06140f8c;
+  box-shadow: inset 0 0 0 1.5px #ffffff59;
+  line-height: 1.2;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.screens-who input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.screens-who .screens-icon {
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+.screens-who :is(b, small) {
+  display: block;
+}
+
+.screens-who b {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.screens-who small {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.screens-who label:has(:checked) {
+  background: #fff;
+  box-shadow: inset 0 0 0 3px var(--screens-gold);
+  color: var(--screens-ink);
+}
+
+.screens-who label:has(:focus-visible) {
   outline: 3px solid var(--screens-gold);
   outline-offset: 2px;
 }
@@ -1624,5 +1688,94 @@ body:has(#hud > .screens-travel:not([hidden], .screens-leaving)) #credits-open {
   body:not(.screens-touch) .screens-buttons {
     flex-wrap: wrap;
     justify-content: flex-end;
+  }
+}
+
+/* The start screen on low and narrow screens: everything in view, with the name of the ride. */
+@media (max-width: 34rem) {
+  .screens-start .screens-start-buttons {
+    gap: 0.6rem;
+  }
+
+  .screens-start .screens-start-buttons > .screens-quiet {
+    flex: 1 1 0;
+    padding-inline: 0.3rem;
+  }
+}
+
+@media (max-width: 34rem) and (max-height: 40rem) {
+  .screens-welcome {
+    font-size: 0.85rem;
+  }
+
+  .screens-road {
+    margin-top: 0.9rem;
+  }
+
+  .screens-status {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+
+  .screens-start .screens-quiet {
+    min-height: 2.9rem;
+  }
+
+  .screens-who small {
+    display: none;
+  }
+
+  .screens-who label {
+    min-height: 3rem;
+  }
+}
+
+@media (max-height: 30rem) {
+  .screens-start .screens-start-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.8rem;
+    max-width: 44rem;
+  }
+
+  .screens-start-panel > :is(.screens-title, .screens-start-buttons) {
+    margin-right: 6rem;
+  }
+
+  .screens-start-panel > :is(.screens-road, .screens-status) {
+    flex: 1 1 100%;
+  }
+
+  .screens-start .screens-who {
+    display: flex;
+    margin-top: 0.8rem;
+  }
+
+  .screens-who label {
+    min-height: 0;
+    padding: 0 1rem 0 0.7rem;
+  }
+
+  .screens-who small {
+    display: none;
+  }
+
+  .screens-who .screens-icon {
+    width: 1.7rem;
+    height: 1.7rem;
+  }
+}
+
+@media (max-width: 22rem) and (max-height: 36rem) {
+  .screens-title {
+    font-size: 1.9rem;
+  }
+
+  .screens-welcome {
+    margin-top: 0.4rem;
+  }
+
+  .screens-road {
+    margin-top: 0.6rem;
   }
 }

@@ -162,7 +162,7 @@
 /* On a phone: over the sky, under the small map. */
 .screens-touch #hud > .stories-card {
   position: absolute;
-  top: calc(max(0.75rem, env(safe-area-inset-top)) + 9.9rem);
+  top: calc(max(0.75rem, env(safe-area-inset-top)) + 8.6rem);
   right: max(0.75rem, env(safe-area-inset-right));
   left: max(0.75rem, env(safe-area-inset-left));
   grid-template-columns: 2.6rem 1fr;

@@ -6,7 +6,17 @@ import { THROW, type Happening, type SwingPhysics } from './physics.ts';
 const NOTES = [293.66, 369.99, 440, 493.88, 440, 587.33, 493.88, 369.99];
 /** Seconds in public/swing/music.mp3 at which the tune comes round. Before that is a lead-in. */
 const ROUND = { from: 3.75, to: 33.75 };
-const LEVEL = 0.27;
+const LEVEL = 0.2;
+/** The wind at full speed. It stays behind the music, or it sounds like waves that never end. */
+const WIND = 0.13;
+/** Everything else, and what is left of it and of the music for whoever asked for softer sounds. */
+const EFFECTS = 0.75;
+const SOFTER = { effects: 0.3, music: 0.6 };
+/** How open the music is, in hertz. On the ground it is softer, but a phone's speaker plays next to nothing below 700. */
+const OPEN = { air: 15_000, gentle: 3000, ground: 2400 };
+/** Seconds after which a tune that didn't come is asked for again, and how often. */
+const AGAIN = 6;
+const CHANCES = 4;
 /** Half notes up for each trick in a row, on the same five notes. */
 const LADDER = [0, 3, 5, 8, 10, 12, 15, 17, 20, 22];
 
@@ -19,9 +29,12 @@ export class SwingSound {
   private echo: AudioNode | null = null;
   private note = 0;
   private stage: { gain: GainNode; filter: BiquadFilterNode } | null = null;
+  /** What the stage was last told, so that it is told again only when that changes. */
+  private told = '';
   private playing: AudioBufferSourceNode | null = null;
-  private loading = false;
-  private missing = false;
+  /** When the tune was last asked for, by the context's clock, and how often. */
+  private asked = -Infinity;
+  private times = 0;
   private active = false;
   private readonly sound: Sound;
 
@@ -64,7 +77,7 @@ export class SwingSound {
     if (!this.wind || !this.context) return;
     const { currentTime } = this.context;
     const much = Math.min(1, speed / 40);
-    this.wind.gain.gain.setTargetAtTime(dt > 0 ? much * much * 0.42 : 0, currentTime, 0.12);
+    this.wind.gain.gain.setTargetAtTime(dt > 0 ? much * much * WIND : 0, currentTime, 0.12);
     this.wind.filter.frequency.setTargetAtTime(260 + much * 900, currentTime, 0.12);
   }
 
@@ -74,6 +87,9 @@ export class SwingSound {
     this.playing?.stop();
     this.playing?.disconnect();
     this.playing = null;
+    this.asked = -Infinity;
+    this.times = 0;
+    this.told = '';
     if (!this.context) return;
     this.wind?.gain.gain.setTargetAtTime(0, this.context.currentTime, 0.12);
     this.stage?.gain.gain.setTargetAtTime(0, this.context.currentTime, 0.05);
@@ -179,32 +195,32 @@ export class SwingSound {
     const { context, stage, sound } = this;
     if (!context || !stage || context.state !== 'running') return;
     const wanted = !sound.muted && sound.parts.music;
-    if (wanted && !this.playing && !this.loading && !this.missing) {
-      this.loading = true;
+    const { currentTime } = context;
+    // Phones may let a tune fail once, or never say what became of it.
+    if (wanted && !this.playing && this.times < CHANCES && currentTime - this.asked > AGAIN) {
+      this.asked = currentTime;
+      this.times++;
       downloads.file('swing/music.mp3', { priority: 'last' })
         .then((bytes) => context.decodeAudioData(bytes))
         .then((buffer) => {
-          // Back on the bike before it came.
-          if (!this.active) return;
+          // Back on the bike before it came, or it came twice.
+          if (!this.active || this.playing) return;
           this.playing = new AudioBufferSourceNode(context, { buffer, loop: true, loopStart: ROUND.from, loopEnd: ROUND.to });
           this.playing.connect(stage.filter);
           this.playing.start();
         })
-        .catch((error: unknown) => {
-          this.missing = true;
-          console.warn('No music for swinging:', error);
-        })
-        .finally(() => { this.loading = false; });
+        .catch((error: unknown) => console.warn('No music for swinging:', error));
     }
-    const { currentTime } = context;
-    stage.gain.gain.setTargetAtTime(wanted ? LEVEL * (flying ? 1 : 0.7) : 0, currentTime, 0.4);
-    // Muffled on the ground, wide open in the air.
-    stage.filter.frequency.setTargetAtTime(flying ? (sound.gentle ? 3000 : 15_000) : 700, currentTime, flying ? 0.25 : 0.7);
+    const told = `${wanted} ${flying} ${sound.gentle}`;
+    if (told === this.told) return;
+    this.told = told;
+    stage.gain.gain.setTargetAtTime(wanted ? LEVEL * (flying ? 1 : 0.8) * (sound.gentle ? SOFTER.music : 1) : 0, currentTime, 0.4);
+    stage.filter.frequency.setTargetAtTime(flying ? (sound.gentle ? OPEN.gentle : OPEN.air) : OPEN.ground, currentTime, flying ? 0.25 : 0.7);
   }
 
   private get ready(): { context: AudioContext; output: AudioNode; noise: AudioBuffer; soft: number } | null {
     const { context, output, noise } = this;
-    return context?.state === 'running' && output && noise ? { context, output, noise, soft: this.sound.gentle ? 0.4 : 1 } : null;
+    return context?.state === 'running' && output && noise ? { context, output, noise, soft: this.sound.gentle ? SOFTER.effects : EFFECTS } : null;
   }
 
   /** Air: noise whose pitch slides from one to the other. */

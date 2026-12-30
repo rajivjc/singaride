@@ -132,11 +132,8 @@ vec3 seeInside(int room, int variant, vec3 size, vec2 enter, vec3 sight, vec2 pi
   // Daylight fades away from the door, and the lamps keep the back of the room alive.
   vec3 lamps = warm ? vec3(0.50, 0.36, 0.21) : vec3(0.36, 0.38, 0.36);
   lamps *= mix(1.15, 0.5, smoothstep(0.35, 1.0, hit.z / size.z));
-#ifdef FOG_EXP2
-  return c * lamps * 1.9;
-#else
+  if (EVENING) return c * lamps * 1.9;
   return c * (lamps + vec3(0.52, 0.52, 0.50) * exp(-hit.z * 0.7));
-#endif
 }
 `;
 
@@ -179,11 +176,11 @@ const FRAGMENT = `
     if (finish == ${FINISH.gloss}) shopRough = 0.5;
     if (finish == ${FINISH.metal}) { shopRough = 0.42; shopMetal = 0.6; }
     shopGlow = paint * vStep.z * 0.1;
-#ifdef FOG_EXP2
+    if (EVENING) {
     // Some signs have lights inside their letters. A small warm lamp shines on the others.
     if (ink > 0) shopGlow = vStep.z > 0.5 ? paint * mix(0.25 * (vStep.z - 1.0), 1.1, letters) : paint * vec3(0.52, 0.40, 0.25);
     else shopGlow *= 3.0;
-#endif
+    }
   }
 `;
 

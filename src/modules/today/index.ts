@@ -1,7 +1,7 @@
 import type { AppContext, AppModule } from '../../core/module.ts';
 import { resume } from '../../core/resume.ts';
-import { element } from '../screens/element.ts';
 import { extras } from '../screens/extras.ts';
+import { hub } from '../play/hub.ts';
 import { again } from '../stories/again.ts';
 import { browserStorage } from '../stories/found.ts';
 import { STORIES } from '../stories/list.ts';
@@ -10,8 +10,8 @@ import { FOUND, LEVEL, guide, turnTo, type DayRoute } from './guide.ts';
 import { drawCard } from './picture.ts';
 import { Progress } from './progress.ts';
 import routes from './routes.json' with { type: 'json' };
-import { ClueStrip, pips } from './strip.ts';
-import { createEntry, createWindow } from './window.ts';
+import { ClueStrip } from './strip.ts';
+import { createWindow } from './window.ts';
 import './style.css';
 
 /** Metres. Further than this from the way, carrying on starts at the last spot found. */
@@ -55,12 +55,15 @@ function start(app: AppContext): (dt: number) => void {
       strip.showWay(showing);
     },
     onCard: () => open(),
-    onStop() {
-      progress.riding = false;
-      progress.save();
-      strip.hide();
-    },
+    onStop: () => stop(),
   });
+  const stop = (): void => {
+    progress.riding = false;
+    progress.save();
+    strip.hide();
+    hub.end('today');
+  };
+  const on = (): void => hub.begin({ id: 'today', title: 'Ride of the day', needs: 'bike', stop });
   const touch = matchMedia('(pointer: coarse)').matches;
   if (touch) app.hud.append(strip.element);
   else app.slot('top').append(strip.element);
@@ -71,6 +74,8 @@ function start(app: AppContext): (dt: number) => void {
   };
 
   const go = (): void => {
+    on();
+    if (hub.who === 'otter') hub.asBike();
     progress.riding = true;
     const { found } = progress;
     const { x, z } = app.rider.position;
@@ -116,9 +121,15 @@ function start(app: AppContext): (dt: number) => void {
     });
   }
 
-  extras.start.append(createEntry(ride.title, pips(districts(), over() ? 3 : progress.found), open));
-  extras.atlas.prepend(element('button', 'screens-quiet', { type: 'button', textContent: 'Ride of the day', onclick: open }));
-  if (progress.riding) showClue();
+  hub.games.push({
+    id: 'today', order: 4, title: 'Ride of the day', about: ride.title, icon: 'bike', colour: '#a35a00', who: ['bike'],
+    state: () => (over() ? 'done' : `${progress.found} of ${stories.length}`),
+    open,
+  });
+  if (progress.riding) {
+    showClue();
+    on();
+  }
   if (app.params.has('today') && !resume.from) open();
 
   return (dt) => {

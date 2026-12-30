@@ -39,7 +39,7 @@ export function createRoofMaterial(solid = false): MeshStandardMaterial {
         varying vec3 vJewel;
         uniform vec4 doors[${DOORS.length}];
         float steel;`)
-      .replace('void main() {', `#ifdef FOG_EXP2\n${SHOW}\n#endif\nvoid main() {`)
+      .replace('void main() {', `${SHOW}\nvoid main() {`)
       .replace('#include <color_fragment>', `#include <color_fragment>
         ${CUTS}
         // The roof is open where the arches are.
@@ -83,17 +83,17 @@ export function createRoofMaterial(solid = false): MeshStandardMaterial {
         }`)
       .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor = mix(roughnessFactor, 0.55, max(steel, pale * 0.8));')
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-        #ifndef FOG_EXP2
+        if (!EVENING) {
           // Within, light from the sky on all sides keeps the steel cool and pale.
           totalEmissiveRadiance += vec3(0.02, 0.04, 0.06) * steel * (1.0 - outer);
-        #else
+        } else {
           // The whole building glows from within in the evening.
           totalEmissiveRadiance += vec3(0.5, 0.4, 0.24) * (1.0 - steel) * outer * exp(-max(vJewel.y - ${GROUND.toFixed(1)}, 0.0) / 26.0) * ${solid ? '1.0' : 'smoothstep(40.0, 210.0, jewelAway)'};
           // The funnel over the water takes on the colours of the show.
           totalEmissiveRadiance += jewelShow(0.0) * steel * (1.0 - outer) * 0.7 * exp(-max(distance(vJewel.xz, vec2(${OCULUS.at.map((v) => v.toFixed(1)).join(', ')})) - 6.0, 0.0) / 24.0);
           diffuseColor.rgb *= mix(0.15, 1.0, steel);
           diffuseColor.a = min(diffuseColor.a, mix(${solid ? '1.0' : 'mix(0.16, 0.8, smoothstep(40.0, 210.0, jewelAway))'}, 0.97, steel));
-        #endif`)
+        }`)
       .replace('#include <opaque_fragment>', `
         {
           float shine = max(max(reflectedLight.indirectSpecular.r, reflectedLight.indirectSpecular.g), max(reflectedLight.directSpecular.r, reflectedLight.directSpecular.g));
@@ -155,7 +155,7 @@ export function createVortexMaterial(): Material {
   material.onBeforeCompile = (shader, renderer) => {
     before(shader, renderer);
     shader.fragmentShader = shader.fragmentShader
-      .replace('void main() {', `float jewelWater = 1.0;\n#ifdef FOG_EXP2\n${SHOW}\n#endif\nvoid main() {`)
+      .replace('void main() {', `float jewelWater = 1.0;\n${SHOW}\nvoid main() {`)
       .replace('#include <alphatest_fragment>', `#include <alphatest_fragment>
         {
           // Threads of drops, about 15 cm apart, that lengthen and blur as they fall.
@@ -170,9 +170,7 @@ export function createVortexMaterial(): Material {
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
         // Daylight comes through the water from all sides.
         totalEmissiveRadiance += vec3(0.07, 0.077, 0.08) * jewelWater;
-        #ifdef FOG_EXP2
-          totalEmissiveRadiance += jewelShow(vFall.y) * jewelWater * (0.16 + 0.3 * exp(-vFall.y / 6.0));
-        #endif`);
+        if (EVENING) totalEmissiveRadiance += jewelShow(vFall.y) * jewelWater * (0.16 + 0.3 * exp(-vFall.y / 6.0));`);
   };
   material.customProgramCacheKey = () => 'jewel-fall';
   return material;

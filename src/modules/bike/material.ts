@@ -110,10 +110,8 @@ float bikeDetail(float footprint) {
 
 const GLOW = `
 if (${is('headlamp')}) totalEmissiveRadiance += vec3(1.0, 0.86, 0.62) * 0.9;
-#ifdef FOG_EXP2
-if (${is('headlamp')}) totalEmissiveRadiance += vec3(1.0, 0.86, 0.62) * 1.6;
-if (${is('tail-lamp')}) totalEmissiveRadiance += vec3(0.6, 0.02, 0.01);
-#endif
+if (EVENING && ${is('headlamp')}) totalEmissiveRadiance += vec3(1.0, 0.86, 0.62) * 1.6;
+if (EVENING && ${is('tail-lamp')}) totalEmissiveRadiance += vec3(0.6, 0.02, 0.01);
 if (${is('tail-lamp')}) totalEmissiveRadiance += vec3(1.0, 0.03, 0.02) * brakeGlow;`;
 
 const COLOUR = `
@@ -138,10 +136,8 @@ if (${is('skin')}) {
   bikeVein = bikeVeins(arm);
   diffuseColor.rgb *= 1.0 - bikeVein * vec3(0.09, 0.045, 0.02);
 }
-#ifdef FOG_EXP2
 // In the dark, skin under yellow lamps looks far less orange to the eye than the light really makes it.
-if (${is('skin')}) diffuseColor.rgb = mix(diffuseColor.rgb, dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722)) * vec3(1.06, 0.99, 0.95), 0.42);
-#endif
+if (EVENING && ${is('skin')}) diffuseColor.rgb = mix(diffuseColor.rgb, dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722)) * vec3(1.06, 0.99, 0.95), 0.42);
 if (${is('leather')}) diffuseColor.rgb *= 0.86 + 0.24 * bikeNoise(vRest * 70.0);
 if (${is('cloth')}) diffuseColor.rgb *= 0.95 + 0.1 * bikeNoise(vRest * 60.0);`;
 

@@ -1,9 +1,10 @@
-import { BoxGeometry, DataTexture, FogExp2, Group, InstancedMesh, Mesh, MeshBasicMaterial, PerspectiveCamera, Points, PointsMaterial, Scene, type WebGLRenderer } from 'three';
+import { BoxGeometry, DataTexture, Group, InstancedMesh, Mesh, MeshBasicMaterial, PerspectiveCamera, Points, PointsMaterial, Scene, type WebGLRenderer } from 'three';
 import { expect, test, vi } from 'vitest';
 import { createArrivals } from '../src/core/arrivals.ts';
 
 async function setup(tryOut?: (mesh: Mesh) => (() => void)[]) {
   const program = { isReady: () => true, getUniforms: vi.fn(), getAttributes: vi.fn() };
+  const programs = [program];
   const compile = vi.fn();
   const onReady = vi.fn();
   const kept = new Map<unknown, object>();
@@ -13,13 +14,13 @@ async function setup(tryOut?: (mesh: Mesh) => (() => void)[]) {
   const known = new Mesh(new BoxGeometry(), new MeshBasicMaterial());
   scene.add(known);
   const arrivals = createArrivals({
-    renderer: { compile, initTexture, properties, setRenderTarget: () => {}, info: { programs: [program] } } as unknown as WebGLRenderer,
+    renderer: { compile, initTexture, properties, setRenderTarget: () => {}, info: { programs } } as unknown as WebGLRenderer,
     scene, camera: new PerspectiveCamera(), prepareMirror: () => {}, onReady, tryOut,
   });
   await arrivals.prepareAll();
   compile.mockClear();
   onReady.mockClear();
-  return { arrivals, scene, known, compile, program, onReady, initTexture, kept };
+  return { arrivals, scene, known, compile, program, programs, onReady, initTexture, kept };
 }
 
 const fresh = () => new Mesh(new BoxGeometry(), new MeshBasicMaterial());
@@ -100,46 +101,18 @@ test('new pictures are sent one large one at a time, before anything is drawn wi
   expect(drawn(mesh)).toBe(true);
 });
 
-test('another time of day has every kind prepared once, and leaves the haze as it was', async () => {
-  const { arrivals, scene, known, compile } = await setup();
-  const day = scene.fog;
-  const evening = new FogExp2(0);
-  // Of the same kind as one that is there already.
-  scene.add(new Mesh(new BoxGeometry(), known.material));
-  const hazes: unknown[] = [];
-  compile.mockImplementation(() => void hazes.push(scene.fog));
-  await arrivals.prepareFor(evening);
-  expect(hazes).toEqual([evening]);
-  expect(scene.fog).toBe(day);
-  await arrivals.prepareFor(evening);
-  expect(compile).toHaveBeenCalledOnce();
-});
-
 test('another time of day waits for its shaders, and has met them all before it begins', async () => {
   const { arrivals, program } = await setup();
   let ready = false;
   program.isReady = () => ready;
   let begun = false;
-  const change = arrivals.prepareFor(new FogExp2(0)).then(() => (begun = true));
+  const change = arrivals.ready().then(() => (begun = true));
   await new Promise((done) => setTimeout(done, 60));
   expect(begun).toBe(false);
   expect(program.getUniforms).not.toHaveBeenCalled();
   ready = true;
   await change;
   expect(program.getUniforms).toHaveBeenCalledOnce();
-});
-
-test('what has no haze is prepared through a stand-in, so the ride goes on with the shaders it has', async () => {
-  const { arrivals, scene, compile } = await setup();
-  const plain = new Mesh(new BoxGeometry(), new MeshBasicMaterial({ fog: false }));
-  scene.add(plain);
-  const { material } = plain;
-  const used: unknown[] = [];
-  compile.mockImplementation((mesh: Mesh) => void (mesh === plain && used.push(mesh.material)));
-  await arrivals.prepareFor(new FogExp2(0));
-  expect(used).toHaveLength(1);
-  expect(used[0]).not.toBe(material);
-  expect(plain.material).toBe(material);
 });
 
 test('points wait for their shaders like anything else', async () => {
@@ -155,35 +128,30 @@ test('points wait for their shaders like anything else', async () => {
   expect(spray.layers.mask).not.toBe(0);
 });
 
-test('what is prepared for another time of day is drawn once, a little a frame', async () => {
-  const { arrivals, scene } = await setup();
-  const evening = new FogExp2(0);
-  scene.add(new Mesh(new BoxGeometry(), new MeshBasicMaterial({ fog: false })));
-  await arrivals.prepareFor(evening);
-  const drawnOnce: unknown[] = [];
+test('what another time of day needs is drawn once, a little a frame', async () => {
+  const { arrivals } = await setup();
+  const drawnOnce: string[] = [];
   let over = false;
-  const rehearsal = arrivals.rehearse(evening, (mesh) => [{ draw: () => void drawnOnce.push(mesh) }]);
+  const act = (name: string) => ({ draw: () => void drawnOnce.push(name) });
+  const rehearsal = arrivals.rehearse([act('sky'), act('lamps')]);
   void rehearsal!.then(() => (over = true));
-  // The sky first, then the two meshes.
   arrivals.update('calm');
   await Promise.resolve();
+  expect(drawnOnce).toEqual(['sky']);
   expect(over).toBe(false);
   while (arrivals.left) arrivals.update();
   await rehearsal;
-  expect(new Set(drawnOnce).size).toBe(3);
-  expect(arrivals.rehearse(evening, () => [])).toBeNull();
+  expect(drawnOnce).toEqual(['sky', 'lamps']);
+  expect(arrivals.rehearse([])).toBeNull();
 });
 
 test('rehearsals wait while the picture moves, and rest after a slow one', async () => {
-  const { arrivals, scene } = await setup();
-  const evening = new FogExp2(0);
-  for (let i = 0; i < 3; i++) scene.add(new Mesh(new BoxGeometry(), new MeshBasicMaterial()));
-  await arrivals.prepareFor(evening);
+  const { arrivals } = await setup();
   let now = 1000;
   let takes = 40;
   const clock = vi.spyOn(performance, 'now').mockImplementation(() => now);
   const act = vi.fn(() => void (now += takes));
-  void arrivals.rehearse(evening, () => [{ draw: act }]);
+  void arrivals.rehearse([1, 2, 3].map(() => ({ draw: act })));
   const frame = (ms: number, pace: 'calm' | 'wait'): boolean => {
     now += ms;
     return arrivals.update(pace);
@@ -198,19 +166,6 @@ test('rehearsals wait while the picture moves, and rest after a slow one', async
   expect(frame(8, 'calm')).toBe(true);
   expect(act).toHaveBeenCalledTimes(3);
   clock.mockRestore();
-});
-
-test('things that look the same to the graphics card are rehearsed once', async () => {
-  const { arrivals, scene, kept } = await setup();
-  const evening = new FogExp2(0);
-  const meshes = [1, 2].map(() => new Mesh(new BoxGeometry(), new MeshBasicMaterial({ fog: true })));
-  for (const mesh of meshes) kept.set(mesh.material, { currentProgram: { id: 7 } });
-  scene.add(...meshes);
-  await arrivals.prepareFor(evening);
-  const drawnOnce: unknown[] = [];
-  void arrivals.rehearse(evening, (mesh) => [{ draw: () => void drawnOnce.push(mesh) }]);
-  while (arrivals.left) arrivals.update('hurry');
-  expect(drawnOnce.filter((mesh) => (meshes as unknown[]).includes(mesh))).toHaveLength(1);
 });
 
 test('new kinds are tried out a few at a time before they are drawn', async () => {
@@ -267,10 +222,7 @@ test('a computer that will soon be through with trying things out may finish', a
 });
 
 test('where frames are long, a hurry rehearses several things in each, but not without end', async () => {
-  const { arrivals, scene } = await setup();
-  const evening = new FogExp2(0);
-  for (let i = 0; i < 60; i++) scene.add(new Mesh(new BoxGeometry(), new MeshBasicMaterial()));
-  await arrivals.prepareFor(evening);
+  const { arrivals } = await setup();
   let now = 1000;
   const clock = vi.spyOn(performance, 'now').mockImplementation(() => now);
   const act = vi.fn(() => void (now += 10));
@@ -285,7 +237,7 @@ test('where frames are long, a hurry rehearses several things in each, but not w
     arrivals.update('hurry');
     return act.mock.calls.length;
   };
-  void arrivals.rehearse(evening, () => [{ draw: act }]);
+  void arrivals.rehearse(Array.from({ length: 60 }, () => ({ draw: act })));
   expect(inOneFrame(8)).toBe(1);
   expect(inOneFrame(33)).toBe(5);
   expect(inOneFrame(200)).toBe(8);

@@ -228,11 +228,12 @@
 /* What to do, how it goes, and the way there. */
 .swing-bar {
   position: relative;
+  order: -2;
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: auto 1fr auto;
   gap: 0.15rem 0.6rem;
   align-items: center;
-  justify-content: start;
+  min-height: 3.4rem;
   box-sizing: border-box;
   max-width: 100%;
   padding: 0.4rem 0.9rem 0.45rem 0.5rem;
@@ -271,6 +272,11 @@
 
 .swing-bar > .swing-arrow {
   grid-row: 1 / span 2;
+}
+
+.swing-bar > .swing-giveup {
+  grid-row: 1 / span 2;
+  grid-column: 3;
 }
 
 /* Right above the friend's otter, in the colour of its cape. */
@@ -432,27 +438,6 @@
   font-size: 1.25rem;
 }
 
-.swing-open {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  min-height: 2.75rem;
-  padding: 0.15rem 1.1rem 0 0.8rem;
-  border: 2px solid #fff;
-  border-radius: 2rem;
-  background: #d92e63;
-  box-shadow: 0 2px 10px #0005;
-  color: #fff;
-  font: 800 1.1rem/1 var(--screens-font);
-  cursor: pointer;
-  touch-action: manipulation;
-}
-
-.swing-open .screens-icon {
-  margin-top: -0.15rem;
-}
-
-.swing-open[hidden],
 .swing-count[hidden] {
   display: none;
 }
@@ -525,8 +510,8 @@
 .swing-giveup {
   display: grid;
   place-items: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
   margin-right: -0.8rem;
   padding: 0;
   border: 0;
@@ -763,6 +748,11 @@
   margin: 0 0 0.5rem;
   font-size: 0.95rem;
   line-height: 1.3;
+}
+
+.swing-others {
+  width: 100%;
+  margin-top: 1rem;
 }
 
 .swing-family button {
@@ -1080,132 +1070,12 @@
     font-size: 4rem;
   }
 
-  .swing-open {
-    min-height: 2.4rem;
-  }
 }
 
-/* The corner with the menu. The round buttons of the ride wait behind it on a phone. */
-.swing-corner,
-.swing-more {
-  display: none;
-}
-
-.swing-on .swing-corner {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.swing-star {
-  display: flex;
-  gap: 0.35rem;
-  align-items: center;
-  width: auto;
-  padding: 0 0.9rem 0 0.7rem;
-  border-radius: 2rem;
-  background: #d92e63d0;
-  font: 800 0.95rem/1 var(--screens-font);
-}
-
-.swing-star span {
-  padding-top: 0.2em;
-}
-
-.swing-star[hidden],
-.swing-more [hidden],
-.swing-on:not(.screens-touch) .swing-menu {
-  display: none;
-}
-
+/* On a phone. The row at the top and the menu are in modules/play. */
 .swing-on.screens-touch {
-  .swing-corner {
-    flex-direction: column-reverse;
-    align-items: flex-end;
-    order: -1;
-  }
-
-  .swing-more {
-    order: 1;
-  }
-
-  /* The panel pushes the rest down instead of covering it. */
-  .screens-sound {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    align-items: flex-end;
-  }
-
-  .screens-sound-panel {
-    position: static;
-  }
-
-  &.swing-menu-open :is(.slot.top, .swing-button, .swing-trick) {
-    visibility: hidden;
-  }
-
-  /* With their names, as there is time to read now. */
-  .screens-buttons,
-  .screens-second {
+  .screens-where .screens-sign {
     display: none;
-  }
-
-  &.swing-menu-open :is(.screens-buttons, .swing-more) {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    align-items: flex-end;
-  }
-
-  :is(.screens-buttons, .swing-more) .screens-round {
-    display: flex;
-    flex-direction: row-reverse;
-    gap: 0.6rem;
-    align-items: center;
-    width: auto;
-    padding: 0 0.7rem 0 1.1rem;
-    border-radius: 2rem;
-    background: #12211cf0;
-    font: 700 1rem/1 var(--screens-font);
-  }
-
-  :is(.screens-buttons, .swing-more) .screens-round::after {
-    padding-top: 0.2em;
-    white-space: nowrap;
-    content: attr(aria-label);
-  }
-
-  .screens-round[aria-label='How to ride']::after {
-    content: 'How to swing';
-  }
-
-  .swing-more .screens-round[hidden] {
-    display: none;
-  }
-
-  .swing-giveup,
-  .screens-where .screens-sign,
-  .screens-minimap-more,
-  & > #credits-open {
-    display: none;
-  }
-
-  /* A glance is enough, and a tap opens the large one. */
-  .screens-minimap {
-    width: 5rem;
-    height: 5rem;
-    border-width: 2px;
-    border-radius: 0.8rem;
-    transition: opacity 0.4s;
-  }
-
-  .screens-north {
-    font-size: 0.6rem;
-    scale: 0.8;
-  }
-
-  &.swing-flies .screens-minimap {
-    opacity: 0.85;
   }
 
   /* It is wherever the thumb goes. Shown before that only to those who stand, or learn. */
@@ -1221,113 +1091,36 @@
     opacity: 0.6;
   }
 
-  /* Between the map and the corner. */
-  #hud > .slot.top {
-    top: max(0.75rem, env(safe-area-inset-top));
-    right: calc(3.25rem + max(0.75rem, env(safe-area-inset-right)));
-    bottom: auto;
-    left: calc(5.75rem + max(0.75rem, env(safe-area-inset-left)));
-    max-width: none;
-    margin-top: 0;
-    transform: none;
+  .swing-lesson {
+    padding: 0.6rem 0.9rem 0.45rem;
+    font-size: 1.1rem;
   }
 
-  .swing-lesson {
-    padding: 0.6rem 1rem 0.45rem;
-    font-size: 1.15rem;
+  &.swing-flies :is(.screens-minimap, .play-pill, .play-menu) {
+    opacity: 0.8;
+  }
+
+  &.play-menu-open :is(.swing-button, .swing-trick) {
+    visibility: hidden;
   }
 }
 
-/* On its side: columns, with the menu's own in the corner. */
-@media (max-height: 30rem) {
-  .swing-on.screens-touch {
-    .swing-corner {
-      align-self: flex-start;
-      order: 3;
-    }
-
-    /* Beside its button, as there is no room below. */
-    .screens-sound-panel {
-      position: absolute;
-      top: 0;
-      right: calc(100% + 6rem);
-    }
-
-    .slot:has(.screens-sound-panel:not([hidden])) .swing-more {
-      visibility: hidden;
-    }
-
-    .screens-buttons {
-      order: 2;
-    }
-
-    .swing-more {
-      order: 1;
-    }
-  }
+.play-menu[hidden],
+.swing-film[hidden] {
+  display: none !important;
 }
 
 @media (orientation: portrait) {
-  .swing-on.screens-touch {
-    .swing-bar {
-      font-size: 0.95rem;
-    }
-
-    /* Clear of a card with three lines. */
-    .swing-corner {
-      gap: 2.2rem;
-    }
-
-    /* As wide as the screen, below the map. */
-    .swing-lesson,
-    .swing-open {
-      position: fixed;
-      top: calc(6.5rem + env(safe-area-inset-top));
-      left: 50%;
-      max-width: 94vw;
-      translate: -50%;
-    }
-
-    .swing-lesson:not([hidden]) ~ .swing-open {
-      top: calc(11.25rem + env(safe-area-inset-top));
-    }
-
-    .swing-note {
-      bottom: max(0.35rem, env(safe-area-inset-bottom));
-      max-width: 95vw;
-      font-size: 0.85rem;
-    }
+  .swing-on.screens-touch .swing-note {
+    bottom: max(0.35rem, env(safe-area-inset-bottom));
+    max-width: 95vw;
+    font-size: 0.85rem;
   }
 }
 
-/* Clear of the buttons on a computer. */
-@media (max-width: 75rem) {
-  .swing-on:not(.screens-touch) #hud > .slot.top {
-    top: 4.25rem;
-  }
-}
-
-.swing-on:not(.screens-touch) {
-  /* In front of the round buttons, so that they stay where they are. */
-  #hud > .slot.top-right {
-    flex-direction: row;
-    align-items: flex-start;
-    max-width: calc(100vw - 1.5rem);
-  }
-
-  .swing-corner {
-    order: -1;
-  }
-
-  .screens-minimap {
-    width: 8rem;
-    height: 8rem;
-    transition: opacity 0.4s;
-  }
-
-  &.swing-flies .screens-minimap:not(:hover) {
-    opacity: 0.9;
-  }
+.swing-on:not(.screens-touch) .screens-minimap {
+  width: 8rem;
+  height: 8rem;
 }
 
 /* What the ride says about the bike. */
@@ -1336,6 +1129,6 @@
 }
 
 /* These are about the bike's ride too, and nobody rides now. */
-.swing-on :is(.screens-atlas-extras, .today-strip, .ride-stop) {
+.swing-on :is(.today-strip, .ride-stop) {
   display: none !important;
 }

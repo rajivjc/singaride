@@ -4,7 +4,7 @@ import {
   BackSide, ClampToEdgeWrapping, Color, HalfFloatType, LinearFilter, LinearSRGBColorSpace, Mesh, NoColorSpace, RedFormat, RepeatWrapping, Scene, ShaderMaterial, SphereGeometry,
   Texture, TextureLoader, Vector3, WebGLRenderTarget, type Camera, type WebGLRenderer,
 } from 'three';
-import { EVENING_SKY_GLSL, MOON_COLOUR, facts } from './evening.ts';
+import { EVENING_GLSL, EVENING_SKY_GLSL, MOON_COLOUR, facts } from './evening.ts';
 
 /**
  * Where the sun is over Singapore at 9 am on 21 June.
@@ -32,15 +32,14 @@ const GLOW: Rgb = [1, 0.88, 0.7];
 const vec3 = (v: Rgb | Vector3): string =>
   `vec3(${(v instanceof Vector3 ? v.toArray() : v).map((n) => n.toFixed(5)).join(', ')})`;
 
-/** Clear sky in a direction, in linear light. `clearSky` below is the same sum on the CPU. */
+/** Clear sky in a direction, in linear light. `clearSky` below is the same sum as `daySky` on the CPU. */
 export const SKY_GLSL = /* glsl */ `
   #ifndef SKY_GLSL
   #define SKY_GLSL
   const vec3 SUN_DIRECTION = ${vec3(SUN_DIRECTION)};
-  #ifdef FOG_EXP2
+  ${EVENING_GLSL}
   ${EVENING_SKY_GLSL}
-  #else
-  vec3 clearSky(vec3 dir) {
+  vec3 daySky(vec3 dir) {
     float up = max(dir.y, 0.0);
     float toSun = max(dot(dir, SUN_DIRECTION), 0.0);
     float low = exp(-up * 4.2);
@@ -48,7 +47,7 @@ export const SKY_GLSL = /* glsl */ `
     vec3 colour = mix(${vec3(ZENITH)}, ${vec3(HORIZON)}, low);
     return colour + ${vec3(GLOW)} * halo * (0.06 + 0.12 * low + 0.3 * pow(toSun, 14.0));
   }
-  #endif
+  vec3 clearSky(vec3 dir) { return EVENING ? eveningSky(dir) : daySky(dir); }
   #endif
 `;
 
@@ -95,7 +94,7 @@ function loadClouds(evening: boolean, onLoad: () => void, onError: () => void): 
 }
 
 /** Moon, stars and clouds lit from below by the city. Goes before the day's sum in the same shader. */
-const EVENING_GLSL = /* glsl */ `
+const EVENING_CLOUDS = /* glsl */ `
           float up = max(dir.y, 0.0);
           float dark = eveningFacts.x;
           vec3 open = colour;
@@ -161,10 +160,9 @@ export function createSky(radius: number, evening: boolean, onChange: (evening: 
       settled();
     }, settled);
     const material = new ShaderMaterial({
-      ...(evening && { defines: { FOG_EXP2: '' } }),
+      // They have too little in common to share a shader, and there is only one sky.
+      defines: { EVENING: `${evening}` },
       name: 'sky',
-      // `prepare` below sees to it, because each sky is only needed at its own time of day.
-      userData: { preparedApart: true },
       side: BackSide,
       depthWrite: false,
       uniforms: {
@@ -215,9 +213,9 @@ export function createSky(radius: number, evening: boolean, onChange: (evening: 
         void main() {
           vec3 dir = normalize(vDirection);
           vec3 colour = clearSky(dir);
-          #ifdef FOG_EXP2
-          ${EVENING_GLSL}
-          #else
+          if (EVENING) {
+          ${EVENING_CLOUDS}
+          } else {
           float toSun = dot(dir, SUN_DIRECTION);
           float disc = smoothstep(0.99985, 0.99997, toSun) * 40.0 + pow(max(toSun, 0.0), 900.0) * 1.6;
           float up = max(dir.y, 0.0);
@@ -232,7 +230,7 @@ export function createSky(radius: number, evening: boolean, onChange: (evening: 
           cloud = mix(colour, cloud, 0.25 + 0.75 * clear);
           solid *= smoothstep(0.005, 0.07, up);
           colour = mix(colour + sunColour * disc, cloud, solid);
-          #endif
+          }
           gl_FragColor = vec4(colour, 1.0);
           #include <tonemapping_fragment>
           #include <colorspace_fragment>

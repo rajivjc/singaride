@@ -1,5 +1,5 @@
 import { ShaderChunk } from 'three';
-import { EVENING_LIGHT_GLSL, installEvening } from './evening.ts';
+import { EVENING_GLSL, EVENING_LIGHT_GLSL, installEvening } from './evening.ts';
 import { OPENNESS_GLSL, installOpenness } from './openness.ts';
 import { pictures } from './lamps.ts';
 import { skyLight } from './light.ts';
@@ -17,7 +17,7 @@ const HAZE_LENGTH = 6500;
 /** Sky light on a surface, from nine numbers per colour (order 2 spherical harmonics). */
 function skyLightGlsl(): string {
   const c = skyLight().coefficients.map((v) => `vec3(${v.toArray().map((n) => n.toFixed(5)).join(', ')})`);
-  return `vec3 skyLight(vec3 n) {
+  return `vec3 dayLight(vec3 n) {
     return max(vec3(0.0),
       ${c[0]} * 0.886227
       + 2.0 * 0.511664 * (${c[1]} * n.y + ${c[2]} * n.z + ${c[3]} * n.x)
@@ -119,17 +119,17 @@ export function installChunks(viewDistance: number): void {
     `vec3 CustomToneMapping( vec3 color ) {
       color = ACESFilmicToneMapping( color );
       vec3 grey = vec3( dot( color, vec3( 0.2126, 0.7152, 0.0722 ) ) );
-      #ifdef FOG_EXP2
-        return saturate( mix( grey, color, 1.14 ) );
-      #else
-        // Richer leaves, tiles and plaster. Paint and cloth never look as strong in a photo as
-        // pure colours do on a screen, so they get little of it.
-        float most = max( color.r, max( color.g, color.b ) );
-        float strong = ( most - min( color.r, min( color.g, color.b ) ) ) / max( most, 0.001 );
-        return saturate( mix( grey, color, 1.26 - 0.3 * strong * strong ) );
-      #endif
+      if ( EVENING ) return saturate( mix( grey, color, 1.14 ) );
+      // Richer leaves, tiles and plaster. Paint and cloth never look as strong in a photo as
+      // pure colours do on a screen, so they get little of it.
+      float most = max( color.r, max( color.g, color.b ) );
+      float strong = ( most - min( color.r, min( color.g, color.b ) ) ) / max( most, 0.001 );
+      return saturate( mix( grey, color, 1.26 - 0.3 * strong * strong ) );
     }`,
   );
+
+  // The second comes before everything else in a fragment shader, but not in every kind of picture.
+  for (const chunk of ['common', 'tonemapping_pars_fragment'] as const) ShaderChunk[chunk] = `${EVENING_GLSL}\n${ShaderChunk[chunk]}`;
 
   ShaderChunk.shadowmap_pars_fragment += `\n${SHADOW_GLSL}\n`;
 
@@ -184,18 +184,23 @@ export function installChunks(viewDistance: number): void {
 ${begin.slice(end)}`;
 
   // Sky light depends on which way a surface faces, so shaded walls aren't flat.
-  ShaderChunk.lights_pars_begin += `\n#ifdef FOG_EXP2\n${EVENING_LIGHT_GLSL}\n#else\n${skyLightGlsl()}\n${OPENNESS_GLSL}\n#endif\n`;
+  ShaderChunk.lights_pars_begin += `
+${EVENING_LIGHT_GLSL}
+${skyLightGlsl()}
+${OPENNESS_GLSL}
+  vec3 skyLight(vec3 n) { return EVENING ? eveningLight(n) : dayLight(n); }\n`;
   swap(
     'lights_fragment_begin',
     'vec3 irradiance = getAmbientLightIrradiance( ambientLightColor );',
-    `vec3 irradiance = getAmbientLightIrradiance( ambientLightColor )
-      + skyLight( transformNormalByInverseViewMatrix( geometryNormal, viewMatrix ) );
-    #if defined( USE_FOG ) && ! defined( FOG_EXP2 )
-      float openHere = openness( cameraPosition + vToSurface, transformNormalByInverseViewMatrix( geometryNormal, viewMatrix ) );
-      irradiance *= openHere;
-    #endif
-    #if defined( USE_FOG ) && defined( FOG_EXP2 )
-      irradiance += lampLight( cameraPosition + vToSurface, transformNormalByInverseViewMatrix( geometryNormal, viewMatrix ) );
+    `vec3 facingWay = transformNormalByInverseViewMatrix( geometryNormal, viewMatrix );
+    vec3 irradiance = getAmbientLightIrradiance( ambientLightColor ) + skyLight( facingWay );
+    float openHere = 1.0;
+    #ifdef USE_FOG
+      if ( EVENING ) irradiance += lampLight( cameraPosition + vToSurface, facingWay );
+      else {
+        openHere = openness( cameraPosition + vToSurface, facingWay );
+        irradiance *= openHere;
+      }
     #endif`,
   );
 
@@ -203,7 +208,7 @@ ${begin.slice(end)}`;
   // map is only for reflections, or shiny materials would be lit twice.
   swap('lights_fragment_maps', 'irradiance += getIBLIrradiance( geometryNormal );', '');
   // What can't see the sky doesn't mirror it either.
-  swap('lights_fragment_maps', 'radiance += iblRadiance;', `#if defined( USE_FOG ) && ! defined( FOG_EXP2 ) && defined( RE_IndirectDiffuse )
+  swap('lights_fragment_maps', 'radiance += iblRadiance;', `#if defined( USE_FOG ) && defined( RE_IndirectDiffuse )
     iblRadiance *= openHere;
   #endif
   radiance += iblRadiance;`);

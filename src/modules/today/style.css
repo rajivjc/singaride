@@ -1,40 +1,3 @@
-/* The way in, on the start screen */
-
-.today-entry {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  box-sizing: border-box;
-  width: fit-content;
-  max-width: 100%;
-  min-height: 3.4rem;
-  margin-top: 1rem;
-  padding: 0.45rem 0.9rem;
-  border: 0;
-  border-radius: 0.5rem;
-  background: var(--screens-paper);
-  color: var(--screens-ink);
-  font: 700 1.1rem/1.2 var(--screens-font);
-  text-align: left;
-  cursor: pointer;
-}
-
-.today-entry:hover {
-  background: #fff;
-}
-
-.today-entry small {
-  display: block;
-  color: var(--screens-soft);
-  font: 600 0.85rem/1.2 var(--screens-font);
-}
-
-.today-entry .screens-icon {
-  flex: none;
-  width: 1.2rem;
-  rotate: 90deg;
-}
-
 .today-pips {
   display: flex;
   flex: none;
@@ -49,7 +12,7 @@
   background: #dfcbb4;
 }
 
-:is(.today-entry, .today-text, .today-see, .today-fold):focus-visible {
+:is(.today-text, .today-see, .today-fold):focus-visible {
   outline: 3px solid var(--screens-gold);
   outline-offset: 2px;
 }
@@ -207,7 +170,7 @@
 /* On a phone: over the sky, under the small map, where the story's card also shows. */
 .screens-touch #hud > .today-strip {
   position: absolute;
-  top: calc(max(0.75rem, env(safe-area-inset-top)) + 9.9rem);
+  top: calc(max(0.75rem, env(safe-area-inset-top)) + 8.6rem);
   right: max(0.75rem, env(safe-area-inset-right));
   left: max(0.75rem, env(safe-area-inset-left));
   width: auto;

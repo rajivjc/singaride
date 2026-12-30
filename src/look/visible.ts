@@ -47,8 +47,8 @@ export class Visible {
     };
   }
 
-  /** Call once a frame. The parts that were in sight a moment ago, or `all` just after a jump. */
-  update(renderer: WebGLRenderer, eye: Vector3): Iterable<Object3D> | 'all' | 'none' {
+  /** Call once a frame. The parts that were in sight a moment ago, or `all` just after a jump. A list, as `keys()` can be gone through only once. */
+  update(renderer: WebGLRenderer, eye: Vector3): readonly Object3D[] | 'all' | 'none' {
     const gl = renderer.getContext() as WebGL2RenderingContext;
     this.frame++;
     if (this.unknown > 0) this.unknown--;
@@ -64,6 +64,6 @@ export class Visible {
     if (Math.hypot(eye.x - this.at.x, eye.y - this.at.y, eye.z - this.at.z) > JUMP) this.unknown = LINGER;
     Object.assign(this.at, { x: eye.x, y: eye.y, z: eye.z });
     if (this.unknown > 0) return 'all';
-    return this.left.size ? this.left.keys() : 'none';
+    return this.left.size ? [...this.left.keys()] : 'none';
   }
 }

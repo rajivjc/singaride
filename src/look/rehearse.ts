@@ -1,20 +1,19 @@
 import {
-  BatchedMesh, InstancedBufferGeometry, InstancedMesh, Light, WebGLRenderTarget, type Fog, type FogExp2, type Mesh, type Object3D, type PerspectiveCamera, type Scene, type Texture, type WebGLRenderer,
+  BatchedMesh, InstancedBufferGeometry, InstancedMesh, Light, WebGLRenderTarget, type Mesh, type Object3D, type PerspectiveCamera, type Scene, type Texture, type WebGLRenderer,
 } from 'three';
 
 /** A layer for nothing else. The camera of a rehearsal sees only this. */
 const STAGE = 30;
 
-export type Rehearse = (mesh: Mesh, haze: Fog | FogExp2, to: WebGLRenderTarget | null) => void;
+export type Rehearse = (mesh: Mesh, to: WebGLRenderTarget | null) => void;
 
 /**
  * Shaders being ready is not enough. The first time one is drawn, the graphics card still has
  * to finish it, for that kind of picture and that kind of shape, and a frame with forty of
- * them takes a second. So this draws a single mesh, with another time of day's haze and
- * into one pixel. Call it before the frame itself is drawn, which then covers it.
+ * them takes a second. So this draws a single mesh, into one pixel. Call it before the frame itself is drawn, which then covers it.
  */
 export function createRehearse(renderer: WebGLRenderer, scene: Scene, camera: PerspectiveCamera): Rehearse {
-  return (mesh, haze, to) => {
+  return (mesh, to) => {
     const undo: (() => void)[] = [];
     const change = <T extends object, K extends keyof T>(of: T, key: K, value: T[K]): void => {
       const old = of[key];
@@ -23,7 +22,6 @@ export function createRehearse(renderer: WebGLRenderer, scene: Scene, camera: Pe
     };
     // An error halfway must not leave the camera looking at the empty stage.
     try {
-      change(scene, 'fog', haze);
       change(scene, 'matrixWorldAutoUpdate', false);
       change(renderer.shadowMap, 'autoUpdate', false);
       change(camera.layers, 'mask', 0);

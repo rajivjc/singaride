@@ -1,0 +1,309 @@
+/* The picture while looking, where every game has its card. */
+
+.spot-chip {
+  --spot-heat: #ffc72c;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  order: -2;
+  box-sizing: border-box;
+  width: 19rem;
+  border-radius: 1rem;
+  background: #12211ce8;
+  box-shadow: 0 2px 10px #0005;
+  color: #fff;
+}
+
+.screens-touch .spot-chip {
+  width: auto;
+}
+
+.spot-chip[hidden],
+.spot-chip [hidden] {
+  display: none;
+}
+
+.spot-look {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-width: 0;
+  padding: 0.35rem 0 0.35rem 0.4rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 0.9rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.spot-look img {
+  flex: none;
+  width: 4.6rem;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.65rem;
+  background: #ffffff20;
+  object-fit: cover;
+}
+
+.spot-heat {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.spot-heat small {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.spot-heat b {
+  margin-right: 0.4rem;
+  color: var(--spot-heat);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.spot-heat em {
+  font-size: 0.82rem;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.spot-warmer {
+  color: #ffb27a;
+}
+
+.spot-colder {
+  color: #a5d6f5;
+}
+
+.spot-way {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+}
+
+.spot-arrow {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: var(--screens-gold);
+  color: #221a00;
+}
+
+.spot-arrow svg {
+  width: 0.85rem;
+}
+
+.spot-leave {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #ffffffb0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.spot-said {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The otter's own errands wait until the picture is found. */
+.spot-on :is(.swing-bar, .swing-pin) {
+  display: none !important;
+}
+
+:is(.spot-look, .spot-leave, .spot-tile, .spot-stop):focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+/* The windows */
+
+.spot-dialog.screens-dialog {
+  width: min(36rem, calc(100vw - 1.25rem));
+  max-height: calc(100dvh - 1.25rem);
+}
+
+.spot-dialog .screens-dialog-body {
+  display: grid;
+  min-height: 0;
+}
+
+.spot-body {
+  display: grid;
+  gap: 0.8rem;
+  align-content: start;
+  padding: 0 1rem 1.2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.spot-body p {
+  margin: 0;
+}
+
+.spot-hint {
+  padding: 0.55rem 0.8rem 0.45rem;
+  border-radius: 0.6rem;
+  background: #ffc72c38;
+  font-weight: 600;
+}
+
+.spot-name {
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+
+.spot-count {
+  color: var(--screens-soft);
+  font-weight: 600;
+}
+
+.spot-stop {
+  justify-self: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 700 1rem/1 var(--screens-font);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.spot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+}
+
+.spot-tile {
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 600 0.92rem/1.2 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.spot-tile i {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.5rem;
+  background-color: #1d2b2618;
+}
+
+.spot-done i::after {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--screens-gold);
+  color: #221a00;
+  font: 800 1rem/1 var(--screens-font);
+  content: '✓';
+}
+
+/* Choosing a corner for a friend */
+
+#hud > .spot-framer {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  padding: max(1rem, env(safe-area-inset-top)) 1rem max(1.2rem, env(safe-area-inset-bottom));
+  overflow: hidden;
+  color: #fff;
+  font: 500 1rem/1.4 var(--screens-font);
+  pointer-events: none;
+}
+
+#hud > .spot-framer[hidden] {
+  display: none;
+}
+
+.spot-catcher,
+.spot-window {
+  position: absolute;
+  inset: 0;
+}
+
+.spot-catcher {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+
+.spot-window {
+  display: grid;
+  place-items: center;
+}
+
+.spot-box {
+  box-sizing: border-box;
+  border: 2px solid #ffffffd0;
+  box-shadow: 0 0 0 100vmax #08130fb8;
+}
+
+.spot-words {
+  position: relative;
+  max-width: 30rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.7rem;
+  background: #12211ce6;
+  text-align: center;
+}
+
+.spot-words h2,
+.spot-words p {
+  margin: 0;
+}
+
+.spot-words h2 {
+  font: 800 1.15rem/1.3 var(--screens-font);
+}
+
+/* The link itself, where a page may not copy. */
+.spot-words p {
+  overflow-wrap: anywhere;
+}
+
+.spot-buttons {
+  position: relative;
+  display: flex;
+  gap: 0.6rem;
+  pointer-events: auto;
+}
+
+.spot-buttons button {
+  min-width: 0;
+  min-height: 3rem;
+  padding-inline: 1.2rem;
+  font-size: 1.05rem;
+}

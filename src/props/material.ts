@@ -53,9 +53,7 @@ export function createPropMaterial(map: Texture): MeshStandardMaterial {
         vColor = vec4(color * mix(vec3(1.0), copyColour.rgb, surf.x), 1.0);
         // Below zero means a lamp that waits for the flag.
         float glow = surf.w >= 0.0 ? surf.w : (copyColour.a >= 2.0 ? -surf.w : 0.0);
-        #ifdef FOG_EXP2
-          glow = max(glow, min(glow * 7.0, 1.7));
-        #endif
+        if (EVENING) glow = max(glow, min(glow * 7.0, 1.7));
         vSurf = vec3(surf.yz, glow);`);
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', '#include <common>\nvarying vec3 vSurf;')

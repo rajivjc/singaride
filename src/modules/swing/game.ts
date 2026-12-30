@@ -1,16 +1,17 @@
 import type { AppContext } from '../../core/module.ts';
-import { Vector3 } from 'three';
-import { keyOf } from '../../core/keys.ts';
+import { Vector3, type Object3D } from 'three';
 import { element } from '../screens/element.ts';
 import { BY_BIKE, extras } from '../screens/extras.ts';
+import { BY_STRING, hub, type Errand } from '../play/hub.ts';
 import { marks } from '../screens/marks.ts';
 import type { TiledWorld } from '../../world/world.ts';
 import { quietMusic } from '../music/index.ts';
+import { hunt } from '../spot/hunt.ts';
 import { AimView } from './aim.ts';
 import { arrivalHeight, findArrival, type Arrival } from './arrival.ts';
 import { SwingCamera } from './camera.ts';
 import { City } from './city.ts';
-import { Board, kindIcon } from './board.ts';
+import { Board } from './board.ts';
 import { sendOff } from './boss.ts';
 import { Buses } from './buses.ts';
 import { GOALS, Goals } from './goals.ts';
@@ -63,8 +64,6 @@ const TOWEL = 'swing-towel';
 const SAVOUR = 0.9;
 /** Pixels of the picture on that card. */
 const LOOK = { width: 960, height: 720 };
-/** What the big map says instead of riding. */
-const BY_STRING = { go: 'Swing from here', hint: 'to swing from there', pin: 'The otter comes in above the pin' };
 /** Metres. The otter is about as far from the camera, so no leaf ever hides it. */
 const LEAFLESS = 5.5;
 /** A clip to be made, what is written on it, and what comes after it. */
@@ -109,7 +108,12 @@ export interface SwingHandle {
 /** What the button and the address can ask of it. */
 export interface Game {
   /** Off the bike and onto the string, here or from the start screen, as soon as there is something to hold. */
-  begin(): void;
+  begin(errand?: Errand): void;
+  /** Back on the bike. */
+  leave(): void;
+  /** The lists to choose from, also before the otter is out. */
+  missions(): void;
+  pups(): void;
   /** Puts a card in front that says what this is, and begins when its button is pressed. */
   welcome(): void;
   update(dt: number): void;
@@ -130,18 +134,28 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   const rope = new RopeView();
   const view = new SwingCamera(app.camera, solid);
   const sound = new SwingSound(app.sound);
+  /**
+   * All that only the otter's game shows. It is in the scene only while that is on: whatever is in there gets
+   * shaders for another time of day too, and a phone on which someone rides has no memory to spare for that.
+   */
+  const cast = new Set<Object3D>();
+  const join = (...groups: Object3D[]): void => {
+    for (const group of groups) cast.add(group);
+    app.scene.add(...groups);
+  };
   otter.group.visible = false;
-  app.scene.add(otter.group, rope.group);
+  join(otter.group, rope.group);
 
   const aim = new AimView();
   const wake = new Wake();
-  app.scene.add(aim.group, wake.group);
+  join(aim.group, wake.group);
   let active = false;
   let release: (() => void) | null = null;
   /** Gives the controls back to the bike. Set while someone waits for the walls to be ready. */
   let waiting: (() => void) | null = null;
   /** From the start screen: goes where it begins, once that can work. */
   let travels = false;
+  let errand: Errand | null = null;
   let card: Welcome | null = null;
   /** Up in the air over a new place, until there is something to see. */
   let arriving: Arrival | null = null;
@@ -193,7 +207,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     if (!trail) return null;
     if (!ghost) {
       ghost = new Ghost();
-      app.scene.add(ghost.group);
+      join(ghost.group);
       app.hud.prepend(ghost.name);
     }
     ghost.start(trail, friend ? 'Your friend' : 'Your best');
@@ -316,6 +330,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   };
   /** From wherever one is, or from a place near it if it is on the other side of town. */
   const goSeek = (pup: Pup | null): void => {
+    if (!active) return hub.asOtter?.({ then: () => goSeek(pup) });
+    if (pup) hub.begin({ id: 'pups', title: `Find ${pup.name}`, needs: 'otter', stop: halt });
     missions.stop();
     skipLesson();
     const way = pup && wayTo(pup, physics.position);
@@ -382,14 +398,16 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     return true;
   };
   const goTo = (run: Run): void => {
+    if (!active) return hub.asOtter?.({ then: () => goTo(run) });
     if (!extras.travel) return;
+    hub.begin({ id: 'missions', title: run.title, needs: 'otter', stop: halt });
     if (skipLesson()) hurried = true;
     missions.stop();
     pups.look(null);
     ended = lost = null;
     pending = run;
     const { x, z, y } = run.from;
-    if (run.kind === 'chase' && !mynah) app.scene.add((mynah = new MynahView()).group);
+    if (run.kind === 'chase' && !mynah) join((mynah = new MynahView()).group);
     const to = run.kind === 'chase' ? roundOf(run.id)[2] : run.through[0];
     const heading = to ? Math.atan2(to.x - x, z - to.z) : 0;
     extras.travel({ name: run.title, about: '', x, z, heading, ...(y !== undefined && { y }) });
@@ -412,11 +430,13 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   missionBoard.dare = dare;
   /** What to do next, for whoever knows how to swing. */
   const offer = (): void => {
-    if (offered) return;
+    if (offered || hunt.on) return;
     offered = true;
     if (dare) goTo(dare.run);
-    else missionBoard.show(starsIn(records) ? 'Back again? Good. Work is waiting.' : 'So you can swing. Now do something useful. Pick a job!');
+    else if (stars === 0) say('Now you can swing. Fetch the kopi, or tap Play for a mission.', HINT_TIME);
   };
+  /** Whether a picture was being looked for a frame ago. */
+  let hunts = false;
   const floorAt = (x: number, z: number): number | null => app.world.groundAt(x, z, -Infinity)?.height ?? null;
   const goals = new Goals(floorAt, (words) => { if (tip < TIP_TIME) say(words); }, (goal) => missions.got(goal));
   const points = element('span', '');
@@ -455,7 +475,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     reel.did(trick);
     otter.whirl(trick, TRICK, () => score.trick(trick));
   };
-  app.scene.add(goals.group);
+  join(goals.group);
   const lesson = new Lesson(touch, {
     show: (words, done) => {
       help.replaceChildren(...words);
@@ -474,22 +494,31 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   });
   const { bar } = missionBoard;
   const pin = new Pin();
-  app.slot('top').prepend(bar, help, missionBoard.button, board);
+  app.slot('top').prepend(bar, help, board);
   app.hud.append(pin.element, missionBoard.count, note, sign.element);
-  const giveUp = (): void => {
+  /** The mission or the search for a pup is over, without a word. */
+  const halt = (): void => {
+    pending = ended = lost = null;
     missions.stop();
-    goals.show(true);
+    pups.look(null);
+    goals.send(null);
+    goals.show(active && !hunt.on);
+  };
+  const giveUp = (): void => {
+    halt();
     say('Never mind. The kopi is still out there.');
   };
-  const hud = new Hud(app, kindIcon('show'), { missions: () => missionBoard.show(), bike: () => toggle(), giveUp, film: () => watch({ title: 'Otter over Singapore', line: 'singaride.com' }, () => {}) });
+  const hud = new Hud(app, () => watch({ title: 'Otter over Singapore', line: 'singaride.com' }, () => {}));
 
   const leaves = new Leaves(app.scene, app.camera);
   const getReady = (): void => {
+    for (const group of cast) if (!group.parent) app.scene.add(group);
     city.open();
   };
   const putAway = (): void => {
     leaves.back();
     dressing = 0;
+    for (const group of cast) group.removeFromParent();
     city.close();
   };
   const place = (x: number, y: number, z: number, heading: number): void => {
@@ -501,7 +530,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     if (active) return;
     active = true;
     release = app.holdControls();
-    if (!raft) app.scene.add((raft = new Raft()).group);
+    if (!raft) join((raft = new Raft()).group);
     raft.group.visible = true;
     const { position: { x, y, z }, heading } = app.rider;
     place(x, y, z, heading);
@@ -514,7 +543,11 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     quietMusic(true);
     extras.words = BY_STRING;
     onStart();
-    if (taught) offer();
+    hub.become('otter');
+    const then = errand?.then;
+    errand = null;
+    if (then) then();
+    else if (taught) offer();
   };
   const stop = (): void => {
     if (!active) return;
@@ -536,7 +569,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     missions.stop();
     buses.rest();
     score.end();
-    board.hidden = bar.hidden = missionBoard.button.hidden = missionBoard.status.hidden = missionBoard.track.hidden = missionBoard.count.hidden = true;
+    board.hidden = bar.hidden = missionBoard.status.hidden = missionBoard.track.hidden = missionBoard.count.hidden = true;
     hud.rest();
     lesson.stop();
     controls.clear();
@@ -549,16 +582,16 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     const { x, y, z } = physics.position;
     const ground = app.world.groundAt(x, z, -Infinity);
     app.requestSpawn(x, z, physics.heading, Math.min(y, (ground?.height ?? y) + 2));
+    hub.end('missions', 'pups');
+    hub.become('bike');
   };
-  const begin = (): void => {
-    if (active || waiting) return;
+  const begin = (then?: Errand): void => {
+    if (active) return then?.then?.();
+    if (then) errand = then;
+    if (waiting) return;
     travels = document.body.classList.contains('screens-opening');
     waiting = app.holdControls();
     getReady();
-  };
-  const toggle = (): void => {
-    if (active) stop();
-    else if (!app.controlsHeld) begin();
   };
   physics.onHappening = (what) => {
     sound.happening(what, physics);
@@ -571,10 +604,6 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   };
 
   const busy = (): boolean => document.querySelector('dialog[open]') !== null || app.still;
-  addEventListener('keydown', (e) => {
-    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || busy()) return;
-    if (keyOf(e) === 'KeyG') toggle();
-  });
   const controls = new SwingControls(app.renderer.domElement, () => active && !busy(), (dx, dy) => view.look(dx, dy), () => { wanted = TRICK_WAITS; });
   if (touch) app.slot('bottom-right').prepend(controls.trickButton, controls.button);
   // The question mark on the screen is about the bike. Here it goes through the first minute again.
@@ -652,10 +681,10 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       // Whoever rides off meanwhile has changed their mind.
       if (!screen) {
         waiting?.();
-        waiting = null;
+        waiting = errand = null;
         putAway();
         onStart();
-      } else if (extras.travel) extras.travel(SHENTON);
+      } else if (extras.travel) extras.travel(errand?.from ?? SHENTON);
       else return;
       travels = false;
       return;
@@ -696,7 +725,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   };
   const follow = (dt: number): void => {
     const { x, y, z } = app.camera.position;
-    view.update(dt, physics, app.world.groundAt(x, z, y)?.height ?? 0, goals.current);
+    view.update(dt, physics, app.world.groundAt(x, z, y)?.height ?? 0, hunt.on ? undefined : goals.current);
   };
   /** The city loads around the rider, and the bike stays out of the picture. */
   const follows = (p: Readonly<Vector3>, heading: number, speed: number): void => {
@@ -771,12 +800,13 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       lasts.style.width = `${(100 * Math.max(0, score.left)) / LASTS}%`;
       const { mode } = physics;
       const flies = mode !== 'ground' && mode !== 'swim';
-      const large = hud.update(dt, { flies, still: !flies && physics.speed < 0.5 && !physics.carrier, fresh: stars === 0, runs: missions.run !== null, learns: lesson.active, clip: films && reel.best !== null });
+      hud.update(dt, { flies, still: !flies && physics.speed < 0.5 && !physics.carrier, clip: films && reel.best !== null && missions.run === null });
+      if (!missions.run && !pending && !ended && !pups.seek && !lost) hub.end('missions', 'pups');
       const { target: end } = missions;
       const near = ({ x, z }: { x: number; z: number }): number => (end ? Math.min(1, Math.max(0, 1 - Math.hypot(end.x - x, end.z - z) / whole)) : 0);
       // On a way with several places it may be bound for another one.
       const other = ghost?.flies && missions.run?.through.length === 1 ? near(ghost.position) : null;
-      missionBoard.update(missions, near(physics.position), large && arriving === null && ended === null, other);
+      missionBoard.update(missions, near(physics.position), other);
       bar.hidden = !goals.shown && missions.run === null;
       if (ended && dt > 0 && (ended.wait -= dt) <= 0) {
         const { result, stars: before } = ended;
@@ -806,21 +836,33 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         if (missions.thief) mynah.update(dt, missions.thief, app.camera.position);
       }
       wake.update(dt, physics.position, physics.mode === 'swim');
+      if (hunt.on !== hunts) {
+        // Someone looks for a picture. Bags, pups and missions wait until it is found.
+        hunts = hunt.on;
+        if (hunts) {
+          missions.stop();
+          pups.look(null);
+          goals.send(null);
+        }
+        goals.show(!hunts && !lesson.active);
+      } else if (hunts) goals.show(false);
       goals.update(dt, physics.position, view.yaw);
-      const to = goals.shown ? goals.current : undefined;
+      const to = goals.shown && !hunt.on ? goals.current : undefined;
       // Close to a pup it is hide and seek, with a word and a squeak for a compass.
       const { hunting, seek: sought } = pups;
-      marks.goal = hunting ? null : to ?? null;
+      if (!hunt.on) marks.goal = hunting ? null : to ?? null;
       const { run } = missions;
       missionBoard.point(to && !hunting ? goals.turn : null, sought && !run ? `Find ${sought.name}` : run ? task(run, missions.target, GRABS - (missions.thief?.grabbed ?? 0)) : to ? `Fetch the kopi at ${to.name}` : '', run ? '' : sought ? pups.warmth || `${pups.found.size} of ${PUPS.length} pups` : `${goals.found} of ${GOALS.length} found`);
-      if (to && !arriving && !hunting) pin.update(app.camera, goals.top, goals.away, goals.turn, !missionBoard.button.hidden, ghost?.screen ?? null, missions.thief?.tired && missions.thief.gap < TIRED ? 'Now!' : null);
+      if (to && !arriving && !hunting) pin.update(app.camera, goals.top, goals.away, goals.turn, false, ghost?.screen ?? null, missions.thief?.tired && missions.thief.gap < TIRED ? 'Now!' : null);
       else pin.hide();
       rope.update(dt, otter.grip, physics.rope?.anchor ?? null, physics.rope?.age ?? 1, app.camera.position);
       sound.update(physics.mode === 'ground' ? 0 : physics.speed, dt, physics.mode !== 'ground' && physics.mode !== 'swim' || physics.speed > 6);
     }
     // The bike's camera goes on meanwhile. Whoever takes a photo moves it by hand.
-    else if (missionBoard.open || hud.open) follow(0);
+    else if (missionBoard.open || document.body.classList.contains('play-menu-open')) follow(0);
     follows(physics.position, physics.heading, physics.speed);
   };
-  return { begin, welcome, update };
+  // Whoever only looks at the lists is still on the bike.
+  putAway();
+  return { begin, welcome, update, leave: stop, missions: () => missionBoard.show(), pups: () => missionBoard.showPups() };
 }

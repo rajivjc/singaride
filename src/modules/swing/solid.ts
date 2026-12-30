@@ -32,6 +32,8 @@ export class Solid {
   /** The tile that is being sorted, a little in each frame. */
   private job: { id: string; work: Iterator<void> } | null = null;
   private search = 0;
+  /** Fetches walls near a spot that nobody has told of yet. The otter's city sets it. */
+  more: ((x: number, z: number) => void) | null = null;
 
   add(tile: Tile): void {
     if (!SOLID_LAYERS.includes(tile.layer)) return;
@@ -65,6 +67,7 @@ export class Solid {
 
   /** Goes on sorting the nearest tiles, for no more than a moment. Gives how many are left within `near` metres. */
   prepare(x: number, z: number, near = NEAR): number {
+    this.more?.(x, z);
     const until = performance.now() + MOMENT;
     let best: Waiting | null = null;
     let nearest = near;

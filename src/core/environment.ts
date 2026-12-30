@@ -1,8 +1,8 @@
 import {
-  CustomToneMapping, Fog, FogExp2, Mesh, PlaneGeometry, Scene, type Material, type Object3D, type PerspectiveCamera, type WebGLRenderer,
+  CustomToneMapping, Fog, Mesh, PlaneGeometry, Scene, type Material, type Object3D, type PerspectiveCamera, type WebGLRenderer,
 } from 'three';
 import { installChunks } from '../look/chunks.ts';
-import { EVENING_EXPOSURE, MOON_COLOUR, MOON_STRENGTH, facts, setDarkness, type TimeOfDay } from '../look/evening.ts';
+import { EVENING_EXPOSURE, MOON_COLOUR, MOON_STRENGTH, facts, setDarkness, setEvening, type TimeOfDay } from '../look/evening.ts';
 import { createEyes } from '../look/eyes.ts';
 import { groundMaterials } from '../look/ground.ts';
 import { lamps } from '../look/lamps.ts';
@@ -33,16 +33,13 @@ export interface Environment {
   prepareMirror(objects: Object3D[], camera: PerspectiveCamera, only?: Object3D): void;
   /** Call when these are about to be drawn for the first time. */
   introduce(objects: Object3D[]): void;
-  /** The haze for a time of day. Shaders depend on which kind the scene has: see look/evening.ts. */
-  haze(time: TimeOfDay): Fog | FogExp2;
   /**
-   * Has the browser start on the shaders for a time of day that nothing in the scene uses yet, and
-   * load its clouds. Resolves once they are here, or won't come soon.
+   * Has the browser start on what only this time of day needs: its sky, the picture of lamps and its clouds. Resolves once they are here, or won't come soon.
    */
   prepare(time: TimeOfDay, camera: PerspectiveCamera): Promise<void>;
   /**
-   * What to draw once, out of sight, before a time of day begins: `mesh`, or with none the
-   * things that aren't in the scene yet. Do one of them a frame, before the frame is drawn.
+   * What to draw once, out of sight: `mesh`, or with none what a time of day needs before it begins,
+   * which is nothing the second time. Do one of them a frame, before the frame is drawn.
    */
   rehearsals(time: TimeOfDay, camera: PerspectiveCamera, mesh?: Mesh): Rehearsal[];
   /** Changes the light at once, or slowly from dusk to night and back. */
@@ -57,9 +54,7 @@ export function createEnvironment(
   // Defined in look/chunks.ts.
   renderer.toneMapping = CustomToneMapping;
   // Turns the haze on. Its colour and distance are worked out in look/chunks.ts.
-  const hazes = { day: new Fog(0xffffff, 0, VIEW_DISTANCE), evening: new FogExp2(0xffffff) };
-  const haze = (at: TimeOfDay): Fog | FogExp2 => (at === 'morning' ? hazes.day : hazes.evening);
-  scene.fog = haze(time);
+  scene.fog = new Fog(0xffffff, 0, VIEW_DISTANCE);
 
   for (const [name, material] of groundMaterials(groundNoise())) materials.register(name, material);
   const water: Water = createWater(waveNoise());
@@ -114,15 +109,14 @@ export function createEnvironment(
     light.shine(MOON_COLOUR, MOON_STRENGTH.dusk + (MOON_STRENGTH.night - MOON_STRENGTH.dusk) * shown);
   };
   const setTime = (next: TimeOfDay): void => {
-    const was = scene.fog;
     copying = [];
-    scene.fog = haze(next);
+    setEvening(next !== 'morning');
     if (next === 'morning') {
       sky.setEvening(false);
       light.shine(SUN_COLOUR, SUN_STRENGTH);
     } else {
       dark.wanted = next === 'night' ? 1 : 0;
-      if (was === hazes.evening && time !== 'morning') {
+      if (time !== 'morning') {
         time = next;
         return;
       }
@@ -149,6 +143,8 @@ export function createEnvironment(
 
   const eyes = createEyes();
   let rehearsal: Rehearse | null = null;
+  /** Whether the evening, or the morning, has been. */
+  const rehearsed = new Set([time !== 'morning']);
   const onePixel = new Uint8Array(4);
   /** Reading a pixel waits for the graphics card. */
   const settle = (): void => {
@@ -168,18 +164,11 @@ export function createEnvironment(
   }
 
   return {
-    haze,
     setTime,
     prepare(next, camera) {
       const evening = next !== 'morning';
       if (evening) lamps.prepare(renderer);
-      const { fog } = scene;
-      scene.fog = haze(next);
-      try {
-        return sky.prepare(renderer, camera, evening, scene);
-      } finally {
-        scene.fog = fog;
-      }
+      return sky.prepare(renderer, camera, evening, scene);
     },
     rehearsals(next, camera, mesh) {
       const rehearse = (rehearsal ??= createRehearse(renderer, scene, camera));
@@ -194,7 +183,7 @@ export function createEnvironment(
           draw: () => {
             // Its tile may have gone since.
             if (!root.parent) return;
-            rehearse(mesh, haze(next), to);
+            rehearse(mesh, to);
             settle();
           },
         }));
@@ -214,11 +203,13 @@ export function createEnvironment(
       };
       const copyOf = (at: TimeOfDay): (() => void)[] =>
         copies.has(at) ? [] : skyCopies.steps((copy) => copies.set(at, copy)).map((step) => inItsSky(step, at));
+      const evening = next !== 'morning';
       const all = [
-        inItsSky(() => rehearse(dome, haze(next), null)),
-        inItsSky(() => rehearse(dome, haze(next), water.sample)),
-        ...(next === 'morning' ? [copyOf('morning')] : [copyOf('dusk'), copyOf('night'), () => lamps.rehearse(renderer)]).flat(),
+        ...(rehearsed.has(evening) ? [] : [inItsSky(() => rehearse(dome, null)), inItsSky(() => rehearse(dome, water.sample))]),
+        ...(evening ? [...copyOf('dusk'), ...copyOf('night')] : copyOf('morning')),
+        ...(evening && !rehearsed.has(evening) ? [() => lamps.rehearse(renderer)] : []),
       ];
+      rehearsed.add(evening);
       return all.map((act) => ({
         draw: () => {
           act();

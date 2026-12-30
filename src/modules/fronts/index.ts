@@ -68,9 +68,8 @@ function weather(material: MeshStandardMaterial): void {
         varying vec4 vBlend;
         varying vec3 vPaint;
         varying vec3 vFacing;
-        #if defined( GLASS ) && defined( FOG_EXP2 )
+        #ifdef GLASS
           varying vec3 vRoom;
-        #elif defined( GLASS )
           varying float vPane;
           varying vec3 vFromEye;
           varying vec3 vOutward;
@@ -87,13 +86,12 @@ function weather(material: MeshStandardMaterial): void {
         vFacing = normalMatrix * instanceMatrix[2].xyz;
         // Far away, 3 cm in front of the wall is too little to stay there.
         gl_Position.z -= ${(NEARER * 2 ** -23).toExponential(4)} * gl_Position.w;
-        #if defined( GLASS ) && defined( FOG_EXP2 )
+        #ifdef GLASS
           // All windows of one floor in one house belong together. The glass itself lies 3 cm in front of the wall.
           vec3 house = floor(instanceMatrix[3].xyz / vec3(5.0, 3.4, 5.0));
           float room = fract(sin(dot(house, vec3(12.9898, 78.233, 37.719))) * 43758.5453);
           float glass = step(0.028, position.z) * step(position.z, 0.037);
           vRoom = vec3(step(0.5, room), fract(room * 17.0), glass);
-        #elif defined( GLASS )
           vec2 depth = vec2(position.z, rest.z);
           vec2 pane = step(0.028, depth) * step(depth, vec2(0.037));
           vPane = mix(pane.x, pane.y, vPlain);
@@ -107,9 +105,8 @@ function weather(material: MeshStandardMaterial): void {
         varying vec3 vPaint;
         varying vec3 vFacing;
         varying float vPlain;
-        #if defined( GLASS ) && defined( FOG_EXP2 )
+        #ifdef GLASS
           varying vec3 vRoom;
-        #elif defined( GLASS )
           varying float vPane;
           varying vec3 vFromEye;
           varying vec3 vOutward;
@@ -148,8 +145,8 @@ function weather(material: MeshStandardMaterial): void {
         float wet = mix(smoothstep(0.3, 0.75, streak) * 0.75, 0.12, smoothstep(0.08, 0.25, cover));
         diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(0.62, 0.6, 0.54), wet);`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
-        #if defined( GLASS ) && ! defined( FOG_EXP2 )
-          float mirror = vPane * (1.0 - small);
+        #ifdef GLASS
+          float mirror = EVENING ? 0.0 : vPane * (1.0 - small);
           roughnessFactor = mix(roughnessFactor, 0.07, mirror);
         #endif`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
@@ -157,15 +154,17 @@ function weather(material: MeshStandardMaterial): void {
         // Each slat leans back at the top, and the gap under it leans the other way.
         normal = normalize(normal + slat * (1.0 - vPlain) * mix(0.42, -0.5, gap) * viewMatrix[1].xyz);`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-        #if defined( GLASS ) && defined( FOG_EXP2 )
+        #ifdef GLASS
+        if (EVENING) {
           // A lamp somewhere inside, behind curtains that let through more in some places than in others.
           vec3 lamp = mix(vec3(1.0, 0.5, 0.18), vec3(1.0, 0.76, 0.46), vRoom.y);
           // Where glass and bars have merged into one shade, both glow alike, or the bars would sparkle.
           float glow = mix(vRoom.z, 0.7 * step(vBlend.r, 0.9), blur);
           totalEmissiveRadiance += vRoom.x * glow * lamp * (0.25 + 0.75 * sqrt(diffuseColor.rgb)) * (0.3 + 0.35 * fade);
+        }
         #endif`)
       .replace('#include <aomap_fragment>', `#include <aomap_fragment>
-        #if defined( GLASS ) && ! defined( FOG_EXP2 ) && defined( USE_ENVMAP ) && NUM_DIR_LIGHTS > 0
+        #if defined( GLASS ) && defined( USE_ENVMAP ) && NUM_DIR_LIGHTS > 0
           if (mirror > 0.0) {
             vec3 outward = normalize(vOutward);
             vec3 sunAt = (vec4(directionalLights[0].direction, 0.0) * viewMatrix).xyz;

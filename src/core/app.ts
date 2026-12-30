@@ -202,7 +202,9 @@ export async function createApp(found: AppModule[], { canvas, hud, notify, onLos
     performance.mark('ready to draw');
   };
 
-  const time = createTime({ start: startTime, environment, camera, arrivals, events, cover: paused ? null : hud });
+  /** Writes down where the ride is, for a phone that ends the page. */
+  let noteRide: (() => void) | null = null;
+  const time = createTime({ start: startTime, environment, camera, arrivals, events, cover: paused ? null : hud, onAsked: () => noteRide?.() });
 
   const controls = new Holds();
   const stills = new Holds();
@@ -260,7 +262,7 @@ export async function createApp(found: AppModule[], { canvas, hud, notify, onLos
     return picture;
   };
 
-  /** Another time of day needs as many shaders again. A phone only prepares them when they are asked for. */
+  /** Another time of day needs a sky and clouds of its own. A phone only prepares them when they are asked for. */
   const plansAhead = !paused && !matchMedia('(pointer: coarse)').matches && quality.level === 'high';
   let stood = 0;
   let rehearsed = false;
@@ -326,7 +328,8 @@ export async function createApp(found: AppModule[], { canvas, hud, notify, onLos
       if (stage === 'ready to draw') {
         stage = 'riding';
         loading.reach('picture');
-        if (!paused) watchRide(canvas, () => ({ ...rider.position, heading: rider.heading, time: time.now }), (startAgain) => onLost?.(startAgain));
+        // The light that is wanted: starting right in it takes much less memory than changing to it.
+        if (!paused) noteRide = watchRide(canvas, () => ({ ...rider.position, heading: rider.heading, time: time.wanted }), (startAgain) => onLost?.(startAgain));
         notify(null);
       }
     },

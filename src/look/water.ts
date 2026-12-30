@@ -122,8 +122,8 @@ export function createWater(waves: Texture): Water {
           seen += textureLod(reflection, clamp(uv - vec2(0.0, smear * 2.4), drawn.xy, drawn.zw), blur + 1.0).rgb * 0.25;
           seen = min(seen, vec3(6.0));
 
-          #ifdef FOG_EXP2
-            vec3 streak = vec3(0.0);
+          vec3 streak = vec3(0.0);
+          if (EVENING) {
             // They need a low angle. Looking down at the water close by, one sees plain reflections.
             if (streaks && toEye.y < 0.24) {
               // Bright lights draw long streaks towards the viewer, because some ripple always tilts the
@@ -143,12 +143,10 @@ export function createWater(waves: Texture): Water {
               streak *= 1.0 - smoothstep(0.06, 0.24, toEye.y);
             }
             seen *= 1.0 + 0.7 * smoothstep(0.03, 0.2, max(seen.r, max(seen.g, seen.b)));
-          #endif
+          }
           outgoingLight = mix(outgoingLight, seen, mirrored);
-          #ifdef FOG_EXP2
-            // A look choice: more of the lights than such water would really show.
-            outgoingLight += streak * (0.6 + mirrored);
-          #endif
+          // A look choice: more of the lights than such water would really show.
+          if (EVENING) outgoingLight += streak * (0.6 + mirrored);
         }
         #include <opaque_fragment>`);
   };
@@ -167,10 +165,10 @@ export function createWater(waves: Texture): Water {
   let level = SEA_LEVEL;
 
   /** How high the nearest water in sight lies. There is one mirrored picture, and garden ponds are higher than the sea. */
-  function levelOf(surfaces: Iterable<Object3D> | 'all', eye: Vector3): number {
+  function levelOf(surfaces: readonly Object3D[] | 'all', eye: Vector3): number {
     if (surfaces === 'all') return level;
     let [nearest, found] = [Infinity, level];
-    for (const { geometry, matrixWorld } of surfaces as Iterable<Mesh>) {
+    for (const { geometry, matrixWorld } of surfaces as readonly Mesh[]) {
       if (!geometry.boundingBox) geometry.computeBoundingBox();
       box.copy(geometry.boundingBox!).applyMatrix4(matrixWorld);
       const away = box.distanceToPoint(eye);
@@ -212,11 +210,11 @@ export function createWater(waves: Texture): Water {
   }
 
   /** Has only part of the mirrored picture drawn: where the water in sight will look things up. */
-  function crop(surfaces: Iterable<Object3D> | 'all'): boolean {
+  function crop(surfaces: readonly Object3D[] | 'all'): boolean {
     const { width, height } = target;
     let [left, bottom, right, top] = [0, 0, width, height];
     if (surfaces !== 'all') {
-      const region = regionOf(surfaces as Iterable<Mesh>, uniforms.toReflection.value, eye);
+      const region = regionOf(surfaces as readonly Mesh[], uniforms.toReflection.value, eye);
       if (!region) return false;
       left = Math.max(0, Math.floor((region.left - REACH.side) * width) - EDGE);
       right = Math.min(width, Math.ceil((region.right + REACH.side) * width) + EDGE);

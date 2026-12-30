@@ -88,7 +88,7 @@ export function createFrameMaterial(): MeshStandardMaterial {
         if (vPaintKind > 1.5 && vPaintKind < 2.5) roughnessFactor = 0.42;`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
         if (vPaintKind > 3.5 && vPaintKind < 4.5) totalEmissiveRadiance += diffuseColor.rgb * 0.8;
-        #ifdef FOG_EXP2
+        if (EVENING) {
           if (vPaintKind > 3.5 && vPaintKind < 4.5) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
           // The Supertrees are lit from their feet and from within the canopy, in colours that drift from tree to tree.
           float grove = 1.0 - smoothstep(420.0, 470.0, distance(vGarden.xz, vec2(${GROVE})));
@@ -101,7 +101,7 @@ export function createFrameMaterial(): MeshStandardMaterial {
             float branches = vPaintKind > 1.5 ? 0.75 * smoothstep(14.0, 30.0, climb) : 0.0;
             totalEmissiveRadiance += grove * beam * (trunk * (0.25 + 3.0 * diffuseColor.g) + branches);
           }
-        #endif`);
+        }`);
   };
   material.customProgramCacheKey = () => 'garden-frame';
   return material;
@@ -161,14 +161,14 @@ export function createGlassMaterial(tint: string, openings: Opening[], ground: n
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
         roughnessFactor = mix(roughnessFactor, 0.6, paneBar);`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-        #ifdef FOG_EXP2
+        if (EVENING) {
           // Lamps among the plants inside.
           totalEmissiveRadiance += vec3(0.34, 0.27, 0.12) * (1.0 - paneBar) * (0.35 + 0.65 * gardenNoise(vGarden * 0.09)) * exp(-max(vGarden.y - 3.0, 0.0) / 16.0)
             // Close by, the lit plants themselves show through. Only from far off does the glass have to glow for them.
             * smoothstep(40.0, 180.0, distance(vGarden, cameraPosition));
           diffuseColor.rgb *= mix(0.12, 1.0, paneBar);
           diffuseColor.a = min(diffuseColor.a, mix(mix(0.2, 0.75, smoothstep(40.0, 180.0, distance(vGarden, cameraPosition))), 0.92, paneBar));
-        #endif`)
+        }`)
       .replace('#include <opaque_fragment>', `
         {
           // Glass hides what is behind it as much as it reflects.

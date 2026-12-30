@@ -80,11 +80,7 @@ function glaze(map: CanvasTexture): MeshStandardMaterial {
       .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = mix(roughness, 0.38, step(0.5, vStory.x));')
       // One that waits is lit a little from within, more so in the evening.
       .replace('#include <emissivemap_fragment>', `
-        #ifdef FOG_EXP2
-          totalEmissiveRadiance += diffuseColor.rgb * vStory.y * mix(0.45, 0.9, step(0.5, vStory.x));
-        #else
-          totalEmissiveRadiance += diffuseColor.rgb * vStory.y * mix(0.16, 0.45, step(0.5, vStory.x));
-        #endif`);
+        totalEmissiveRadiance += diffuseColor.rgb * vStory.y * (EVENING ? mix(0.45, 0.9, step(0.5, vStory.x)) : mix(0.16, 0.45, step(0.5, vStory.x)));`);
   };
   return material;
 }

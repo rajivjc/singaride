@@ -83,10 +83,8 @@ export function createVehicleMaterial(map: Texture, { uniforms }: Surroundings):
         else if (kind == 3.0) glow = bits(doing, 512.0, 2.0) * blink * 2.8;
         else if (kind == 4.0) glow = bits(doing, 1024.0, 2.0) * blink * 2.8;
         else if (kind == 5.0) glow = bits(doing, 2048.0, 2.0) * awake * 1.5;
-        #ifdef FOG_EXP2
-          if (kind == 2.0) glow = max(glow, 0.45 * awake);
-          if (kind == 6.0) glow = max(glow, 0.6 * awake);
-        #endif
+        if (EVENING && kind == 2.0) glow = max(glow, 0.45 * awake);
+        if (EVENING && kind == 6.0) glow = max(glow, 0.6 * awake);
         vSurf = vec4(surf.yz, glow, 0.0);
 
         float picture = floor(uv.x / 2.0);

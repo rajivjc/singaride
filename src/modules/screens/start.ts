@@ -2,7 +2,8 @@ import { loading, percent } from '../../core/loading.ts';
 import { timeAsked } from '../../core/time.ts';
 import type { TimeOfDay } from '../../look/evening.ts';
 import { element, icon } from './element.ts';
-import { extras } from './extras.ts';
+import { hub, BY_STRING, type Who } from '../play/hub.ts';
+import { BY_BIKE, extras } from './extras.ts';
 import { createTimeChoice } from './times.ts';
 
 const DASHES = 14;
@@ -24,6 +25,8 @@ const WELCOME: [language: string, words: string][] = [
 
 export interface StartScreen {
   element: HTMLElement;
+  /** Starts as whoever is picked. */
+  go(): void;
   /** Set these once there is a ride to start. */
   onStart: () => void;
   onHelp: () => void;
@@ -47,8 +50,8 @@ export interface StartScreen {
 export function createStartScreen(): StartScreen {
   // Someone may well press these before they work, so they can be pressed, and then answer.
   const button = element('button', 'screens-go', { type: 'button', ariaDisabled: 'true' });
-  const map = element('button', 'screens-quiet screens-pick', { type: 'button', ariaDisabled: 'true' }, icon('map'), element('span', '', { textContent: 'Pick a place' }));
-  const help = element('button', 'screens-quiet screens-how', { type: 'button', onclick: () => (openHelp ? openHelp() : tell('How to ride opens in a moment.')) }, icon('help'), element('span', '', { textContent: 'How to ride' }));
+  const map = element('button', 'screens-quiet screens-pick', { type: 'button', ariaDisabled: 'true' }, icon('map'), element('span', '', { textContent: 'Map' }));
+  const help = element('button', 'screens-quiet screens-how', { type: 'button', onclick: () => (openHelp ? openHelp() : tell('How to ride opens in a moment.')) }, icon('help'), element('span', '', { textContent: 'Help' }));
   help.setAttribute('aria-label', 'How to ride');
   const comfort = element('button', 'screens-link', { type: 'button', hidden: true, textContent: 'Comfort settings' });
   const dashes = Array.from({ length: DASHES }, () => element('i', ''));
@@ -92,12 +95,33 @@ export function createStartScreen(): StartScreen {
     }, 5000);
     show();
   };
+  /** What the button says once it works. */
+  const label = (): string => (hub.wants === 'otter' ? 'Start swinging' : 'Start riding');
+  const go = (): void => {
+    if (hub.wants === 'bike' || !hub.asOtter) return self.onStart();
+    button.textContent = 'The otter is on its way';
+    hub.asOtter();
+  };
   button.onclick = () => {
-    if (ready) return self.onStart();
+    if (ready) return go();
     eager = true;
-    tell('The ride starts by itself as soon as it can.');
+    tell('It starts by itself as soon as it can.');
   };
   map.onclick = () => (ready && openMap ? openMap() : tell('You can pick a place in a moment.'));
+  const games = element('button', 'screens-quiet', { type: 'button', ariaDisabled: 'true', onclick: () => (ready ? hub.open() : tell('You can pick a game in a moment.')) }, icon('play'), element('span', '', { textContent: 'Games' }));
+  /** The one choice that comes before the rest. */
+  const choice = (who: Who, name: string, about: string): HTMLElement => {
+    const input = element('input', '', { type: 'radio', name: 'who', value: who, checked: who === 'bike', onchange: () => {
+      hub.wants = who;
+      extras.words = who === 'otter' ? BY_STRING : { ...BY_BIKE };
+      if (ready) button.textContent = label();
+    } });
+    return element('label', '', {}, input, icon(who), element('span', '', {}, element('b', '', { textContent: name }), element('small', '', { textContent: about })));
+  };
+  const who = element('div', 'screens-who', {}, choice('bike', 'Bike', 'Ride the streets'), choice('otter', 'Otter', 'Swing above them'));
+  who.setAttribute('role', 'radiogroup');
+  who.setAttribute('aria-label', 'Who do you want to be?');
+  hub.onChange(() => { if (ready && !hub.coming) button.textContent = label(); });
   const again = element('button', 'screens-link', { type: 'button', hidden: true, textContent: 'Load the page again', onclick: () => location.reload() });
   const slow = setInterval(show, 1000);
 
@@ -112,11 +136,11 @@ export function createStartScreen(): StartScreen {
       status,
       again,
       times.element,
-      extras.start,
+      who,
       element(
         'div', 'screens-start-buttons', {},
         button,
-        extras.ways,
+        games,
         map,
         help,
       ),
@@ -132,6 +156,7 @@ export function createStartScreen(): StartScreen {
 
   const self: StartScreen = {
     element: screen,
+    go,
     onStart: () => {},
     get onHelp() {
       return openHelp ?? (() => {});
@@ -167,10 +192,11 @@ export function createStartScreen(): StartScreen {
       told = null;
       for (const fn of waiting) fn();
       button.ariaDisabled = null;
-      button.textContent = 'Start riding';
+      games.ariaDisabled = null;
+      button.textContent = label();
       if (openMap) map.ariaDisabled = null;
       show();
-      if (eager) return self.onStart();
+      if (eager) return go();
       // Someone may be busy with the other controls.
       if (!screen.contains(document.activeElement)) button.focus({ preventScroll: true });
     },

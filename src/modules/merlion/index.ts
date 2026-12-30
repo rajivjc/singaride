@@ -137,10 +137,8 @@ function drops(count: number, size: number, opacity: number, dot: CanvasTexture,
       .replace('#include <common>', '#include <common>\nvarying float vLife;')
       .replace('#include <map_particle_fragment>', `#include <map_particle_fragment>
 diffuseColor.a *= vLife;
-#ifdef FOG_EXP2
   // Points take no light, so give them that of the floodlit statue.
-  diffuseColor.rgb *= 0.34;
-#endif`);
+  if (EVENING) diffuseColor.rgb *= 0.34;`);
   });
   const points = new Points(shape, material);
   points.renderOrder = 3;

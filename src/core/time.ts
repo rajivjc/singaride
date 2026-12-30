@@ -24,19 +24,25 @@ export function timeAsked(params: URLSearchParams): TimeOfDay {
 export interface AppTime extends Time {
   /** True while a change is on its way. */
   readonly changing: boolean;
-  /** Prepares the other light in the background, if there is anything new to prepare. Call it as often as you like. */
+  /** The one that was asked for last. It may still be on its way. */
+  readonly wanted: TimeOfDay;
+  /** Prepares the other light in the background, once. Call it as often as you like. */
   getReady(): void;
 }
 
 interface Options {
   start: TimeOfDay;
-  environment: Pick<Environment, 'haze' | 'setTime' | 'prepare' | 'rehearsals'>;
+  environment: Pick<Environment, 'setTime' | 'prepare' | 'rehearsals'>;
   camera: PerspectiveCamera;
-  arrivals: Pick<Arrivals, 'prepareFor' | 'rehearse' | 'behind' | 'left'>;
+  arrivals: Pick<Arrivals, 'ready' | 'rehearse' | 'left'>;
   events: Emitter;
   /** Where to put the cover that hides the change, or null to do without. */
   cover: HTMLElement | null;
+  /** Called as soon as another time is asked for, before any of the work. */
+  onAsked?: () => void;
 }
+
+const isEvening = (time: TimeOfDay): boolean => time !== 'morning';
 
 const seconds = (s: number): Promise<void> => new Promise((done) => setTimeout(done, s * 1000));
 
@@ -65,28 +71,29 @@ function createShade(cover: HTMLElement): { dim(to: number, time: number, how?: 
   };
 }
 
-/** Changes the time of day. Evening has its own shaders, which are prepared while the ride goes on. */
-export function createTime({ start, environment, camera, arrivals, events, cover }: Options): AppTime {
+/** Changes the time of day. What only the evening needs is prepared while the ride goes on. */
+export function createTime({ start, environment, camera, arrivals, events, cover, onAsked }: Options): AppTime {
   let now = start;
   let wanted = start;
   let working: Promise<void> | null = null;
   let ahead: Promise<void> | null = null;
+  let readied = false;
 
   const prepare = async (next: TimeOfDay): Promise<void> => {
     const clouds = environment.prepare(next, camera);
-    await arrivals.prepareFor(environment.haze(next));
+    await arrivals.ready();
     await clouds;
   };
   const rehearse = (next: TimeOfDay): Promise<void> | null =>
-    arrivals.rehearse(environment.haze(next), (mesh) => environment.rehearsals(next, camera, mesh));
+    arrivals.rehearse(environment.rehearsals(next, camera));
 
   const change = async (): Promise<void> => {
     while (now !== wanted) {
       const next = wanted;
-      const sameShaders = environment.haze(now) === environment.haze(next);
-      const shade = !sameShaders && cover ? createShade(cover) : null;
+      const sameSky = isEvening(now) === isEvening(next);
+      const shade = !sameSky && cover ? createShade(cover) : null;
       try {
-        if (!sameShaders) {
+        if (!sameSky) {
           // Getting ready can take a while, so show at once that the key was heard, quickly at first.
           shade?.dim(HEARD, ANSWER, 'ease-out');
           const heard = seconds(ANSWER);
@@ -121,18 +128,23 @@ export function createTime({ start, environment, camera, arrivals, events, cover
     get preparing() {
       return ahead !== null || arrivals.left > 0;
     },
+    get wanted() {
+      return wanted;
+    },
     get changing() {
       return working !== null;
     },
     getReady() {
+      if (working || ahead || readied) return;
+      readied = true;
       const next = now === 'morning' ? 'dusk' : 'morning';
-      if (working || ahead || !arrivals.behind(environment.haze(next))) return;
       ahead = prepare(next).then(() => void rehearse(next)).finally(() => {
         ahead = null;
       });
     },
     set(time) {
       wanted = time;
+      onAsked?.();
       working ??= change().finally(() => {
         working = null;
       });

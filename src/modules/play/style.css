@@ -1,0 +1,292 @@
+/* Games, bike or otter, and the menu: in the same place for both. */
+.play-row {
+  display: flex;
+  gap: 0.5rem;
+  order: -2;
+}
+
+.play-pill {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  justify-content: center;
+  height: 2.75rem;
+  padding: 0 1rem 0 0.75rem;
+  border: 0;
+  border-radius: 2rem;
+  background: #12211ce0;
+  color: #fff;
+  font: 800 1.05rem/1 var(--screens-font);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.play-pill[hidden] {
+  display: none;
+}
+
+.play-pill span {
+  padding-top: 0.2em;
+}
+
+.play-pill.play-games {
+  background: var(--screens-gold);
+  color: #221a00;
+}
+
+.play-games path {
+  fill: currentcolor;
+}
+
+.play-pill.play-as-otter {
+  background: #d92e63;
+}
+
+.play-pill:disabled {
+  opacity: 0.7;
+}
+
+.play-pill:focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+.play-more,
+body:not(.screens-touch) .play-menu {
+  display: none;
+}
+
+.photo-open :is(.play-row, .play-more) {
+  visibility: hidden;
+}
+
+/* On a computer: in front of the round buttons, which have room there. */
+body:not(.screens-touch) #hud > .slot.top-right {
+  flex-direction: row;
+  align-items: flex-start;
+  max-width: calc(100vw - 1.5rem);
+}
+
+@media (max-width: 110rem) {
+  body:not(.screens-touch) #hud > .slot.top {
+    top: 4.25rem;
+  }
+
+  body:not(.screens-touch) .slot.top :is(.screens-reminder, .ride-stop) {
+    margin-top: 0;
+  }
+}
+
+/* A small window has two rows. */
+@media (max-width: 52rem) {
+  body:not(.screens-touch) #hud > .slot.top-right {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  body:not(.screens-touch) #hud > .slot.top {
+    top: 7.25rem;
+  }
+}
+
+/* On a phone the round buttons wait behind the menu, with their names. */
+.screens-touch {
+  --play-edge: max(0.75rem, env(safe-area-inset-right));
+  --play-beside: calc(max(0.75rem, env(safe-area-inset-left)) + 5.75rem);
+
+  #hud > .slot.top-right {
+    flex-direction: column;
+    align-items: flex-end;
+    max-width: none;
+  }
+
+  .screens-buttons,
+  .screens-second {
+    display: none;
+  }
+
+  & > #credits-open {
+    display: none;
+  }
+
+  /* A glance is enough, and a tap opens the large one. */
+  .screens-minimap.screens-minimap {
+    width: 5rem;
+    height: 5rem;
+    border-width: 2px;
+    border-radius: 0.8rem;
+  }
+
+  .screens-minimap-more {
+    display: none;
+  }
+
+  .screens-north {
+    font-size: 0.6rem;
+    scale: 0.8;
+  }
+
+  /* The game that is on, and what else there is to say: below the row, beside the map. */
+  #hud > .slot.top {
+    top: calc(max(0.75rem, env(safe-area-inset-top)) + 3.25rem);
+    right: var(--play-edge);
+    bottom: auto;
+    left: var(--play-beside);
+    align-items: stretch;
+    max-width: none;
+    margin-top: 0;
+    transform: none;
+  }
+
+  #hud > .slot.top > * {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  .slot.top .screens-reminder {
+    width: auto;
+  }
+
+  /* A long name goes on two lines, and never under the card beside it. */
+  .screens-where .screens-sign {
+    box-sizing: border-box;
+    max-width: 5.35rem;
+    font-size: 0.8rem;
+  }
+
+  .slot.top .passport-note {
+    width: auto;
+    border-radius: 1rem;
+  }
+
+  .passport-note :is(canvas, .passport-badge) {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+
+  .slot.top .ride-stop {
+    justify-content: flex-end;
+  }
+}
+
+.screens-touch.play-menu-open {
+  :is(.slot.top, .slot.top-left, .slot.bottom-right, .screens-stick, .today-strip, .stories-card, .swing-pin, .swing-note) {
+    visibility: hidden;
+  }
+
+  .play-pill {
+    visibility: hidden;
+  }
+
+  #hud > .slot.top-right {
+    z-index: 2;
+    gap: 0.4rem;
+    max-height: calc(100dvh - 1.25rem);
+    overflow: hidden auto;
+    scrollbar-width: none;
+  }
+
+  :is(.screens-buttons, .screens-second, .play-more) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    align-items: flex-end;
+  }
+
+  .play-more {
+    order: 3;
+  }
+
+  :is(.screens-buttons, .screens-second, .play-more) .screens-round {
+    display: flex;
+    flex-direction: row-reverse;
+    flex: none;
+    gap: 0.6rem;
+    align-items: center;
+    width: auto;
+    padding: 0 0.7rem 0 1.1rem;
+    border-radius: 2rem;
+    background: #12211cf5;
+    font: 700 1rem/1 var(--screens-font);
+  }
+
+  :is(.screens-buttons, .screens-second, .play-more) .screens-round[hidden] {
+    display: none;
+  }
+
+  :is(.screens-buttons, .screens-second, .play-more) .screens-round::after {
+    padding-top: 0.2em;
+    white-space: nowrap;
+    content: attr(aria-label);
+  }
+
+  /* Its name says it. */
+  .stories-count {
+    display: none;
+  }
+
+  /* The panel pushes the rest down instead of covering it. */
+  .screens-sound {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    align-items: flex-end;
+  }
+
+  .screens-sound-panel {
+    position: static;
+  }
+}
+
+.screens-touch.swing-on.play-menu-open .screens-round[aria-label='How to ride']::after {
+  content: 'How to swing';
+}
+
+/* As wide as the card below it. */
+@media (orientation: portrait) and (max-width: 34rem) {
+  .screens-touch .play-row {
+    width: calc(100vw - var(--play-beside) - var(--play-edge));
+  }
+
+  .screens-touch .play-pill {
+    flex: 1;
+    padding-inline: 0.4rem;
+  }
+
+  .screens-touch .play-menu {
+    flex: none;
+    margin-left: auto;
+  }
+}
+
+/* The smallest phones have no room for the pictures. */
+@media (max-width: 23rem) {
+  .screens-touch .play-row {
+    gap: 0.35rem;
+  }
+
+  .screens-touch .play-pill .screens-icon {
+    display: none;
+  }
+}
+
+/* On its side: all of it in one line, and the menu in columns. */
+@media (max-height: 30rem) {
+  .screens-touch #hud > .slot.top {
+    top: max(0.75rem, env(safe-area-inset-top));
+    right: calc(var(--play-edge) + 16.5rem);
+    align-items: flex-start;
+  }
+
+  .screens-touch.play-menu-open #hud > .slot.top-right {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    align-items: start;
+    justify-items: end;
+
+    .play-row {
+      grid-column: 1 / -1;
+    }
+  }
+}

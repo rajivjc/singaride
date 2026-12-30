@@ -158,22 +158,24 @@ export const SURROUNDINGS_PARS = /* glsl */ `
     vec3 stone = paint * mix(0.4, 1.0, upstairs) * (1.0 - 0.6 * window);
     // The road close beside a vehicle lies in its shade.
     float beside = 1.0 - 0.6 * smoothstep(0.25, 0.9, -way.y);
-    #ifdef FOG_EXP2
+    vec3 walls;
+    vec3 road;
+    if (EVENING) {
       vec3 spot = isRoad > 0.5 ? from + way * min(ROAD_BELOW / max(-way.y, 0.02), 40.0) : vec3(from.x, from.y - ROAD_BELOW + high, from.z) + outward * away;
       vec3 lamps = lampLight(spot, isRoad > 0.5 ? vec3(0.0, 1.0, 0.0) : -outward);
-      vec3 walls = stone * (skyLight(-outward) + 0.7 * lamps) * RECIPROCAL_PI;
+      walls = stone * (skyLight(-outward) + 0.7 * lamps) * RECIPROCAL_PI;
       // Open shops with dark pillars and shutters between them.
       float shop = 0.25 + 0.75 * smoothstep(0.42, 0.2, abs(fract(pane.x * 0.5) - 0.5));
       float near = 1.0 - smoothstep(0.7, 1.0, wall.a);
       walls += vec3(1.0, 0.66, 0.34) * near * (window * step(0.72, chanceOf(floor(pane))) * 0.9 + (1.0 - upstairs) * shop * 0.3);
-      vec3 road = 0.11 * (skyLight(vec3(0.0, 1.0, 0.0)) + lamps) * RECIPROCAL_PI;
-    #else
+      road = 0.11 * (skyLight(vec3(0.0, 1.0, 0.0)) + lamps) * RECIPROCAL_PI;
+    } else {
       vec3 sun = directionalLights[0].color;
       // In a shaded street only the upper floors are in the sun.
       float lit = wall.b * mix(smoothstep(9.0, 22.0, high), 1.0, roadSun);
-      vec3 walls = stone * (skyLight(-outward) + sun * lit) * RECIPROCAL_PI;
-      vec3 road = vec3(0.115, 0.112, 0.108) * (skyLight(vec3(0.0, 1.0, 0.0)) + sun * SUN_DIRECTION.y * roadSun) * RECIPROCAL_PI;
-    #endif
+      walls = stone * (skyLight(-outward) + sun * lit) * RECIPROCAL_PI;
+      road = vec3(0.115, 0.112, 0.108) * (skyLight(vec3(0.0, 1.0, 0.0)) + sun * SUN_DIRECTION.y * roadSun) * RECIPROCAL_PI;
+    }
     return mix(sky, mix(walls, road * beside, isRoad), isWall);
   }
   #endif

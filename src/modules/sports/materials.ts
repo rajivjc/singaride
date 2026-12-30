@@ -268,15 +268,11 @@ export function createPool(noise: Texture): { material: MeshLambertMaterial; tim
           poolMirror = vec3(alongWay.x * back.x + rightWay.x * back.z, back.y, alongWay.y * back.x + rightWay.y * back.z);
         }`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
-        #ifdef FOG_EXP2
-          // Lamps in the walls below the water.
-          totalEmissiveRadiance += diffuseColor.rgb * vec3(0.5, 0.95, 1.0) * mix(0.25, 0.42, eveningFacts.x);
-        #endif`)
+        // Lamps in the walls below the water.
+        if (EVENING) totalEmissiveRadiance += diffuseColor.rgb * vec3(0.5, 0.95, 1.0) * mix(0.25, 0.42, eveningFacts.x);`)
       .replace('#include <opaque_fragment>', `
         outgoingLight = mix(outgoingLight, clearSky(normalize(poolMirror)), poolShine);
-        #ifndef FOG_EXP2
-          outgoingLight += vec3(1.0, 0.93, 0.8) * pow(max(dot(normalize(poolMirror), SUN_DIRECTION), 0.0), 900.0) * 9.0;
-        #endif
+        if (!EVENING) outgoingLight += vec3(1.0, 0.93, 0.8) * pow(max(dot(normalize(poolMirror), SUN_DIRECTION), 0.0), 900.0) * 9.0;
         #include <opaque_fragment>`);
   };
   material.customProgramCacheKey = () => 'sports-pool';

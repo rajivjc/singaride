@@ -1,0 +1,115 @@
+.play-dialog.screens-dialog {
+  width: min(32rem, calc(100vw - 1.25rem));
+  max-height: calc(100dvh - 1.25rem);
+}
+
+.play-dialog .screens-dialog-body {
+  display: grid;
+  min-height: 0;
+}
+
+.play-body {
+  display: grid;
+  gap: 0.55rem;
+  grid-auto-rows: max-content;
+  align-content: start;
+  padding: 0 1rem 1.2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.play-body p {
+  margin: 0;
+}
+
+.play-ask .play-body {
+  gap: 0.8rem;
+}
+
+.play-game {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: 4.6rem;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid #1d2b261f;
+  border-radius: 0.8rem;
+  background: #fff;
+  color: inherit;
+  font: 500 0.95rem/1.25 var(--screens-font);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.play-game:disabled {
+  opacity: 0.55;
+}
+
+.play-game:focus-visible {
+  outline: 3px solid var(--screens-gold);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .play-game:hover {
+    border-color: var(--screens-green);
+  }
+}
+
+.play-badge {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.play-game b {
+  display: block;
+  font: 800 1.12rem/1.25 var(--screens-font);
+}
+
+.play-game span {
+  color: var(--screens-soft);
+}
+
+.play-state {
+  display: grid;
+  gap: 0.15rem;
+  justify-items: end;
+}
+
+.play-state em {
+  display: flex;
+  gap: 0.25rem;
+  color: var(--screens-green);
+}
+
+.play-state small {
+  font-weight: 700;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.play-now {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.8rem;
+  background: #ffc72c55;
+}
+
+.play-now :is(small, b) {
+  display: block;
+  line-height: 1.25;
+}
+
+.play-none {
+  min-height: 3rem;
+  margin-top: 0.2rem;
+}

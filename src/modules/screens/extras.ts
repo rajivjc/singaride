@@ -10,10 +10,6 @@ export const extras = {
   row: element('div', 'screens-extras'),
   /** Above the list of places beside the big map. */
   atlas: element('div', 'screens-atlas-extras'),
-  /** On the start screen, above its buttons. */
-  start: element('div', 'screens-start-extras'),
-  /** On the start screen, right after its start button: other ways to set off. */
-  ways: element('div', 'screens-ways'),
   /** What the big map says about setting off. Whoever goes some other way than by bike changes it. */
   words: { ...BY_BIKE },
   /** Takes the rider somewhere behind a cover, from the start screen too. Null until that can work. */

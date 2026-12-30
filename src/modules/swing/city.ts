@@ -9,6 +9,8 @@ import type { Solid } from './solid.ts';
 const LAYERS = ['buildings', 'tunnels', 'trees'] as const;
 /** Tiles read at once. The ride's own ones share the way. */
 const AT_ONCE = 4;
+/** Metres around the otter within which every wall gets read. It takes more than ten seconds to get that far. */
+const AHEAD = 450;
 
 type Source = Pick<TiledWorld, 'loaded' | 'read'>;
 interface Unread { layer: string; id: string; tx: number; ty: number; reading: boolean }
@@ -44,6 +46,7 @@ export class City {
         this.perches.remove(layer, tx, ty);
       }),
     ];
+    this.solid.more = (x, z) => void this.readOn(x, z);
     for (const layer of LAYERS) {
       for (const id of this.world.loaded(layer)) this.unread.set(`${layer}/${id}`, { layer, id, ...parseTileId(id), reading: false });
     }
@@ -55,28 +58,37 @@ export class City {
     this.abort = null;
     for (const stop of this.stops) stop();
     this.stops = [];
+    this.solid.more = null;
     this.unread.clear();
     this.solid.clear();
     this.perches.clear();
   }
 
   /** Goes on reading and sorting. Gives how many tiles within `near` metres are still missing. */
-  prepare(x: number, z: number, near?: number): number {
+  prepare(x: number, z: number, near = Infinity): number {
+    return this.solid.prepare(x, z, near === Infinity ? undefined : near) + this.readOn(x, z, near);
+  }
+
+  /**
+   * Reads what is still missing within `near` metres, the nearest first, and gives how much that is. Goes on
+   * for as long as someone swings (see `more` in solid.ts), or they fly right through what stood there before them.
+   */
+  readOn(x: number, z: number, near = AHEAD): number {
+    if (this.unread.size === 0) return 0;
     const away = ({ tx, ty }: Unread): number => {
       const o = tileOrigin(tx, ty);
       return Math.hypot(Math.max(o.x - x, 0, x - o.x - TILE_SIZE), Math.max(o.z - z, 0, z - o.z - TILE_SIZE));
     };
-    const left = this.solid.prepare(x, z, near);
-    if (this.unread.size === 0) return left;
-    const nearest = [...this.unread.values()].map((it) => ({ it, metres: away(it) })).sort((a, b) => a.metres - b.metres);
-    let free = AT_ONCE - nearest.filter(({ it }) => it.reading).length;
+    const missing = [...this.unread.values()].map((it) => ({ it, metres: away(it) })).sort((a, b) => a.metres - b.metres);
+    const nearest = missing.filter(({ metres }) => metres < near);
+    let free = AT_ONCE - missing.filter(({ it }) => it.reading).length;
     for (const { it } of nearest) {
       if (free <= 0) break;
       if (it.reading) continue;
       free--;
       void this.read(it);
     }
-    return left + nearest.filter(({ metres }) => metres < (near ?? Infinity)).length;
+    return nearest.length;
   }
 
   private add(tile: Tile): void {

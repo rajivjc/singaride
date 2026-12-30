@@ -263,10 +263,8 @@ function wall(noise: { value: Texture }): Material {
           float streak = texture2D(groundNoise, below ? face / 32.0 : face * vec2(0.5, 0.03125)).r;
           float grain = texture2D(groundNoise, face).g;
           diffuseColor.rgb *= (0.78 + 0.3 * blotch) * (0.78 + 0.36 * streak) * (0.88 + 0.24 * grain);
-          #ifndef FOG_EXP2
-            // By day the light off the ground is yellow, as over grass. A bridge has mostly grey road below it.
-            diffuseColor.rgb *= mix(vec3(1.0), vec3(1.6, 1.83, 2.9), smoothstep(0.5, 0.9, vDown));
-          #endif
+          // By day the light off the ground is yellow, as over grass. A bridge has mostly grey road below it.
+          if (!EVENING) diffuseColor.rgb *= mix(vec3(1.0), vec3(1.6, 1.83, 2.9), smoothstep(0.5, 0.9, vDown));
         }`);
   };
   material.customProgramCacheKey = () => 'ground-wall';

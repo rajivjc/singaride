@@ -1,6 +1,6 @@
 import {
   BackSide, DoubleSide, FrontSide, InstancedMesh, Mesh, Line, MeshDepthMaterial, Points, SkinnedMesh, Sprite, Texture, WebGLRenderTarget,
-  type BatchedMesh, type Fog, type FogExp2, type Material, type Object3D, type PerspectiveCamera, type Scene, type WebGLProgram, type WebGLRenderer,
+  type BatchedMesh, type Material, type Object3D, type PerspectiveCamera, type Scene, type WebGLProgram, type WebGLRenderer,
 } from 'three';
 
 /** Something to draw once, out of sight. */
@@ -17,15 +17,13 @@ export interface Arrivals {
   update(pace?: Pace): boolean;
   /** Prepares everything in the scene, for the first picture. `onProgress` hears how far that is, from 0 to 1. */
   prepareAll(onProgress?: (done: number) => void): Promise<void>;
-  /** Prepares everything in the scene for another kind of haze, which has shaders of its own. */
-  prepareFor(haze: Fog | FogExp2): Promise<void>;
-  /** Whether something of a new kind has come since `prepareFor` last looked for this haze. */
-  behind(haze: Fog | FogExp2): boolean;
+  /** Waits until all shaders that were started on are ready, and has met them. */
+  ready(): Promise<void>;
   /**
-   * Has everything that was prepared for this haze drawn once, a little a frame. `rehearsals` says how to
-   * draw a mesh, or with none whatever else there is. Null if there is nothing left to draw.
+   * Has these drawn, a little a frame, before those that wait already. The promise is for them all.
+   * Null if there is nothing left to draw.
    */
-  rehearse(haze: Fog | FogExp2, rehearsals: (mesh?: Mesh) => Rehearsal[]): Promise<void> | null;
+  rehearse(rehearsals: Rehearsal[]): Promise<void> | null;
   /** How many things are left to rehearse. */
   readonly left: number;
 }
@@ -47,10 +45,10 @@ const LONGEST = 5000;
 /** The side three.js draws into shadow maps when a material doesn't say. */
 const SHADOW_SIDE = { [FrontSide]: BackSide, [BackSide]: FrontSide, [DoubleSide]: DoubleSide } as const;
 
-/** Pixels of new pictures to send to the graphics card in one frame. A larger one still goes in one. */
-const PIXELS = 1_000_000;
 /** The same for another time of day. The ride goes on in the old light meanwhile, so there is no hurry. */
 const LONGEST_CHANGE = 30_000;
+/** Pixels of new pictures to send to the graphics card in one frame. A larger one still goes in one. */
+const PIXELS = 1_000_000;
 /** After something slow was rehearsed in a calm moment, milliseconds until the next. */
 const REST = 110;
 /** Milliseconds. A rehearsal that takes longer may cost a frame. */
@@ -62,7 +60,7 @@ const HURRYING = 8;
  * the rest of the frame goes into it, but never more than this. The picture is dimmed meanwhile.
  */
 const HURRYING_MOST = 80;
-/** Milliseconds of each frame to spend on starting shaders for another time of day. */
+/** Milliseconds of each frame to spend on meeting new shaders before another time of day. */
 const PREPARING = 4;
 /** The same for trying out what has just arrived. */
 const TRYING = 3;
@@ -84,8 +82,6 @@ interface Batch {
   roots: Object3D[];
   kinds: Set<string>;
   programs: WebGLProgram[];
-  /** The haze they were prepared for. */
-  haze: unknown;
   since: number;
   /** What is left to try out, once the shaders are ready. */
   tryOuts?: (() => void)[];
@@ -117,29 +113,17 @@ function kindOf(mesh: Mesh, material: Material): string {
  * Nothing has to be registered: this looks through the scene itself.
  */
 export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut, onReady }: Options): Arrivals {
-  // Evening has other shaders than the day, so what is ready is kept for each.
-  const prepared = new Map<unknown, Set<string>>();
-  const knownIn = (haze: unknown): Set<string> => {
-    let found = prepared.get(haze);
-    if (!found) prepared.set(haze, (found = new Set()));
-    return found;
-  };
-  /** Prepared for a haze, and not drawn with it yet. */
-  const untried = new Map<unknown, Mesh[]>();
-  const tried = new Map<unknown, Set<string>>();
-  let acts: (Rehearsal & { haze: unknown })[] = [];
-  /** The light that is wanted next. */
-  let coming: unknown = null;
-  const isUrgent = (act: (typeof acts)[number]): boolean => act.haze === coming;
-  const doOne = (which: (act: (typeof acts)[number]) => boolean): boolean => {
-    const i = acts.findIndex(which);
-    if (i < 0) return false;
-    acts.splice(i, 1)[0]!.draw();
-    return true;
+  /** The kinds that are ready. */
+  const known = new Set<string>();
+  /** What was drawn before, as far as the graphics card can tell. */
+  const tried = new Set<string>();
+  const acts: Rehearsal[] = [];
+  const doOne = (): boolean => {
+    const act = acts.shift();
+    act?.draw();
+    return act !== undefined;
   };
   let finished: (() => void)[] = [];
-  let looks = 0;
-  const lookedAt = new Map<unknown, number>();
   /** When the last slow rehearsal was over. */
   let slowAt = -Infinity;
   let pace: Pace | null = null;
@@ -212,8 +196,7 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
 
   /** Meshes that haven't been looked at before, with the kinds that are new. */
   const look = (): { meshes: Mesh[]; roots: Set<Object3D>; kinds: Set<string> } => {
-    const known = knownIn(scene.fog);
-    const meshes: Mesh[] = [];
+        const meshes: Mesh[] = [];
     const roots = new Set<Object3D>();
     const kinds = new Set<string>();
     for (const root of scene.children) {
@@ -241,13 +224,6 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
   };
 
   /**
-   * three.js goes over to a material's newest shader at once if the material has no haze of its
-   * own, and the ride would stop for it. So a stand-in is prepared instead: they share shaders.
-   */
-  const standInFor = <T extends Material | Material[]>(material: T): T =>
-    (Array.isArray(material) ? material.map(standInFor) : 'fog' in material && material.fog === true ? material : Object.create(material)) as T;
-
-  /**
    * What the graphics card finishes a shader for. With the same answer, one of two meshes will do. Many
    * materials of the same kind share their shaders.
    */
@@ -261,16 +237,14 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
     return JSON.stringify([shaders, shape]);
   };
 
-  /** Notes that a mesh is drawn with this haze. True if nothing before it looked the same to the graphics card. */
-  const isFirst = (mesh: Mesh, haze: unknown): boolean => {
-    const met = tried.get(haze) ?? new Set<string>();
-    tried.set(haze, met);
+  /** Notes that a mesh is drawn. True if nothing before it looked the same to the graphics card. */
+  const isFirst = (mesh: Mesh): boolean => {
     let root: Object3D = mesh;
     while (root.parent?.parent) root = root.parent;
     // The water mirrors only some layers.
     const look = `${root.name.split('/')[0]} ${finishOf(mesh)}`;
-    if (met.has(look)) return false;
-    met.add(look);
+    if (tried.has(look)) return false;
+    tried.add(look);
     return true;
   };
 
@@ -287,13 +261,10 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
   };
 
   return {
-    behind: (haze) => lookedAt.get(haze) !== looks,
     get left() {
       return acts.length;
     },
-    async prepareFor(haze) {
-      lookedAt.set(haze, looks);
-      const known = knownIn(haze);
+    async ready() {
       let since = performance.now();
       const breathe = async (): Promise<void> => {
         const spent = performance.now() - since;
@@ -302,65 +273,13 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
         await new Promise((done) => setTimeout(done, 14));
         since = performance.now();
       };
-      // Tiles go on arriving meanwhile, so look again until there is nothing new.
-      for (;;) {
-        const first = new Map<string, { mesh: Mesh; root: Object3D }>();
-        for (const root of scene.children) {
-          root.traverse((o) => {
-            if (!isDrawn(o)) return;
-            for (const material of [o.material].flat()) {
-              if (material.userData['preparedApart']) continue;
-              const kind = kindOf(o, material);
-              if (known.has(kind) || first.has(kind)) continue;
-              first.set(kind, { mesh: o, root });
-            }
-          });
-        }
-        // The ride goes on meanwhile, so do a little at a time.
-        const compiled = new Set<Mesh>();
-        const fresh: Mesh[] = [];
-        for (const { mesh, root } of first.values()) {
-          if (compiled.has(mesh)) continue;
-          await breathe();
-          const { fog } = scene;
-          scene.fog = haze;
-          const { material } = mesh;
-          mesh.material = standInFor(material);
-          try {
-            compile([mesh], [root], mesh);
-            if (isFirst(mesh, haze)) fresh.push(mesh);
-          } finally {
-            mesh.material = material;
-            scene.fog = fog;
-          }
-          compiled.add(mesh);
-        }
-        // Also those that the environment has started on.
-        const programs = [...(renderer.info.programs ?? [])];
-        await waitFor(programs, LONGEST_CHANGE);
-        await introduce(programs, breathe);
-        for (const kind of first.keys()) known.add(kind);
-        if (!first.size) return;
-        untried.set(haze, [...(untried.get(haze) ?? []), ...fresh]);
-      }
+      const programs = [...(renderer.info.programs ?? [])];
+      await waitFor(programs, LONGEST_CHANGE);
+      await introduce(programs, breathe);
     },
-    rehearse(haze, rehearsals) {
-      const meshes = untried.get(haze) ?? [];
-      untried.delete(haze);
-      coming = haze;
-      if (meshes.length) acts.push(...[...rehearsals(), ...meshes.flatMap((mesh) => {
-        const { material } = mesh;
-        return rehearsals(mesh).map(({ draw }) => ({ draw: () => {
-          // As in `prepareFor`.
-          mesh.material = standInFor(material);
-          try {
-            draw();
-          } finally {
-            mesh.material = material;
-          }
-        } }));
-      })].map((act) => ({ ...act, haze })));
-      return acts.some(isUrgent) ? new Promise((done) => finished.push(done)) : null;
+    rehearse(rehearsals) {
+      acts.unshift(...rehearsals);
+      return acts.length ? new Promise((done) => finished.push(done)) : null;
     },
     update(wanted = 'hurry') {
       pace = wanted;
@@ -374,41 +293,32 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
       if (pace === 'hurry') {
         // Many of them are nothing new to the graphics card, and take no time at all.
         const most = hurry();
-        while (performance.now() - start < most && doOne(isUrgent)) did = true;
+        while (performance.now() - start < most && doOne()) did = true;
         hurried = performance.now() - start;
       } else if (pace === 'calm' && start - slowAt >= REST) {
-        did = doOne(() => true);
+        did = doOne();
         if (performance.now() - start > SLOW) slowAt = performance.now();
       }
-      if (finished.length && !acts.some(isUrgent)) for (const done of finished.splice(0)) done();
+      if (finished.length && !acts.length) for (const done of finished.splice(0)) done();
       const { meshes, roots, kinds } = look();
       if (meshes.length) {
-        looks++;
         // Only the first of a kind has to be handed over. The others wait for it.
         const wanted = [...kinds].filter((k) => !holding.has(k));
         const first = wanted.map((k) => meshes.find((m) => [m.material].flat().some((material) => kindOf(m, material) === k))!);
         const programs = first.length ? compile([...new Set(first)], [...roots]) : [...(renderer.info.programs ?? [])];
         for (const kind of kinds) holding.add(kind);
         batches.push({
-          meshes: meshes.map((mesh) => ({ mesh, layers: mesh.layers.mask })), roots: [...roots], kinds, programs, haze: scene.fog, since: performance.now(),
+          meshes: meshes.map((mesh) => ({ mesh, layers: mesh.layers.mask })), roots: [...roots], kinds, programs, since: performance.now(),
         });
         // On no layer at all, a mesh is in neither the picture nor the shadows.
         for (const mesh of meshes) mesh.layers.mask = 0;
-      }
-      for (const batch of batches) {
-        if (batch.haze === scene.fog) continue;
-        // The time of day has changed since. Start again with the shaders that are needed now.
-        batch.programs = compile(batch.meshes.map(({ mesh }) => mesh), batch.roots);
-        batch.haze = scene.fog;
-        batch.since = performance.now();
-        batch.tryOuts = undefined;
       }
       const done = batches.filter((b) => performance.now() - b.since > LONGEST || b.programs.every(ready));
       if (!done.length || !send(missing(done.flatMap((b) => b.meshes.map(({ mesh }) => mesh))), PIXELS)) return did;
       // Drawn together for the first time, twenty new things would hold up the ride for half a second.
       for (const batch of done) {
         batch.tryOuts ??= tryOut ? batch.meshes.flatMap(({ mesh, layers }) => {
-          if (!isFirst(mesh, scene.fog)) return [];
+          if (!isFirst(mesh)) return [];
           mesh.layers.mask = layers;
           const steps = tryOut(mesh);
           mesh.layers.mask = 0;
@@ -423,7 +333,7 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
       for (const batch of done) {
         for (const { mesh, layers } of batch.meshes) mesh.layers.mask = layers;
         for (const kind of batch.kinds) {
-          knownIn(batch.haze).add(kind);
+          known.add(kind);
           holding.delete(kind);
         }
         onReady(batch.roots);
@@ -433,11 +343,11 @@ export function createArrivals({ renderer, scene, camera, prepareMirror, tryOut,
     async prepareAll(onProgress = () => {}) {
       const { meshes, roots, kinds } = look();
       const programs = compile(meshes, [...roots]);
-      for (const kind of kinds) knownIn(scene.fog).add(kind);
+      for (const kind of kinds) known.add(kind);
       await waitFor(programs, LONGEST, (done) => onProgress(done * SHADERS));
       send(missing(meshes), Infinity);
       if (tryOut) {
-        const steps = meshes.flatMap((mesh) => (isFirst(mesh, scene.fog) ? tryOut(mesh) : []));
+        const steps = meshes.flatMap((mesh) => (isFirst(mesh) ? tryOut(mesh) : []));
         const start = performance.now();
         let since = start;
         for (const [i, step] of steps.entries()) {

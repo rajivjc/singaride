@@ -137,8 +137,8 @@ function openResume(): Resume {
 /** Read once, before anything decides where to start. */
 export const resume = openResume();
 
-/** Keeps the note up to date. Call it when the ride begins. */
-export function watchRide(canvas: HTMLCanvasElement, place: () => Place, onLost: (startAgain: (() => void) | null) => void): void {
+/** Keeps the note up to date. Call it when the ride begins. Gives a way to do that at once. */
+export function watchRide(canvas: HTMLCanvasElement, place: () => Place, onLost: (startAgain: (() => void) | null) => void): () => void {
   let lost = false;
   const write = (): void => {
     if (!lost) resume.note(place(), document.hidden ? 'hidden' : 'seen');
@@ -167,4 +167,5 @@ export function watchRide(canvas: HTMLCanvasElement, place: () => Place, onLost:
     document.addEventListener('visibilitychange', whenSeen);
     whenSeen();
   });
+  return write;
 }

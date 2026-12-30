@@ -1,6 +1,6 @@
 import type { AppModule } from '../../core/module.ts';
 import { animalSounds, animals } from '../animals/index.ts';
-import { musicPlaying } from '../music/index.ts';
+import { musicElsewhere, musicPlaying } from '../music/index.ts';
 import { everyone } from '../people/index.ts';
 import { boats } from '../river/index.ts';
 import { streetClock } from '../street/clock.ts';
@@ -93,11 +93,13 @@ export default {
     // High up, on a skyway or a roof garden, the street is far below and the wind is stronger.
     const height = Math.max(0, y - (world.groundAt(x, z, -1000)?.height ?? y));
     const street = 1 - 0.75 * smooth(12, 90, height);
-    const music = musicPlaying() && !sound.muted && sound.parts.music;
+    const elsewhere = musicElsewhere();
+    const music = (elsewhere || musicPlaying()) && !sound.muted && sound.parts.music;
     behind += ((music ? 1 : 0) - behind) * Math.min(1, dt / 2);
     player.output.gain.value = LEVEL * (1 - (1 - BEHIND) * behind);
     player.gentle = sound.gentle;
-    wind?.update(dt, rider.speed * (sound.gentle ? 0.6 : 1), smooth(15, 120, height));
+    // Made for the speed of a bike, so it would roar at three times that.
+    wind?.update(dt, elsewhere ? 0 : rider.speed * (sound.gentle ? 0.6 : 1), elsewhere ? 0 : smooth(15, 120, height));
     if (!beds || sound.muted || !sound.parts.world) return;
     engines.update(dt, ear, () => [...vehicles(), ...boats().filter(hasEngine)], player);
     drums.update(ear, boats(), player);

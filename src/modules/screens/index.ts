@@ -12,6 +12,7 @@ import { loadMapIndex } from './chart.ts';
 import { element, icon, keyCap, type IconName } from './element.ts';
 import { Flight, LOAD_AROUND } from './flight.ts';
 import { extras } from './extras.ts';
+import { hub } from '../play/hub.ts';
 import { createHelp } from './help.ts';
 import { BOXED_IN, openWay } from './landing.ts';
 import { Minimap } from './minimap.ts';
@@ -133,7 +134,7 @@ function createOpening(app: AppContext, screen: StartScreen, onHelp: () => void,
     if (e.target instanceof HTMLButtonElement && (key === 'Enter' || key === 'Space')) return;
     // The arrow keys and Space pick a time of day.
     if (e.target instanceof HTMLInputElement && key !== 'Enter') return;
-    if (START_KEYS.includes(key) && frames > DRAWN) begin();
+    if (START_KEYS.includes(key) && frames > DRAWN) screen.go();
   };
   const onPress = (): void => {
     if (flight.isLanding) flight.finish();
@@ -340,7 +341,7 @@ function createComingNote(): { element: HTMLElement; show(name: string | null): 
  */
 function showStartScreen(): StartScreen | null {
   const params = new URLSearchParams(location.search);
-  const direct = ['at', 'demo', 'paused'].some((name) => params.has(name));
+  const direct = ['at', 'demo', 'paused', 'spot'].some((name) => params.has(name));
   if ((direct && !params.has('intro')) || resume.from) return null;
   const screen = createStartScreen();
   document.body.classList.add('screens-opening');
@@ -392,8 +393,7 @@ async function createScreens(app: AppContext): Promise<Update> {
   const pickedEarly = start?.time;
   const timeButton = roundButton('sun', 'Time of day', 'T', () => time.next());
   const coming = createComingNote();
-  // On a phone the middle belongs to the ride, so there it is below the button that was tapped.
-  app.slot(touch ? 'top-right' : 'top').append(coming.element);
+  app.slot('top').append(coming.element);
   const time = createTimeControl(app, (now, onItsWay) => {
     const { name, icon: picture } = TIME_LABELS[now];
     timeButton.replaceChildren(icon(picture));
@@ -437,7 +437,9 @@ async function createScreens(app: AppContext): Promise<Update> {
         opening?.skip();
         travel(place);
       };
-      openMap = createAtlas(app, index, touch, go).toggle;
+      // From the start screen as whoever was picked there.
+      const pick = (place: Place | Spot): void => (opening && hub.wants === 'otter' && hub.asOtter ? hub.asOtter({ from: place }) : go(place));
+      openMap = createAtlas(app, index, touch, pick).toggle;
       if (start) start.whenReady(() => { extras.travel = go; });
       else extras.travel = go;
       if (start) start.onMap = openMap;

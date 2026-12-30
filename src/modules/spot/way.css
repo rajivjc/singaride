@@ -1,0 +1,120 @@
+/* Shared with the windows */
+.spot-large {
+  display: block;
+  width: 100%;
+  max-height: 58dvh;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.6rem;
+  object-fit: cover;
+}
+
+.spot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.spot-row > button {
+  flex: 1 1 8rem;
+  min-width: 0;
+  min-height: 3rem;
+  padding-inline: 0.9rem;
+  font-size: 1.05rem;
+}
+
+/* A friend's link. Nothing of the city shows, as it would give the answer away. */
+
+#hud > .spot-invite {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: grid;
+  place-items: safe center;
+  padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+  overflow-y: auto;
+  background: #0c3a2e;
+  color: #fff;
+  font: 500 1.05rem/1.4 var(--screens-font);
+}
+
+.spot-card {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+  width: min(30rem, 100%);
+}
+
+.spot-card p {
+  margin: 0;
+}
+
+.spot-card .screens-sign {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.spot-coming {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.6rem;
+  background: #ffffff1c;
+}
+
+.spot-coming .screens-icon {
+  width: 3rem;
+  opacity: 0.6;
+}
+
+.spot-card .spot-row {
+  width: 100%;
+}
+
+.spot-card .swing-way {
+  background: #d92e63;
+  color: #fff;
+}
+
+.spot-card button:disabled {
+  opacity: 0.45;
+}
+
+@media (max-height: 30rem) {
+  .spot-card {
+    grid-template-columns: auto 1fr;
+    width: min(46rem, 100%);
+    align-items: center;
+  }
+
+  .spot-card > * {
+    grid-column: 2;
+  }
+
+  .spot-card .spot-coming {
+    grid-row: 1 / 6;
+    grid-column: 1;
+    width: min(24rem, 45vw);
+  }
+
+  .spot-large {
+    max-height: 70dvh;
+  }
+}
+
+@media (max-height: 30rem) {
+  .spot-body .spot-large {
+    justify-self: center;
+    width: auto;
+    max-width: 100%;
+    height: max(8rem, 100dvh - 10rem);
+  }
+
+  .spot-words {
+    padding: 0.3rem 0.8rem 0.2rem;
+  }
+
+  .spot-words h2 {
+    display: none;
+  }
+}

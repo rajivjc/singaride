@@ -1,6 +1,7 @@
 import type { AppContext } from '../../core/module.ts';
 import { drawCard, toPicture, type Box, type Pen } from '../ride/card.ts';
 import { createGiver } from '../ride/give.ts';
+import { hub } from '../play/hub.ts';
 import { createDialog } from '../screens/dialog.ts';
 import { element, icon } from '../screens/element.ts';
 import { remark } from './boss.ts';
@@ -78,7 +79,7 @@ const CARD_WAITS = 500;
 const GO = 0.7;
 
 export interface BoardOn {
-  /** Goes to look for a pup, or no longer. */
+  /** Goes to look for a pup, or no longer. The otter comes out for it if it has to. */
   seek: (pup: Pup | null) => void;
   start: (run: Run) => void;
   giveUp: () => void;
@@ -89,8 +90,6 @@ export interface BoardOn {
 
 /** All there is to see of the missions: the list, how one is going, and how it went. */
 export class Board {
-  /** Opens the list. */
-  readonly button = element('button', 'swing-open', { type: 'button' }, kindIcon('show'), 'Missions');
   /** How a mission is going, beside the way there. */
   readonly status: HTMLElement;
   private readonly three = element('b', '');
@@ -124,16 +123,18 @@ export class Board {
   /** The friend's otter, or the best round's. */
   private readonly other = element('i', 'swing-other', { hidden: true });
   private readonly filled = element('i', 'swing-filled');
+  /** Ends the mission, or the search for a pup. */
+  private readonly giveUp: HTMLButtonElement;
 
   constructor(app: AppContext, records: Records, pups: Pups, on: BoardOn) {
     this.records = records;
     this.pups = pups;
     this.on = on;
     this.track.append(this.filled, this.other, this.rival, this.me);
-    const giveUp = element('button', 'swing-giveup', { type: 'button', title: 'Give up this mission', onclick: () => on.giveUp() }, icon('close'));
-    giveUp.setAttribute('aria-label', 'Give up this mission');
-    this.status = element('div', 'swing-run', { hidden: true }, element('p', '', {}, this.coin, this.time, this.aim), giveUp);
-    this.bar = element('div', 'swing-bar', { hidden: true }, this.arrow, this.job, this.status, this.found, this.track);
+    this.giveUp = element('button', 'swing-giveup', { type: 'button', title: 'Stop', onclick: () => on.giveUp() }, icon('close'));
+    this.giveUp.setAttribute('aria-label', 'Stop this game');
+    this.status = element('div', 'swing-run', { hidden: true }, element('p', '', {}, this.coin, this.time, this.aim));
+    this.bar = element('div', 'swing-bar', { hidden: true }, this.arrow, this.job, this.status, this.found, this.track, this.giveUp);
     this.list = createDialog(app, 'swing-missions', 'Missions', this.listBody);
     this.result = createDialog(app, 'swing-over', 'Mission', this.resultBody);
     for (const { dialog } of [this.list, this.result]) {
@@ -147,7 +148,6 @@ export class Board {
         }
       }).observe(dialog, { attributes: true, attributeFilter: ['open'] });
     }
-    this.button.onclick = () => this.show();
   }
 
   /** The world stands still behind one of its windows. */
@@ -182,15 +182,25 @@ export class Board {
     const first = dare?.run ?? next;
     // For whoever doesn't want to choose.
     const go = element('button', 'screens-go swing-first', { type: 'button', textContent: `Go: ${first.title}`, onclick: () => this.go(first) });
-    this.listBody.replaceChildren(says(words), go, this.family(), element('ol', '', {}, ...rows), this.towels(stars), combos);
+    this.window('Missions', says(words), go, element('ol', '', {}, ...rows), this.towels(stars), combos);
+    go.focus({ preventScroll: true });
+  }
+
+  private window(title: string, ...parts: Node[]): void {
+    this.list.dialog.querySelector('h2')!.textContent = title;
+    this.listBody.replaceChildren(...parts, element('button', 'screens-quiet swing-others', { type: 'button', textContent: 'Other games', onclick: () => hub.open() }));
     this.list.open();
     this.listBody.scrollTop = 0;
-    go.focus({ preventScroll: true });
+  }
+
+  /** The otter family. */
+  showPups(): void {
+    this.window('Find the pups', this.family());
   }
 
   /** All ten are back. */
   reunion(): void {
-    this.show('Ten of ten! They ate all my curry puffs already. There is a new cape for you.');
+    this.window('Find the pups', says('Ten of ten! They ate all my curry puffs already. There is a new cape for you.'), this.family(), this.towels(starsIn(this.records)));
   }
 
   /** The ten faces, and the way to the next one. */
@@ -208,10 +218,10 @@ export class Board {
     };
     return element(
       'section', 'swing-family', {},
-      element('h3', '', { textContent: `The otter family: ${pups.found.size} of ${PUPS.length} pups` }),
+      element('h3', '', { textContent: `${pups.found.size} of ${PUPS.length} are back` }),
       element('p', '', { textContent: next ? 'Ten pups ran off to see the city. Follow the arrow, then look and listen.' : 'All home. On the ground and in the water they hop out of the cape.' }),
       faces,
-      next ? element('button', 'screens-quiet', { type: 'button', textContent: seek ? 'Stop looking' : `Look for ${next.name}`, onclick: () => go(seek ? null : next) }) : null,
+      next ? element('button', 'screens-go', { type: 'button', textContent: seek ? 'Stop looking' : `Look for ${next.name}`, onclick: () => go(seek ? null : next) }) : null,
     );
   }
 
@@ -234,9 +244,9 @@ export class Board {
   }
 
   /** Each frame. `near` goes from 0 at the start to 1 where it ends, and so does `other`, that otter's. */
-  update(missions: Readonly<Missions>, near: number, large: boolean, other: number | null = null): void {
+  update(missions: Readonly<Missions>, near: number, other: number | null = null): void {
     const { run } = missions;
-    this.button.hidden = !large;
+    this.giveUp.hidden = run === null && this.pups.seek === null;
     this.status.hidden = this.track.hidden = run === null;
     this.count.hidden = run === null || missions.time > GO;
     if (!run) return;
@@ -304,7 +314,7 @@ export class Board {
       this.result.dialog.close();
       film();
     } });
-    parts.push(says(remark(medal)), element('div', 'swing-buttons', {}, main, replay, ...(medal ? [again] : []), on));
+    parts.push(says(remark(medal)), element('div', 'swing-buttons', {}, main, replay, ...(medal ? [again] : []), on, element('button', 'screens-quiet', { type: 'button', textContent: 'Other games', onclick: () => hub.open() })));
     if (medal && value !== null) parts.push(this.share(result, value, picture));
     this.resultBody.replaceChildren(...parts);
     this.result.open();

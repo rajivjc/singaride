@@ -1,7 +1,7 @@
 import type { AppContext } from '../../core/module.ts';
 import { copy, download, savesByHolding } from '../photo/save.ts';
 import { createDialog } from '../screens/dialog.ts';
-import { element, icon } from '../screens/element.ts';
+import { element } from '../screens/element.ts';
 import { extras } from '../screens/extras.ts';
 import type { District } from '../stories/list.ts';
 import { distance } from './picture.ts';
@@ -118,12 +118,4 @@ export function createWindow(app: AppContext, { onGo, onAgain, picture, text }: 
       go.ariaDisabled = extras.travel ? null : 'true';
     },
   };
-}
-
-/** The way in from the start screen. */
-export function createEntry(title: string, district: HTMLElement, onclick: () => void): HTMLButtonElement {
-  return element(
-    'button', 'today-entry', { type: 'button', onclick },
-    district, element('span', '', {}, element('small', '', { textContent: 'Ride of the day' }), element('b', '', { textContent: title })), icon('up'),
-  );
 }

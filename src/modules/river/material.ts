@@ -119,9 +119,7 @@ const LIGHT = `
     reflectedLight.indirectDiffuse += diffuseColor.rgb * 0.08;
   } else if (${is('glow')}) {
     totalEmissiveRadiance += diffuseColor.rgb * 1.3;
-#ifdef FOG_EXP2
-    totalEmissiveRadiance += diffuseColor.rgb * 1.7;
-#endif
+    if (EVENING) totalEmissiveRadiance += diffuseColor.rgb * 1.7;
   }
 `;
 

@@ -3,15 +3,14 @@ import { Color, ShaderLib, SphericalHarmonics3, Texture, Vector3, Vector4 } from
 /**
  * Dusk and night.
  *
- * Evening has shaders of its own, so that the day pays nothing for it. They are
- * chosen by the kind of haze in the scene: `Fog` by day and `FogExp2` in the evening.
- * three.js makes a second version of every material when that changes, keeps the first,
- * and defines FOG_EXP2 in the second. So put anything for the evening between
- * `#ifdef FOG_EXP2` and `#endif`, in a vertex or a fragment shader.
+ * Day and evening share their shaders: a second set takes more memory than some phones have
+ * left. So put anything for the evening in `if (EVENING) { ... }`, in the `main` of a vertex or
+ * a fragment shader with haze. It is the same for a whole picture, so the other side costs
+ * next to nothing. A shader without haze never sees an evening.
  *
- * Such code can read these, in any fragment shader with the usual `#include`s, inside `main`:
+ * Such code can read these, in any shader with the usual `#include`s:
  * - `eveningFacts.x`: 0 at dusk to 1 at night. `eveningFacts.y`: seconds, for slow changes.
- * - `lampLight(at, normal)`: light from every lamp around, for a point in the world. Lit
+ * - `lampLight(at, normal)`, in a fragment shader: light from every lamp around, for a point in the world. Lit
  *   materials already have it.
  *
  * A full moon stands exactly where the sun does in the morning, so shadows and clouds
@@ -41,10 +40,24 @@ const GROUND = { dusk: [0.075, 0.06, 0.055], night: [0.062, 0.048, 0.036] } as c
 
 const vec3 = (v: Rgb): string => `vec3(${v.map((n) => n.toFixed(5)).join(', ')})`;
 
-/** Same name and use as the morning's `clearSky` in sky.ts. `duskSky` and `nightSky` below are the same sums. */
-export const EVENING_SKY_GLSL = /* glsl */ `
+/** `EVENING` for every shader. One that is only for one of the two can define it as `true` or `false` beforehand. */
+export const EVENING_GLSL = /* glsl */ `
+  #ifndef EVENING_GLSL
+  #define EVENING_GLSL
   uniform vec4 eveningFacts;
-  vec3 clearSky(vec3 dir) {
+  #ifndef EVENING
+    #ifdef USE_FOG
+      #define EVENING ( eveningFacts.z > 0.5 )
+    #else
+      #define EVENING false
+    #endif
+  #endif
+  #endif
+`;
+
+/** Same use as the morning's `daySky` in sky.ts. `duskSky` and `nightSky` below are the same sums. */
+export const EVENING_SKY_GLSL = /* glsl */ `
+  vec3 eveningSky(vec3 dir) {
     float up = max(dir.y, 0.0);
     float west = 0.5 + 0.5 * dot(dir.xz, vec2(${SUNSET.x.toFixed(5)}, ${SUNSET.z.toFixed(5)})) / max(length(dir.xz), 0.001);
     west *= west;
@@ -134,6 +147,11 @@ export function installEvening(near: Texture, far: Texture): void {
 
 let parts: { dusk: SphericalHarmonics3; night: SphericalHarmonics3 } | null = null;
 
+/** Whether shaders do what is in `if (EVENING)`. */
+export const setEvening = (on: boolean): void => {
+  facts.z = on ? 1 : 0;
+};
+
 /** 0 is dusk and 1 is night. */
 export function setDarkness(darkness: number): void {
   parts ??= { dusk: lightFrom(duskSky, GROUND.dusk), night: lightFrom(nightSky, GROUND.night) };
@@ -148,7 +166,7 @@ export const EVENING_LIGHT_GLSL = /* glsl */ `
   uniform sampler2D lampsFar;
   uniform vec4 lampsNearArea;
   uniform vec4 lampsFarArea;
-  vec3 skyLight(vec3 n) {
+  vec3 eveningLight(vec3 n) {
     return max(vec3(0.0),
       eveningSkyLight[0] * 0.886227
       + 2.0 * 0.511664 * (eveningSkyLight[1] * n.y + eveningSkyLight[2] * n.z + eveningSkyLight[3] * n.x)

@@ -64,10 +64,8 @@ uniform vec4 facadeCells[${FACADES.length}];
 uniform vec3 accents[${ACCENTS.length}];
 uniform vec3 trimColour;
 uniform vec4 evenings[${FACADES.length}];
-#ifdef FOG_EXP2
 // Windows in a metre, across and up.
 uniform vec2 perMetre[${FACADES.length}];
-#endif
 // The room side and the bay side of Marina Bay Sands: see tools/buildings/landmarks/marina-bay-sands.ts.
 const float HOTEL_SEED = 77.0;
 const float CALM_SEED = 127.0;
@@ -99,7 +97,6 @@ float hash(vec3 p) {
   return fract((p.x + p.y) * p.z);
 }
 
-#ifdef FOG_EXP2
 vec3 roomLight;
 /**
  * Lit rooms, seen in blocks of 2 to the power of the level windows. From far off a single window is
@@ -172,7 +169,6 @@ float insideRoom(vec2 at, vec2 way, vec3 room) {
   }
   return seen;
 }
-#endif
 
 // The rough skyline that glass sees near the horizon, whatever the sky is.
 void findSkyline(vec3 d) {
@@ -315,8 +311,8 @@ const FRAGMENT = `
   solid = mix(solid, mix(wall, trimColour, 0.25) * 0.62, reveal);
   diffuseColor.rgb = mix(solid, room, glassAmount);
 
-#ifdef FOG_EXP2
   roomLight = vec3(0.0);
+  if (EVENING) {
   vec3 alongX = dFdx(vWorld);
   vec3 alongY = dFdy(vWorld);
   vec2 cellAcross = vec2(dFdx(cell.x), dFdy(cell.x));
@@ -353,7 +349,7 @@ const FRAGMENT = `
     if (vKind.z > ${ACCENT.window - 0.5}) roomLight += vec3(0.2, 0.125, 0.06) * light;
     else roomLight += paint * light * (vKind.z > ${ACCENT.floodlit - 0.5} ? 0.36 : 2.4);
   }
-#endif
+  }
 
   glassTint = tinted;
   glassLean = vec3(0.0);
@@ -366,9 +362,9 @@ const FRAGMENT = `
     vec3 look = normalize(vFromEye);
     vec3 bounced = reflect(look, normalize(outward + glassLean));
     findSkyline(bounced);
-#if defined( USE_ENVMAP ) && ! defined( FOG_EXP2 ) && NUM_DIR_LIGHTS > 0
+#if defined( USE_ENVMAP ) && NUM_DIR_LIGHTS > 0
     // Upright windows also see the other side of the street. Old panes are never quite flat.
-    if (abs(outward.y) < 0.3) {
+    if (!EVENING && abs(outward.y) < 0.3) {
       vec3 sunAt = (vec4(directionalLights[0].direction, 0.0) * viewMatrix).xyz;
       vec3 way = bounced + vec3(0.0, 0.012 * sin(vWorld.y * 5.3 + chance * 20.0) * detail * (1.0 - tinted), 0.0);
       float eye = length(vFromEye);
@@ -398,16 +394,12 @@ const NORMAL = `
   normal = normalize(normal + (viewMatrix * vec4(glassLean + wallLean * (1.0 - glassAmount), 0.0)).xyz);
 `;
 const LIGHT = `
-#ifdef FOG_EXP2
   totalEmissiveRadiance += roomLight;
-#endif
   reflectedLight.directDiffuse *= sunOnGlass;
   reflectedLight.directSpecular *= sunOnGlass;
 #ifdef USE_ENVMAP
   vec3 mirrored = reflectedLight.indirectSpecular;
-#ifndef FOG_EXP2
-  mirrored *= mix(1.0, paneGain(dot(normal, normalize(vViewPosition))), glassAmount * (1.0 - glassTint));
-#endif
+  if (!EVENING) mirrored *= mix(1.0, paneGain(dot(normal, normalize(vViewPosition))), glassAmount * (1.0 - glassTint));
   float bright = dot(mirrored, vec3(0.3, 0.59, 0.11));
   reflectedLight.indirectSpecular = mix(mirrored, skylineColour * bright, skylineAmount * glassAmount);
 #else

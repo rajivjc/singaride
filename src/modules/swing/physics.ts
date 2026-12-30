@@ -676,6 +676,10 @@ export class SwingPhysics {
     let touched = false;
     let roof = false;
     let ceiling = false;
+    // In a corner it touches two walls. The one it means is the one it steers at, or else the one it faces.
+    const steers = Math.hypot(input.x, input.z) >= 0.3;
+    const [mx, mz] = steers ? [input.x, input.z] : [Math.sin(this.heading), -Math.cos(this.heading)];
+    let meant = -Infinity;
     // Two balls: the hips and the chest.
     for (const lift of [-0.4, 0.45]) {
       for (let again = 0; again < 2; again++) {
@@ -699,7 +703,12 @@ export class SwingPhysics {
         }
         else if (Math.abs(y) < 0.5) {
           touched = true;
-          this.wall.set(x, 0, z).normalize();
+          const flat = Math.hypot(x, z);
+          const at = -(mx * x + mz * z) / flat;
+          if (at > meant) {
+            meant = at;
+            this.wall.set(x / flat, 0, z / flat);
+          }
         }
       }
     }

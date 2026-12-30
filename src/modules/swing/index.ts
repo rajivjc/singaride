@@ -1,13 +1,13 @@
 import type { AppContext, AppModule } from '../../core/module.ts';
-import { element, icon } from '../screens/element.ts';
-import { extras } from '../screens/extras.ts';
+import { element } from '../screens/element.ts';
+import { hub, type Errand } from '../play/hub.ts';
+import { countOf, PUPS_IN_ALL, RUNS_IN_ALL } from './sizes.ts';
 import type { Game } from './game.ts';
-import './way.css';
 
 /**
  * An otter who swings through the city on a raffia string, for whoever leaves the bike for a while.
  * This file is all that a ride loads of it. The rest comes when somebody asks for the otter: with
- * its button on the start screen or beside the map, or with ?swing in the address.
+ * Otter on the start screen or while riding, a game that needs it, or ?swing in the address.
  */
 const asked = new URLSearchParams(location.search).has('swing');
 /** Seconds that a word about it stays at the top. */
@@ -15,7 +15,7 @@ const TOLD = 6;
 /** The same after a link to the otter, because the city hides it while it loads. */
 const TOLD_AT_FIRST = 25;
 
-const WORDS = { idle: 'Swing as an otter', coming: 'The otter is on its way', failed: 'No otter yet. Try again' };
+const COMING = 'The otter is on its way';
 
 const load = (): Promise<typeof import('./game.ts')> => import('./game.ts');
 /** Already on its way while the ride gets ready. */
@@ -27,11 +27,7 @@ let game: Game | null = null;
 
 function offer(app: AppContext): void {
   let coming: Promise<Game> | null = null;
-  const buttons: HTMLButtonElement[] = [];
-  const tell = (text: string): void => {
-    for (const button of buttons) button.textContent = text;
-  };
-  const note = element('p', 'screens-reminder', { hidden: true });
+  const note = element('p', 'screens-reminder screens-now', { hidden: true });
   note.setAttribute('role', 'status');
   let hide = 0;
   /** For whoever can't see the buttons. */
@@ -45,39 +41,37 @@ function offer(app: AppContext): void {
   const get = (files = load()): Promise<Game> => {
     coming ??= files.then(({ createGame }) => (game = createGame(app, () => {
       note.hidden = true;
-      tell(WORDS.idle);
+      if (hub.coming) hub.become('bike');
     })));
     // Asked for again next time.
     coming.catch(() => { coming = null; });
     return coming;
   };
-  const call = async (): Promise<void> => {
-    tell(WORDS.coming);
-    const riding = !document.body.classList.contains('screens-opening');
-    if (riding) say(WORDS.coming);
+  const call = async (errand?: Errand): Promise<void> => {
+    if (hub.who === 'otter') return errand?.then?.();
+    if (hub.coming) return;
+    hub.become('bike', true);
+    say(COMING);
     try {
-      (await get()).begin();
+      (await get()).begin(errand);
     } catch (error) {
       console.warn('No otter:', error);
-      tell(WORDS.failed);
-      if (riding) say('The otter didn’t arrive. The bike is still here.', TOLD);
+      hub.become('bike');
+      say('The otter didn’t arrive. The bike is still here.', TOLD);
     }
   };
-  const button = (look: string): HTMLButtonElement => {
-    const made = element('button', look, { type: 'button', textContent: WORDS.idle, onclick: () => {
-      made.closest('dialog')?.close();
-      void call();
-    } });
-    buttons.push(made);
-    return made;
-  };
-  extras.ways.append(button('screens-go swing-way'));
-  extras.atlas.append(button('screens-quiet'));
+  hub.asOtter = (errand) => void call(errand);
+  hub.asBike = () => game?.leave();
+  hub.games.push({
+    id: 'missions', order: 2, title: 'Missions', about: 'Race the bus, chase a cheeky bird', icon: 'star', colour: '#d92e63', who: ['otter'],
+    state: () => `${countOf('swing-runs')} of ${RUNS_IN_ALL}`,
+    open: async () => (await get()).missions(),
+  }, {
+    id: 'pups', order: 3, title: 'Find the pups', about: 'Ten little otters ran off', icon: 'otter', colour: '#7a543b', who: ['otter'],
+    state: () => `${countOf('swing-pups')} of ${PUPS_IN_ALL}`,
+    open: async () => (await get()).pups(),
+  });
   app.slot('top').append(note);
-  // While riding too, or whoever got on the bike would have to look for the otter behind the map.
-  const back = element('button', 'screens-round swing-back', { type: 'button', title: WORDS.idle, onclick: () => void call() }, icon('otter'), element('span', '', { textContent: 'Otter' }));
-  back.setAttribute('aria-label', WORDS.idle);
-  app.slot('top-right').append(back);
 
   if (!early) return;
   const release = app.holdControls();

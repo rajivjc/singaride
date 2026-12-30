@@ -16,6 +16,8 @@ let elsewhere = false;
 export const quietMusic = (on: boolean): void => {
   elsewhere = on;
 };
+/** Something else has music of its own just now, and its own wind. The city stays behind both. */
+export const musicElsewhere = (): boolean => elsewhere;
 
 /** Calm music for the ride: a piece each for morning, dusk and night, with quiet in between. */
 export default {

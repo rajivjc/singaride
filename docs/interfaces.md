@@ -211,11 +211,11 @@ Dusk and night have shaders of their own, so the morning pays nothing for them. 
 
 - **Most things need nothing.** Any lit material gets the evening's sky, the moon and the light of every lamp around it.
 - **Windows of a hand-made landmark:** plain glass stays dark at night. Wrap its paint in `lit(...)` from `tools/buildings/landmarks/kit.ts`: by day nothing changes, and after dark a warm room shows. `someoneIn` picks a share of the windows.
-- **Something that glows:** in `onBeforeCompile`, add to `totalEmissiveRadiance` between `#ifdef FOG_EXP2` and `#endif`, after `#include <emissivemap_fragment>`. `eveningFacts.x` goes from 0 at dusk to 1 at night, and `eveningFacts.y` counts seconds. Unlit materials keep their full colour in the dark, so make them darker in the same way.
+- **Something that glows:** in `onBeforeCompile`, add to `totalEmissiveRadiance` in `if (EVENING) { ... }`, after `#include <emissivemap_fragment>`. Day and evening share their shaders, because a second set takes more memory than some phones have left, so don't use a `#define` for it. `eveningFacts.x` goes from 0 at dusk to 1 at night, and `eveningFacts.y` counts seconds. Unlit materials keep their full colour in the dark, so make them darker in the same way.
 - **A lamp that lights its surroundings:** don't use three.js lights. Each one costs time in every pixel. Add a pool to `lamps` in `src/look/lamps.ts`, or for a landmark a line to `FLOODS` in `src/modules/night/places.ts`. All lamps are painted into one picture seen from above, so hundreds cost about the same as one.
 - **The glow around a lamp** is a `Halo` in `src/look/halos.ts`. Thousands are one draw, and water mirrors them.
 - **The moon** stands where the sun does in the morning, so shadows need nothing new.
-- **The change itself** waits until every shader the evening needs is ready, because one that isn't stops the ride. `src/core/arrivals.ts` finds them in the scene. Something drawn anywhere else, as the sky's reflection is, has to be started in `prepare` in `src/core/environment.ts`.
+- **The change itself** waits for the evening's own sky, clouds and picture of lamps, because a shader that isn't ready stops the ride. Anything else that only the evening draws, and that isn't in the scene by day, has to be started in `prepare` in `src/core/environment.ts`.
 - After changing towers, run `node tools/night/tops.ts` to move the red lamps on their roofs.
 
 Changes to the tile format go through Rojak. Changes that break old files raise `TILE_VERSION`.

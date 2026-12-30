@@ -31,7 +31,7 @@ const buffer = new Vector2();
 function createMaterial(): ShaderMaterial {
   return new ShaderMaterial({
     name: 'halos', transparent: true, depthWrite: false, blending: AdditiveBlending,
-    defines: { FOG_EXP2: '' },
+    defines: { EVENING: 'true' },
     uniforms: { screenHeight: screen, largest, viewHeight: view, eveningFacts: { value: facts } },
     vertexShader: /* glsl */ `
       uniform float screenHeight;
