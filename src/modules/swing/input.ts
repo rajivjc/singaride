@@ -91,9 +91,9 @@ export class SwingControls {
     this.press(null);
   }
 
-  /** Has the button say what it does here. */
-  show(mode: Mode, gliding: boolean, riding = false): void {
-    const word = riding ? 'Leap' : gliding ? 'Glide' : WORDS[mode];
+  /** Has the button say what it does here. `near` is what it says close to a marked roof. */
+  show(mode: Mode, gliding: boolean, riding = false, near: string | null = null): void {
+    const word = near ?? (riding ? 'Leap' : gliding ? 'Glide' : WORDS[mode]);
     if (this.button.textContent !== word) this.button.textContent = word;
   }
 

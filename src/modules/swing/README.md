@@ -70,6 +70,7 @@ Whoever only rides the bike pays for a button:
 - A game from another module can be played with the otter through `outing.ts`: it gives a goal, the words on the card, and hears of every frame and landing. The first is `modules/fireworks`.
 - `node tools/swing/film.ts` films the shots in `tools/swing/shots.ts`.
 
+- Near a marked roof there is help (`uplift.ts`, one switch: `UPLIFT`): a column of steam beside the building lifts whoever holds the button in it and sets them down on the roof, and whoever lets go above the roof lands on it instead of flying past. Steering away stops both, and the button says Rise, Let go, Land or Climb. It is only there for roofs and pups that the arrow leads to, never in a mission, in a race with a friend or in the first minute, and then the otter moves exactly as without it. `node tools/swing/uplift.ts` lets twelve simulated players of different skill try every roof without it and with it.
 - Kopi makes the otter faster for a few seconds (`boost` in `physics.ts`, `modules/boost`): the small bags over the streets and the big ones at places. There is none in a mission (except the lizard's), in the first minute or against a friend, so medals and rounds stay comparable. After a change to the physics, `node tools/swing/walls.ts` swings through the city with and without it and counts walls that were passed through. A ledge at Marina Bay Sands shows up now and then, with or without kopi.
 
 Not done: controllers, and speed on a real phone or graphics card. Trees and Supertrees hold the string but aren't solid.

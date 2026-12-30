@@ -4,7 +4,7 @@ import { PLACES } from '../screens/places.ts';
 import { bigKopi } from './otter.ts';
 import { ROOF } from './runs.ts';
 
-export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true; /** Shows itself, and whoever sends one there says when it is found or caught. It may move. */ own?: true; /** The pin stands right on it, not somewhere above. */ exact?: true }
+export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true; /** Shows itself, and whoever sends one there says when it is found or caught. It may move. */ own?: true; /** The pin stands right on it, not somewhere above. */ exact?: true; /** Good places to land on it, as x, y and z. */ spots?: readonly number[] }
 
 /** Kopi that waits all over town, and on one roof. */
 export const GOALS: readonly Goal[] = [

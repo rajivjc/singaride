@@ -29,6 +29,7 @@ import { Pilot } from '../src/modules/swing/pilot.ts';
 import { packTrail, readTrail, Recorder, type Step } from '../src/modules/swing/trail.ts';
 import { CLIP, Playback, Reel } from '../src/modules/swing/reel.ts';
 import { Solid, type Hit } from '../src/modules/swing/solid.ts';
+import { Uplift } from '../src/modules/swing/uplift.ts';
 
 const [tx, ty] = [120, 115];
 const o = tileOrigin(tx, ty);
@@ -983,5 +984,48 @@ describe('the clip of the best swing', () => {
     expect(seconds).toBeGreaterThan(play.long);
     expect(seconds).toBeLessThan(play.long + 2);
     expect(play.now.position.x).toBeCloseTo(cut.takes.at(-1)!.position.x, 1);
+  });
+});
+
+describe('help near a marked roof', () => {
+  const roof = { x: o.x + 128, y: 60, z: o.z + 90 };
+  const south = { x: 0, z: -1 };
+  const play = (goal: typeof roof | null, seconds: number, from: number, up: number, hold: (p: SwingPhysics) => boolean): SwingPhysics => {
+    const solid = city([[110, 146, 70, 110, 60]]);
+    const physics = new SwingPhysics(flat, solid);
+    const uplift = physics.uplift = new Uplift(flat, solid);
+    uplift.goal = goal;
+    physics.drop(roof.x, up, roof.z + from, 0);
+    for (let t = 0; t < seconds && !physics.aloft; t += 1 / 60) physics.update(1 / 60, { ...south, hold: hold(physics) });
+    return physics;
+  };
+
+  it('lifts whoever just holds on in the steam, and sets them down on the roof', () => {
+    const physics = play(roof, 12, 90, 25, () => true);
+    const { column } = physics.uplift!;
+    expect(column!.z).toBeGreaterThan(roof.z + 20);
+    expect(column!.to).toBeGreaterThan(60);
+    expect(physics.aloft).toBe(true);
+    expect(physics.position.y).toBeCloseTo(60.95, 1);
+  });
+
+  it('brings down whoever lets go above the roof, instead of flying past', () => {
+    const lets = (p: SwingPhysics): boolean => p.position.z > roof.z + 30;
+    expect(play(roof, 8, 80, 85, lets).aloft).toBe(true);
+  });
+
+  it('does nothing without a marked roof, and nothing against the stick', () => {
+    const physics = play(null, 3, 90, 25, () => true);
+    expect(physics.uplift!.column).toBe(null);
+    expect(physics.uplift!.word(physics)).toBe(null);
+    const solid = city([[110, 146, 70, 110, 60]]);
+    const away = new SwingPhysics(flat, solid);
+    away.uplift = new Uplift(flat, solid);
+    away.uplift.goal = roof;
+    away.drop(roof.x, 80, roof.z + 10, 0);
+    away.update(1 / 60, { x: 0, z: 1, hold: false });
+    away.position.z = roof.z - 25;
+    away.update(1 / 60, { x: 0, z: -1, hold: false });
+    expect(away.uplift.doing).toBe(null);
   });
 });

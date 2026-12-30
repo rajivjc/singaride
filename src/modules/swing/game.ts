@@ -47,9 +47,11 @@ import { Pin } from './pin.ts';
 import { RopeView } from './rope.ts';
 import { Solid, type Hit } from './solid.ts';
 import { SwingSound } from './sound.ts';
+import { Steam } from './steam.ts';
 import { Otter } from './otter.ts';
 import { outing } from './outing.ts';
 import { Recorder } from './trail.ts';
+import { Uplift } from './uplift.ts';
 import { Wake } from './wake.ts';
 import { Welcome } from './welcome.ts';
 
@@ -156,6 +158,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   const perches = new Perches();
   const city = new City(app.world as TiledWorld, app.events, solid, perches);
   const physics = new SwingPhysics(app.world, solid, perches);
+  const uplift = physics.uplift = new Uplift(app.world, solid);
+  const steam = new Steam();
   const otter = new Otter();
   const rope = new RopeView();
   const view = new SwingCamera(app.camera, solid);
@@ -578,7 +582,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     reel.did(trick);
     otter.whirl(trick, TRICK, () => score.trick(trick));
   };
-  join(goals.group);
+  join(goals.group, steam.mesh);
   const lesson = new Lesson(touch, {
     show: (words, done) => {
       help.replaceChildren(...words);
@@ -675,6 +679,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     reel.clear();
     outing.now?.stop();
     outing.go = null;
+    uplift.goal = null;
     active = false;
     arriving = pending = ended = lost = null;
     pups.look(null);
@@ -938,6 +943,9 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         stroll(dt);
         // Nobody wants to end up on a bus while a lizard walks by.
         physics.moveDecks(missions.beast ? [missions.beast.deck] : physics.rides ? ridesNear(buses.decks, physics.position, dt) : buses.decks);
+        // Medals and friends' ways were won without it.
+        const marked = goals.shown && !hunt.on && missions.run === null && !pending && !ended && !lesson.active && outing.now?.leads !== false ? goals.current : undefined;
+        uplift.goal = marked?.own || marked?.roof ? marked : null;
         if (!missions.waits) physics.update(dt, input);
         if (missions.run && !missions.waits) recorder.update(missions.time, physics);
         // A clip shows the otter again but not what it rode on, so none goes on across a ride.
@@ -949,7 +957,9 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         else if (nearMiss.update(dt, Math.min(besides(), buses.gap(physics.position) - GIRTH), physics.speed, physics.untouched < 0.1)) boost.start('near miss');
       }
       lesson.update(dt, physics, controls);
-      controls.show(physics.mode, physics.gliding, physics.riding);
+      controls.show(physics.mode, physics.gliding, physics.riding, uplift.word(physics));
+      if (uplift.doing === 'rise') once('Warm kopi steam! It lifts you to the roof.');
+      if (uplift.column && uplift.doing === null) once(touch ? 'Hold on in the steam to rise. Let go above the roof to land.' : 'Hold Space in the steam to rise. Let go above the roof to land.');
       wanted -= dt;
       if (wanted > 0) doTrick();
       score.update(dt, physics);
@@ -985,6 +995,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       otter.update(dt, physics);
       otter.group.visible = !view.cramped;
       follow(dt);
+      // After the camera, which it is turned to.
+      steam.update(dt, uplift.column, app.camera);
       if (dt > 0) showAim(dt, input);
       if (ghost?.flies) {
         if (missions.run && !arriving) ghost.update(dt, missions.time, physics.position, app.camera);

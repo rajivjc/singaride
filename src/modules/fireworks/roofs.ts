@@ -83,6 +83,7 @@ export class Way {
     const share = roof === this.roof ? 1 - Math.exp(-FOLLOWS * dt) : 1;
     this.roof = roof;
     goal.name = roof.name;
+    goal.spots = TOPS[roof.id]!.flat;
     for (const axis of ['x', 'y', 'z'] as const) goal[axis] += (this.to[axis] - goal[axis]) * share;
     const up = goal.y - p.y;
     const metres = Math.round(Math.abs(up) / 5) * 5;

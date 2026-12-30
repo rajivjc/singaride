@@ -2,6 +2,7 @@ import { Vector3 } from 'three';
 import type { World } from '../../core/module.ts';
 import type { Perches } from './perches.ts';
 import type { Hit, Solid } from './solid.ts';
+import type { Uplift } from './uplift.ts';
 
 /** What the player wants, already turned to where the camera looks. */
 export interface SwingInput {
@@ -158,6 +159,8 @@ const SWIM = 11;
 const LEAP = 25;
 const LEAP_UP = 16;
 const LEAP_OFF = 20;
+/** On a slope the feet are this far above it, in metres, when the hips touch it. Whoever is helped to land stands then. */
+const SLOPE = 0.7;
 /** Metres from the water up to the middle of a body that lies in it. */
 const AFLOAT = 0.02;
 
@@ -219,6 +222,9 @@ export class SwingPhysics {
   whirling = 0;
   /** From 0 to 1: a burst of speed. */
   boost = 0;
+  /** Help with the way up to a marked roof and on to it, where there is any. */
+  uplift: Uplift | null = null;
+  private helped = false;
   /** The next kopi, wherever it hangs. */
   lure: Readonly<{ x: number; y: number; z: number }> | null = null;
   /** Whether nothing is in between, and seconds since it was looked at. */
@@ -483,6 +489,8 @@ export class SwingPhysics {
     const released = this.held && !input.hold;
     this.held = input.hold;
     if (this.mode !== 'air') this.carried = false;
+    this.helped = this.uplift !== null && this.uplift.look(dt, this, input) !== null;
+    if (this.helped) this.beHelped();
     const { rope } = this;
     if (rope) {
       this.slack = rope.age > THROW + 0.2 && this.speed < 5 ? this.slack + dt : 0;
@@ -492,11 +500,12 @@ export class SwingPhysics {
       if (stuck || chosen || this.over(rope) || (!rope.deck && rope.age > EASY.swings && this.large(steer))) this.letGo(stuck, chosen);
     }
     this.glided = this.mode === 'air' && (input.hold || this.carried) && this.whirling === 0 && this.velocity.y < 1 && this.height > 3 ? this.glided + dt : 0;
+    if (this.helped && this.height > 2) this.glided += dt;
     this.last.wait -= dt;
     this.ridden = this.riding ? this.ridden + dt : 0;
     // A bridge or a station ahead: up and over it, or to the side where a cable car goes into a house.
     if (this.riding && !this.clearAbove(this.carrier!, CLEARANCE.leap, this.alongOn(this.carrier!))) this.leapOff(this.carrier!, steer, this.carrier!.heading + (this.carrier!.ride === 'cabin' ? 1.2 : 0));
-    if ((input.hold || this.eager) && !this.rope && this.wait <= 0 && this.vault === null) this.go(steer);
+    if ((input.hold || this.eager) && !this.rope && this.wait <= 0 && this.vault === null && !this.helped) this.go(steer);
     // As many equal steps as fit this frame. Steps of a fixed length would leave some over, and the picture would tremble.
     const steps = Math.ceil(Math.min(dt, 0.1) / Math.min(STEP, STRIDE / Math.max(1, this.speed)) - 1e-6);
     const before = this.mode;
@@ -512,6 +521,14 @@ export class SwingPhysics {
         this.mode = 'wall';
       } else this.jump(steer);
     }
+  }
+
+  /** Lets go of everything that would pull elsewhere. */
+  private beHelped(): void {
+    this.rope = null;
+    this.rising = this.eager = this.carried = false;
+    this.slack = this.fling.left = 0;
+    this.mode = 'air';
   }
 
   /** What holding on does next, wherever one is. */
@@ -733,6 +750,7 @@ export class SwingPhysics {
     this.quay -= dt;
     if (this.mode === 'ground') this.run(dt, this.onwards(input), RUN + BOOST.run * this.boost);
     else if (this.mode === 'swim') this.run(dt, input, SWIM + BOOST.swim * this.boost);
+    else if (this.helped && this.mode === 'air') this.uplift!.move(dt, this);
     else {
       const flat = Math.hypot(v.x, v.z);
       const { rope, fling } = this;
@@ -1098,7 +1116,7 @@ export class SwingPhysics {
     }
     // What `bump` pushes out of a roof ends up a hair above it.
     if (water) height += AFLOAT - FEET;
-    const reach = this.mode === 'ground' || this.mode === 'swim' ? 0.35 : v.y <= 0.5 ? 0.06 : 0;
+    const reach = this.mode === 'ground' || this.mode === 'swim' ? 0.35 : v.y <= 0.5 ? (this.helped && this.uplift!.doing === 'land' ? SLOPE : 0.06) : 0;
     const deck = this.decks.length && v.y <= 0.5 ? this.deckAt(p.x, feet, p.z, reach) : null;
     if (deck && deck.top > height) {
       height = deck.top;
