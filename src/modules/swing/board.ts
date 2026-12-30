@@ -6,11 +6,13 @@ import { createDialog } from '../screens/dialog.ts';
 import { element, icon } from '../screens/element.ts';
 import { remark } from './boss.ts';
 import type { Missions, Records, Result } from './missions.ts';
+import { outing } from './outing.ts';
 import { PUPS, type Pup, type Pups } from './pups.ts';
 import { starsIn } from './records.ts';
 import { challenge, clock, medalFor, MEDALS, RUNS, task, worded, better, type Dare, type Medal, type Run, type RunKind } from './runs.ts';
 import { COMBOS } from './score.ts';
 import { GRABS } from './thief.ts';
+import { TICKLES } from './beast.ts';
 import { mayWear, STARS, TOWELS, type TowelLook } from './towels.ts';
 import type { Trail } from './trail.ts';
 
@@ -30,6 +32,7 @@ const LINES: Record<RunKind, string> = {
   bus: 'M5 4.5h14a1 1 0 0 1 1 1v12H4v-12a1 1 0 0 1 1-1Zm-1 7h16M12 4.5v7M7 17.5v2.5m10-2.5v2.5M7 14.5h.1m9.8 0h.1',
   spill: 'M6 7.5h12l-1.6 13H7.6L6 7.5Zm.6 5h10.8M13 7.5l2-5h3',
   chase: 'M3.5 13.5c3-1 5-4.5 8.5-4.5 1-2.5 3-4 5-4 1.7 0 3 1 3.3 2.5l1.7 1-2 .8c-.5 4.7-4 8.2-9 8.2-3 0-5.5-1.5-7.5-4Zm6 3.8-1 3.2m4.5-3.2 1 3.2M17.2 7.8h.1',
+  lizard: 'M3 9.5c2-2.500 5-2.500 7-.5 2 2 4.500 2.500 6.500 1.500 1.800-1 4-.5 4.500 1.500-.8 1.800-3 2-4.500 1.300-3 1.700-7 1.200-9.500-1.300C5.500 10.500 4 10 3 9.500Zm6.500 3.500-1.500 4m6.500-3 1.500 3.500M18.700 11.500h.1M7.500 9 9 5.500',
   show: 'm12 3.5 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.9l1.2-6-4.5-4.1 6-.7L12 3.5Z',
 };
 export const kindIcon = (kind: RunKind): SVGSVGElement => drawing('screens-icon', '0 0 24 24', `<path d="${LINES[kind]}"/>`);
@@ -246,7 +249,7 @@ export class Board {
   /** Each frame. `near` goes from 0 at the start to 1 where it ends, and so does `other`, that otter's. */
   update(missions: Readonly<Missions>, near: number, other: number | null = null): void {
     const { run } = missions;
-    this.giveUp.hidden = run === null && this.pups.seek === null;
+    this.giveUp.hidden = run === null && this.pups.seek === null && outing.now === null;
     this.status.hidden = this.track.hidden = run === null;
     this.count.hidden = run === null || missions.time > GO;
     if (!run) return;
@@ -275,7 +278,7 @@ export class Board {
       const left = run.medals[i]! - time;
       set(this.time, clock(left));
       set(this.aim, i < 2 ? `for ${within}` : run.kind === 'bus' ? 'until the bus is there' : 'for bronze');
-      this.filled.style.width = `${missions.thief ? (100 * missions.thief.grabbed) / GRABS : near * 100}%`;
+      this.filled.style.width = `${missions.beast ? (100 * missions.beast.tickled) / TICKLES : missions.thief ? (100 * missions.thief.grabbed) / GRABS : near * 100}%`;
       low = left < 6;
       this.wear(within);
     }
@@ -283,7 +286,7 @@ export class Board {
     const { bus } = missions;
     this.other.hidden = other === null || this.me.hidden;
     if (other !== null) this.other.style.left = `${100 * other}%`;
-    this.me.hidden = run.kind === 'show' || run.kind === 'spill' || run.kind === 'chase';
+    this.me.hidden = run.kind === 'show' || run.kind === 'spill' || run.kind === 'chase' || run.kind === 'lizard';
     this.rival.hidden = !bus;
     this.me.style.left = `${near * 100}%`;
     if (bus) this.rival.style.left = `${(100 * bus.s) / bus.length}%`;
@@ -342,6 +345,7 @@ export class Board {
   private goal(run: Run): string {
     if (run.kind === 'show') return `${run.medals[2].toLocaleString('en')} points in ${clock(run.seconds)}`;
     if (run.kind === 'spill') return `${clock(run.seconds)}, and don’t spill`;
+    if (run.kind === 'lizard') return `Three tickles in ${clock(run.medals[2])}`;
     if (run.kind === 'chase') return `Three grabs in ${clock(run.medals[2])}`;
     return run.kind === 'bus' ? 'Be there first' : `Under ${clock(run.medals[2])}`;
   }

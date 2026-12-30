@@ -12,6 +12,13 @@ export const TUNING = {
   /** Multiplied by the surface's own drag. */
   rollingDrag: 0.12,
   maxSpeed: 16,
+  /**
+   * With kopi, as long as one pedals: this much more push, up to a speed that the bike also reaches downhill.
+   * Over the last `boostEase` metres a second there is less and less of it.
+   */
+  boostAccel: 6,
+  boostSpeed: 16,
+  boostEase: 2.5,
 
   /** About 5 km/h, where cycling isn't allowed. See walking.ts. */
   walkingPace: 1.4,

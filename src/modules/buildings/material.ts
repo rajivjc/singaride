@@ -1,5 +1,6 @@
-import { Color, MeshStandardMaterial, Vector2, type DataArrayTexture } from 'three';
+import { Color, MeshStandardMaterial, Vector2 } from 'three';
 import { ACCENT, ACCENTS, COLOUR_STEP, FACADES, ON_TOP, facadeId, type FacadeName } from './facades.ts';
+import type { Pictures } from './art.ts';
 import { STREET } from './street.ts';
 
 /** How far the glass sits behind the wall, in metres. Patterns that are not listed get DEPTH. */
@@ -60,6 +61,22 @@ const VERTEX = `
 
 const FRAGMENT_DECLARE = `
 uniform highp sampler2DArray facades;
+uniform sampler2D plaster;
+#ifdef PACKED_FACADES
+uniform highp sampler2DArray farFacades;
+// The first picture has only the two largest sizes there. The rest is in the other, from a quarter of the size down.
+vec4 facadeAt(vec2 at, float kind, vec2 alongX, vec2 alongY) {
+  float x = dot(alongX, alongX);
+  float y = dot(alongY, alongY);
+  // The size the graphics card would take.
+  float size = 0.5 * log2(max(min(x, y), max(x, y) / (PACKED_FACADES * PACKED_FACADES)) * 262144.0);
+  float far = clamp(size - 1.0, 0.0, 1.0);
+  vec4 art = far < 1.0 ? textureGrad(facades, vec3(at, kind), alongX, alongY) : vec4(0.0);
+  return far > 0.0 ? mix(art, textureGrad(farFacades, vec3(at, kind), alongX, alongY), far) : art;
+}
+#else
+  #define facadeAt(at, kind, alongX, alongY) textureGrad(facades, vec3(at, kind), alongX, alongY)
+#endif
 uniform vec4 facadeCells[${FACADES.length}];
 uniform vec3 accents[${ACCENTS.length}];
 uniform vec3 trimColour;
@@ -184,7 +201,11 @@ const FRAGMENT = `
   int kind = int(vKind.x + 0.5);
   float seed = floor(vKind.y + 0.5);
   vec4 cellInfo = facadeCells[kind];
+#ifdef PACKED_FACADES
+  vec4 art = facadeAt(vFacadeUv, float(kind), dFdx(vFacadeUv), dFdy(vFacadeUv));
+#else
   vec4 art = texture(facades, vec3(vFacadeUv, float(kind)));
+#endif
 
   // Up close, windows are set back into the wall. Glass seen at an angle shows the
   // side of its opening, and the opening casts a shadow on it.
@@ -208,14 +229,14 @@ const FRAGMENT = `
       vec3 inwards = normalize(vFromEye);
       vec3 slide = inwards * (cellInfo.w * detail / max(0.12, -dot(inwards, face)));
       vec2 behind = vFacadeUv + vec2(dot(slide, across), dot(slide, up));
-      vec4 pane = textureGrad(facades, vec3(behind, float(kind)), ux, uy);
+      vec4 pane = facadeAt(behind, float(kind), ux, uy);
       float opening = art.a * detail;
       reveal = opening * (1.0 - pane.a);
       art.rgb = mix(art.rgb, pane.rgb, opening * pane.a);
 #if NUM_DIR_LIGHTS > 0
       vec3 sun = (vec4(directionalLights[0].direction, 0.0) * viewMatrix).xyz;
       vec3 towards = sun * (cellInfo.w * detail / max(0.12, dot(sun, face)));
-      float open = textureGrad(facades, vec3(behind + vec2(dot(towards, across), dot(towards, up)), float(kind)), ux, uy).a;
+      float open = facadeAt(behind + vec2(dot(towards, across), dot(towards, up)), float(kind), ux, uy).a;
       sunOnGlass = mix(1.0, smoothstep(0.25, 0.75, open), opening);
 #endif
     }
@@ -279,12 +300,11 @@ const FRAGMENT = `
     vec2 spotX = vec2(alongZ ? dFdx(vFromEye.z) : dFdx(vFromEye.x), dFdx(vFromEye.y));
     vec2 spotY = vec2(alongZ ? dFdy(vFromEye.z) : dFdy(vFromEye.x), dFdy(vFromEye.y));
     vec2 spot = vec2(along, vWorld.y) + seed * vec2(1.37, 0.0);
-    const float PLASTER = ${facadeId('plaster').toFixed(1)};
     // The same picture at two sizes: 3.6 m for the plaster itself, 23 m for what the years did to it.
-    vec4 fine = textureGrad(facades, vec3(spot / 3.6, PLASTER), spotX / 3.6, spotY / 3.6);
-    vec4 wide = textureGrad(facades, vec3(spot.yx / 23.0, PLASTER), spotX.yx / 23.0, spotY.yx / 23.0);
+    vec4 fine = textureGrad(plaster, spot / 3.6, spotX / 3.6, spotY / 3.6);
+    vec4 wide = textureGrad(plaster, spot.yx / 23.0, spotX.yx / 23.0, spotY.yx / 23.0);
     vec2 thin = vec2(1.0 / 2.6, 1.0 / 31.0);
-    float run = textureGrad(facades, vec3(spot * thin, PLASTER), spotX * thin, spotY * thin).b;
+    float run = textureGrad(plaster, spot * thin, spotX * thin, spotY * thin).b;
     // Metal, stone and shiny cladding stay cleaner than paint.
     float plastered = upright * (1.0 - tinted) * (kind == ${facadeId('metal')} || kind == ${facadeId('gold')} || kind == ${facadeId('alloy')} ? 0.25 : 1.0);
     float worn = smoothstep(0.42, 0.72, wide.b);
@@ -419,10 +439,10 @@ const LIGHT = `
  *   in red, a random number for the building in green, and the second colour in
  *   blue. See facades.ts.
  */
-export function createFacadeMaterial(facades: DataArrayTexture, haze: Color): MeshStandardMaterial {
+export function createFacadeMaterial(pictures: Pictures, haze: Color): MeshStandardMaterial {
   const material = new MeshStandardMaterial({ name: 'facade' });
   const uniforms = {
-    facades: { value: facades },
+    ...pictures,
     facadeCells: {
       value: FACADES.flatMap((f) => [f.cells[0], f.cells[1], 'tinted' in f && f.tinted ? 1 : 0, DEPTHS[f.name] ?? (SOLID.has(f.name) ? 0 : DEPTH)]),
     },

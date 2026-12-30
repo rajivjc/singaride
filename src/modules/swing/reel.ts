@@ -1,4 +1,5 @@
 import { Vector3 } from 'three';
+import type { BeastLook } from './beast.ts';
 import type { SwingPhysics } from './physics.ts';
 import type { Trick } from './score.ts';
 
@@ -17,6 +18,7 @@ export interface Take {
   /** Begun just then. */
   trick: Trick | null;
   thief: { position: Vector3; velocity: Vector3; tired: boolean; grabbed: number } | null;
+  beast: BeastLook | null;
 }
 export interface Cut {
   takes: readonly Take[];
@@ -72,7 +74,7 @@ export class Reel {
     this.trick = trick;
   }
 
-  update(dt: number, physics: Readonly<SwingPhysics>, thief: Take['thief']): void {
+  update(dt: number, physics: Readonly<SwingPhysics>, thief: Take['thief'], beast: Readonly<BeastLook> | null = null): void {
     if (dt <= 0) return;
     this.clock += dt;
     this.heat *= 0.5 ** (dt / COOLS);
@@ -84,6 +86,7 @@ export class Reel {
       rope: rope && { anchor: rope.anchor.clone(), pivot: rope.pivot.clone(), length: rope.length, age: rope.age },
       trick: this.trick,
       thief: thief && { ...thief, position: thief.position.clone(), velocity: thief.velocity.clone() },
+      beast: beast && { ...beast },
     });
     this.trick = null;
     while (takes[0]!.t < clock - CLIP.before - CLIP.after) takes.shift();
@@ -122,7 +125,7 @@ export class Playback {
     this.cut = cut;
     const [first] = cut.takes;
     this.long = cut.takes.at(-1)!.t - first!.t;
-    this.now = { ...first!, position: first!.position.clone(), velocity: first!.velocity.clone(), rope: null, thief: first!.thief && { ...first!.thief, position: first!.thief.position.clone(), velocity: first!.thief.velocity.clone() } };
+    this.now = { ...first!, position: first!.position.clone(), velocity: first!.velocity.clone(), rope: null, thief: first!.thief && { ...first!.thief, position: first!.thief.position.clone(), velocity: first!.thief.velocity.clone() }, beast: first!.beast && { ...first!.beast } };
   }
 
   get done(): boolean {
@@ -166,6 +169,10 @@ export class Playback {
     now.mode = a.mode;
     now.gliding = a.gliding;
     now.rope = a.rope && { ...a.rope, age: a.rope.age + (t - a.t) };
+    if (now.beast && a.beast) {
+      const to = b.beast ?? a.beast;
+      for (const key of Object.keys(now.beast) as (keyof BeastLook)[]) now.beast[key] = a.beast[key] + (to[key] - a.beast[key]) * share;
+    }
     if (now.thief && a.thief) {
       const to = b.thief ?? a.thief;
       now.thief.position.lerpVectors(a.thief.position, to.position, share);

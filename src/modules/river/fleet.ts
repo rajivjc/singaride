@@ -57,6 +57,8 @@ export interface MovingBoat {
   x: number;
   y: number;
   z: number;
+  /** Which way the bow points, in radians clockwise from north. */
+  heading: number;
   /** Metres per second. */
   readonly speed: number;
   /** Strokes paddled so far. The blades go in at each whole number. Stays 0 with an engine. */
@@ -151,7 +153,7 @@ export class Fleet {
     }
     this.boats = trips.map((trip, i) => {
       trip.route.arcLengthDivisions = 1000;
-      return { trip, stock: this.stock.get(trip.craft)!, length: trip.route.getLength(), start: trip.start, phase: i * 1.7, moving: { kind: trip.craft, x: 0, y: WATER, z: 0, speed: trip.speed, strokes: 0 } };
+      return { trip, stock: this.stock.get(trip.craft)!, length: trip.route.getLength(), start: trip.start, phase: i * 1.7, moving: { kind: trip.craft, x: 0, y: WATER, z: 0, heading: 0, speed: trip.speed, strokes: 0 } };
     });
     this.moving = this.boats.filter((b) => b.trip.speed).map((b) => b.moving);
   }
@@ -180,6 +182,8 @@ export class Fleet {
       here.z += Math.cos(heading) * (trip.aside ?? 0);
       moving.x = here.x;
       moving.z = here.z;
+      moving.y = WATER + this.bob(phase, stock.craft.rock);
+      moving.heading = Math.atan2(ahead.x, -ahead.z);
       if (stock.craft.stroke) moving.strokes = (this.time + phase) * stock.craft.stroke.rate;
       this.draw(camera.position, stock, heading, phase, trip.speed > 0, moving.strokes);
     }
@@ -195,6 +199,11 @@ export class Fleet {
     this.foam.end();
   }
 
+  /** Metres up and down on the water. */
+  private bob(phase: number, rock: number): number {
+    return Math.sin((this.time + phase) * 1.1) * 0.035 * rock;
+  }
+
   /** Draws one boat at `here`, if it is in view. */
   private draw(eye: Vector3, { craft, full, plain, stroke }: Stock, heading: number, phase: number, underWay: boolean, strokes: number): void {
     const away = eye.distanceTo(here);
@@ -203,7 +212,7 @@ export class Fleet {
     const { rock } = craft;
     // Bow up a little when under way.
     facing.setFromEuler(turned.set(Math.sin(t * 0.9) * 0.014 * rock, heading, (Math.sin(t * 0.7 + 1) * 0.006 + (underWay ? 0.008 : 0)) * rock, 'YXZ'));
-    placed.compose(here.setY(WATER + Math.sin(t * 1.1) * 0.035 * rock), facing, ONE);
+    placed.compose(here.setY(WATER + this.bob(phase, rock)), facing, ONE);
     this.hulls.add(away < CLOSE ? full : plain, placed);
     if (stroke && craft.stroke && away < FINE) this.hulls.add(stroke, part.multiplyMatrices(placed, craft.stroke.place(strokes * Math.PI * 2, moved)));
     // Further off, a little higher, or the water shows through.

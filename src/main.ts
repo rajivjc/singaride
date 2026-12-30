@@ -1,6 +1,7 @@
 import { createApp, type App } from './core/app.ts';
 import { downloads } from './core/download.ts';
 import { packs } from './world/files.ts';
+import { littleMemory } from './core/device.ts';
 import { loading, percent } from './core/loading.ts';
 import { workshop } from './workshop/index.ts';
 import { watchKeyFaces } from './core/keys.ts';
@@ -53,6 +54,13 @@ function stop(message: string, again: (() => void) | null): void {
 }
 
 const hasWebGL2 = (): boolean => document.createElement('canvas').getContext('webgl2') !== null;
+/** Whether the graphics card reads the pictures that workshop/astc.ts packs. */
+function canUnpack(): boolean {
+  const gl = document.createElement('canvas').getContext('webgl2');
+  const can = !!gl?.getExtension('WEBGL_compressed_texture_astc');
+  gl?.getExtension('WEBGL_lose_context')?.loseContext();
+  return can;
+}
 
 function fillCredits(app: App, modules: AppModule[]): void {
   const list = byId('credits').querySelector('ul')!;
@@ -77,7 +85,7 @@ const modules = Object.values(
   import.meta.glob<AppModule>('./modules/*/index.ts', { eager: true, import: 'default' }),
 );
 
-workshop.begin();
+workshop.begin(littleMemory() && canUnpack());
 // The start screen, or the cover of a link to a spot.
 if (byId('hud').childElementCount) uncover();
 

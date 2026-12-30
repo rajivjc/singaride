@@ -21,13 +21,17 @@ const GAP = 0.12;
 /** Extra sound at both ends of a loop, for the same reason. */
 const MARGIN = 0.15;
 
-interface List { loops: Record<string, { length: number }>; calls: Record<string, [start: number, length: number]> }
+/** Where a call starts in its file, and how long it is. */
+type Calls = Record<string, [start: number, length: number]>;
+/** `calls` share one file. `birds`, with single cicadas, have one each. */
+interface List { loops: Record<string, { length: number }>; calls: Calls; birds: Calls }
 
 const flag = process.argv.indexOf('--recordings');
 const recordings = flag > 0 ? process.argv[flag + 1]! : null;
 const work = join(tmpdir(), `sound-${process.pid}`);
 await mkdir(work, { recursive: true });
-await mkdir(OUT, { recursive: true });
+await mkdir(join(OUT, 'birds'), { recursive: true });
+await mkdir(join(work, 'birds'));
 
 async function save(name: string, x: Samples, rate: number, bits: string[]): Promise<void> {
   const raw = join(work, `${name}.f32`);
@@ -38,7 +42,7 @@ async function save(name: string, x: Samples, rate: number, bits: string[]): Pro
   console.log(`${name.padEnd(10)} ${(x.length / RATE).toFixed(1).padStart(5)} s ${((await stat(file)).size / 1024).toFixed(0).padStart(4)} KB`);
 }
 
-const list: List = await readFile(LIST, 'utf8').then((t) => JSON.parse(t) as List, () => ({ loops: {}, calls: {} }));
+const list: List = await readFile(LIST, 'utf8').then((t) => JSON.parse(t) as List, () => ({ loops: {}, calls: {}, birds: {} }));
 
 async function loop(name: string, x: Samples, rate: number, kbps: number): Promise<void> {
   const m = Math.round(MARGIN * RATE);
@@ -71,22 +75,31 @@ if (recordings) {
   await loop('fountain', level(filter(loopFrom(read('stream.ogg'), 30, 8, 1), 'high', 180, 0.7, true), 0.1), 32000, 48);
 }
 
-const calls: Record<string, () => Samples> = { ...birds, ...moments, ...animals };
 /** Drops the silence at the end. */
 const trim = (x: Samples): Samples => {
   let end = x.length;
   while (end > 1 && Math.abs(x[end - 1]!) < 0.002) end--;
   return x.slice(0, end);
 };
-const made = Object.entries(calls).map(([name, make]) => [name, trim(make())] as const);
-const sheet = new Float32Array(Math.ceil(made.reduce((s, [, x]) => s + x.length + GAP * 2 * RATE, 0)));
-let at = GAP;
-list.calls = {};
-for (const [name, x] of made) {
-  add(sheet, x, at);
-  list.calls[name] = [Number(at.toFixed(4)), Number((x.length / RATE).toFixed(4))];
-  at += x.length / RATE + GAP * 2;
+/** Lays calls out one after another with silence between them. */
+async function together(name: string, calls: Record<string, () => Samples>): Promise<Calls> {
+  const made = Object.entries(calls).map(([call, make]) => [call, trim(make())] as const);
+  const sheet = new Float32Array(Math.ceil(made.reduce((s, [, x]) => s + x.length + GAP * 2 * RATE, 0)));
+  const list: Calls = {};
+  let at = GAP;
+  for (const [call, x] of made) {
+    add(sheet, x, at);
+    list[call] = [Number(at.toFixed(4)), Number((x.length / RATE).toFixed(4))];
+    at += x.length / RATE + GAP * 2;
+  }
+  await save(name, sheet, 32000, ['-q:a', '6']);
+  return list;
 }
-await save('calls', sheet, 32000, ['-q:a', '6']);
+// What calls from the trees has most of the seconds, and only a few are heard in one place. The rest is short, and must be there at once.
+const isBird = (name: string): boolean => (name in birds || name.startsWith('cicada-')) && !name.startsWith('tame-');
+list.birds = {};
+const all: Record<string, () => Samples> = { ...birds, ...moments, ...animals };
+for (const [name, make] of Object.entries(all)) if (isBird(name)) Object.assign(list.birds, await together(`birds/${name}`, { [name]: make }));
+list.calls = await together('short', Object.fromEntries(Object.entries(all).filter(([name]) => !isBird(name))));
 await writeFile(LIST, `${JSON.stringify(list, null, 1)}\n`);
 await rm(work, { recursive: true });

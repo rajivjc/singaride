@@ -1,17 +1,27 @@
 import {
-  BufferAttribute, Color, ConeGeometry, DoubleSide, Euler, Group, InstancedMesh, Matrix4, MeshStandardMaterial, PlaneGeometry, Quaternion, SphereGeometry, TorusGeometry, Vector3,
+  BufferAttribute, Color, ConeGeometry, DoubleSide, Euler, Group, InstancedMesh, Matrix4, MeshBasicMaterial, MeshStandardMaterial, PlaneGeometry, Quaternion, SphereGeometry, TorusGeometry, Vector3,
   type BufferGeometry, type PerspectiveCamera,
 } from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { MOVING } from '../../look/cast.ts';
 import { FEET, type SwingPhysics } from './physics.ts';
+import { haloPicture } from './halo.ts';
 import { PUPS, type Pups } from './pups.ts';
 
 const FUR = '#7a543b';
 const CREAM = '#ead8b8';
 const DARK = '#17110e';
 /** Metres from the camera from which on one that hides is drawn larger, and how much at most. */
-const LARGER = { from: 13, least: 1.7, most: 5 };
+const LARGER = { from: 10, least: 2.1, most: 7 };
+/** The light around one that hides: how wide it is for a pup of size 1 that is looked for, and for the others, how far it swells and shrinks, and how strong it is. */
+const HALO = { wide: 2.3, others: 1.3, swells: 0.12, strong: 0.9 };
+/** A soft shaft of light over the one that is looked for, for when a roof or a tree is in the way. All for a pup of size 1. */
+const SHAFT = { wide: 0.42, high: 5, up: 2.3 };
+/** Metres from the player within which it waves instead of only hopping. */
+const WAVES = 70;
+/** Where the arm that waves begins, and how far round it goes when it does, in radians. */
+const SHOULDER = new Vector3(0.115, 0.34, -0.05);
+const WAVE = { up: 2.5, by: 0.45, fast: 9 };
 /** Metres within which those that hide are drawn at all. */
 const SEEN = 420;
 /** Metres from the otter's middle to where a pup that swims has its feet. */
@@ -46,11 +56,13 @@ const pupShape = (): BufferGeometry => mergeGeometries([
     ball([s * 0.068, 0.525, -0.122], [0.024, 0.029, 0.018], DARK, 10),
     ball([s * 0.074, 0.536, -0.138], [0.007, 0.008, 0.005], '#ffffff', 6),
     ball([s * 0.128, 0.565, 0.015], [0.032, 0.038, 0.02], FUR, 8),
-    ball([s * 0.13, 0.27, -0.07], [0.035, 0.085, 0.04], FUR, 10),
     ball([s * 0.085, 0.03, -0.08], [0.05, 0.03, 0.08], FUR, 10),
   ]),
+  ball([-0.13, 0.27, -0.07], [0.035, 0.085, 0.04], FUR, 10),
   tinted(new ConeGeometry(0.06, 0.42, 10).rotateX(Math.PI / 2).scale(1, 0.6, 1).translate(0, 0.045, 0.3), FUR),
 ])!;
+/** The other arm, which hangs from 0. */
+const armShape = (): BufferGeometry => ball([0.015, -0.07, -0.02], [0.035, 0.085, 0.04], FUR, 10);
 const scarfShape = (): BufferGeometry => mergeGeometries([
   tinted(new TorusGeometry(0.108, 0.036, 8, 20).rotateX(Math.PI / 2).scale(1, 0.9, 1).translate(0, 0.385, 0), '#ffffff'),
   tinted(new ConeGeometry(0.075, 0.2, 8).rotateX(Math.PI * 0.86).scale(1, 1, 0.4).translate(0.09, 0.3, 0.1), '#ffffff'),
@@ -82,12 +94,14 @@ export function placeOf(k: number, flies: boolean, out: Vector3): Vector3 {
   return out.set(side * (0.62 + row * 0.27), 0, row % 2 ? -0.75 : -0.15);
 }
 
-/** The pups, all in three draws: those that still hide, and those that have come along. */
+/** The pups, all in five draws: those that still hide, and those that have come along. */
 export class Raft {
   readonly group = new Group();
   private readonly pups: InstancedMesh;
   private readonly scarfs: InstancedMesh;
   private readonly capes: InstancedMesh;
+  private readonly arms: InstancedMesh;
+  private readonly halos: InstancedMesh;
   private readonly at = PUPS.map(() => new Vector3());
   /** Where each one that has come along is, seen from the otter as in `placeOf`. */
   private readonly off = PUPS.map(() => new Vector3());
@@ -101,6 +115,8 @@ export class Raft {
   private readonly size = new Vector3();
   private readonly turn = new Quaternion();
   private readonly put = new Matrix4();
+  private readonly arm = new Matrix4();
+  private readonly armTurn = new Matrix4();
   private readonly lean = new Euler(0, 0, 0, 'YXZ');
 
   constructor() {
@@ -113,7 +129,10 @@ export class Raft {
     PUPS.forEach(({ colour }, i) => {
       for (const mesh of [this.scarfs, this.capes]) mesh.setColorAt(i, new Color(colour));
     });
-    for (const mesh of [this.pups, this.scarfs, this.capes]) {
+    this.arms = new InstancedMesh(armShape(), this.pups.material, PUPS.length);
+    this.halos = new InstancedMesh(new PlaneGeometry(1, 1), new MeshBasicMaterial({ map: haloPicture('#ffd25e', '#ffb21c'), transparent: true, depthWrite: false, opacity: HALO.strong, fog: false }), PUPS.length * 2);
+    this.halos.renderOrder = -1;
+    for (const mesh of [this.pups, this.scarfs, this.capes, this.arms, this.halos]) {
       mesh.frustumCulled = false;
       mesh.layers.set(MOVING);
       this.group.add(mesh);
@@ -143,6 +162,7 @@ export class Raft {
       let tilt = 0;
       let roll = 0;
       const found = pups.found.has(id);
+      const sought = pups.seek?.id === id;
       if (found) {
         placeOf(k, flies, to);
         // The later one came, the more easily it sways.
@@ -171,10 +191,20 @@ export class Raft {
       put.compose(spot, turn.setFromEuler(this.lean.set(tilt, round, roll)), size.setScalar(Math.max(1e-4, scale)));
       this.pups.setMatrixAt(i, put);
       this.scarfs.setMatrixAt(i, put);
+      const waves = !found && p.distanceTo(at) < WAVES;
+      this.arm.makeTranslation(SHOULDER).multiply(this.armTurn.makeRotationZ(waves ? WAVE.up + Math.sin(time * WAVE.fast) * WAVE.by : 0));
+      this.arms.setMatrixAt(i, this.arm.premultiply(put));
       // Out of sight on the ground.
       size.setScalar(Math.max(1e-4, found ? scale * this.air : 0));
       this.capes.setMatrixAt(i, put.compose(spot, turn, size));
+      // Right behind it, and turned to the camera.
+      const wide = found ? 0 : scale * (sought ? HALO.wide : HALO.others) * (1 + HALO.swells * Math.sin(time * 2.4 + i));
+      spot.set(at.x, at.y + 0.35 * scale, at.z).addScaledVector(to.subVectors(at, camera.position).normalize(), 0.3 * scale);
+      this.halos.setMatrixAt(i, put.compose(spot, camera.quaternion, size.setScalar(Math.max(1e-4, wide))));
+      spot.y += SHAFT.up * scale;
+      size.set(SHAFT.wide, SHAFT.high, 1).multiplyScalar(sought ? Math.max(1e-4, scale) : 1e-4);
+      this.halos.setMatrixAt(PUPS.length + i, put.compose(spot, turn.setFromEuler(this.lean.set(0, -view, 0)), size));
     });
-    for (const mesh of [this.pups, this.scarfs, this.capes]) mesh.instanceMatrix.needsUpdate = true;
+    for (const mesh of [this.pups, this.scarfs, this.capes, this.arms, this.halos]) mesh.instanceMatrix.needsUpdate = true;
   }
 }

@@ -44,7 +44,7 @@ export class Buses {
     const list = bus ? [...vehicles(), this.guest] : vehicles();
     for (const v of list) {
       if ((v.kind !== 'bus' && v.kind !== 'decker') || Math.abs(v.x - p.x) > NEAR || Math.abs(v.z - p.z) > NEAR) continue;
-      near.push({ of: v, x: v.x, z: v.z, top: v.y + v.height, heading: v.heading, length: v.length, width: v.width, speed: v.speed });
+      near.push({ of: v, ride: 'bus', x: v.x, z: v.z, top: v.y + v.height, heading: v.heading, length: v.length, width: v.width, speed: v.speed });
     }
     this.decks = near;
   }
@@ -62,6 +62,18 @@ export class Buses {
       return true;
     }
     return false;
+  }
+
+  /** Metres to the side of the nearest bus, or 0 inside one. */
+  gap({ x, y, z }: Readonly<Vector3>): number {
+    let least = Infinity;
+    for (const deck of this.decks) {
+      const [dx, dz] = [x - deck.x, z - deck.z];
+      const along = Math.abs(dx * Math.sin(deck.heading) - dz * Math.cos(deck.heading)) - deck.length / 2;
+      const across = Math.abs(dx * Math.cos(deck.heading) + dz * Math.sin(deck.heading)) - deck.width / 2;
+      least = Math.min(least, Math.hypot(Math.max(0, along), Math.max(0, across), Math.max(0, y - deck.top)));
+    }
+    return least;
   }
 
   rest(): void {

@@ -1,6 +1,8 @@
 import { downloads } from '../../core/download.ts';
 import type { AppContext, AppModule } from '../../core/module.ts';
 import { steadyView } from '../../core/steady.ts';
+import { boost } from '../boost/boost.ts';
+import { gapTo, NearMiss } from '../boost/close.ts';
 import { BikeAudio } from './audio.ts';
 import { BikeCamera } from './camera.ts';
 import { Controls } from './controls.ts';
@@ -25,6 +27,9 @@ const OUTSIDE = 0.6;
 /** Metres a second. Slower than this, a thumb that moves sideways looks around instead of steering. */
 const STANDING = 0.35;
 const AHEAD = { yaw: 0, round: 0 };
+/** Past a bus or along a wall, from the ends of the handlebar. Faster than cruising along a footpath. */
+const CLOSE = { near: 0.7, clear: 1.6, fast: 7 };
+const CLOSE_REACH = 3;
 
 async function createBike(app: AppContext) {
   const physics = new BikePhysics(app.world);
@@ -61,6 +66,7 @@ async function createBike(app: AppContext) {
   };
   model.riderView = view.view === 'rider';
 
+  const nearMiss = new NearMiss(CLOSE);
   let placed = false;
   let posing = false;
   /** A camera that has left the rider sees all of them. */
@@ -79,6 +85,7 @@ async function createBike(app: AppContext) {
       return;
     }
     placed = true;
+    nearMiss.forget();
     model.group.visible = true;
     settle();
   });
@@ -92,6 +99,7 @@ async function createBike(app: AppContext) {
     note.update(dt);
     walkingNote.update(noCycling, dt);
     physics.pace = noCycling ? TUNING.walkingPace : Infinity;
+    physics.boost = boost.level;
     physics.update(dt, input);
 
     const pose = physics.renderPose();
@@ -109,12 +117,21 @@ async function createBike(app: AppContext) {
     model.update(dt, pose, effort, braking, physics.surface.name);
     audio.update(dt, pose, effort === 0, physics.surface.drag > 2);
 
+    if (app.controlsHeld || boost.rests) nearMiss.forget();
+    else {
+      const quick = pose.speed >= CLOSE.fast;
+      const mid = TUNING.wheelbase / 2;
+      const [x, z] = [pose.x + Math.sin(pose.heading) * mid, pose.z - Math.cos(pose.heading) * mid];
+      const gap = quick ? gapTo(app.world.blockersNear(x, z, CLOSE_REACH), x, pose.y, z) - TUNING.armRadius : Infinity;
+      if (nearMiss.update(dt, gap, pose.speed, physics.touches)) boost.start('near miss');
+    }
+
     const impact = physics.takeImpact();
     if (impact > 0.5) {
       view.bump(impact);
       audio.knock(impact);
     }
-    view.update(dt, pose, model.eyes, model.steady ? null : model.motion.view);
+    view.update(dt, pose, model.eyes, model.steady ? null : model.motion.view, boost.level);
   };
 }
 

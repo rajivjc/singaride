@@ -26,7 +26,9 @@ The three recordings were taken from the package of [Blanket](https://github.com
 ## Files
 
 - **Loops** hold 0.15 s of extra sound at both ends, because decoders may shift an MP3 slightly. The app repeats only the middle.
-- **Calls** share one file, `calls.mp3`. `src/modules/sound/files.json` says where each one starts.
+- **Birds** and single cicadas in `birds/` have a file for each call, fetched when it is first wanted and unpacked only while it is used, because all of them unpacked would take 15 MB.
+- **Calls**, which are all the other short sounds, share one file, `short.mp3`, so that they are there at once.
+- `src/modules/sound/files.json` says where each call starts in its file.
 - MP3 because every browser reads it.
 
 ## What is judged, not measured

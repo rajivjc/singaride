@@ -14,7 +14,7 @@ import { createPatchMaterial, createVehicleMaterial, createVehicleShadowMaterial
 import { PAINTS, readModels, type ModelName, type Models } from './models.ts';
 import { Network } from './network.ts';
 import { paintPatch, paintVehiclePictures } from './pictures.ts';
-import { Traffic, overlap, randoms } from './sim.ts';
+import { Traffic, overlap, randoms, type Giant } from './sim.ts';
 import { createSurroundings } from './surroundings.ts';
 import type { Vehicle } from './vehicle.ts';
 import { workshop } from '../../workshop/index.ts';
@@ -205,6 +205,13 @@ export function drawGuests(guests: readonly Guest[]): void {
 /** Takes a vehicle off the road, for something that has to get past. */
 export function takeAway(vehicle: Readonly<Vehicle>): void {
   own?.traffic.takeAway(own.traffic.vehicles.indexOf(vehicle as Vehicle));
+}
+
+/** Something huge walks down the road, and everybody makes way for it. Null once it has gone. Gives those already on its way. */
+export function makeWay(giant: Giant | null): Readonly<Vehicle>[] {
+  if (!own) return [];
+  own.traffic.giant = giant;
+  return giant ? own.traffic.vehicles.filter((v) => giant.shut(v.x, v.z)) : [];
 }
 
 const facing = new Vector3();

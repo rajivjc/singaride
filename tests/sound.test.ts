@@ -93,6 +93,7 @@ describe('birds', () => {
 
   it('have a recording for every kind', () => {
     for (const s of SPECIES) expect(CALLS.some((c) => c.startsWith(s.calls)), s.calls).toBe(true);
+    for (const name of Object.keys(files.birds)) expect(statSync(`public/sound/birds/${name}.mp3`).size, name).toBeGreaterThan(1000);
   });
 });
 
@@ -173,7 +174,7 @@ describe('files', () => {
   });
 
   it('are all there, and small', () => {
-    const names = [...Object.keys(files.loops), 'calls'];
+    const names = [...Object.keys(files.loops), 'short'];
     const total = names.reduce((sum, n) => sum + statSync(`public/sound/${n}.mp3`).size, 0);
     expect(total).toBeLessThan(1.2e6);
   });

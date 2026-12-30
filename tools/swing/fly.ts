@@ -27,13 +27,13 @@ export async function* tiles(layer: string, wanted: (x: number, z: number) => bo
 }
 
 /** The city around a mission's way, and an otter in the air where it starts. */
-export async function open(run: Run): Promise<{ physics: SwingPhysics; solid: Solid; floor: (x: number, z: number) => number }> {
+export async function open(run: Run, around = AROUND): Promise<{ physics: SwingPhysics; solid: Solid; floor: (x: number, z: number) => number }> {
   const line = [run.from, ...(run.round ?? run.through)];
   const close = (x: number, z: number): boolean => line.slice(1).some((b, i) => {
     const a = line[i]!;
     const [dx, dz] = [b.x - a.x, b.z - a.z];
     const t = Math.min(1, Math.max(0, ((x - a.x) * dx + (z - a.z) * dz) / (dx * dx + dz * dz)));
-    return Math.hypot(x - a.x - dx * t, z - a.z - dz * t) < AROUND;
+    return Math.hypot(x - a.x - dx * t, z - a.z - dz * t) < around;
   });
   const [ground, solid, perches] = [new GroundIndex(), new Solid(), new Perches()];
   for (const layer of ['buildings', 'ground', 'river', 'trees']) {

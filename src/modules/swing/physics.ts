@@ -30,18 +30,57 @@ export interface Rope {
   /** -1 on the left, 1 on the right. */
   side: number;
   age: number;
+  /** Tied to something that moves: it pulls the otter on to its roof. */
+  deck?: Deck;
 }
 
 /** Share of the way back onto a deck in each frame. */
 const DRAWN_IN = 0.15;
 
 /** Something flat that moves, such as the roof of a bus. */
-export interface Deck { /** The same one is recognised by this. */ of: unknown; x: number; z: number; /** Its height above the sea. */ top: number; heading: number; length: number; width: number; speed: number }
+export interface Deck {
+  /** The same one is recognised by this. */
+  of: unknown;
+  ride?: 'bus' | 'boat' | 'cabin' | 'animal';
+  x: number;
+  z: number;
+  /** Its height above the sea. */
+  top: number;
+  heading: number;
+  length: number;
+  width: number;
+  speed: number;
+  /** So small that there is only one place to stand: metres ahead of its middle. */
+  seat?: number;
+  /** The string can be tied to it. */
+  string?: true;
+  /** So large that whoever aims at it gets there: from above as well, and while the button is held. */
+  easy?: true;
+}
 
-export interface Aim { anchor: Vector3; side: number; /** Too low to swing from, only to be pulled up by. Then `anchor` is its top. */ low: boolean; /** The way along the street. */ fx: number; fz: number }
+/** Whoever comes down close to a ride is helped on to it: metres above it at most, and metres a second that the flight is changed by. Much more for those who let go of the button, as they want to come down. */
+const GUIDE = { above: 16, held: 6, free: 17, quick: 7 };
+/** Seconds until the same ride can be caught again, once one has left it. */
+const LEFT = 5;
+/** The string reaches this far to a ride, in metres, and holds this long at most, in seconds. */
+const HAUL = { reach: 75, longest: 5, below: 2, aside: 2.4 };
+/** The same for something large: how far away and how far below it may be, from how high one is helped on to it, how far to the side of where one steers it may be, in radians, and seconds after which a swing is left for it. */
+const EASY = { reach: 58, below: 48, above: 24, aside: 0.45, swings: 0.5 };
+/** Off a ride: forwards on top of its own speed, and up. */
+const OFF_RIDE = { push: 14, up: 21, left: 0.3 };
+/** Shaken off by an animal that laughs: forwards, up, and seconds until it can be caught again. */
+const SHAKEN = { push: 3, up: 30, left: 0.36, wait: 5 };
+/** Seconds ahead in which there has to be room above a ride, and in which nobody gets on any more. */
+const CLEARANCE = { leap: 0.55, board: 6 };
+/** Metres that the otter is tall. */
+const TALL = 1.9;
+/** Further than this in one frame, in metres, it is somewhere else altogether. */
+const ELSEWHERE = 6;
+
+export interface Aim { /** A ride that it would be tied to. */ deck?: Deck;  anchor: Vector3; side: number; /** Too low to swing from, only to be pulled up by. Then `anchor` is its top. */ low: boolean; /** The way along the street. */ fx: number; fz: number }
 
 export type Mode = 'ground' | 'air' | 'rope' | 'wall' | 'swim';
-export type Happening = 'jump' | 'tie' | 'catch' | 'let-go' | 'land' | 'splash' | 'leap';
+export type Happening = 'jump' | 'tie' | 'catch' | 'let-go' | 'land' | 'splash' | 'leap' | 'off-ride';
 
 const GRAVITY = 24;
 /** Weight at the top of a flight, where one hangs for a moment, and on the way down. */
@@ -49,11 +88,22 @@ const FLOAT = { below: 5, share: 0.72, falling: 1.12 };
 const STEP = 1 / 120;
 /** From the middle of the body. */
 const RADIUS = 0.55;
+export const GIRTH = RADIUS;
 export const FEET = 0.95;
 const RUN = 8.5;
 const JUMP = 16;
 /** Nobody is dragged faster than this, in metres a second. */
 const TOP_SPEED = 38;
+/** What kopi adds to all of these at its strongest, in metres a second, and how quickly it comes, in metres a second each second. */
+const BOOST = { run: 6.5, swim: 6, top: 11, pump: 9, glide: 11, push: 14, until: 40 };
+/**
+ * Kopi close ahead draws the otter a little, so that nearly there is there: from how many metres, how far to the side
+ * of the way ahead, in radians, how quickly it turns, in radians a second, and how much it lifts or lowers it,
+ * in metres a second each second. Whoever steers elsewhere goes there.
+ */
+const DRAWS = { reach: 60, aside: 0.7, turn: 1.1, lift: 14, against: 0.35 };
+/** Metres in one step at most. Well under the radius of the body, so that no wall is ever passed. */
+const STRIDE = 0.35;
 /** Metres kept between the lowest point of a swing and the street: a share of how high one is, between a least and a most. */
 const CLEAR = { share: 0.42, least: 6, most: 30 };
 /** Seconds from the throw until the string is tied and holds. */
@@ -133,6 +183,16 @@ export class SwingPhysics {
   /** The one that the otter stands on. */
   carrier: Deck | null = null;
 
+  /**
+   * Whether things can be ridden: then one stays on until the button is pressed again, is helped on to
+   * them, and leaps off with a flourish. Not during missions, where everybody has the same chances.
+   */
+  rides = false;
+  /** Seconds on this ride. */
+  ridden = 0;
+  /** The one that was left last, and seconds until it can be caught again. */
+  private last = { of: null as unknown, wait: 0 };
+
   private readonly safe = new Vector3();
   /** The steering, without the jerks of keys and thumbs. */
   private readonly wish = { x: 0, z: 0 };
@@ -157,6 +217,15 @@ export class SwingPhysics {
   private fling = { speed: 0, left: 0 };
   /** What is left of a trick, in seconds. */
   whirling = 0;
+  /** From 0 to 1: a burst of speed. */
+  boost = 0;
+  /** The next kopi, wherever it hangs. */
+  lure: Readonly<{ x: number; y: number; z: number }> | null = null;
+  /** Whether nothing is in between, and seconds since it was looked at. */
+  private sees = false;
+  private sinceSeen = 1;
+  /** Seconds since it last touched a wall, a roof or the ground. */
+  untouched = 0;
   /** Seconds of gliding so far. */
   private glided = 0;
   /** On a roof, a deck or something else above the street. */
@@ -186,6 +255,8 @@ export class SwingPhysics {
   place(x: number, y: number, z: number, heading: number): void {
     this.position.set(x, y + FEET, z);
     this.carrier = null;
+    this.ridden = this.last.wait = 0;
+    this.last.of = null;
     this.safe.copy(this.position);
     this.velocity.set(0, 0, 0);
     this.heading = heading;
@@ -203,8 +274,16 @@ export class SwingPhysics {
   moveDecks(decks: readonly Deck[]): void {
     const { carrier: was, position: p } = this;
     this.decks = decks;
+    const { rope } = this;
+    if (rope?.deck) {
+      const deck = decks.find(({ of }) => of === rope.deck!.of);
+      // The ride has gone. The string is let go of.
+      if (deck) this.follow(rope, deck);
+      else rope.age = HAUL.longest;
+    }
     if (!was) return;
-    const now = decks.find(({ of }) => of === was.of) ?? null;
+    let now = decks.find(({ of }) => of === was.of) ?? null;
+    if (now && Math.hypot(now.x - was.x, now.z - was.z) > ELSEWHERE) now = null;
     this.carrier = now;
     if (!now || this.mode !== 'ground') return;
     const turn = now.heading - was.heading;
@@ -212,14 +291,137 @@ export class SwingPhysics {
     const [dx, dz] = [p.x - was.x, p.z - was.z];
     p.set(now.x + dx * c - dz * s, p.y + now.top - was.top, now.z + dx * s + dz * c);
     this.heading += Math.atan2(s, c);
+    if (this.rides && Math.hypot(this.velocity.x, this.velocity.z) < 0.6) {
+      const off = now.heading - this.heading;
+      this.heading += Math.atan2(Math.sin(off), Math.cos(off)) * 0.08;
+    }
     // Who landed at the very edge is drawn in, and nobody slides off in a bend. A jump leads away.
     const [fx, fz] = [Math.sin(now.heading), -Math.cos(now.heading)];
     const [ox, oz] = [p.x - now.x, p.z - now.z];
     const over = (off: number, half: number): number => (off - Math.min(half, Math.max(-half, off))) * DRAWN_IN;
-    const along = over(ox * fx + oz * fz, now.length / 2 - 1.6);
-    const across = over(oz * fx - ox * fz, now.width / 2 - 0.95);
+    const { seat } = now;
+    const along = seat === undefined ? over(ox * fx + oz * fz, now.length / 2 - 1.6) : over(ox * fx + oz * fz - seat, 0);
+    const across = over(oz * fx - ox * fz, seat === undefined ? now.width / 2 - 0.95 : 0);
     p.x -= along * fx - across * fz;
     p.z -= along * fz + across * fx;
+  }
+
+  /** On a ride, until the button is pressed. */
+  get riding(): boolean {
+    return this.rides && this.carrier !== null && this.mode === 'ground';
+  }
+
+  /** Whether the way is free above a ride, for so many seconds to come: no bridge, tunnel or station. */
+  private clearAbove(deck: Deck, seconds: number, from = deck.seat ?? 0): boolean {
+    const [fx, fz] = [Math.sin(deck.heading), -Math.cos(deck.heading)];
+    const to = from + (deck.seat === undefined ? 2.5 : 1.5) + deck.speed * seconds;
+    let free = true;
+    for (let d = from + 1; d <= to + 1 && free; d += 1) {
+      const [x, z] = [deck.x + fx * d, deck.z + fz * d];
+      const over = this.world.groundAt(x, z, deck.top + TALL + 0.4)?.height ?? -Infinity;
+      if (over > deck.top + 0.3) return false;
+      for (const up of [0.9, 1.5]) this.solid.touching(x, deck.top + up, z, 0.75, () => { free = false; });
+    }
+    return free;
+  }
+
+  /** Metres that the otter is ahead of the middle of a ride. */
+  private alongOn(deck: Deck): number {
+    return (this.position.x - deck.x) * Math.sin(deck.heading) - (this.position.z - deck.z) * Math.cos(deck.heading);
+  }
+
+  /** The string to a ride goes along with it. From below it leads round its side, and not through its floor. */
+  private follow(rope: Rope, deck: Deck): void {
+    const { position: p } = this;
+    const [x, z] = spotOn(deck, p);
+    rope.deck = deck;
+    rope.anchor.set(deck.x, deck.top + (deck.seat === undefined ? 0 : 0.5), deck.z);
+    rope.pivot.set(x, deck.top + FEET + 0.5, z);
+    const [dx, dz] = [p.x - x, p.z - z];
+    const far = Math.hypot(dx, dz);
+    if (p.y - FEET > deck.top) return;
+    const [ux, uz] = far > 0.3 ? [dx / far, dz / far] : [Math.cos(deck.heading), Math.sin(deck.heading)];
+    const out = deck.width / 2 + HAUL.aside;
+    rope.pivot.x += ux * out;
+    rope.pivot.z += uz * out;
+    rope.pivot.y += 1.5;
+  }
+
+  /** Whoever falls almost on to a ride lands on it. Whoever steers elsewhere goes there. */
+  private guide(dt: number, input: Readonly<SwingInput>): void {
+    const { position: p, velocity: v } = this;
+    if (v.y > 2) return;
+    let best: [number, number] | null = null;
+    let least = Infinity;
+    for (const deck of this.decks) {
+      const down = p.y - FEET - deck.top;
+      if (down < 0.1 || down > (deck.easy ? EASY.above : GUIDE.above)) continue;
+      const t = this.gliding ? down / GLIDE.sink : (v.y + Math.sqrt(v.y * v.y + 2 * GRAVITY * down)) / GRAVITY;
+      if (t < 0.03) continue;
+      const [vx, vz] = [Math.sin(deck.heading) * deck.speed, -Math.cos(deck.heading) * deck.speed];
+      // Where on its roof one would come down, or as close to that as there is roof.
+      const [x, z] = spotOn(deck, { x: p.x + (v.x - vx) * t, z: p.z + (v.z - vz) * t });
+      const [wx, wz] = [vx + (x - p.x) / t, vz + (z - p.z) / t];
+      const change = Math.hypot(wx - v.x, wz - v.z);
+      if (change > ((this.held || this.carried) && !deck.easy ? GUIDE.held : GUIDE.free) || change >= least) continue;
+      if (Math.hypot(input.x, input.z) > 0.3 && input.x * (x - p.x) + input.z * (z - p.z) < 0) continue;
+      if (!this.catches(deck)) continue;
+      least = change;
+      best = [wx, wz];
+    }
+    if (!best) return;
+    const quick = 1 - Math.exp(-GUIDE.quick * dt);
+    v.x += (best[0] - v.x) * quick;
+    v.z += (best[1] - v.z) * quick;
+  }
+
+  /** Lets go of the string and stands on the ride. */
+  private board(deck: Deck): void {
+    this.impact = 4;
+    this.rope = null;
+    this.mode = 'ground';
+    this.position.y = deck.top + FEET;
+    this.stepOn(deck);
+    this.onHappening('land');
+  }
+
+  /** A press that was meant for the air is no wish to leave again. */
+  private stepOn(deck: Deck): void {
+    this.carrier = deck;
+    this.velocity.multiplyScalar(deck.seat === undefined ? 0.2 : 0);
+    this.eager = false;
+    this.pressed = PATIENT + CLINGS;
+  }
+
+  /** Neither the one that was just left, nor one that is about to go under something. */
+  private catches(deck: Deck): boolean {
+    return this.rides && !(this.last.wait > 0 && this.last.of === deck.of) && this.clearAbove(deck, deck.seat === undefined ? 1.5 : CLEARANCE.board);
+  }
+
+  /** Off a ride: with its speed, a push the way one looks or steers, and high up. */
+  private leapOff(deck: Deck, input: Readonly<SwingInput>, way?: number): void {
+    const steers = Math.hypot(input.x, input.z) > 0.3;
+    this.heading = way ?? (steers ? Math.atan2(input.x, -input.z) : input.look ?? deck.heading);
+    this.velocity.set(Math.sin(deck.heading) * deck.speed, JUMP, -Math.cos(deck.heading) * deck.speed);
+    this.push(OFF_RIDE.push);
+    this.fling = { speed: OFF_RIDE.up, left: OFF_RIDE.left };
+    this.last = { of: deck.of, wait: LEFT };
+    this.carrier = null;
+    this.eager = false;
+    this.position.y += 0.05;
+    this.mode = 'air';
+    this.wait = 0.42;
+    this.onHappening('off-ride');
+  }
+
+  /** Shaken off a ride: high up, right above it, with time to look around. */
+  toss(): void {
+    const { carrier } = this;
+    if (!carrier || this.mode !== 'ground') return;
+    this.leapOff(carrier, { x: 0, z: 0, hold: false }, carrier.heading);
+    this.velocity.set(Math.sin(carrier.heading) * (carrier.speed + SHAKEN.push), JUMP, -Math.cos(carrier.heading) * (carrier.speed + SHAKEN.push));
+    this.fling = { speed: SHAKEN.up, left: SHAKEN.left };
+    this.last.wait = SHAKEN.wait;
   }
 
   /** High above a place, on the spread towel. */
@@ -268,6 +470,7 @@ export class SwingPhysics {
     this.wish.z += (input.z - this.wish.z) * quick;
     const steer: SwingInput = { ...input, ...this.wish };
     this.wait -= dt;
+    this.untouched = this.mode === 'air' || this.mode === 'rope' ? this.untouched + dt : 0;
     this.whirling = this.mode === 'air' ? Math.max(0, this.whirling - dt) : 0;
     this.height = this.position.y - FEET - this.floorBelow(this.position.x, this.position.y, this.position.z);
     this.pressed += dt;
@@ -283,15 +486,19 @@ export class SwingPhysics {
     const { rope } = this;
     if (rope) {
       this.slack = rope.age > THROW + 0.2 && this.speed < 5 ? this.slack + dt : 0;
-      const stuck = this.slack > SLACK;
+      const stuck = this.slack > SLACK && !rope.deck;
       // Whoever holds on chooses when to let go on the way up. A tap, or letting go before that, gives the whole swing.
       const chosen = released && this.pressed > TAP && !rope.up && this.past(rope) > 0 && this.velocity.y > 3;
-      if (stuck || chosen || this.over(rope)) this.letGo(stuck, chosen);
+      if (stuck || chosen || this.over(rope) || (!rope.deck && rope.age > EASY.swings && this.large(steer))) this.letGo(stuck, chosen);
     }
     this.glided = this.mode === 'air' && (input.hold || this.carried) && this.whirling === 0 && this.velocity.y < 1 && this.height > 3 ? this.glided + dt : 0;
+    this.last.wait -= dt;
+    this.ridden = this.riding ? this.ridden + dt : 0;
+    // A bridge or a station ahead: up and over it, or to the side where a cable car goes into a house.
+    if (this.riding && !this.clearAbove(this.carrier!, CLEARANCE.leap, this.alongOn(this.carrier!))) this.leapOff(this.carrier!, steer, this.carrier!.heading + (this.carrier!.ride === 'cabin' ? 1.2 : 0));
     if ((input.hold || this.eager) && !this.rope && this.wait <= 0 && this.vault === null) this.go(steer);
     // As many equal steps as fit this frame. Steps of a fixed length would leave some over, and the picture would tremble.
-    const steps = Math.ceil(Math.min(dt, 0.1) / STEP - 1e-6);
+    const steps = Math.ceil(Math.min(dt, 0.1) / Math.min(STEP, STRIDE / Math.max(1, this.speed)) - 1e-6);
     const before = this.mode;
     for (let i = 0; i < steps; i++) this.step(Math.min(dt, 0.1) / steps, steer);
     this.since = this.mode === before ? this.since + dt : 0;
@@ -310,10 +517,14 @@ export class SwingPhysics {
   /** What holding on does next, wherever one is. */
   private go(input: Readonly<SwingInput>): void {
     const { mode, eager, since } = this;
+    if (this.riding) {
+      if (eager) this.leapOff(this.carrier!, input);
+      return;
+    }
     // Who lands and still holds on runs, and only takes off again where there is something to swing from.
     if (mode === 'ground' && (eager || (since > 0.45 && (this.roof || this.aim(input) !== null)))) this.jump(input);
     else if (mode === 'swim' && (eager || since > 0.3)) this.leap();
-    else if (mode === 'air' && (eager || this.glided > VIEW || (this.velocity.y < 4 && this.height < 14))) this.tie(input);
+    else if (mode === 'air' && (eager || this.glided > VIEW || (this.velocity.y < 4 && this.height < 14) || this.large(input))) this.tie(input);
     else return;
     if (this.mode !== mode) this.eager = false;
   }
@@ -321,6 +532,7 @@ export class SwingPhysics {
   /** Whether a swing has given all it has, so that whoever just holds on goes from one to the next. */
   private over(rope: Rope): boolean {
     const { position: p, velocity: v } = this;
+    if (rope.deck) return rope.age > HAUL.longest;
     if (rope.up) return rope.age > PULL.longest || p.distanceTo(rope.pivot) < 4 || (rope.pivot.x - p.x) * v.x + (rope.pivot.z - p.z) * v.z < 0;
     const past = this.past(rope);
     this.rising ||= past > 0 && v.y > 2;
@@ -396,6 +608,20 @@ export class SwingPhysics {
     this.push(1.5);
   }
 
+  /** Something large to ride that one steers at, or flies at without steering. It comes before any wall. */
+  private large(input: Readonly<Pick<SwingInput, 'x' | 'z'>>): Deck | null {
+    if (!this.rides) return null;
+    const { position: p, velocity: v } = this;
+    const [x, z] = Math.hypot(input.x, input.z) > 0.3 ? [input.x, input.z] : [v.x, v.z];
+    return this.decks.find((one) => {
+      if (!one.easy) return false;
+      const [dx, dz] = [one.x - p.x, one.z - p.z];
+      const rise = one.top - p.y;
+      if (rise < -EASY.below || Math.hypot(dx, rise, dz) > EASY.reach) return false;
+      return Math.abs(Math.atan2(dz * x - dx * z, dx * x + dz * z)) < EASY.aside && this.catches(one);
+    }) ?? null;
+  }
+
   /** Where the string would go now: a wall ahead that is high enough, or else the top of a tree or a low house, on the side one steers to, or else not the side of last time. */
   aim(input: Readonly<Pick<SwingInput, 'x' | 'z'>>): Aim | null {
     const { position: p, velocity: v } = this;
@@ -406,6 +632,8 @@ export class SwingPhysics {
     const long = Math.hypot(fx, fz) || 1;
     [fx, fz] = [fx / long, fz / long];
     const aside = input.z * fx - input.x * fz;
+    const large = this.large(input);
+    if (large) return { deck: large, anchor: new Vector3(large.x, large.top + 0.5, large.z), side: Math.sign((large.z - p.z) * fx - (large.x - p.x) * fz) || 1, low: true, fx, fz };
     let best = -Infinity;
     const anchor = new Vector3();
     let side = 1;
@@ -458,7 +686,22 @@ export class SwingPhysics {
       low = rise < RISE;
       anchor.set(tree.x, tree.y, tree.z);
     });
-    return best === -Infinity ? null : { anchor, side, low, fx, fz };
+    let deck: Deck | undefined;
+    if (this.rides) for (const one of this.decks) {
+      if (!one.string || one.easy) continue;
+      const [dx, dz] = [one.x - p.x, one.z - p.z];
+      const [ahead, rise] = [dx * fx + dz * fz, one.top - p.y];
+      const far = Math.hypot(dx, rise, dz);
+      if (rise < -HAUL.below || far > HAUL.reach || ahead < 4) continue;
+      const score = -10 - Math.abs(far - 20) * 0.6 - Math.abs(dz * fx - dx * fz) * 0.4;
+      if (score <= best || !this.catches(one)) continue;
+      best = score;
+      side = Math.sign(dz * fx - dx * fz) || 1;
+      low = true;
+      deck = one;
+      anchor.set(one.x, one.top + 0.5, one.z);
+    }
+    return best === -Infinity ? null : { anchor, side, low, fx, fz, ...(deck && { deck }) };
   }
 
   private tie(input: Readonly<SwingInput>): void {
@@ -470,6 +713,7 @@ export class SwingPhysics {
     const across = clamp(((anchor.x - p.x) * -fz + (anchor.z - p.z) * fx) * (low ? 0 : ASIDE), -6, 6);
     const pivot = new Vector3(p.x + fx * ahead - fz * across, low ? anchor.y + PULL.above : Math.min(anchor.y, p.y + 46), p.z + fz * ahead + fx * across);
     this.rope = { anchor, pivot, length: pivot.distanceTo(p), up: low, clear: clamp(this.height * CLEAR.share, CLEAR.least, CLEAR.most), side, age: 0 };
+    if (aim.deck) this.follow(this.rope, aim.deck);
     this.lastSide = side;
     this.rising = false;
     this.fling.left = this.glided = 0;
@@ -487,8 +731,8 @@ export class SwingPhysics {
     const { position: p, velocity: v } = this;
     if (this.vault !== null) return this.clamber(dt, this.vault);
     this.quay -= dt;
-    if (this.mode === 'ground') this.run(dt, this.onwards(input), RUN);
-    else if (this.mode === 'swim') this.run(dt, input, SWIM);
+    if (this.mode === 'ground') this.run(dt, this.onwards(input), RUN + BOOST.run * this.boost);
+    else if (this.mode === 'swim') this.run(dt, input, SWIM + BOOST.swim * this.boost);
     else {
       const flat = Math.hypot(v.x, v.z);
       const { rope, fling } = this;
@@ -508,10 +752,20 @@ export class SwingPhysics {
         if (v.y < fling.speed) v.y = Math.min(fling.speed, v.y + 95 * dt);
       }
       if (this.gliding) this.glide(dt, flat);
-      const aside = flat > 5 ? this.steer(dt, input, flat) : this.drift(dt, input);
-      if (flat > 6) this.keepOffWalls(dt, aside);
+      if (this.boost > 0 && this.mode !== 'wall' && !rope?.deck && flat > 5 && flat < BOOST.until) {
+        const more = (BOOST.push * this.boost * dt) / flat;
+        v.x += v.x * more;
+        v.z += v.z * more;
+      }
+      if (this.rides && !rope && this.whirling === 0 && this.decks.length) this.guide(dt, input);
+      // The string to a ride knows the way.
+      if (!rope?.deck) {
+        const aside = flat > 5 ? this.steer(dt, input, flat) : this.drift(dt, input);
+        if (this.lure && flat > 8) this.draw(dt, this.lure, aside);
+        if (flat > 6) this.keepOffWalls(dt, aside);
+      }
       const speed = v.length();
-      v.multiplyScalar(1 - Math.min(0.5, (0.02 + Math.max(0, speed - TOP_SPEED) * 0.2) * dt));
+      v.multiplyScalar(1 - Math.min(0.5, (0.02 + Math.max(0, speed - TOP_SPEED - BOOST.top * this.boost) * 0.2) * dt));
     }
     p.addScaledVector(v, dt);
     if (this.rope && !this.rope.up && this.rope.age >= THROW) this.tighten(dt, this.rope);
@@ -526,8 +780,9 @@ export class SwingPhysics {
     }
   }
 
-  /** On the ground, who only holds on runs straight ahead. */
+  /** On the ground, who only holds on runs straight ahead. On a ride one stands, and on a small one there is no room to walk. */
   private onwards(input: Readonly<SwingInput>): Readonly<SwingInput> {
+    if (this.riding && (this.carrier!.seat !== undefined || Math.hypot(input.x, input.z) < 0.1)) return { ...input, x: 0, z: 0 };
     if (!input.hold || Math.hypot(input.x, input.z) > 0.1) return input;
     const to = Math.hypot(this.velocity.x, this.velocity.z) < 2 ? input.look ?? this.heading : this.heading;
     return { x: Math.sin(to), z: -Math.cos(to), hold: true };
@@ -546,6 +801,17 @@ export class SwingPhysics {
     const { velocity: v, position: p } = this;
     const [dx, dy, dz] = [rope.pivot.x - p.x, rope.pivot.y - p.y, rope.pivot.z - p.z];
     const d = Math.hypot(dx, dy, dz) || 1;
+    const { deck } = rope;
+    if (deck) {
+      // Slower on the last few metres, and with the ride's own speed, so that it can be stepped on to.
+      const [k, fast] = [1 - Math.exp(-9 * dt), Math.min(PULL.speed, 3 + d * 3)];
+      const above = p.y - FEET > deck.top;
+      v.x += (Math.sin(deck.heading) * deck.speed + (dx / d) * fast - v.x) * k;
+      v.y += ((dy / d) * fast - v.y) * k;
+      v.z += (-Math.cos(deck.heading) * deck.speed + (dz / d) * fast - v.z) * k;
+      if (above && Math.hypot(dx, dz) < 0.9) this.board(deck);
+      return;
+    }
     const quick = 1 - Math.exp(-6 * dt);
     v.x += ((dx / d) * PULL.speed - v.x) * quick;
     v.y += ((dy / d) * PULL.speed - v.y) * quick;
@@ -557,7 +823,7 @@ export class SwingPhysics {
     const { velocity: v } = this;
     if (v.y < -GLIDE.sink) v.y += (-GLIDE.sink - v.y) * (1 - Math.exp(-7 * dt)) + GRAVITY * dt * 0.6;
     if (flat < 3) return;
-    const change = (GLIDE.speed - flat) * (1 - Math.exp(-0.9 * dt));
+    const change = (GLIDE.speed + BOOST.glide * this.boost - flat) * (1 - Math.exp(-0.9 * dt));
     v.x += (v.x / flat) * change;
     v.z += (v.z / flat) * change;
   }
@@ -567,7 +833,7 @@ export class SwingPhysics {
     const { velocity: v, position: p } = this;
     const speed = v.length();
     const falling = p.x * v.x + p.z * v.z < rope.pivot.x * v.x + rope.pivot.z * v.z;
-    if (speed > 1 && speed < PUMP.until) {
+    if (speed > 1 && speed < PUMP.until + BOOST.pump * this.boost) {
       const [fx, fz] = [Math.sin(this.heading), -Math.cos(this.heading)];
       const push = falling ? PUMP.down : PUMP.up;
       v.x += fx * push * dt;
@@ -600,6 +866,33 @@ export class SwingPhysics {
     v.x += fx * ahead * push * dt;
     v.z += fz * ahead * push * dt;
     return aside;
+  }
+
+  /** A little towards kopi that is close ahead and in plain sight. Walls are kept off and felt all the same. */
+  private draw(dt: number, to: Readonly<{ x: number; y: number; z: number }>, aside: number): void {
+    const { position: p, velocity: v, rope } = this;
+    const [dx, dy, dz] = [to.x - p.x, to.y - p.y, to.z - p.z];
+    const far = Math.hypot(dx, dy, dz);
+    if (far > DRAWS.reach || far < 1) return;
+    const off = Math.atan2(dz * v.x - dx * v.z, dx * v.x + dz * v.z);
+    if (Math.abs(off) > DRAWS.aside || (Math.abs(aside) > DRAWS.against && off * aside < 0)) return;
+    this.sinceSeen += dt;
+    if (this.sinceSeen > 0.1) {
+      this.sinceSeen = 0;
+      this.sees = !this.solid.ray(p.x, p.y, p.z, dx / far, dy / far, dz / far, far, hit);
+    }
+    if (!this.sees) return;
+    const a = clamp(off * 3, -DRAWS.turn, DRAWS.turn) * dt;
+    const [c, s] = [Math.cos(a), Math.sin(a)];
+    [v.x, v.z] = [v.x * c - v.z * s, v.x * s + v.z * c];
+    if (rope) {
+      const [rx, rz] = [rope.pivot.x - p.x, rope.pivot.z - p.z];
+      rope.pivot.x = p.x + rx * c - rz * s;
+      rope.pivot.z = p.z + rx * s + rz * c;
+    }
+    // As much up or down as gets it there in time.
+    const time = Math.max(0.3, Math.hypot(dx, dz) / Math.max(8, Math.hypot(v.x, v.z)));
+    v.y += clamp((dy / time - v.y) * 1.5, -DRAWS.lift, DRAWS.lift) * dt;
   }
 
   /** In the air with hardly any speed: straight to where the stick points. Who only holds on goes ahead. */
@@ -653,7 +946,7 @@ export class SwingPhysics {
     const [fx, fz] = [v.x / flat, v.z / flat];
     if (this.sinceFelt > 1 / 30) {
       this.sinceFelt = 0;
-      const reach = clamp(flat * 1.1, 10, 38);
+      const reach = clamp(flat * 1.1, 10, 38 + 14 * this.boost);
       const free = (turn: number): number => {
         const [c, s] = [Math.cos(turn), Math.sin(turn)];
         return this.solid.ray(p.x, p.y, p.z, fx * c - fz * s, 0, fz * c + fx * s, reach, hit) ? hit.distance / reach : 1;
@@ -688,6 +981,7 @@ export class SwingPhysics {
           if (depth > deep) [deep, x, y, z] = [depth, nx, ny, nz];
         });
         if (deep === 0) break;
+        this.untouched = 0;
         p.x += x * deep;
         p.y += y * deep;
         p.z += z * deep;
@@ -828,7 +1122,9 @@ export class SwingPhysics {
       if (this.quay <= 0) p.y = Math.max(p.y, height + FEET);
       return;
     }
+    const caught = deck !== null && height === deck.top && this.carrier === null;
     this.carrier = deck && height === deck.top ? deck : null;
+    if (caught && this.rides) this.stepOn(deck);
     if (water) {
       this.impact = -v.y;
       this.rope = null;
@@ -844,4 +1140,14 @@ export class SwingPhysics {
     v.y = 0;
     this.safe.copy(p);
   }
+}
+
+/** The place on a ride's roof that is closest to a spot on the map, with room at its edges. */
+function spotOn(deck: Deck, at: Readonly<{ x: number; z: number }>): [x: number, z: number] {
+  const [fx, fz] = [Math.sin(deck.heading), -Math.cos(deck.heading)];
+  const [dx, dz] = [at.x - deck.x, at.z - deck.z];
+  const [long, wide] = deck.seat === undefined ? [Math.max(0, deck.length / 2 - 1.6), Math.max(0, deck.width / 2 - 0.95)] : [0, 0];
+  const along = deck.seat ?? clamp(dx * fx + dz * fz, -long, long);
+  const across = clamp(dz * fx - dx * fz, -wide, wide);
+  return [deck.x + fx * along - fz * across, deck.z + fz * along + fx * across];
 }

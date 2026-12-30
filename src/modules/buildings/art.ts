@@ -1,5 +1,6 @@
 import { freePicture } from '../../look/free.ts';
-import { DataArrayTexture, LinearFilter, LinearMipmapLinearFilter, RGBAFormat, RepeatWrapping, UnsignedByteType } from 'three';
+import { CompressedArrayTexture, DataArrayTexture, DataTexture, LinearFilter, LinearMipmapLinearFilter, RGBAFormat, RGBA_ASTC_4x4_Format, RepeatWrapping, UnsignedByteType, type Texture } from 'three';
+import { Packer, type Packed } from '../../workshop/astc.ts';
 import { canvasFor } from '../../look/canvas.ts';
 import { DISHES, FACADES, GLYPHS, POSTERS, SIGNS, facade, type Dish, type FacadeName } from './facades.ts';
 
@@ -1459,43 +1460,75 @@ function drawPlaster(pixels: Uint8Array): void {
   }
 }
 
-/** The pictures, one after another. Runs in a worker, see src/workshop/. */
-export function paintFacades(): Uint8Array<ArrayBuffer> {
+/** All but the plaster, which comes last. It is no pattern, but what any painted wall looks like close by. */
+const PATTERNS = FACADES.length - 1;
+/** How many sizes of them are packed for phones: enough to stand right in front of. */
+const PACKED = 2;
+export interface Paintings {
+  /** One after another, or for phones the larger sizes packed and the rest as it is: see workshop/astc.ts. */
+  patterns: Uint8Array<ArrayBuffer> | Packed;
+  plaster: Uint8Array<ArrayBuffer>;
+}
+
+/** Runs in a worker, see src/workshop/. `small` packs the patterns. */
+export function paintFacades(small = false): Paintings {
+  const plaster = new Uint8Array(SIZE * SIZE * 4);
+  drawPlaster(plaster);
+  if (small) {
+    const packer = new Packer(SIZE, PATTERNS, PACKED);
+    paintPatterns((pixels) => packer.add(pixels));
+    return { plaster, patterns: packer.done() };
+  }
+  const patterns = new Uint8Array(SIZE * SIZE * 4 * PATTERNS);
+  paintPatterns((pixels, layer) => patterns.set(pixels, layer * pixels.length));
+  return { plaster, patterns };
+}
+
+/** Hands over each pattern in the same piece of memory. */
+function paintPatterns(take: (pixels: Uint8Array<ArrayBuffer>, layer: number) => void): void {
   const context = canvasFor(SIZE, SIZE);
-  const data = new Uint8Array(SIZE * SIZE * 4 * FACADES.length);
-  FACADES.forEach((f, layer) => {
+  const data = new Uint8Array(SIZE * SIZE * 4);
+  FACADES.slice(0, PATTERNS).forEach((f, layer) => {
     const { name } = f;
-    if (name === 'plaster') return drawPlaster(data.subarray(layer * SIZE * SIZE * 4, (layer + 1) * SIZE * SIZE * 4));
+    if (name === 'plaster') throw new Error('The plaster has to be the last of the facades');
     DRAW[name](new Sheet(context, name, layer));
     const pixels = context.getImageData(0, 0, SIZE, SIZE).data;
     // Canvas rows run down and texture rows run up.
     for (let row = 0; row < SIZE; row++) {
       const from = (SIZE - 1 - row) * SIZE * 4;
-      data.set(pixels.subarray(from, from + SIZE * 4), (layer * SIZE + row) * SIZE * 4);
+      data.set(pixels.subarray(from, from + SIZE * 4), row * SIZE * 4);
     }
     // The bars of a glass wall stand in front of it, so there every bar counts as wall.
-    markOpenings(data.subarray(layer * SIZE * SIZE * 4, (layer + 1) * SIZE * SIZE * 4), 'tinted' in f ? 0 : BAR / f.width, 'tinted' in f ? 0 : BAR / f.height);
+    markOpenings(data, 'tinted' in f ? 0 : BAR / f.width, 'tinted' in f ? 0 : BAR / f.height);
+    take(data, layer);
   });
-  return data;
 }
 
-/** `fill` gives it its pictures. Until then it has none and must not be drawn. */
-export function createFacadeTexture(anisotropy: number): { texture: DataArrayTexture; fill(data: Uint8Array<ArrayBuffer>): void } {
-  const texture = new DataArrayTexture(null, SIZE, SIZE, FACADES.length);
-  texture.format = RGBAFormat;
-  texture.type = UnsignedByteType;
-  texture.wrapS = RepeatWrapping;
-  texture.wrapT = RepeatWrapping;
-  texture.magFilter = LinearFilter;
-  texture.minFilter = LinearMipmapLinearFilter;
-  texture.generateMipmaps = true;
-  texture.anisotropy = anisotropy;
-  return {
-    texture,
-    fill(data) {
-      texture.image.data = data;
-      texture.needsUpdate = true;
-      freePicture(texture);
-    },
+/** What the material reads. Until `fillPictures` they have nothing in them and must not be drawn. */
+export interface Pictures {
+  facades: { value: Texture };
+  /** Only where `facades` is packed: the smaller sizes. */
+  farFacades: { value: Texture };
+  plaster: { value: Texture };
+}
+export const emptyPictures = (): Pictures => ({ facades: { value: new DataArrayTexture() }, farFacades: { value: new DataArrayTexture() }, plaster: { value: new DataTexture() } });
+
+/** True if they are packed. */
+export function fillPictures(pictures: Pictures, { patterns, plaster }: Paintings, anisotropy: number): boolean {
+  const finish = (texture: Texture): Texture => {
+    Object.assign(texture, { wrapS: RepeatWrapping, wrapT: RepeatWrapping, magFilter: LinearFilter, minFilter: LinearMipmapLinearFilter, anisotropy, needsUpdate: true });
+    freePicture(texture);
+    return texture;
   };
+  const whole = <T extends Texture>(texture: T): T => Object.assign(texture, { generateMipmaps: true });
+  pictures.plaster.value = finish(whole(new DataTexture(plaster, SIZE, SIZE, RGBAFormat, UnsignedByteType)));
+  const layered = (pixels: Uint8Array<ArrayBuffer>, size: number): Texture => finish(whole(new DataArrayTexture(pixels, size, size, PATTERNS)));
+  if (patterns instanceof Uint8Array) {
+    pictures.facades.value = layered(patterns, SIZE);
+    return false;
+  }
+  const { levels, rest } = patterns;
+  pictures.facades.value = finish(new CompressedArrayTexture(levels as unknown as CompressedArrayTexture['mipmaps'] & object, SIZE, SIZE, PATTERNS, RGBA_ASTC_4x4_Format));
+  pictures.farFacades.value = layered(rest, SIZE >> PACKED);
+  return true;
 }

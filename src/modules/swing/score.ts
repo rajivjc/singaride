@@ -1,3 +1,4 @@
+import { RIDES } from './rides.ts';
 import type { Happening, SwingPhysics } from './physics.ts';
 
 export type Trick = 'somersault' | 'backflip' | 'twist' | 'roll';
@@ -21,7 +22,9 @@ const SKIM = { name: 'Street skim', worth: 60, below: 4.5, speed: 26 };
 const SKIP = { name: 'Skipping stone', worth: 60, leaps: 3 };
 const BUZZ = { name: 'Bus buzz', worth: 150 };
 const FEATHERS = { name: 'Got feathers', worth: 300 };
-const SURF = { name: 'Bus surfing', worth: 250, after: 0.8, again: 2.5 };
+/** On its back, where it takes a good landing, and from the street. */
+const TICKLE = { name: 'Tickle', back: 300, street: 100 };
+const SURF = { worth: 250, after: 0.8, again: 2.5 };
 /** What a soft landing adds to a run of so many tricks, as a share of it. */
 const LANDING = { name: 'Soft landing', share: 0.25, below: 14, streak: 3 };
 /** Most that a streak multiplies by, and seconds for which it lasts without anything new. */
@@ -80,6 +83,11 @@ export class Score {
     this.add(FEATHERS.name, FEATHERS.worth);
   }
 
+  /** The lizard laughs. */
+  tickle(fromStreet = false): void {
+    this.add(TICKLE.name, fromStreet ? TICKLE.street : TICKLE.back);
+  }
+
   happening(what: Happening, physics: Readonly<SwingPhysics>): void {
     if (what === 'let-go' && physics.timing >= TIMING.from) this.add(TIMING.name, TIMING.worth);
     if (what === 'tie') this.skimmed = false;
@@ -101,7 +109,7 @@ export class Score {
     const before = this.surfed;
     this.surfed = carrier ? this.surfed + dt : 0;
     const times = (t: number): number => Math.floor((t - SURF.after) / SURF.again);
-    if (this.surfed >= SURF.after && times(this.surfed) > times(before)) this.add(SURF.name, SURF.worth);
+    if (this.surfed >= SURF.after && times(this.surfed) > times(before)) this.add(RIDES[carrier?.ride ?? 'bus'].surf, SURF.worth);
     this.wall = mode === 'wall' ? this.wall + dt : 0;
     if (this.streak === 0) return;
     this.left -= dt;

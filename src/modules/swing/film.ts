@@ -27,6 +27,12 @@ const CHASES: readonly Shot[] = [
   { round: 1.05, drift: -0.3, pitch: 0.2, away: 9 },
   { round: 0.35, drift: -0.3, pitch: 0.34, away: 7.4 },
 ];
+/** The lizard needs room, and is best seen from ahead. */
+const GIANTS: readonly Shot[] = [
+  { round: 0.6, drift: 0.2, pitch: 0.24, away: 15 },
+  { round: 2.5, drift: -0.3, pitch: 0.1, away: 15 },
+  { round: 1.4, drift: 0.4, pitch: 0.18, away: 17 },
+];
 /** If a wall is in the way of all others. */
 const BEHIND: Shot = { round: 0, drift: 0, pitch: 0.3, away: 5.5 };
 /** Metres that have to be free for a shot. */
@@ -46,7 +52,7 @@ export class FilmCamera {
   constructor(solid: Solid, play: Playback) {
     this.solid = solid;
     const [a, b, p] = [new Vector3(), new Vector3(), new Vector3()];
-    const plan = play.now.thief ? CHASES : SHOTS;
+    const plan = play.now.beast ? GIANTS : play.now.thief ? CHASES : SHOTS;
     const part = play.long / plan.length;
     this.shots = plan.map((shot, i) => {
       play.spot(i * part, a);

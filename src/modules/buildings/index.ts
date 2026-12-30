@@ -1,6 +1,6 @@
 import { Color, Fog } from 'three';
 import type { AppModule } from '../../core/module.ts';
-import { createFacadeTexture } from './art.ts';
+import { emptyPictures, fillPictures } from './art.ts';
 import { createFacadeMaterial } from './material.ts';
 import { workshop } from '../../workshop/index.ts';
 
@@ -15,8 +15,10 @@ export default {
   async init(app) {
     const anisotropy = Math.min(8, app.renderer.capabilities.getMaxAnisotropy());
     const haze = app.scene.fog instanceof Fog ? app.scene.fog.color : new Color('#cfdfe3');
-    const pictures = createFacadeTexture(anisotropy);
-    app.materials.register('facade', createFacadeMaterial(pictures.texture, haze));
-    pictures.fill(await workshop.get('facades'));
+    const pictures = emptyPictures();
+    const material = createFacadeMaterial(pictures, haze);
+    app.materials.register('facade', material);
+    const packed = fillPictures(pictures, await workshop.get('facades'), anisotropy);
+    if (packed) material.defines = { ...material.defines, PACKED_FACADES: anisotropy.toFixed(1) };
   },
 } satisfies AppModule;

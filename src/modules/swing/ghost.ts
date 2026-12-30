@@ -62,7 +62,7 @@ export class Ghost {
   private readonly before = new Vector3();
   private readonly on = new Vector3();
   private readonly now = {
-    position: this.position, velocity: new Vector3(), wall: new Vector3(0, 0, 1), heading: 0, mode: 'air' as SwingPhysics['mode'], gliding: false,
+    position: this.position, velocity: new Vector3(), wall: new Vector3(0, 0, 1), heading: 0, mode: 'air' as SwingPhysics['mode'], gliding: false, boost: 0,
     rope: null as { anchor: Vector3; pivot: Vector3; length: number; age: number } | null,
   };
 

@@ -1,11 +1,12 @@
 import { svy21ToWorld, wgs84ToSvy21 } from '../../world/grid.ts';
 import { PLACES } from '../screens/places.ts';
+import { street, TICKLES } from './beast.ts';
 import type { Goal } from './goals.ts';
 import { GRABS } from './thief.ts';
 import { packTrail, readTrail, type Trail } from './trail.ts';
 
-/** `clock` is there in time, `bus` is there before the bus, `spill` brings a drink, `show` is points for tricks, `chase` is after the mynah. */
-export type RunKind = 'clock' | 'bus' | 'spill' | 'show' | 'chase';
+/** `clock` is there in time, `bus` is there before the bus, `spill` brings a drink, `show` is points for tricks, `chase` is after the mynah, `lizard` is on to the back of a giant one. */
+export type RunKind = 'clock' | 'bus' | 'spill' | 'show' | 'chase' | 'lizard';
 
 export interface Run {
   /** In links, so it never changes. */
@@ -14,7 +15,7 @@ export interface Run {
   title: string;
   about: string;
   from: { x: number; z: number; y?: number };
-  /** Places to pass, in this order. The last one is the end. None for a show or a chase. */
+  /** Places to pass, in this order. The last one is the end. None for a show, a chase or the lizard. */
   through: readonly Goal[];
   /** Places that the mynah comes by, round and round. The start is the last one. */
   round?: readonly Goal[];
@@ -39,11 +40,17 @@ const SANDS: Goal = { name: 'Marina Bay Sands', ...at(1.28335, 103.86050), y: 3 
 /** On Shenton Way, with towers on both sides. */
 export const SHENTON = { name: 'Shenton Way', about: '', ...at(1.27850, 103.84966), heading: Math.PI / 6 };
 
+const behind = { x: 0, y: 0, z: 0 };
+street(5, 0, behind);
+/** Over the middle of Orchard Road, with the lizard some way ahead. */
+const BEHIND_IT: Run['from'] = { x: behind.x, z: behind.z };
+
 /** The times come from tools/swing/runs.ts, which swings each one the simplest way there is. */
 export const RUNS: readonly Run[] = [
   { id: 'merlion', kind: 'clock', title: 'Kopi for the Merlion', about: 'From Shenton Way to the bay, before it falls asleep', from: SHENTON, through: [goal('Merlion Park')], medals: [46, 58, 85], seconds: 85 },
   { id: 'thief', kind: 'chase', title: 'Stop that bird!', about: 'A mynah took your kopi. Grab it three times', from: from('Boat Quay'), through: [], round: [goal('Merlion Park'), goal('Lau Pa Sat'), goal('Boat Quay')], medals: [45, 75, 150], seconds: 150 },
   { id: 'orchard', kind: 'bus', title: 'Beat the bus down Orchard Road', about: 'It has a head start, and stops for everyone', from: from('Orchard Road'), through: [goal('National Museum')], medals: [92, 115, 150], seconds: 150 },
+  { id: 'lizard', kind: 'lizard', title: 'The giant kopi thief', about: 'A lizard as long as three buses has the kopi cart. It is ticklish', from: BEHIND_IT, through: [], medals: [26, 45, 120], seconds: 120 },
   { id: 'show', kind: 'show', title: 'Show off at Boat Quay', about: 'Tricks and combos for the lunch crowd', from: from('Boat Quay'), through: [], medals: [20_000, 8000, 2500], seconds: 75 },
   { id: 'bay', kind: 'bus', title: 'Beat the bus round the bay', about: 'It takes the bridge. You have a shortcut', from: from('Esplanade'), through: [SANDS], medals: [40, 52, 75], seconds: 75 },
   { id: 'spill', kind: 'spill', title: 'Don’t spill the kopi peng', about: 'Tiong Bahru to Chinatown, with a full cup', from: from('Tiong Bahru Market'), through: [goal('Pagoda Street')], medals: [0.95, 0.75, 0.01], seconds: 150 },
@@ -69,8 +76,9 @@ export const clock = (seconds: number): string => {
   const whole = Math.max(0, Math.ceil(seconds - 1e-6));
   return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
 };
-/** What there is to do now, in a few words. `next` is the place it goes to, `left` how often the mynah still has to be grabbed. */
-export function task({ kind, through }: Run, next: Goal | null, left = GRABS): string {
+/** What there is to do now, in a few words. `next` is the place it goes to, `left` how often the mynah still has to be grabbed or the lizard tickled. */
+export function task({ kind, through }: Run, next: Goal | null, left = kind === 'lizard' ? TICKLES : GRABS): string {
+  if (kind === 'lizard') return left === TICKLES ? 'Land on the lizard’s back' : left > 1 ? `Tickle it ${left} more times` : 'One more tickle!';
   if (kind === 'chase') return left === GRABS ? 'Catch the mynah' : left > 1 ? `Grab it ${left} more times` : 'One more grab!';
   if (!next) return 'Show off with tricks';
   const place = next.name.replace(/^the (?!roof)/, '');

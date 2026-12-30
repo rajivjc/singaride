@@ -50,7 +50,7 @@ export function createHelp(app: AppContext, touch: boolean, full: boolean, softe
   const comfort = element(
     'section', 'screens-comfort', { id: 'comfort' },
     element('h3', '', { textContent: 'Comfort' }),
-    element('label', '', {}, steady, element('span', '', {}, element('strong', '', { textContent: 'Steady view.' }), ' Stops the view from swaying as you pedal, and the flight over the bay at the start. Turn it on if riding makes you feel sick.')),
+    element('label', '', {}, steady, element('span', '', {}, element('strong', '', { textContent: 'Steady view.' }), ' Stops the view from swaying as you pedal, leaning into turns and widening with a boost, and the flight over the bay at the start. Turn it on if riding makes you feel sick.')),
     softer,
   );
   // The list of sources is made by the app, in its own window.

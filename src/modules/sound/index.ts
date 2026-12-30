@@ -30,6 +30,8 @@ const crossings = new Crossings();
 const drums = new Drums();
 let player: Player | null = null;
 let wind: Wind | null = null;
+/** Metres a second, a sprint. Kopi makes the bike faster than that, and the wind should stay behind the music. */
+const WINDIEST = 12.5;
 /** The sounds that are always there, turned up and down. */
 let beds: Partial<Record<LoopName, Loop>> | null = null;
 let around: Around | null = null;
@@ -99,7 +101,7 @@ export default {
     player.output.gain.value = LEVEL * (1 - (1 - BEHIND) * behind);
     player.gentle = sound.gentle;
     // Made for the speed of a bike, so it would roar at three times that.
-    wind?.update(dt, elsewhere ? 0 : rider.speed * (sound.gentle ? 0.6 : 1), elsewhere ? 0 : smooth(15, 120, height));
+    wind?.update(dt, elsewhere ? 0 : Math.min(WINDIEST, rider.speed) * (sound.gentle ? 0.6 : 1), elsewhere ? 0 : smooth(15, 120, height));
     if (!beds || sound.muted || !sound.parts.world) return;
     engines.update(dt, ear, () => [...vehicles(), ...boats().filter(hasEngine)], player);
     drums.update(ear, boats(), player);
@@ -110,6 +112,8 @@ export default {
       look = LOOK;
       around = places.around(x, y, z, world);
       mynas = animals().filter((a) => a.kind === 'mynah');
+      // They open their beaks, so they can't be late.
+      if (mynas.length) player.expect('myna-');
       const { green, road, water, fountain, eateries } = around;
       beds.city?.set((0.12 + 0.34 * road) * street, 1.5);
       // Cicadas prefer a thick canopy, and traffic drowns them out.

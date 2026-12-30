@@ -70,15 +70,15 @@ export class SwingSound {
     }, 'music');
   }
 
-  /** `flying` is whether there is something going on that the music should open up for. */
-  update(speed: number, dt: number, flying: boolean): void {
+  /** `flying` is whether there is something going on that the music should open up for. With kopi the wind sounds higher, but no louder. */
+  update(speed: number, dt: number, flying: boolean, boost = 0): void {
     this.active = true;
     this.playMusic(flying);
     if (!this.wind || !this.context) return;
     const { currentTime } = this.context;
-    const much = Math.min(1, speed / 40);
+    const much = Math.min(1, speed / (1 + 0.3 * boost) / 40);
     this.wind.gain.gain.setTargetAtTime(dt > 0 ? much * much * WIND : 0, currentTime, 0.12);
-    this.wind.filter.frequency.setTargetAtTime(260 + much * 900, currentTime, 0.12);
+    this.wind.filter.frequency.setTargetAtTime(260 + much * 900 * (1 + 0.45 * boost), currentTime, 0.12);
   }
 
   /** Silent, and without the tune, which takes 12 MB while it is ready to play. */
@@ -105,6 +105,7 @@ export class SwingSound {
       this.ring(NOTES[this.note++ % NOTES.length]!, THROW, 0.13, side);
     } else if (what === 'let-go') this.swish(2600, 500, 0.24, 0.12, 0);
     else if (what === 'jump') this.swish(300, 900, 0.16, 0.12, 0);
+    else if (what === 'off-ride') this.swish(400, 2100, 0.3, 0.15, 0);
     else if (what === 'land') this.burst(170, 0.16, Math.min(0.7, 0.12 + impact * 0.02));
     else if (what === 'splash') {
       this.burst(700, 0.45, Math.min(0.5, 0.18 + impact * 0.02));
@@ -172,6 +173,27 @@ export class SwingSound {
       tone.start(t);
       tone.stop(t + 0.15);
     });
+  }
+
+  /** A very large animal that laughs in its throat: soft, low, and a little lower each time. */
+  chuckle(): void {
+    const at = this.ready;
+    if (!at) return;
+    const { context, output, soft } = at;
+    const throat = new BiquadFilterNode(context, { type: 'lowpass', frequency: 620, Q: 2 });
+    throat.connect(output);
+    for (let i = 0; i < 6; i++) {
+      const t = context.currentTime + i * 0.155;
+      const tone = new OscillatorNode(context, { type: 'sawtooth', frequency: 150 - i * 6 });
+      tone.frequency.exponentialRampToValueAtTime(96 - i * 4, t + 0.12);
+      const gain = new GainNode(context, { gain: 0 });
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime((0.13 - i * 0.012) * soft, t + 0.025);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.135);
+      tone.connect(gain).connect(throat);
+      tone.start(t);
+      tone.stop(t + 0.15);
+    }
   }
 
   /** Three, two, one, go. */

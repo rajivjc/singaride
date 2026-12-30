@@ -7,11 +7,18 @@ import { readTrail, type Trail } from './trail.ts';
 export const GRABS = 3;
 /** Metres from the player's middle within which it is grabbed, sideways and in height. */
 const REACH = { aside: 7, high: 8 };
-/** Metres a second. It waits for whoever is far behind, and mocks them. */
-const SPEEDS = { waits: 4, flies: 17, flees: 25, tired: 10, darts: 40 };
+/**
+ * Metres a second. It waits for whoever is far behind, and mocks them. Since there is kopi along its way it flies
+ * 15% faster than before: that makes up for the boosts, so the medals and what friends did before still count.
+ */
+const SPEEDS = { waits: 4, flies: 19.5, flees: 28.7, tired: 10, darts: 46 };
+/** Metres to it from which on no kopi draws the otter aside. */
+export const CLOSE_BY = 45;
 /** Metres to the player: from the first on it waits, within the second it flees. */
 const FAR = 110;
 const NEAR = 32;
+/** Metres above the player from which on it doesn't wait: nobody gets up to it there, over the roof of a tower. */
+const PERCH = 50;
 /** Seconds that it can flee, that it then needs to catch its breath, and that it darts away after a grab. */
 const BREATH = 3.2;
 const REST = 4;
@@ -39,6 +46,8 @@ export class Thief {
   grabbed = 0;
   /** Metres to the player. */
   gap = Infinity;
+  /** Metres that it is above the player. */
+  private over = 0;
   private at = AHEAD;
   private breath = BREATH;
   private rests = 0;
@@ -48,7 +57,7 @@ export class Thief {
   /** How far it has come to the player's height, from 0 to 1. */
   private level = 0;
   private readonly was = new Vector3();
-  private readonly round: Trail;
+  readonly round: Trail;
 
   constructor(round: Trail) {
     this.round = round;
@@ -64,7 +73,7 @@ export class Thief {
     if ((this.darts -= dt) > 0) return SPEEDS.darts;
     const slower = Math.max(SLOWER.least, 1 - SLOWER.each * (this.since += dt));
     if ((this.rests -= dt) > 0) return SPEEDS.tired * slower;
-    if (this.gap > FAR) return SPEEDS.waits;
+    if (this.gap > FAR) return this.over > PERCH ? SPEEDS.flies : SPEEDS.waits;
     if (this.gap > NEAR) {
       this.breath = Math.min(BREATH, this.breath + dt * 0.4);
       return SPEEDS.flies * slower;
@@ -114,7 +123,8 @@ export class Thief {
     this.put(player);
     this.velocity.subVectors(p, was).divideScalar(dt);
     const aside = Math.hypot(p.x - player.x, p.z - player.z);
-    this.gap = Math.hypot(aside, p.y - player.y);
+    this.over = p.y - player.y;
+    this.gap = Math.hypot(aside, this.over);
     if (this.darts > 0 || aside > REACH.aside || Math.abs(p.y - player.y) > REACH.high) return false;
     this.grabbed++;
     this.darts = DART;

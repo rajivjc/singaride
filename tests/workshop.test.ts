@@ -15,7 +15,7 @@ function stub(work: (name: Name, helper: Helper) => void): { create: () => Helpe
     made,
     terminated: () => ended,
     create: () => {
-      const helper: Helper = { onmessage: null, onerror: null, terminate: () => void ended++, postMessage: (name) => queueMicrotask(() => work(name, helper)) };
+      const helper: Helper = { onmessage: null, onerror: null, terminate: () => void ended++, postMessage: ({ name }) => queueMicrotask(() => work(name, helper)) };
       made.push(helper);
       return helper;
     },

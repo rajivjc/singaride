@@ -6,6 +6,7 @@ import { SURFACES } from '../src/world/surfaces.ts';
 import { readFileSync } from 'node:fs';
 import { NoToneMapping } from 'three';
 import { createEmitter } from '../src/core/events.ts';
+import { Beast } from '../src/modules/swing/beast.ts';
 import { arrivalHeight, findArrival } from '../src/modules/swing/arrival.ts';
 import { City } from '../src/modules/swing/city.ts';
 import { clearLeaves, createPlantMaterial } from '../src/modules/trees/material.ts';
@@ -475,7 +476,7 @@ describe('swinging', () => {
       const [gold, silver, bronze] = run.medals;
       expect([medalFor(run, gold), medalFor(run, silver), medalFor(run, bronze)]).toEqual(['gold', 'silver', 'bronze']);
       expect(sendOff(run.id)).not.toBe('');
-      expect(run.kind === 'show' || run.kind === 'chase').toBe(run.through.length === 0);
+      expect(['show', 'chase', 'lizard'].includes(run.kind)).toBe(run.through.length === 0);
     }
     // Every cape can be earned.
     expect(TOWELS.at(-1)!.stars).toBeLessThanOrEqual(RUNS.length * 3);
@@ -612,6 +613,7 @@ describe('knowing where to go', () => {
     for (const run of RUNS) {
       if (run.kind === 'show') expect(task(run, null)).toBe('Show off with tricks');
       if (run.kind === 'chase') expect([3, 2, 1].map((left) => task(run, null, left))).toEqual(['Catch the mynah', 'Grab it 2 more times', 'One more grab!']);
+      if (run.kind === 'lizard') expect([3, 2, 1].map((left) => task(run, null, left))).toEqual(['Land on the lizard’s back', 'Tickle it 2 more times', 'One more tickle!']);
       for (const next of run.through) {
         const words = task(run, next);
         expect(words).toContain(next.name.replace(/^the /, ''));
@@ -687,6 +689,130 @@ describe('the mynah', () => {
   });
 });
 
+describe('the giant lizard', () => {
+  const up = (beast: Beast): Vector3 => new Vector3(beast.deck.x, beast.deck.top + 1, beast.deck.z);
+  const step = 1 / 60;
+
+  it('strolls down the street with its back in one piece', () => {
+    const beast = new Beast();
+    let was = { ...beast.deck };
+    for (let t = 0; t < 60; t += step) {
+      expect(beast.update(step, up(beast), false)).toBe(null);
+      const { deck } = beast;
+      expect(Math.hypot(deck.x - was.x, deck.z - was.z)).toBeLessThan(0.15);
+      expect(Math.abs(deck.top - was.top)).toBeLessThan(0.05);
+      // About as high as a double-decker.
+      expect(deck.top - 3).toBeGreaterThan(4);
+      expect(deck.top - 3).toBeLessThan(5.5);
+      was = { ...deck };
+    }
+    expect(Math.hypot(was.x - new Beast().deck.x, was.z - new Beast().deck.z)).toBeGreaterThan(150);
+  });
+
+  it('is tickled three times, shakes off its rider twice, and then lies down and gives the cart back', () => {
+    const beast = new Beast();
+    const felt: string[] = [];
+    for (let t = 0; t < 40; t += step) {
+      // Up there again two seconds after each time it shook.
+      const riding = !felt.length || felt.at(-1) !== 'shakes' || t % 4 > 3;
+      const now = beast.update(step, up(beast), riding);
+      if (now) felt.push(now);
+      if (beast.won) break;
+    }
+    expect(felt).toEqual(['tickled', 'shakes', 'tickled', 'shakes', 'won']);
+    for (let t = 0; t < 4; t += step) beast.update(step, up(beast), true);
+    expect(beast.look.lie).toBeGreaterThan(0.95);
+    expect(beast.look.cart).toBe(1);
+    const { s } = beast.look;
+    // Then it gets up and strolls on, with whoever is on its back, and the cart stays.
+    for (let t = 0; t < 10; t += step) expect(beast.update(step, up(beast), true)).toBe(null);
+    expect(beast.look.s).toBeGreaterThan(s + 5);
+    expect(beast.look.down).toBeLessThan(s + 1);
+  });
+
+  it('is tickled by whoever walks beside it or underneath it, but only once for each time they catch it', () => {
+    const f = (beast: Beast): [number, number] => [Math.sin(beast.deck.heading), -Math.cos(beast.deck.heading)];
+    // Metres ahead of the place on its back, and to the right, always as far away.
+    const by = (beast: Beast, ahead: number, aside: number, high = 4): Vector3 => {
+      const [x, z] = f(beast);
+      return new Vector3(beast.deck.x + x * ahead - z * aside, high, beast.deck.z + z * ahead + x * aside);
+    };
+    for (const [ahead, aside] of [[0, 0], [2, 4], [-3, -4], [9, 1.5], [-12, 1]] as const) {
+      const beast = new Beast();
+      const felt: string[] = [];
+      for (let t = 0; t < 20; t += step) {
+        const now = beast.update(step, by(beast, ahead, aside), false, true);
+        if (now) felt.push(now);
+      }
+      expect(felt).toEqual(['tickled']);
+      expect(beast.fromStreet).toBe(true);
+      // A step aside, and back again.
+      for (let t = 0; t < 1; t += step) beast.update(step, by(beast, 0, 12), false, true);
+      expect(beast.update(0.2, by(beast, ahead, aside), false, true)).toBe('tickled');
+    }
+    const beast = new Beast();
+    // Too far away, on a roof beside it, or flying past.
+    for (let t = 0; t < 2; t += step) {
+      expect(beast.update(step, by(beast, 0, 8), false, true)).toBe(null);
+      expect(beast.update(step, by(beast, 0, 3, 12), false, true)).toBe(null);
+      expect(beast.update(step, by(beast, 0, 3), false, false)).toBe(null);
+    }
+  });
+
+  it('makes room for whoever is underneath as it lies down', () => {
+    const beast = new Beast();
+    for (let i = 0; i < 3; i++) {
+      for (let t = 0; t < 3; t += step) beast.update(step, up(beast), false);
+      beast.update(0.2, up(beast), true);
+    }
+    expect(beast.won).toBe(true);
+    const under = new Vector3(beast.deck.x, 4, beast.deck.z);
+    for (let t = 0; t < 1.5; t += step) {
+      const was = under.clone();
+      beast.update(step, under, false, true);
+      beast.makeRoom(step, under);
+      expect(under.distanceTo(was)).toBeLessThan(0.2);
+    }
+    expect(Math.hypot(under.x - beast.deck.x, under.z - beast.deck.z)).toBeGreaterThan(2);
+  });
+
+  it('never leaves its street, however long nobody comes', () => {
+    const beast = new Beast();
+    for (let t = 0; t < 700; t += 0.1) beast.update(0.1, up(beast), false);
+    expect(beast.speed).toBeLessThan(0.1);
+    expect(beast.look.lie).toBeGreaterThan(0.95);
+  });
+
+  it('lets an otter land on its back, throws it high into the air, and can be reached again', () => {
+    const beast = new Beast();
+    const physics = new SwingPhysics(flat, street());
+    physics.rides = true;
+    const { missions, over } = mission();
+    missions.begin(RUNS.find(({ kind }) => kind === 'lizard')!);
+    missions.beast = beast;
+    const seen: string[] = [];
+    let most = 0;
+    physics.onHappening = (what) => seen.push(what);
+    physics.drop(beast.deck.x, beast.deck.top + 9, beast.deck.z, beast.deck.heading);
+    for (let t = 0; t < 60 && !beast.won; t += step) {
+      const felt = beast.update(step, physics.position, physics.riding);
+      if (felt === 'shakes') physics.toss();
+      else if (felt) missions.tickled();
+      missions.update(step, physics);
+      physics.moveDecks([beast.deck]);
+      const [dx, dz] = [beast.deck.x - physics.position.x, beast.deck.z - physics.position.z];
+      const far = Math.max(1, Math.hypot(dx, dz));
+      physics.update(step, { x: dx / far, z: dz / far, hold: far > 12 || (physics.position.y < beast.deck.top && t % 1 > 0.2) });
+      most = Math.max(most, physics.position.y - beast.deck.top);
+    }
+    expect(beast.tickled).toBe(3);
+    expect(most).toBeGreaterThan(12);
+    expect(seen.filter((what) => what === 'land').length).toBeGreaterThanOrEqual(3);
+    expect(over[0]).toMatchObject({ run: { id: 'lizard' } });
+    expect(over[0]!.medal).not.toBe(null);
+  });
+});
+
 describe('the pups', () => {
   const near = (pup: Pup, up = 0, aside = 0): Vector3 => new Vector3(pup.goal.x + aside, pup.goal.y + up, pup.goal.z);
 
@@ -706,7 +832,7 @@ describe('the pups', () => {
     pups.look(pup!);
     const count = (aside: number): number => {
       let n = 0;
-      for (let t = 0; t < 10; t += 1 / 30) pups.update(1 / 30, near(pup!, 0, aside), () => n++);
+      for (let t = 0; t < 6; t += 1 / 30) pups.update(1 / 30, near(pup!, 0, aside), () => n++);
       return n;
     };
     expect(count(200)).toBe(0);

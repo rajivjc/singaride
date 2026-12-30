@@ -1,0 +1,74 @@
+/* A warm edge round the picture for as long as the kopi lasts. It leaves the middle free and takes no taps. */
+.boost-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, #ffb34700 62%, #ffb3478c 118%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.boost-glow[hidden] {
+  display: none;
+}
+
+/* How fast, and how much of the boost is left. */
+.boost-gauge {
+  display: grid;
+  /* On the far side of the small map, so that the map stays where it is when this comes and goes. */
+  order: 9;
+  grid-template-columns: auto auto;
+  gap: 0.15rem 0.25rem;
+  align-items: baseline;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 5.6rem;
+  padding: 0.3rem 0.5rem 0.4rem;
+  border-radius: 0.8rem;
+  background: #10262bc4;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  pointer-events: none;
+  transition: background 0.25s;
+}
+
+.boost-gauge[hidden] {
+  display: none;
+}
+
+.boost-gauge b {
+  font-size: 1.35rem;
+}
+
+.boost-gauge small {
+  font-size: 0.7rem;
+}
+
+.boost-gauge span {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  height: 0.4rem;
+  border-radius: 1rem;
+  background: #ffffff38;
+}
+
+.boost-gauge i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #ffc42e;
+  transform-origin: 0 50%;
+}
+
+.boost-gauge.boost-on {
+  background: #7a3d1ce6;
+}
+
+.boost-gauge.boost-on b {
+  color: #ffd668;
+}
+
+/* On a computer the map stands at the bottom, with this on top of it. */
+body:not(.screens-touch) .boost-gauge {
+  order: -1;
+}

@@ -1,6 +1,9 @@
 import type { Sound } from '../../core/module.ts';
 import type { BikePose } from './physics.ts';
 
+/** Metres a second. With kopi the bike is faster than this, and the wind only sounds higher, not louder. */
+const LOUDEST = 12.5;
+
 /** Tyres, wind, freewheel clicks and a bell, all synthesised: no files to load. */
 export class BikeAudio {
   private context: AudioContext | null = null;
@@ -22,15 +25,16 @@ export class BikeAudio {
   update(dt: number, pose: Readonly<BikePose>, coasting: boolean, rough: boolean): void {
     const ctx = this.running;
     if (!ctx) return;
-    const speed = Math.abs(pose.speed);
+    const fast = Math.abs(pose.speed);
+    const speed = Math.min(LOUDEST, fast);
     const now = ctx.currentTime;
     this.rolling.gain.gain.setTargetAtTime(Math.min(speed / 12, 1) * (rough ? 0.3 : 0.12), now, 0.08);
     this.rolling.filter.frequency.setTargetAtTime((rough ? 240 : 420) + speed * 45, now, 0.08);
     this.wind.gain.gain.setTargetAtTime(Math.min((speed / 14) ** 2, 1) * 0.1, now, 0.2);
-    this.wind.filter.frequency.setTargetAtTime(500 + speed * 60, now, 0.2);
+    this.wind.filter.frequency.setTargetAtTime(500 + fast * 60 + Math.max(0, fast - LOUDEST) * 140, now, 0.2);
 
     if (!coasting || speed < 0.6) return;
-    this.clickDistance += speed * dt;
+    this.clickDistance += fast * dt;
     // About 24 clicks for every turn of the wheel.
     if (this.clickDistance > 0.09) {
       this.clickDistance %= 0.09;

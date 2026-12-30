@@ -92,8 +92,8 @@ export class SwingControls {
   }
 
   /** Has the button say what it does here. */
-  show(mode: Mode, gliding: boolean): void {
-    const word = gliding ? 'Glide' : WORDS[mode];
+  show(mode: Mode, gliding: boolean, riding = false): void {
+    const word = riding ? 'Leap' : gliding ? 'Glide' : WORDS[mode];
     if (this.button.textContent !== word) this.button.textContent = word;
   }
 

@@ -1,0 +1,9 @@
+.fireworks-over {
+  gap: 0.8rem;
+  text-align: center;
+}
+
+.fireworks-over .fireworks-big {
+  font: 800 1.45rem/1.25 var(--screens-font);
+  text-wrap: balance;
+}

@@ -10,6 +10,9 @@ const DECLARE = `
 varying vec2 vMade;
 varying vec3 vPlace;
 varying vec3 vFacing;
+// The same two before a boat is moved and turned, so that its patterns stay on it.
+varying vec3 vSpot;
+varying vec3 vSlope;
 varying vec3 vTint;
 `;
 
@@ -40,13 +43,14 @@ const PAINT = `
   int kind = int(vMade.x + 0.5);
   float size = max(vMade.y, 0.05);
   vec3 facing = normalize(vFacing);
+  vec3 slope = normalize(vSlope);
   vec3 tint = pow(vTint, vec3(2.2));
   float roughHere = 0.55;
   float metalHere = 0.0;
   // Metres along and up a wall, or across a floor.
-  bool level = abs(facing.y) > 0.8;
-  vec2 side = normalize(vec2(-facing.z, facing.x) + vec2(1e-5, 0.0));
-  vec2 at = level ? vPlace.xz : vec2(dot(vPlace.xz, side), vPlace.y);
+  bool level = abs(slope.y) > 0.8;
+  vec2 side = normalize(vec2(-slope.z, slope.x) + vec2(1e-5, 0.0));
+  vec2 at = level ? vSpot.xz : vec2(dot(vSpot.xz, side), vSpot.y);
   // Each pattern is worked out only where it is large enough to see.
   float away = length(vPlace - cameraPosition);
   float middling = 1.0 - smoothstep(60.0, 110.0, away);
@@ -75,13 +79,15 @@ const PAINT = `
   } else if (${is('timber')}) {
     vec2 plank = vec2(at.x * 0.35, at.y / size);
     tint *= 0.78 + 0.4 * grainHash(vec2(floor(plank.y), 4.0));
-    tint *= 0.82 + 0.36 * grainNoise(at * vec2(3.0, 60.0));
+    // The grain fades out where it is finer than the picture, or it would shimmer.
+    float veins = 1.0 - smoothstep(0.35, 1.0, fwidth(at.y * 60.0));
+    tint *= 0.82 + 0.36 * mix(0.5, grainNoise(at * vec2(3.0, 60.0)), veins);
     tint *= 1.0 - 0.6 * seam(plank.y, 0.05);
     roughHere = 0.72;
   } else if (${is('tiles')}) {
     // Rolls run down the slope. Rows lap over each other.
-    float across = dot(vPlace.xz, side) / 0.21;
-    float down = vPlace.y / max(1.0 - facing.y, 0.12) / size;
+    float across = dot(vSpot.xz, side) / 0.21;
+    float down = vSpot.y / max(1.0 - slope.y, 0.12) / size;
     float roll = abs(fract(across) - 0.5) * 2.0;
     float seen = 1.0 - smoothstep(0.25, 0.8, fwidth(across));
     tint *= 0.8 + 0.35 * grainHash(vec2(floor(across), floor(down)));
@@ -147,6 +153,8 @@ export function createRiverMaterial(): MeshStandardMaterial {
             there = instanceMatrix * there;
             out_ = mat3(instanceMatrix) * out_;
           #endif
+          vSpot = (modelMatrix * there).xyz;
+          vSlope = mat3(modelMatrix) * out_;
           #ifdef USE_BATCHING
             there = batchingMatrix * there;
             out_ = mat3(batchingMatrix) * out_;

@@ -97,6 +97,8 @@ export class BikePhysics {
   airborne = false;
   /** Faster than this, the bike eases down. Pedalling can't take it higher. */
   pace = Infinity;
+  /** From 0 to 1: a burst of speed for whoever pedals. */
+  boost = 0;
   /** Speed of the hardest knock since the last `takeImpact()`. */
   private impact = 0;
 
@@ -172,6 +174,11 @@ export class BikePhysics {
     return this.rendered;
   }
 
+  /** Rubs along something, or did so a moment ago. */
+  get touches(): boolean {
+    return this.sinceContact < 0.1;
+  }
+
   takeImpact(): number {
     const impact = this.impact;
     this.impact = 0;
@@ -229,6 +236,7 @@ export class BikePhysics {
     if (braking === 0 && input.pedal > 0 && p.speed <= this.pace) {
       const power = (input.sprint ? T.sprintPower : T.cruisePower) * clamp(input.pedal, 0, 1);
       force = Math.min(T.maxAccel, power / Math.max(p.speed, 0.5));
+      if (this.pace === Infinity) force += T.boostAccel * this.boost * clamp((T.boostSpeed - p.speed) / T.boostEase, 0, 1);
     }
     force -= T.gravity * T.slopeEffect * Math.sin(p.pitch);
 

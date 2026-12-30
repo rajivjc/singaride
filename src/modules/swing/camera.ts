@@ -15,9 +15,16 @@ const ROOM = 3.2;
 const LOOK_HOLD = 1.6;
 /** The same for someone who flies, and has to see where to. */
 const LOOK_FLYING = 0.7;
+/** On a ride there is time to look around. */
+const LOOK_RIDING = 6;
+/** On a ride one sees what one rides on: how far above, how many metres further back, and past the hanger of a cable car. */
+const RIDING = { pitch: { bus: 0.16, boat: 0.3, cabin: 0.38, animal: 0.3 }, back: 2.6, aside: 0.5 };
 /** Seconds of standing still before the view shows the way on, and since the last look. */
 const REST = 0.3;
 const LOOK_RESTING = 0.8;
+/** How far it leans into a turn in the air: for each radian a second, and at most. */
+const LEAN = 0.06;
+const MOST_LEAN = 0.1;
 const damp = (rate: number, dt: number): number => 1 - Math.exp(-rate * dt);
 const wrap = (a: number): number => Math.atan2(Math.sin(a), Math.cos(a));
 const clamp = (v: number, lo: number, hi: number): number => Math.min(hi, Math.max(lo, v));
@@ -36,10 +43,14 @@ export class SwingCamera {
   private over = 0;
   private around: number | null = null;
   private speed = 0;
+  /** Follows the kopi, so that the view opens and closes gently. */
+  private burst = 0;
   /** Somewhere new: the next picture has to be a good one, not on its way there. */
   private fresh = true;
   /** 0 to 1: up in the open air, with the city below. */
   private wide = 0;
+  /** 0 to 1: on a ride. */
+  private aboard = 0;
   private sinceLook = 10;
   /** Seconds of standing still. */
   private rest = 0;
@@ -57,8 +68,8 @@ export class SwingCamera {
   snap(physics: Readonly<SwingPhysics>): void {
     this.yaw = physics.heading;
     this.pitch = 0.12;
-    this.roll = this.turning = this.lift = this.over = 0;
-    this.speed = 0;
+    this.roll = this.turning = this.lift = this.over = this.aboard = 0;
+    this.speed = this.burst = 0;
     this.at.copy(physics.position);
     this.sinceLook = 10;
     this.fresh = true;
@@ -97,10 +108,12 @@ export class SwingCamera {
     const { camera, at, offset, target } = this;
     this.sinceLook += dt;
     const flat = Math.hypot(v.x, v.z);
-    this.wide += ((physics.aloft || (mode === 'air' && physics.height > 12) ? 1 : 0) - this.wide) * damp(mode === 'air' ? 1.6 : 1, dt);
+    this.wide += ((physics.aloft || physics.riding || (mode === 'air' && physics.height > 12) ? 1 : 0) - this.wide) * damp(mode === 'air' ? 1.6 : 1, dt);
     this.speed += (v.length() - this.speed) * damp(2.5, dt);
-    const looked = this.sinceLook < (mode === 'air' || mode === 'rope' ? LOOK_FLYING : LOOK_HOLD);
-    this.rest = mode === 'ground' && flat < 1 ? this.rest + dt : 0;
+    this.aboard += ((physics.riding ? 1 : 0) - this.aboard) * damp(2, dt);
+    this.burst += (physics.boost - this.burst) * damp(3, dt);
+    const looked = this.sinceLook < (physics.riding ? LOOK_RIDING : mode === 'air' || mode === 'rope' ? LOOK_FLYING : LOOK_HOLD);
+    this.rest = mode === 'ground' && flat < 1 && !physics.riding ? this.rest + dt : 0;
     if (!looked && flat > 2) {
       const strolls = mode === 'ground' || mode === 'swim';
       const stiff = strolls ? STROLL : TURN;
@@ -112,6 +125,11 @@ export class SwingCamera {
       // Up on the way up, down on the way down, though much less than the flight itself.
       const wanted = clamp(0.13 - Math.atan2(v.y, flat) * (v.y > 0 ? 0.18 : 0.3), -0.35, 0.6) + 0.17 * this.wide;
       this.pitch += (wanted - this.pitch) * damp(2.2, dt);
+    } else if (physics.riding && !looked) {
+      // Ahead over the roof, round the bends too.
+      this.turning = 0;
+      this.yaw = wrap(this.yaw + wrap(physics.carrier!.heading + (physics.carrier!.ride === 'cabin' ? RIDING.aside : 0) - this.yaw) * damp(2, dt));
+      this.pitch += (RIDING.pitch[physics.carrier!.ride ?? 'bus'] - this.pitch) * damp(2, dt);
     } else this.turning = 0;
     let finds = false;
     if (this.rest > REST && this.sinceLook > LOOK_RESTING) {
@@ -131,14 +149,14 @@ export class SwingCamera {
     at.y += (p.y - at.y) * damp(6, dt);
     if (at.distanceTo(p) > 4) at.copy(p);
 
-    const lean = mode === 'rope' && rope ? clamp((p.x - rope.pivot.x) * Math.cos(this.yaw) + (p.z - rope.pivot.z) * Math.sin(this.yaw), -12, 12) * -0.008 : 0;
+    const lean = mode === 'rope' && rope ? clamp((p.x - rope.pivot.x) * Math.cos(this.yaw) + (p.z - rope.pivot.z) * Math.sin(this.yaw), -12, 12) * -0.008 : mode === 'air' ? clamp(this.turning * -LEAN, -MOST_LEAN, MOST_LEAN) : 0;
     const calm = steadyView.on;
     this.roll += ((calm ? 0 : lean) - this.roll) * damp(2, dt);
 
     // A phone held upright sees little to the sides.
     const tall = camera.aspect < 0.8;
     let [sin, cos] = [Math.sin(this.yaw), Math.cos(this.yaw)];
-    const wanted = DISTANCE + Math.min(1.8, this.speed * 0.045) + (tall ? 0.7 : 0) + 1.6 * this.wide;
+    const wanted = DISTANCE + Math.min(1.8, this.speed * 0.045) + (tall ? 0.7 : 0) + 1.6 * this.wide + RIDING.back * this.aboard;
     let free = this.room(this.lift + this.pitch, sin, cos, wanted);
     this.sinceLift += dt;
     if (this.fresh || this.sinceLift > 0.1) {
@@ -154,7 +172,7 @@ export class SwingCamera {
       }
       // Standing with the back to a wall: round to the side, along the wall.
       this.around = null;
-      if (!finds && flat < 2 && this.sinceLook > 0.6 && Math.min(most, this.broad(this.yaw, wanted)) < ROOM) {
+      if (!finds && flat < 2 && !physics.riding && this.sinceLook > 0.6 && Math.min(most, this.broad(this.yaw, wanted)) < ROOM) {
         for (const turn of [0.4, -0.4, 0.8, -0.8, 1.2, -1.2, 1.6, -1.6, 2.1, -2.1]) {
           const yaw = this.yaw + turn;
           if (this.broad(yaw, wanted) < ROOM) continue;
@@ -184,7 +202,7 @@ export class SwingCamera {
     target.z -= cos * 3;
     camera.lookAt(target);
     camera.rotateZ(this.roll);
-    const fov = (tall ? 70 : 55) + (calm ? 0 : Math.min(15, this.speed * 0.45));
+    const fov = (tall ? 70 : 55) + (calm ? 0 : Math.min(15, this.speed * 0.45) + 5 * this.burst);
     if (Math.abs(camera.fov - fov) > 0.01) {
       camera.fov = fov;
       camera.updateProjectionMatrix();

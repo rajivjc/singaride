@@ -13,6 +13,8 @@ const CREAM = paint('#c9bf9d');
 const GOLD = paint('#b98a35');
 const BLACK = paint('#1c1d1c');
 const DECK = paint('#7c5c40', 'timber', 0.13);
+/** Painted boards. Clay tiles need a slope, and this is almost flat. */
+const ROOF = paint('#7f2f28', 'timber', 0.3);
 const TYRE = paint('#191919', 'rubber');
 const LANTERN = paint('#d23c28', 'glow');
 
@@ -78,7 +80,7 @@ export function drawBumboat(crew = false): Pen {
   const [back, front] = [-5.3, 3.5];
   for (const u of range(6).map((i) => mix(back + 0.15, front - 0.15, i / 5))) for (const s of [-1, 1]) pen.block(u, s * 1.66, 0.07, 0.07, floor, roof, RED, 'topbottom');
   const arc = range(7).map((i): [number, number] => { const t = i / 6; return [mix(-1.85, 1.85, t), roof + 0.22 * (1 - (2 * t - 1) ** 2)]; });
-  pen.sheet([back, front].map((u) => arc.map(([v, y]): V3 => [u, y + 0.07, v])), paint('#7f2f28', 'tiles', 0.3), [0, 0, 0]);
+  pen.sheet([back, front].map((u) => arc.map(([v, y]): V3 => [u, y + 0.07, v])), ROOF, [0, 0, 0]);
   pen.sheet([back, front].map((u) => arc.map(([v, y]): V3 => [u, y, v])), CREAM, [0, 9, 0]);
   for (const s of [-1, 1]) {
     pen.bar([back, roof + 0.02, s * 1.86], [front, roof + 0.02, s * 1.86], 0.06, 0.17, GOLD);
@@ -116,7 +118,7 @@ export function drawPlainBumboat(crew = false): Pen {
   const [roof, back, front] = [2.42, -5.3, 3.5];
   for (const u of [back + 0.15, -0.9, front - 0.15]) for (const s of [-1, 1]) pen.block(u, s * 1.66, 0.09, 0.09, 0.42, roof, RED, 'topbottom');
   const arc: P[] = [[-1.85, 0], [-0.8, 0.18], [0.8, 0.18], [1.85, 0]];
-  pen.sheet([back, front].map((u) => arc.map(([v, y]): V3 => [u, roof + 0.07 + y, v])), paint('#7f2f28', 'tiles', 0.3), [0, 0, 0]);
+  pen.sheet([back, front].map((u) => arc.map(([v, y]): V3 => [u, roof + 0.07 + y, v])), ROOF, [0, 0, 0]);
   pen.face([[back, roof, -1.85], [front, roof, -1.85], [front, roof, 1.85], [back, roof, 1.85]], CREAM, [0, 9, 0]);
   for (const s of [-1, 1]) {
     pen.box(back, front, roof - 0.07, roof + 0.1, s * 1.86 - 0.03, s * 1.86 + 0.03, GOLD);

@@ -4,7 +4,7 @@ import { PLACES } from '../screens/places.ts';
 import { bigKopi } from './otter.ts';
 import { ROOF } from './runs.ts';
 
-export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true; /** Shows itself, and whoever sends one there says when it is found or caught. It may move. */ own?: true }
+export interface Goal { name: string; x: number; z: number; /** The height of its floor, until the ground there has loaded. */ y: number; roof?: true; /** Shows itself, and whoever sends one there says when it is found or caught. It may move. */ own?: true; /** The pin stands right on it, not somewhere above. */ exact?: true }
 
 /** Kopi that waits all over town, and on one roof. */
 export const GOALS: readonly Goal[] = [
@@ -104,7 +104,7 @@ export class Goals {
     if (goal.own) {
       // Above it or below it isn't there yet.
       this.away = Math.hypot(away, goal.y - p.y);
-      this.top.set(goal.x, goal.y + Math.min(9, Math.max(1.8, away * 0.16)) + away * 0.03, goal.z);
+      this.top.set(goal.x, goal.y + (goal.exact ? 2 : Math.min(9, Math.max(1.8, away * 0.16)) + away * 0.03), goal.z);
       this.turn = Math.atan2(goal.x - p.x, p.z - goal.z) - yaw;
       return;
     }

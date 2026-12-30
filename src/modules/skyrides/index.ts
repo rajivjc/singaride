@@ -19,6 +19,11 @@ const ISLAND = colours(['#c93a30', '#3f9fd0', '#d99a2b', '#3f8f52']);
 const SEATS = colours(['#c8473a', '#2f7fa8', '#d9a52f', '#4d8a4a']);
 const CHROME = new Color('#b4babc');
 
+/** `y` is the height of the rope. `of` stays the same for a cabin. */
+type Found = (of: string, x: number, y: number, z: number, heading: number, speed: number) => void;
+/** A few round cabins of mirror metal go over the harbour among the others. */
+const isShiny = (rope: number, i: number): boolean => rope === 0 && i % 8 === 3;
+
 let rides: Rides | null = null;
 
 class Rides {
@@ -55,13 +60,28 @@ class Rides {
         const gap = loop.length / loop.count;
         for (let i = 0; i < loop.count; i++) {
           const [x, y, z, heading] = loop.place(i * gap + this.now * loop.way.speed, out);
-          // A few round cabins of mirror metal go over the harbour among the others.
-          const shiny = !r && i % 8 === 3;
+          const shiny = isShiny(r, i);
           this.put(shiny ? this.models.shiny : model, shiny ? CHROME : paints[i % paints.length]!, x, y, z, heading, 0, eye);
         }
       });
     }
     crowd.end();
+  }
+
+  /** Calls back with the closed cabins near a spot on the map, as they will be `dt` seconds from now. */
+  near(x: number, z: number, reach: number, dt: number, found: Found): void {
+    if (Math.hypot(x - MIDDLE.x, z - MIDDLE.z) > MIDDLE.reach) return;
+    const out: [number, number, number, number] = [0, 0, 0, 0];
+    this.ropes.forEach(({ loop, model }, r) => {
+      if (model !== this.models.cabin) return;
+      const gap = loop.length / loop.count;
+      for (let i = 0; i < loop.count; i++) {
+        // The balls of mirror metal have no roof to stand on.
+        if (isShiny(r, i)) continue;
+        const [cx, y, cz, heading] = loop.place(i * gap + (this.now + dt) * loop.way.speed, out);
+        if (Math.hypot(cx - x, cz - z) < reach) found(`${r}/${i}`, cx, y, cz, heading, loop.way.speed);
+      }
+    });
   }
 
   private readonly nose: [number, number, number] = [0, 0, 0];
@@ -96,6 +116,9 @@ class Rides {
     this.crowd.add(model, this.matrix, paint.r, paint.g, paint.b);
   }
 }
+
+/** The closed cabins of the cable cars near a spot, for whoever wants to ride on top. */
+export const cabins = (x: number, z: number, reach: number, dt: number, found: Found): void => rides?.near(x, z, reach, dt, found);
 
 /** The monorail to Sentosa, two lines of cable cars and the chairlift. Their tracks, towers and ropes are in the buildings' tiles. */
 export default {

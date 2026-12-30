@@ -1,4 +1,5 @@
 import type { Vector3 } from 'three';
+import { Beast, TICKLES } from './beast.ts';
 import { Bus } from './bus.ts';
 import buses from './buses.json' with { type: 'json' };
 import type { Goal } from './goals.ts';
@@ -54,6 +55,7 @@ export class Missions {
   run: Run | null = null;
   bus: Bus | null = null;
   thief: Thief | null = null;
+  beast: Beast | null = null;
   /** How much is left in the bag, from 0 to 1. */
   full = 1;
   /** Seconds since the start. Below 0 before it. */
@@ -91,7 +93,7 @@ export class Missions {
 
   /** What the arrow points to. */
   get target(): Goal | null {
-    return this.thief?.goal ?? this.run?.through[this.next] ?? null;
+    return this.thief?.goal ?? this.beast?.goal ?? this.run?.through[this.next] ?? null;
   }
 
   begin(run: Run): void {
@@ -110,6 +112,7 @@ export class Missions {
       for (let t = 0; t < early; t += 0.1) this.bus.update(0.1);
     }
     if (run.kind === 'chase') this.thief = new Thief(roundOf(run.id));
+    if (run.kind === 'lizard') this.beast = new Beast();
     this.on.send(this.target);
   }
 
@@ -117,7 +120,7 @@ export class Missions {
   stop(): void {
     if (!this.run) return;
     this.run = null;
-    this.bus = this.thief = null;
+    this.bus = this.thief = this.beast = null;
     this.on.send(null);
   }
 
@@ -144,6 +147,15 @@ export class Missions {
   /** Only turning over spills anything. */
   trick(turned: boolean): void {
     if (this.run?.kind === 'spill' && turned) this.spill(SPILLS.trick);
+  }
+
+  /** The lizard has just been tickled, and has the cart no longer if that was the last time. */
+  tickled(fromStreet = false): void {
+    if (this.run?.kind !== 'lizard' || !this.beast) return;
+    const left = TICKLES - this.beast.tickled;
+    if (left <= 0) this.finish(this.time, 'Cart saved, and you have a very large friend.');
+    else if (fromStreet) this.on.say(left > 1 ? 'That tickles! Catch it again. Its back is the best spot.' : 'It can’t stop laughing. Catch it once more!');
+    else this.on.say(left > 1 ? 'It’s ticklish! Hold tight, and land on it again.' : 'It can’t stop laughing. Once more!');
   }
 
   /** Points of any kind. Only a show wants them. */
@@ -190,6 +202,7 @@ export class Missions {
     if (this.bus?.done) return this.fail(`The bus got there first. You had ${this.metres(position)} to go.`);
     if (this.left > 0 || run.kind === 'bus') return;
     if (run.kind === 'show') this.finish(this.points, 'Time is up. What a show!');
+    else if (this.beast) this.fail('It strolled home and drank the lot.');
     else if (this.thief) this.fail('It got away, and finished your kopi.');
     else this.fail(`Time is up. You had ${this.metres(position)} to go.`);
   }

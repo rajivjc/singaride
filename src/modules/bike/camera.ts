@@ -32,6 +32,10 @@ const TRUNKS = {
   maxDrift: 1.1,
 };
 const FOV = { chase: 58, rider: 70, perSpeed: { chase: 1.1, rider: 0.6 } };
+/** Kopi opens the view by so many degrees, gently. */
+const BURST = { opens: 6, rate: 3 };
+/** Share of the bike's lean that the view from behind takes on. The rider's own view leans in `rider`. */
+const CHASE_LEAN = 0.16;
 /** On a tall phone the rider's view widens until both hands fit, up to this. */
 const HANDS = { halfWidth: 0.78, maxFov: 92 };
 /** Radians for each pixel dragged. */
@@ -62,6 +66,8 @@ export class BikeCamera {
   private pivotY = 0;
   private distance = CHASE.distance;
   private speed = 0;
+  private burst = 0;
+  private lean = 0;
   /** Metres to the right of straight behind the bike. Null to jump there at once. */
   private sidestep: number | null = null;
   private lookYaw = 0;
@@ -92,6 +98,7 @@ export class BikeCamera {
     this.yaw = pose.heading;
     this.pivotY = pose.y;
     this.speed = pose.speed;
+    this.burst = this.lean = 0;
     this.lookYaw = 0;
     this.lookPitch = 0;
     this.returning = false;
@@ -127,8 +134,10 @@ export class BikeCamera {
     this.looking.round = smoothstep(LOOK_ROUND.from, LOOK_ROUND.to, Math.abs(wrap(this.lookYaw)));
   }
 
-  /** `turn` is how the ride moves the rider's head, or null to keep the view still. */
-  update(dt: number, pose: Readonly<BikePose>, head: Readonly<Vector3>, turn: RideMotion['view'] | null = null): void {
+  /** `turn` is how the ride moves the rider's head, or null to keep the view still. Then it neither leans nor opens up with `boost`. */
+  update(dt: number, pose: Readonly<BikePose>, head: Readonly<Vector3>, turn: RideMotion['view'] | null = null, boost = 0): void {
+    this.burst += ((turn ? boost : 0) - this.burst) * approach(BURST.rate, dt);
+    this.lean += ((turn ? pose.lean : 0) - this.lean) * approach(4, dt);
     this.speed += (Math.abs(pose.speed) - this.speed) * approach(3, dt);
     this.shakeTime += dt;
     this.shake *= Math.exp(-7 * dt);
@@ -142,7 +151,7 @@ export class BikeCamera {
       const needed = 2 * Math.atan(HANDS.halfWidth / this.camera.aspect) * (180 / Math.PI);
       fov = Math.max(fov, Math.min(needed, HANDS.maxFov));
     }
-    fov += this.speed * FOV.perSpeed[this.view];
+    fov += this.speed * FOV.perSpeed[this.view] + this.burst * BURST.opens;
     if (Math.abs(this.camera.fov - fov) > 0.01) {
       this.camera.fov = fov;
       this.camera.updateProjectionMatrix();
@@ -199,6 +208,7 @@ export class BikeCamera {
       this.pivot.z + forwardZ * ahead + forwardX * aside,
     );
     this.camera.lookAt(this.target);
+    this.camera.rotateZ(-this.lean * CHASE_LEAN);
   }
 
   private rider(pose: Readonly<BikePose>, head: Readonly<Vector3>, turn: RideMotion['view'] | null): void {
@@ -209,7 +219,7 @@ export class BikeCamera {
     const [cos, sin] = [Math.cos(this.lookYaw), Math.sin(this.lookYaw)];
     // Lean with the bike, but less: a full tilt is uncomfortable to watch.
     const nose = pose.pitch * 0.7 + (turn?.pitch ?? 0);
-    const roll = -pose.lean * 0.45 + (turn?.roll ?? 0);
+    const roll = turn ? turn.roll - pose.lean * 0.45 : 0;
     // Ahead, the view points down a little for the handlebar.
     const down = 0.24 - 0.12 * this.looking.round;
     this.camera.rotation.set(

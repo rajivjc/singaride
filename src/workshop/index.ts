@@ -1,5 +1,5 @@
 import type { Name, Recipes } from './recipes.ts';
-import type { Answer } from './worker.ts';
+import type { Answer, Job } from './worker.ts';
 
 /**
  * Makes what takes long at the start in the background, while the app sets up the rest. On a
@@ -10,7 +10,7 @@ type Made<N extends Name> = ReturnType<Recipes[N]>;
 
 /** The parts of a Worker used here, so that tests can stand in for one. */
 export interface Helper {
-  postMessage(name: Name): void;
+  postMessage(job: Job): void;
   terminate(): void;
   onmessage: ((event: MessageEvent<Answer>) => void) | null;
   onerror: ((event: ErrorEvent) => void) | null;
@@ -40,15 +40,17 @@ export class Workshop {
   private readonly create: () => Helper;
   private readonly orders = new Map<Name, Order>();
   private open = false;
+  private small = false;
 
   constructor(create: () => Helper = start) {
     this.create = create;
   }
 
-  /** Starts on everything. */
-  begin(): void {
+  /** Starts on everything. `small` is for devices with little memory that can read packed pictures. */
+  begin(small = false): void {
     if (this.open) return;
     this.open = true;
+    this.small = small;
     const waiting = [...ORDER];
     for (const name of ORDER) this.orders.set(name, takeOrder());
     for (let i = 0; i < HELPERS; i++) this.hire(waiting);
@@ -59,7 +61,7 @@ export class Workshop {
     let helper: Helper | null = null;
     const next = (): void => {
       at = waiting.shift();
-      if (at) helper!.postMessage(at);
+      if (at) helper!.postMessage({ name: at, small: this.small });
       else helper!.terminate();
     };
     const giveUp = (reason: unknown): void => {
@@ -86,7 +88,7 @@ export class Workshop {
     const { resolve, reject } = this.orders.get(name)!;
     try {
       const { RECIPES } = await import('./recipes.ts');
-      resolve(RECIPES[name]());
+      resolve(RECIPES[name](this.small));
     } catch (error) {
       reject(error);
     }

@@ -5,6 +5,7 @@ import {
 import { GROUND, JOINED } from '../world/joinground.ts';
 import { regionOf } from './region.ts';
 import { Visible } from './visible.ts';
+import { createPace } from './pace.ts';
 import { NO_FAR_SHADOW } from '../world/build.ts';
 
 /** Height of the sea, the rivers and the Marina Reservoir in the ground tiles: WATER_Y in tools/map/config.py. */
@@ -163,6 +164,8 @@ export function createWater(waves: Texture): Water {
   const hidden: Object3D[] = [];
   const box = new Box3();
   let level = SEA_LEVEL;
+  /** The view for which the mirrored picture was last drawn. */
+  const pace = createPace();
 
   /** How high the nearest water in sight lies. There is one mirrored picture, and garden ponds are higher than the sea. */
   function levelOf(surfaces: readonly Object3D[] | 'all', eye: Vector3): number {
@@ -272,12 +275,16 @@ export function createWater(waves: Texture): Water {
       uniforms.time.value = (uniforms.time.value + dt) % 10000;
       const seen = visible.update(renderer, camera.position);
       const inSight = everything ? 'all' : seen;
-      if (inSight === 'none') return;
+      if (inSight === 'none') return pace.forget();
       renderer.getDrawingBufferSize(size).multiplyScalar(this.scale).floor().max(new Vector2(1, 1));
-      if (target.width !== size.x || target.height !== size.y) target.setSize(size.x, size.y);
+      if (target.width !== size.x || target.height !== size.y) {
+        target.setSize(size.x, size.y);
+        pace.forget();
+      }
       level = levelOf(inSight, camera.position);
+      if (pace.rests(camera, inSight, level, dt)) return;
       aim(camera);
-      if (!crop(inSight)) return;
+      if (!crop(inSight)) return pace.forget();
       for (const o of scene.children) {
         if (!o.visible) continue;
         if (!keep(o, everything)) hidden.push(o);

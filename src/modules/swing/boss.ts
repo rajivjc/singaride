@@ -7,6 +7,7 @@ const START: Record<string, string> = {
   thief: 'My own cousin! Always hungry. Get that kopi back.',
   rooftops: 'Again?! This one never pays. After it!',
   birdhunt: 'It eats three curry puffs a day. It will get tired.',
+  lizard: 'So big, so shy, and still a thief. Don’t scold it. Tickle it.',
   show: 'The whole lunch crowd is watching. Don’t embarrass me.',
   bay: 'The bus must take the bridge. You, no need.',
   spill: 'Full cup, ah. I count every drop.',

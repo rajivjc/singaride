@@ -63,7 +63,7 @@ function offer(app: AppContext): void {
   hub.asOtter = (errand) => void call(errand);
   hub.asBike = () => game?.leave();
   hub.games.push({
-    id: 'missions', order: 2, title: 'Missions', about: 'Race the bus, chase a cheeky bird', icon: 'star', colour: '#d92e63', who: ['otter'],
+    id: 'missions', order: 2, title: 'Missions', about: 'Race the bus, chase a bird, ride a giant lizard', icon: 'star', colour: '#d92e63', who: ['otter'],
     state: () => `${countOf('swing-runs')} of ${RUNS_IN_ALL}`,
     open: async () => (await get()).missions(),
   }, {

@@ -69,6 +69,14 @@ export function overlap(at: Body, size: Size, u: Body & Size, room: number): boo
     && Math.abs(dx * uc + dz * us) < uw + l * sin + w * cos + room;
 }
 
+/** Something huge on the road that isn't in any lane. */
+export interface Giant extends Body, Size {
+  /** Whether no vehicle may begin its way at this place, because the giant is coming. */
+  shut(x: number, z: number): boolean;
+}
+/** Metres ahead of a giant within which nobody waits at a red light. */
+const FLEES = 60;
+
 const isBus = (v: Vehicle): boolean => v.kind === 'bus' || v.kind === 'decker';
 
 /** Drives every vehicle near the rider. Knows nothing about drawing. */
@@ -78,6 +86,8 @@ export class Traffic {
   most = MOST;
   /** People on the road, whom drivers stop for. Whoever draws the people sets this. */
   walkers: () => Iterable<{ x: number; z: number }> = () => [];
+  /** Drivers stop for it, and never squeeze past. */
+  giant: Giant | null = null;
   private readonly net: Network;
   private readonly random: () => number;
   private lanes: Path[] = [];
@@ -169,7 +179,7 @@ export class Traffic {
       const away = Math.hypot(spot.x - x, spot.z - z);
       const ahead = (spot.x - x) * Math.sin(facing) - (spot.z - z) * Math.cos(facing);
       const hidden = ahead < 0 ? 70 : ARRIVE;
-      if (away > REACH || away < (first ? 14 : hidden)) continue;
+      if (away > REACH || away < (first ? 14 : hidden) || this.giant?.shut(spot.x, spot.z)) continue;
       this.add(lane, s, now);
     }
     if (first && this.vehicles.length > 0) this.filled = true;
@@ -270,8 +280,11 @@ export class Traffic {
    * know about, such as the tail of a bus still turning. Room in metres.
    */
   private inTheWay(v: Vehicle): { room: number; speed: number } | null {
-    if (v.away > 180 || v.waited > PATIENCE) return null;
+    const { giant } = this;
+    if (v.away > 180 || (v.waited > PATIENCE && !giant)) return null;
     const look = Math.min(26, 3 + v.speed * 0.9 + (v.speed * v.speed) / 5);
+    const huge = giant !== null && Math.hypot(giant.x - v.x, giant.z - v.z) < look + (giant.length + v.length) / 2 && !overlap(v, v, giant, 0) ? giant : null;
+    if (v.waited > PATIENCE && !huge) return null;
     const others: Vehicle[] = [];
     for (const u of this.vehicles) {
       if (u === v || Math.abs(u.y - v.y) > 2.2) continue;
@@ -284,9 +297,10 @@ export class Traffic {
     for (const w of this.walkers()) {
       if (Math.hypot(w.x - v.x, w.z - v.z) < look + v.length / 2 + 1) walkers.push({ x: w.x, z: w.z, heading: 0, length: 0.7, width: 0.7 });
     }
-    if (!others.length && !walkers.length) return null;
+    if (!others.length && !walkers.length && !huge) return null;
     for (let d = 1; d <= look; d += 1.5) {
       this.poseAt(v, v.s + d, this.ghost);
+      if (huge && overlap(this.ghost, v, huge, 1)) return { room: Math.max(0.2, d - 1.5), speed: 0 };
       if (walkers.some((w) => overlap(this.ghost, v, w, 0.7))) return { room: Math.max(0.3, d - 2), speed: 0 };
       for (const u of others) {
         if (!overlap(this.ghost, v, u, 0.12)) continue;
@@ -345,6 +359,8 @@ export class Traffic {
   /** Room before the rider gets in the way, and how fast the rider moves along the lane. */
   private riderAhead(v: Vehicle, rider: Readonly<Rider>): { room: number; speed: number; d: number } | null {
     if (v.away > 85 || Math.abs(rider.position.y - v.y) > 3.5) return null;
+    // Nobody brakes for an otter on their own roof.
+    if (v.away < v.length && rider.position.y - v.y > v.height - 0.2) return null;
     const [sin, cos] = [Math.sin(rider.heading), Math.cos(rider.heading)];
     let found: { room: number; speed: number; d: number } | null = null;
     let base = -v.s;
@@ -414,8 +430,19 @@ export class Traffic {
     return true;
   }
 
+  /** Right ahead of the giant. */
+  private flees(v: Vehicle): boolean {
+    const { giant } = this;
+    if (!giant) return false;
+    const [dx, dz] = [v.x - giant.x, v.z - giant.z];
+    const [s, c] = [Math.sin(giant.heading), Math.cos(giant.heading)];
+    const ahead = dx * s - dz * c;
+    return ahead > 0 && ahead < giant.length / 2 + FLEES && Math.abs(dx * c + dz * s) < 11 && Math.cos(v.heading - giant.heading) > 0.7;
+  }
+
   private drive(v: Vehicle, dt: number, rider: Readonly<Rider>, now: number): void {
     const { path } = v;
+    const flees = this.flees(v);
     if (!v.plan) v.plan = this.pickNext(v);
     const nose = v.s + v.length / 2;
     const lazy = isBus(v) || v.kind === 'lorry';
@@ -462,7 +489,7 @@ export class Traffic {
       if (room < -1.5 || room > reach + 25) return;
       const turn = atEnd ? v.plan : null;
       if (atEnd && (!turn || turn.turn === 'M' || !turn.turn)) return;
-      const light = this.net.light(path, i, now);
+      const light = flees ? 'green' : this.net.light(path, i, now);
       const canStop = (v.speed * v.speed) / (2 * 3.2) < room;
       if ((light === 'red' && (canStop || v.speed < 2)) || (light === 'amber' && canStop)) {
         halt(room);
@@ -497,7 +524,7 @@ export class Traffic {
         const room = base + stop - nose - 0.6;
         if ((i === last && (next!.turn || goesOn)) || room > reach + 25) return;
         const light = this.net.light(next!, i, now);
-        if (light && light !== 'green' && (v.speed * v.speed) / (2 * 3.2) < room) halt(room);
+        if (!flees && light && light !== 'green' && (v.speed * v.speed) / (2 * 3.2) < room) halt(room);
       });
       base += next.length;
       next = next.next.length === 1 ? (this.net.paths.get(next.next[0]!) ?? null) : null;

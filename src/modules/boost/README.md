@@ -1,0 +1,14 @@
+# A burst of speed
+
+Small bags of kopi hang over the streets. Whoever passes one is faster for five seconds, on the bike and as the otter. There is no button for it.
+
+- `boost.ts` is the clock. The bike and the otter read `boost.level`, from 0 to 1, and don't know where it comes from. It never adds up to more than one bag. `boost.rests` turns it off, bags too: the otter's game sets it in the first minute and in all missions but the lizard's and the mynah's, because medals and friends' ways were won without it.
+- `bags.ts` picks spots in each traffic tile, by the numbers of the lanes, so they are the same for everybody and need no file. A bag that was taken is back after 40 seconds. The bike has at most two in a tile, over the lane at the kerb.
+- The otter has at most three rows of three in a tile, over the middle of the street. Between towers it swings at 30 to 160 metres and among shophouses at 10 to 60, so no fixed height would do: a row comes to the average height of its last few seconds, and stays there once it is 65 metres away. From a row's first bag on, no other row hangs anywhere for 18 seconds: without that pause, holding the button on a straight street gave a boost most of the time. Close by, the otter is drawn to the next bag a little (`draw` in `swing/physics.ts`), unless a wall is in between or it steers elsewhere.
+- `node tools/swing/kopi.ts` plays the otter as a handy, a clumsy and a careless person would and counts what they get. Run it after a change to the bags or to the way the otter flies.
+- In a chase `boost.way` is the mynah's way, and the rows hang along that instead. The mynah flies 15% faster than it did without kopi, which comes to about the same times (`node tools/swing/chases.ts --chase`), so medals and what friends did before still count.
+- `look.ts` draws all bags in one draw.
+- `rush.ts` is the burst round whoever gets one and the lines at the edges while it lasts, flat on the picture and in one draw, which is left out without a boost. `gauge.ts` shows how fast one is and what is left: always for the otter, and on the bike, which has a speedometer, only with a boost. The otter's towel streams and shines (`STREAMS` in `swing/otter.ts`).
+- The bike gets no faster than it can be downhill (`boostSpeed` in `bike/tuning.ts`), only while pedalling, and not where one has to walk.
+- `close.ts` tells a near miss from a hit. Fast past a bus, a wall or a building gives two seconds, once it is behind and nothing was touched, and at most every five seconds. Lamps, trees and low railings don't count.
+- The view opens up and leans into turns, and the wind sounds higher but no louder. **Steady view** in How to ride, which is on from the start for whoever asks their device for less motion, leaves out the leaning, the opening up with kopi, the burst and the lines.

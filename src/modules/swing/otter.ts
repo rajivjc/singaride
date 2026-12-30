@@ -227,12 +227,14 @@ function towelPicture(): CanvasTexture {
 const ACROSS = 6;
 const DOWN = 11;
 const TOWEL = { wide: 0.36, long: 0.82 };
+/** What a boost does to it: so much longer, and how brightly it shines. */
+const STREAMS = { longer: 1.1, shines: 0.5 };
 /** Spread for gliding. */
 const WING = { wide: 1.12, long: 1.05 };
 
 /** Cloth on a few threads, in world space. */
 class Towel {
-  readonly mesh: Mesh;
+  readonly mesh: Mesh<BufferGeometry, MeshStandardMaterial>;
   private readonly picture = towelPicture();
   private readonly at: Vector3[] = [];
   private readonly was: Vector3[] = [];
@@ -257,7 +259,7 @@ class Towel {
     g.setAttribute('position', new BufferAttribute(new Float32Array(this.at.length * 3), 3));
     g.setAttribute('uv', new BufferAttribute(new Float32Array(uv), 2));
     g.setIndex(index);
-    this.mesh = new Mesh(g, new MeshStandardMaterial({ map: this.picture, roughness: 0.95, side: DoubleSide }));
+    this.mesh = new Mesh(g, new MeshStandardMaterial({ map: this.picture, roughness: 0.95, side: DoubleSide, emissive: '#ff9d1f', emissiveIntensity: 0 }));
     this.mesh.frustumCulled = false;
   }
 
@@ -274,10 +276,12 @@ class Towel {
   }
 
   /** Hangs from a line across the shoulders, or between the paws once `wing` is 1. */
-  update(dt: number, line: (across: number, out: Vector3) => Vector3, velocity: Readonly<Vector3>, spine: Readonly<Vector3>, back: Readonly<Vector3>, up: Readonly<Vector3>, wing: number): void {
+  update(dt: number, line: (across: number, out: Vector3) => Vector3, velocity: Readonly<Vector3>, spine: Readonly<Vector3>, back: Readonly<Vector3>, up: Readonly<Vector3>, wing: number, burst: number): void {
     const { at, was, gap } = this;
     const wide = TOWEL.wide + (WING.wide - TOWEL.wide) * wing;
-    const long = TOWEL.long + (WING.long - TOWEL.long) * wing;
+    // With kopi it streams far behind and shines.
+    const long = (TOWEL.long + (WING.long - TOWEL.long) * wing) * (1 + STREAMS.longer * burst * (1 - wing * 0.6));
+    this.mesh.material.emissiveIntensity = STREAMS.shines * burst;
     const row = ACROSS + 1;
     this.time += dt;
     if (this.fresh) {
@@ -414,6 +418,8 @@ export class Otter {
   private readonly bag = new Group();
   private readonly tail = TAIL.slice(1).map(() => new Group());
   private readonly towel = new Towel();
+  /** Follows the kopi. */
+  private burst = 0;
   private readonly stance = new Quaternion();
   private readonly wanted = new Quaternion();
   private readonly swinging = new Vector3();
@@ -629,7 +635,7 @@ export class Otter {
       // Taut between the paws, over the shoulders.
       this.corner.lerpVectors(left, right, across).addScaledVector(back, (1 - x * x) * 0.2);
       return out.lerp(this.corner, wing);
-    }, v, spine, back, along, wing);
+    }, v, spine, back, along, wing, this.burst += (physics.boost - this.burst) * damp(6, dt));
   }
 
   /** Rests on the floor behind a standing otter, and steers in the air. */

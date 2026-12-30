@@ -43,6 +43,23 @@ describe('traffic', () => {
     expect(v.s).toBeGreaterThan(97);
   });
 
+  it('waits behind something huge for as long as it takes, and drives on once it has gone', () => {
+    const { net, traffic, rider } = street([lane(1)]);
+    const path = net.paths.get(1)!;
+    const at = path.place(120, 4, { x: 0, y: 0, z: 0, heading: 0 });
+    traffic.giant = { x: at.x, z: at.z, heading: at.heading, length: 30, width: 8.4, shut: () => true };
+    const v = traffic.add(path, 40, 0, 'saloon')!;
+    for (let t = 0; t < 60; t += DT) {
+      traffic.update(DT, rider, t);
+      expect(overlap(traffic.giant, traffic.giant, v, 0)).toBe(false);
+    }
+    expect(v.speed).toBeLessThan(0.1);
+    expect(v.s).toBeGreaterThan(90);
+    traffic.giant = null;
+    for (let t = 0; t < 4; t += DT) traffic.update(DT, rider, t);
+    expect(v.s).toBeGreaterThan(110);
+  });
+
   it('pulls aside for a rider who comes the other way, but not into a parked car', () => {
     for (const parked of [false, true]) {
       const net = new Network();

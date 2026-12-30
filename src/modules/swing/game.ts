@@ -3,6 +3,8 @@ import { Vector3, type Object3D } from 'three';
 import { element } from '../screens/element.ts';
 import { BY_BIKE, extras } from '../screens/extras.ts';
 import { BY_STRING, hub, type Errand } from '../play/hub.ts';
+import { boost } from '../boost/boost.ts';
+import { NearMiss } from '../boost/close.ts';
 import { marks } from '../screens/marks.ts';
 import type { TiledWorld } from '../../world/world.ts';
 import { quietMusic } from '../music/index.ts';
@@ -14,6 +16,9 @@ import { City } from './city.ts';
 import { Board } from './board.ts';
 import { sendOff } from './boss.ts';
 import { Buses } from './buses.ts';
+import { type Beast, bodyOf, lizardStarts, TICKLES } from './beast.ts';
+import type { LizardView } from './lizard.ts';
+import { Portrait } from './portrait.ts';
 import { GOALS, Goals } from './goals.ts';
 import { Ghost } from './ghost.ts';
 import { Missions, type Result } from './missions.ts';
@@ -23,23 +28,27 @@ import { LASTS, MOST, Score, type Trick } from './score.ts';
 import { mayWear, TOWELS, type TowelLook } from './towels.ts';
 import { ClipWindow, FilmingSign } from './clip.ts';
 import { canFilm, Film, FilmCamera, type Words } from './film.ts';
+import { makeWay, takeAway } from '../traffic/index.ts';
+import { overlap } from '../traffic/sim.ts';
 import { Playback, Reel, type Cut } from './reel.ts';
 import { Pups, PUPS, wayTo, type Pup } from './pups.ts';
 import { Raft } from './raft.ts';
 import { MynahView } from './mynah.ts';
-import { GRABS, roundOf } from './thief.ts';
+import { CLOSE_BY, GRABS, roundOf } from './thief.ts';
 import { Hud } from './hud.ts';
+import { RIDES, rideSources, ridesNear } from './rides.ts';
 import { SwingControls } from './input.ts';
 import { Leaves } from './leaves.ts';
-import { FEET, SwingPhysics, type SwingInput } from './physics.ts';
+import { FEET, GIRTH, SwingPhysics, type SwingInput } from './physics.ts';
 import { Lesson } from './lesson.ts';
 import { Perches } from './perches.ts';
 import { Pilot } from './pilot.ts';
 import { Pin } from './pin.ts';
 import { RopeView } from './rope.ts';
-import { Solid } from './solid.ts';
+import { Solid, type Hit } from './solid.ts';
 import { SwingSound } from './sound.ts';
 import { Otter } from './otter.ts';
+import { outing } from './outing.ts';
 import { Recorder } from './trail.ts';
 import { Wake } from './wake.ts';
 import { Welcome } from './welcome.ts';
@@ -56,12 +65,23 @@ const TIP_TIME = 4.5;
 /** Seconds that a trick takes, and for which a press that came too early still counts. */
 const TRICK = 0.72;
 const TRICK_WAITS = 0.6;
+/** For whoever went off before the first minute was over. */
+const HOW = touch ? 'Hold the big button to swing, and steer with your left thumb.' : 'Hold Space to swing, and steer with A and D.';
 const BEST = 'swing-best';
 /** Whether the first minute has been done, and which cape it wears. */
 const TAUGHT = 'swing-taught';
 const TOWEL = 'swing-towel';
 /** Seconds between the end of a mission and its card. */
 const SAVOUR = 0.9;
+/** The same for the lizard, which has to lie down and put the cart on the street first. */
+const SAVOUR_LIZARD = 3.6;
+/** And if the otter has to run to its place for the picture. */
+const SAVOUR_STREET = 5.2;
+/** Metres to the lizard from which on nobody sees it any more, and seconds to wait until it can be seen. */
+const GONE = 420;
+const LONGEST_LIZARD = 7;
+/** Until so many seconds before the start one sees the lizard, and then where one is. */
+const MEETS = -1.1;
 /** Pixels of the picture on that card. */
 const LOOK = { width: 960, height: 720 };
 /** Metres. The otter is about as far from the camera, so no leaf ever hides it. */
@@ -76,6 +96,12 @@ const FOUND = 2500;
 /** Seconds that the hint about a pup stays, and until all ten are shown together. */
 const HINT_TIME = 7;
 const REUNION = 4;
+/** Past a wall or a bus, from the otter's side. It keeps off walls by itself, so one has to steer there: then it is about once a minute. */
+const CLOSE = { near: 2.8, clear: 4.3, fast: 16 };
+/** Metres from the street that a wall has to be passed at. Lower down one is only running. */
+const ABOVE = 3;
+/** Seconds of speed for the leap off a ride. */
+const OFF_RIDE = 2;
 /** Metres to the next pup within which one is sent on to it right away. */
 const NEXT = 1600;
 /** Metres to the mynah within which it is worth telling that it is out of breath. */
@@ -200,7 +226,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   /** The friend from the link, until beaten, and then the best round so far. Gives what is said about it. */
   const callGhost = (run: Run): string | null => {
     ghost?.stop();
-    if (run.kind === 'show' || run.kind === 'chase') return null;
+    if (run.kind === 'show' || run.kind === 'chase' || run.kind === 'lizard') return null;
     const best = records[run.id];
     const friend = dare?.run === run && dare.trail && (best === undefined || dare.beat === null || !better(run, best, dare.beat));
     const trail = friend ? dare.trail : best === undefined ? null : readWay(run.id);
@@ -212,6 +238,66 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     }
     ghost.start(trail, friend ? 'Your friend' : 'Your best');
     return friend ? 'The purple cape is your friend. Go, chase!' : 'The purple cape is your best round. Beat it!';
+  };
+  /** The giant lizard: how it is, and how it looks. Its look is loaded when somebody goes there, and given back when it is far away. */
+  let beast: Beast | null = null;
+  let lizard: LizardView | null = null;
+  /** Counts the calls, so that one who was sent home meanwhile doesn't turn up. */
+  let calls = 0;
+  let calling = false;
+  /** Seconds that somebody has waited for it. */
+  let waitsForIt = 0;
+  const portrait = new Portrait();
+  rideSources.push((_p, _dt, add) => { if (beast) add(beast.deck); });
+  const callLizard = (): void => {
+    if (lizard || calling) return;
+    calling = true;
+    const call = ++calls;
+    import('./lizard.ts').then(({ LizardView, lookAtStart }) => {
+      if (call !== calls) return;
+      lizard = new LizardView();
+      lizard.update(beast?.look ?? lookAtStart());
+      join(lizard.group);
+    }).catch((error: unknown) => {
+      console.warn('No lizard:', error);
+      if (call !== calls || pending?.kind !== 'lizard') return;
+      halt();
+      say('The lizard didn’t come. Try again in a moment.', TIP_TIME);
+    }).finally(() => { if (call === calls) calling = false; });
+  };
+  const sendLizardHome = (): void => {
+    calls++;
+    calling = false;
+    if (beast || lizard) makeWay(null);
+    beast = null;
+    if (!lizard) return;
+    cast.delete(lizard.group);
+    lizard.dispose();
+    lizard = null;
+  };
+  /** True once it can be seen, or when nobody should wait for it any longer. */
+  const lizardIsHere = (dt: number): boolean => {
+    waitsForIt += dt;
+    return lizard !== null && (lizard.ready || waitsForIt > LONGEST_LIZARD);
+  };
+  /** Whoever is about to get under its feet turns off just in time. */
+  const clearRoad = (body: ReturnType<typeof bodyOf>): void => {
+    for (const v of makeWay(body)) if (overlap(body, body, v, 0)) takeAway(v);
+  };
+  const stroll = (dt: number): void => {
+    if (!beast) return;
+    const felt = beast.update(dt, physics.position, physics.riding && physics.carrier?.of === beast, physics.mode === 'ground' && !physics.carrier);
+    if (felt === 'shakes') physics.toss();
+    else if (felt) {
+      sound.chuckle();
+      score.tickle(beast.fromStreet);
+      reel.scored(FOUND);
+      missions.tickled(beast.fromStreet);
+    }
+    if (physics.mode === 'ground' && !physics.carrier) beast.makeRoom(dt, physics.position);
+    clearRoad(beast.body);
+    lizard?.update(beast.look);
+    if (beast.gap > GONE && !missions.beast) sendLizardHome();
   };
   const reel = new Reel();
   const films = canFilm();
@@ -230,6 +316,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     pin.hide();
     note.hidden = true;
     replay = { play: new Playback(cut), words, camera: null, film: null, waited: 0, back };
+    if (replay.play.now.beast) callLizard();
     sign.show(null);
   };
   /** Goes there first if that part of the city isn't here any more. */
@@ -252,6 +339,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     if (raft) raft.group.visible = true;
     aim.group.visible = wake.group.visible = true;
     goals.show(true);
+    // It was only there for the clip.
+    if (!beast) sendLizardHome();
     // It goes on from where the clip ended.
     physics.drop(now.position.x, now.position.y, now.position.z, now.heading);
     physics.velocity.copy(now.velocity);
@@ -282,7 +371,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         play.spot(share * play.long, seen);
         left += city.prepare(seen.x, seen.z, AROUND);
       }
-      if (left > 0 && replay.waited < FILM_WAITS) return;
+      if ((left > 0 || (now.beast && !lizard?.ready)) && replay.waited < FILM_WAITS) return;
       replay.camera = new FilmCamera(solid, play);
       otter.reset();
       if (now.thief) mynah?.reset(now.thief.position);
@@ -304,9 +393,14 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     }
     otter.update(by, as);
     otter.group.visible = true;
+    if (now.beast) {
+      lizard?.update(now.beast);
+      // The cars of today, round the lizard of a minute ago.
+      clearRoad(bodyOf(now.beast));
+    }
     rope.update(by, otter.grip, now.rope?.anchor ?? null, now.rope?.age ?? 1, app.camera.position);
     const { x, y, z } = now.position;
-    replay.camera.update(by, play.time, now.position, now.thief?.position ?? null, app.world.groundAt(x, z, y)?.height ?? 0, app.camera);
+    replay.camera.update(by, play.time, now.position, now.thief?.position ?? (now.beast && lizard ? lizard.middle : null), app.world.groundAt(x, z, y)?.height ?? 0, app.camera);
     if (mynah) {
       mynah.group.visible = now.thief !== null;
       if (now.thief) mynah.update(by, now.thief, app.camera.position);
@@ -343,7 +437,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     sound.fanfare();
     reel.scored(FOUND);
     const { size } = pups.found;
-    const wanted = pups.seek === null && missions.run === null;
+    const wanted = pups.seek === null && missions.run === null && !outing.now;
     say(`${pup.name}: “${pup.says}” ${size} of ${PUPS.length} pups.`, HINT_TIME);
     if (pups.all) reunion = REUNION;
     // On to the next one, unless it is on the other side of town.
@@ -375,9 +469,9 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       if (left > 0) sound.cheer();
     },
     over: (result) => {
-      ended = { result, stars, wait: SAVOUR };
-      // Nobody can fly against it: the mynah is somewhere else each time.
-      const way = result.run.kind === 'chase' ? [] : recorder.trail;
+      ended = { result, stars, wait: result.run.kind === 'lizard' && result.medal ? (beast?.fromStreet ? SAVOUR_STREET : SAVOUR_LIZARD) : SAVOUR };
+      // Nobody can fly against it: the mynah and the lizard are somewhere else each time.
+      const way = result.run.kind === 'chase' || result.run.kind === 'lizard' ? [] : recorder.trail;
       missionBoard.trail = way;
       if (result.best) {
         keepRecords(records);
@@ -408,7 +502,10 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     pending = run;
     const { x, z, y } = run.from;
     if (run.kind === 'chase' && !mynah) join((mynah = new MynahView()).group);
-    const to = run.kind === 'chase' ? roundOf(run.id)[2] : run.through[0];
+    sendLizardHome();
+    waitsForIt = 0;
+    if (run.kind === 'lizard') callLizard();
+    const to = run.kind === 'chase' ? roundOf(run.id)[2] : run.kind === 'lizard' ? lizardStarts() : run.through[0];
     const heading = to ? Math.atan2(to.x - x, z - to.z) : 0;
     extras.travel({ name: run.title, about: '', x, z, heading, ...(y !== undefined && { y }) });
   };
@@ -438,7 +535,13 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   /** Whether a picture was being looked for a frame ago. */
   let hunts = false;
   const floorAt = (x: number, z: number): number | null => app.world.groundAt(x, z, -Infinity)?.height ?? null;
-  const goals = new Goals(floorAt, (words) => { if (tip < TIP_TIME) say(words); }, (goal) => missions.got(goal));
+  const goals = new Goals(floorAt, (words) => { if (tip < TIP_TIME) say(words); }, (goal) => {
+    if (missions.got(goal)) return true;
+    boost.start();
+    return false;
+  });
+  boost.onStart((from) => { if (active) once(from === 'kopi' ? 'Kopi power! Faster for five seconds.' : 'That was close! A little speed for your nerve.'); });
+  const nearMiss = new NearMiss(CLOSE);
   const points = element('span', '');
   const times = element('b', '');
   const latest = element('i', '');
@@ -496,6 +599,20 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   const pin = new Pin();
   app.slot('top').prepend(bar, help, board);
   app.hud.append(pin.element, missionBoard.count, note, sign.element);
+  /** What another module plays with the otter. That module has told the hub, which ended whatever was on. */
+  outing.say = say;
+  outing.end = () => {
+    outing.now = null;
+    goals.send(null);
+  };
+  const goOut: typeof outing.go = (what, from) => {
+    if (!active || !extras.travel) return;
+    if (skipLesson()) hurried = true;
+    offered = true;
+    outing.now = what;
+    goals.send(what.goal);
+    extras.travel(from);
+  };
   /** The mission or the search for a pup is over, without a word. */
   const halt = (): void => {
     pending = ended = lost = null;
@@ -505,6 +622,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     goals.show(active && !hunt.on);
   };
   const giveUp = (): void => {
+    outing.now?.stop();
     halt();
     say('Never mind. The kopi is still out there.');
   };
@@ -544,6 +662,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     extras.words = BY_STRING;
     onStart();
     hub.become('otter');
+    outing.go = goOut;
     const then = errand?.then;
     errand = null;
     if (then) then();
@@ -554,6 +673,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     endReplay(false);
     toFilm = null;
     reel.clear();
+    outing.now?.stop();
+    outing.go = null;
     active = false;
     arriving = pending = ended = lost = null;
     pups.look(null);
@@ -562,11 +683,15 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     extras.words = BY_BIKE;
     otter.group.visible = rope.group.visible = wake.group.visible = aim.group.visible = false;
     goals.show(false);
+    boost.rests = false;
+    physics.boost = 0;
     marks.goal = null;
     pin.hide();
     ghost?.stop();
     if (mynah) mynah.group.visible = false;
     missions.stop();
+    sendLizardHome();
+    portrait.rest();
     buses.rest();
     score.end();
     board.hidden = bar.hidden = missionBoard.status.hidden = missionBoard.track.hidden = missionBoard.count.hidden = true;
@@ -598,7 +723,10 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     lesson.happening(what, physics);
     missions.happening(what, physics);
     score.happening(what, physics);
+    if (!arriving) outing.now?.happening(what, physics);
     if (what === 'land') otter.landed(physics.impact);
+    if (what === 'off-ride') boost.give(OFF_RIDE);
+    if (what === 'land' && physics.riding && !missions.run) say(`${RIDES[physics.carrier!.ride ?? 'bus'].caught} ${touch ? 'Tap Leap' : 'Press Space'} to jump off.`);
     if (what === 'splash' || what === 'leap') wake.splash(physics.position, physics.velocity, what === 'splash' ? physics.impact : 6);
     if (what === 'splash') once('Otters swim! Keep holding to leap across the water.');
   };
@@ -621,15 +749,26 @@ export function createGame(app: AppContext, onStart: () => void): Game {
     if (ahead === 0 && aside === 0 && view.turned && (physics.mode === 'air' || physics.mode === 'rope')) return { x: s, z: -c, hold, look: view.yaw };
     return { x: (s * ahead + c * aside) / long, z: (-c * ahead + s * aside) / long, hold, look: view.yaw };
   };
+  const wall: Hit = { x: 0, y: 0, z: 0, nx: 0, ny: 0, nz: 0, distance: 0 };
+  /** Metres that are free at the sides of a flying otter. */
+  const besides = (): number => {
+    const { position: { x, y, z }, velocity: v, mode, height, speed } = physics;
+    if ((mode !== 'air' && mode !== 'rope') || height < ABOVE || speed < CLOSE.fast) return Infinity;
+    const flat = Math.hypot(v.x, v.z) || 1;
+    const [sx, sz] = [-v.z / flat, v.x / flat];
+    let least = Infinity;
+    for (const s of [-1, 1]) if (solid.ray(x, y, z, sx * s, 0, sz * s, CLOSE.clear + GIRTH, wall)) least = Math.min(least, wall.distance - GIRTH);
+    return least;
+  };
   let sinceAim = 0;
   let target: Vector3 | null = null;
   const showAim = (dt: number, input: SwingInput): void => {
     sinceAim += dt;
     if (sinceAim > AIM_EVERY) {
       sinceAim = 0;
-      target = physics.mode === 'air' || physics.mode === 'ground' ? physics.aim(input)?.anchor ?? null : null;
+      target = physics.mode === 'air' || (physics.mode === 'ground' && (!beast || physics.carrier?.of !== beast)) ? physics.aim(input)?.anchor ?? null : null;
     }
-    aim.update(dt, physics.rope ? null : target, otter.grip, app.camera.position);
+    aim.update(dt, physics.rope || portrait.on ? null : target, otter.grip, app.camera.position);
   };
 
   const comeIn = ({ x, y, z, heading }: Arrival): void => {
@@ -726,6 +865,8 @@ export function createGame(app: AppContext, onStart: () => void): Game {
   const follow = (dt: number): void => {
     const { x, y, z } = app.camera.position;
     view.update(dt, physics, app.world.groundAt(x, z, y)?.height ?? 0, hunt.on ? undefined : goals.current);
+    portrait.update(dt, ended?.result.run.kind === 'lizard' && ended.result.medal !== null ? beast : null, app.camera);
+    if (missions.beast && missions.time < MEETS) portrait.introduce(missions.beast, app.camera);
   };
   /** The city loads around the rider, and the bike stays out of the picture. */
   const follows = (p: Readonly<Vector3>, heading: number, speed: number): void => {
@@ -746,7 +887,7 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       const { position, heading, velocity } = (replay ?? { play: { now: physics } }).play.now;
       return follows(position, heading, velocity.length());
     }
-    if (arriving && !covered()) {
+    if (arriving && !covered() && (pending?.kind !== 'lizard' || lizardIsHere(dt))) {
       // Only now the walls around are known.
       comeIn(findArrival(solid, floorAt, arriving));
       arriving = null;
@@ -754,6 +895,11 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       if (lost) {
         seek(lost);
         lost = null;
+      }
+      if (outing.now) {
+        outing.now.arrived();
+        if (hurried) say(HOW, 2 * TIP_TIME);
+        hurried = false;
       }
       if (pending) {
         score.end();
@@ -763,28 +909,47 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         goals.show(pending.kind !== 'show');
         recorder.clear();
         if (missions.thief) mynah?.reset(missions.thief.position);
+        if (missions.beast) {
+          beast = missions.beast;
+          for (const v of makeWay(beast.body)) takeAway(v);
+        }
         const rival = callGhost(pending);
         const beat = dare?.run === pending && dare.beat !== null ? ` Your friend did ${worded(pending, dare.beat)}.` : '';
-        const how = touch ? 'Hold the big button to swing, and steer with your left thumb.' : 'Hold Space to swing, and steer with A and D.';
-        say(hurried ? how : `${rival ?? sendOff(pending.id)}${beat}`, hurried ? 2 * TIP_TIME : TIP_TIME);
+        say(hurried ? HOW : `${rival ?? sendOff(pending.id)}${beat}`, hurried ? 2 * TIP_TIME : TIP_TIME);
         hurried = false;
         pending = null;
       }
     }
+    // Medals and friends' ways were won without it, except for the lizard's and the mynah's, and the first minute is enough to learn by itself.
+    boost.rests = lesson.active || missions.waits || (missions.run !== null && missions.run.kind !== 'lizard' && missions.run.kind !== 'chase') || pending !== null || ended !== null || arriving !== null;
+    physics.boost = boost.level;
+    boost.way = active ? missions.thief?.round ?? null : null;
+    // Right behind the mynah nobody wants to be drawn aside.
+    physics.lure = missions.thief && missions.thief.gap < CLOSE_BY ? null : boost.next;
     if (!app.still) {
-      const input = handle.pilot?.steer(physics) ?? read();
+      const posing = ended?.result.run.kind === 'lizard' && ended.result.medal !== null && beast?.fromStreet && !physics.riding;
+      const input = posing ? portrait.pose(dt, beast!, physics, () => otter.reset()) : handle.pilot?.steer(physics) ?? read();
       if (arriving) city.prepare(physics.position.x, physics.position.z);
       else if (dt > 0) {
         missions.update(dt, physics, buses.room);
         buses.update(dt, missions.bus, physics.position);
-        physics.moveDecks(buses.decks);
+        // In a mission, and in the first minute, there are only the buses, as they always were.
+        physics.rides = (missions.run === null || missions.beast !== null) && !pending && !lesson.active;
+        stroll(dt);
+        // Nobody wants to end up on a bus while a lizard walks by.
+        physics.moveDecks(missions.beast ? [missions.beast.deck] : physics.rides ? ridesNear(buses.decks, physics.position, dt) : buses.decks);
         if (!missions.waits) physics.update(dt, input);
         if (missions.run && !missions.waits) recorder.update(missions.time, physics);
-        if (!missions.waits) reel.update(dt, physics, missions.thief);
+        // A clip shows the otter again but not what it rode on, so none goes on across a ride.
+        // The lizard is remembered as well, so its clip does.
+        if (physics.riding && physics.carrier?.of !== beast) reel.jump();
+        else if (!missions.waits) reel.update(dt, physics, missions.thief, beast?.look ?? null);
         if (!physics.carrier && buses.buzz(physics.position, physics.speed)) score.buzz();
+        if (boost.rests) nearMiss.forget();
+        else if (nearMiss.update(dt, Math.min(besides(), buses.gap(physics.position) - GIRTH), physics.speed, physics.untouched < 0.1)) boost.start('near miss');
       }
       lesson.update(dt, physics, controls);
-      controls.show(physics.mode, physics.gliding);
+      controls.show(physics.mode, physics.gliding, physics.riding);
       wanted -= dt;
       if (wanted > 0) doTrick();
       score.update(dt, physics);
@@ -800,14 +965,14 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       lasts.style.width = `${(100 * Math.max(0, score.left)) / LASTS}%`;
       const { mode } = physics;
       const flies = mode !== 'ground' && mode !== 'swim';
-      hud.update(dt, { flies, still: !flies && physics.speed < 0.5 && !physics.carrier, clip: films && reel.best !== null && missions.run === null });
+      hud.update(dt, { flies, still: !flies && physics.speed < 0.5 && !physics.carrier, clip: films && reel.best !== null && missions.run === null && !outing.now });
       if (!missions.run && !pending && !ended && !pups.seek && !lost) hub.end('missions', 'pups');
       const { target: end } = missions;
       const near = ({ x, z }: { x: number; z: number }): number => (end ? Math.min(1, Math.max(0, 1 - Math.hypot(end.x - x, end.z - z) / whole)) : 0);
       // On a way with several places it may be bound for another one.
       const other = ghost?.flies && missions.run?.through.length === 1 ? near(ghost.position) : null;
       missionBoard.update(missions, near(physics.position), other);
-      bar.hidden = !goals.shown && missions.run === null;
+      bar.hidden = (!goals.shown && missions.run === null) || portrait.on;
       if (ended && dt > 0 && (ended.wait -= dt) <= 0) {
         const { result, stars: before } = ended;
         ended = null;
@@ -830,6 +995,11 @@ export function createGame(app: AppContext, onStart: () => void): Game {
         if (got) gotPup(got);
       }
       raft?.update(dt, pups, physics, app.camera);
+      const { now: trip } = outing;
+      if (trip) {
+        if (!arriving) trip.update(dt, physics);
+        if (outing.now === trip && goals.current !== (trip.goal ?? undefined)) goals.send(trip.goal);
+      }
       if (reunion > 0 && (reunion -= dt) <= 0 && missions.run === null) setTimeout(() => missionBoard.reunion());
       if (mynah) {
         mynah.group.visible = missions.thief !== null || pending?.kind === 'chase';
@@ -850,13 +1020,14 @@ export function createGame(app: AppContext, onStart: () => void): Game {
       const to = goals.shown && !hunt.on ? goals.current : undefined;
       // Close to a pup it is hide and seek, with a word and a squeak for a compass.
       const { hunting, seek: sought } = pups;
-      if (!hunt.on) marks.goal = hunting ? null : to ?? null;
+      if (!hunt.on) marks.goal = hunting || outing.now?.leads === false ? null : to ?? null;
       const { run } = missions;
-      missionBoard.point(to && !hunting ? goals.turn : null, sought && !run ? `Find ${sought.name}` : run ? task(run, missions.target, GRABS - (missions.thief?.grabbed ?? 0)) : to ? `Fetch the kopi at ${to.name}` : '', run ? '' : sought ? pups.warmth || `${pups.found.size} of ${PUPS.length} pups` : `${goals.found} of ${GOALS.length} found`);
-      if (to && !arriving && !hunting) pin.update(app.camera, goals.top, goals.away, goals.turn, false, ghost?.screen ?? null, missions.thief?.tired && missions.thief.gap < TIRED ? 'Now!' : null);
+      if (outing.now) missionBoard.point(to && outing.now.leads ? goals.turn : null, outing.now.job, outing.now.found);
+      else missionBoard.point(to && !hunting ? goals.turn : null, sought && !run ? `Find ${sought.name}` : run ? task(run, missions.target, missions.beast ? TICKLES - missions.beast.tickled : GRABS - (missions.thief?.grabbed ?? 0)) : to ? `Fetch the kopi at ${to.name}` : '', run ? '' : sought ? pups.warmth || `${pups.found.size} of ${PUPS.length} pups` : `${goals.found} of ${GOALS.length} found`);
+      if (to && !arriving && !hunting && outing.now?.leads !== false && !portrait.on && !(missions.beast && missions.time < MEETS)) pin.update(app.camera, goals.top, goals.away, goals.turn, false, ghost?.screen ?? null, missions.thief?.tired && missions.thief.gap < TIRED ? 'Now!' : outing.now?.far ?? null);
       else pin.hide();
       rope.update(dt, otter.grip, physics.rope?.anchor ?? null, physics.rope?.age ?? 1, app.camera.position);
-      sound.update(physics.mode === 'ground' ? 0 : physics.speed, dt, physics.mode !== 'ground' && physics.mode !== 'swim' || physics.speed > 6);
+      sound.update(physics.mode === 'ground' ? 0 : physics.speed, dt, physics.mode !== 'ground' && physics.mode !== 'swim' || physics.speed > 6, physics.boost);
     }
     // The bike's camera goes on meanwhile. Whoever takes a photo moves it by hand.
     else if (missionBoard.open || document.body.classList.contains('play-menu-open')) follow(0);

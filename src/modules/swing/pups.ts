@@ -41,7 +41,7 @@ const HOT = 32;
 /** Metres of height that make a difference. */
 const STEEP = 12;
 /** Seconds of looking after which the arrow comes back. Nobody should give up. */
-const PATIENCE = 25;
+const PATIENCE = 15;
 /** Seconds between two squeaks, far away and right beside it. */
 const SQUEAKS = { far: 2.4, near: 0.7 };
 /** Metres to a pup within which it is looked for from right here. */
@@ -98,7 +98,7 @@ export class Pups {
   get warmth(): string {
     if (this.away > WARM) return '';
     if (this.away < HOT && Math.abs(this.up) > STEEP) return this.up > 0 ? 'Hot! Look up' : 'Hot! Further down';
-    return this.away < HOT ? 'Hot! Very close' : 'Warm. Listen!';
+    return this.away < HOT ? 'Hot! Very close' : 'Warm. Look for the glow!';
   }
 
   /** `squeak` is called for each one that can be heard, with how near it is from 0 to 1. Gives whom one has just found, looked for or not. */

@@ -5,7 +5,7 @@ import { DETAILS, buildModels } from '../modules/traffic/models.ts';
 import { paintLeafPixels } from '../modules/trees/leaves.ts';
 import { flatten, type Flat } from './shapes.ts';
 
-/** What takes long to make when the app starts. Each gives plain numbers and nothing else, always the same ones. */
+/** What takes long to make when the app starts. Each gives plain numbers and nothing else, always the same ones. `small` asks for less memory where that can be done. */
 export const RECIPES = {
   facades: paintFacades,
   /** By model, then by level of detail. */

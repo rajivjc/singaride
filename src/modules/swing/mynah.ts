@@ -1,10 +1,11 @@
 import {
-  BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, Color, ConeGeometry, DoubleSide, Group, Mesh, MeshStandardMaterial, Points,
-  PointsMaterial, Shape, ShapeGeometry, SphereGeometry, SRGBColorSpace, Sprite, SpriteMaterial, Vector3,
+  BoxGeometry, BufferAttribute, BufferGeometry, Color, ConeGeometry, DoubleSide, Group, Mesh, MeshStandardMaterial, Points,
+  PointsMaterial, Shape, ShapeGeometry, SphereGeometry, Sprite, SpriteMaterial, Vector3,
 } from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { MOVING } from '../../look/cast.ts';
 import { bigKopi } from './otter.ts';
+import { haloPicture } from './halo.ts';
 import { Ribbon } from './ribbon.ts';
 import type { Thief } from './thief.ts';
 
@@ -39,20 +40,6 @@ function tinted(geometry: BufferGeometry, colour: string): BufferGeometry {
 }
 const ball = (r: number, x: number, y: number, z: number, colour: string, sx = 1, sy = 1, sz = 1): BufferGeometry =>
   tinted(new SphereGeometry(r, 18, 12).scale(sx, sy, sz).translate(x, y, z), colour);
-
-function haloPicture(): CanvasTexture {
-  const canvas = Object.assign(document.createElement('canvas'), { width: 64, height: 64 });
-  const pen = canvas.getContext('2d')!;
-  const soft = pen.createRadialGradient(32, 32, 0, 32, 32, 32);
-  soft.addColorStop(0, '#ffe9b8ff');
-  soft.addColorStop(0.45, '#ffd98a90');
-  soft.addColorStop(1, '#ffd98a00');
-  pen.fillStyle = soft;
-  pen.fillRect(0, 0, 64, 64);
-  const picture = new CanvasTexture(canvas);
-  picture.colorSpace = SRGBColorSpace;
-  return picture;
-}
 
 /** Looks towards -z. The dark parts, and those that are seen at night as well. */
 function body(): [dark: BufferGeometry, bright: BufferGeometry] {
