@@ -405,6 +405,22 @@ const HANGING = new Vector3(0, -1, 0);
 const AXES: Record<Trick, Vector3> = { somersault: X, backflip: X, twist: UP, roll: new Vector3(0, 0, 1) };
 const TURNS: Record<Trick, number> = { somersault: -1, backflip: 1, twist: 2, roll: -1 };
 
+/** After dark: how much of its own colour the fur gives off, and how bright its edge is, seen against a dark city. */
+const SEEN = { own: 0.45, edge: 0.34 };
+
+/** Keeps dark fur easy to see at dusk and at night. By day, and on everything else, nothing changes. */
+function seenAtNight(material: MeshStandardMaterial): MeshStandardMaterial {
+  material.onBeforeCompile = (shader) => {
+    shader.fragmentShader = shader.fragmentShader.replace('#include <emissivemap_fragment>', /* glsl */ `#include <emissivemap_fragment>
+      if (EVENING) {
+        float edge = 1.0 - saturate(dot(normal, normalize(vViewPosition)));
+        totalEmissiveRadiance += diffuseColor.rgb * ${SEEN.own.toFixed(2)} + vec3(1.0, 0.82, 0.6) * ${SEEN.edge.toFixed(2)} * edge * edge * edge;
+      }`);
+  };
+  material.customProgramCacheKey = () => 'otter';
+  return material;
+}
+
 /** One of Singapore's river otters, with a towel for a cape. The rope is in the right paw and the kopi in the left. */
 export class Otter {
   readonly group = new Group();
@@ -450,7 +466,7 @@ export class Otter {
   private time = 0;
 
   constructor() {
-    const material = new MeshStandardMaterial({ vertexColors: true, roughness: 0.72 });
+    const material = seenAtNight(new MeshStandardMaterial({ vertexColors: true, roughness: 0.72 }));
     const film = new MeshPhysicalMaterial({ color: '#ffffff', transparent: true, opacity: 0.28, roughness: 0.12, side: DoubleSide, depthWrite: false });
     const { joints: j } = this;
     const put = (to: Object3D, parts: BufferGeometry[], look: Material = material): void => void to.add(new Mesh(mergeGeometries(parts), look));
